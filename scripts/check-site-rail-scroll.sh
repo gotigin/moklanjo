@@ -11,7 +11,7 @@ echo "== moklanjo-site rail / scroll unit tests =="
 # Filter matches the three rail_fill_* regression tests (and only those).
 cargo test -p moklanjo-site rail_fill_ -- --nocapture
 
-echo "== typecheck chapter-nav sites =="
-cargo check -p moklanjo-site -p kumkaj-site -p kirano-site -p tabiyat-site
+echo "== typecheck moklanjo-site =="
+cargo check -p moklanjo-site
 
 echo "OK — rail/scroll regression checks passed."

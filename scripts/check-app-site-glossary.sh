@@ -12,8 +12,8 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-APPS=(khaynjo moklanjo kirano tabiyat)
-SITES=(khaynjo moklanjo kirano tabiyat kumkaj)
+APPS=(moklanjo)
+SITES=(moklanjo)
 
 # Short shop labels that must match across apps and sites (exact English).
 HEADWORDS=(
@@ -26,7 +26,7 @@ HEADWORDS=(
 CODES=("$@")
 if [[ ${#CODES[@]} -eq 0 ]]; then
   mapfile -t CODES < <(
-    for f in "$ROOT"/apps/khaynjo/translations/*.tsv; do
+    for f in "$ROOT"/apps/moklanjo/translations/*.tsv; do
       basename "$f" .tsv
     done | sort -u
   )

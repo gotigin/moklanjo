@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 OUT="${MOCK_BOOKS_OUT:-$ROOT/local/mock-books}"
 
-apps=(khaynjo moklanjo kirano tabiyat)
+apps=(moklanjo)
 if [[ $# -gt 0 ]]; then
   apps=("$@")
 fi

@@ -3,10 +3,10 @@
 # Mirrors apps/<app>/src/locale.rs::every_catalogue_language_translates_every_key.
 # Aliases (pt-BR, es-MX, yue, gom) fold to their parent table — no TSV of their own.
 #
-#   ./scripts/check-ui-translations.sh              # every app
-#   ./scripts/check-ui-translations.sh --app khaynjo
-#   ./scripts/check-ui-translations.sh --site all       # every website (sites/<site>/translations)
-#   ./scripts/check-ui-translations.sh --site kumkaj
+#   ./scripts/check-ui-translations.sh              # the app
+#   ./scripts/check-ui-translations.sh --app moklanjo
+#   ./scripts/check-ui-translations.sh --site all       # the website (sites/moklanjo/translations)
+#   ./scripts/check-ui-translations.sh --site moklanjo
 #
 # Sites: every pack has every locale.rs EN key (no "@@EN@@ " stand-in, none
 # empty, {placeholders} kept) — the same rules as `cargo test -p <site>-site`.
@@ -225,7 +225,7 @@ check_word_marks() {
 if [[ -n "$SITE" ]]; then
   sites=()
   if [[ "$SITE" == "all" ]]; then
-    sites=(khaynjo moklanjo kirano tabiyat kumkaj)
+    sites=(moklanjo)
   else
     sites=("$SITE")
   fi
@@ -250,7 +250,7 @@ fi
 
 apps=()
 if [[ "$APP" == "all" ]]; then
-  apps=(khaynjo moklanjo kirano tabiyat)
+  apps=(moklanjo)
 else
   apps=("$APP")
 fi
