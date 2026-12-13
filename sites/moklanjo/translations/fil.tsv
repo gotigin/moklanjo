@@ -1,0 +1,271 @@
+# Filipino — Filipino (fil). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Halimbawa
+length	Haba
+download_free	I-download nang libre
+whatsapp_for_a_demo	Mag-WhatsApp para sa demo
+free_on_android_windows_and	Libre sa Android, Windows at Linux.
+courier_operating_system	sistema ng operasyon para sa courier
+parcel_journey	PAGLALAKBAY NG PARSELA
+walk_in	Dumating sa kaunter
+weigh	Timbangin
+price	Presyo
+label	Etiketa
+hand_over	Iabot
+track	Subaybayan
+offline	Walang linya
+start	Simula
+moklanjo_courier_operating_system	MOKLANJO · SISTEMA NG OPERASYON PARA SA COURIER
+book_move_and_settle_every	I-book, ihatid at ayusin ang bawat parsela — isang courier OS sa sarili mong mga device.
+parties_books_cod_labels_awb	Mga account, libro, COD, etiketa, mga pool ng numero ng AWB, pagsubaybay, mga tagahatid at paniningil — ang buong ikot mula kaunter hanggang naayos, may internet man o wala. Libre sa mga device mo.
+the_walk_in_loop	ANG IKOT NG DUMARATING SA KAUNTER
+actual_and_volumetric_side_by	Totoong timbang at volumetric, magkatabi.
+charge	Singil
+your_rate_card_cash_or	Ang rate card mo, cash o account.
+next_booking	Susunod na booking
+one_tap_clears_the_counter	Isang pindot at handa na ang kaunter para sa susunod na kostumer.
+scroll_the_parcel_journey_rail	Mag-scroll — ipinapakita ng riles ng paglalakbay ng parsela sa itaas kung nasaan ka na sa kuwento.
+n_2_weigh_it_right	2 · TIMBANGIN NANG TAMA
+actual_or_volumetric_whichever_is	Totoo o volumetric — alinman ang mas mataas, binilog ayon sa paraan mo.
+try_a_box	Subukan ang isang kahon
+domestic	Lokal
+international	Internasyonal
+breadth	Lapad
+height	Taas
+weight_on_the_scale	Timbang sa timbangan
+chargeable_weight	TIMBANG NA SISINGILIN
+the_box_s_size_sets	Ang laki ng kahon ang nagtatakda ng singil.
+higher_of_the_two_rounded	Ang mas mataas sa dalawa, binilog pataas sa susunod na 0.5 kg.
+in_the_app_the_divisor	Sa app, ang tindahan ang nagtatakda ng divisor, hakbang ng pagbilog at mga unit mo (cm o pulgada, kg o libra). Pinapalitan ng chip na Internasyonal sa ÷6000 ang isang booking nang hindi ginagalaw ang Mga Setting.
+n_3_price_it	3 · LAGYAN NG PRESYO
+your_rate_cards_your_party	Ang mga rate card mo, ang presyo para sa bawat account — at ang tubo mo sa bawat docket.
+rate_card	Talaan ng presyo
+zone_service	Sona · serbisyo
+first_0_5_kg	Unang 0.5 kg
+each_0_5_kg	Bawat 0.5 kg
+local_surface	Lokal · Sa lupa
+within_state_express	Sa loob ng estado · Mabilisan
+metro_air	Metro · Sa himpapawid
+zone_service_weight_slab	Sona × serbisyo × antas ng timbang
+first_slab_and_each_extra	Unang antas at bawat dagdag na antas, bawat sona at serbisyo.
+a_consignor_s_own_card	Sariling card ng nagpapadala
+regular_senders_get_their_rates	May sariling presyo ang mga regular na nagpapadala; sakop ng default na card ang lahat ng iba.
+margin_at_the_desk	Tubo sa mesa ng kaunter
+your_sell_price_against_the	Ang presyo mong pambenta laban sa presyo ng tagapagdala, sa bawat docket.
+n_4_label_it	4 · LAGYAN NG ETIKETA
+awb_from_your_own_number	AWB mula sa sarili mong mga pool ng numero. Etiketa, scan, hanap.
+number_pools_per_carrier	Mga pool ng numero bawat tagapagdala
+enter_each_carrier_s_start	Ilagay nang isang beses ang simula–wakas na serye ng bawat tagapagdala; kinukuha ng bawat booking ang susunod na numero.
+code_128_labels	Mga etiketang Code 128
+the_awb_goes_on_the	Napupunta sa kahon ang AWB bilang barcode at bilang simpleng numero.
+scan_to_find	I-scan para mahanap
+scan_a_label_to_open	I-scan ang isang etiketa para buksan ang docket nito at kumilos dito.
+n_5_hand_over	5 · IABOT
+hand_it_to_a_carrier	Iabot sa tagapagdala, o ipadala ang sarili mong tagahatid. Iisang sistema.
+into_a_carrier_bag	Sa bag ng tagapagdala
+the_manifest_holds_exactly_the	Eksaktong ang mga parselang pinili mo ang laman ng manifest — lahat o wala. Hindi makakasingit sa bag na ito ang parselang na-book sa ibang tagapagdala.
+onto_your_own_rider_s	Sa ruta ng sarili mong tagahatid
+pick_the_parcels_print_the	Piliin ang mga parsela, i-imprenta ang run sheet, at gagana ang tagahatid mula sa parehong app sa mode ng tagahatid — kasama ang patunay ng paghahatid.
+n_6_track_and_prove	6 · SUBAYBAYAN AT PATUNAYAN
+every_move_recorded_and_only	Naitatala ang bawat galaw — at ang may saysay na galaw lang.
+booked	Naka-book
+with_carrier	Nasa tagapagdala
+out_for_delivery	Ihahatid na
+delivered	Naihatid
+booked_with_carrier_out_for	Naka-book → Nasa tagapagdala → Ihahatid na → Naihatid
+failed	Nabigo
+reason_out_again_or_return	→ dahilan → ihatid muli, o ibalik sa nagpadala.
+impossible_moves_refused	Tinatanggihan ang imposibleng galaw
+delivered_returned_and_cancelled	Pinal na ang naihatid, naibalik at nakansela.
+proof_of_delivery	Patunay ng paghahatid
+a_photo_and_the_receiver	Isang larawan at ang pirma ng tumanggap sa docket.
+failed_deliveries	Mga nabigong paghahatid
+reasons_attempts_out_again_or	Mga dahilan, pagsubok, ihatid muli, o ibalik sa nagpadala.
+n_7_money_comes_home	7 · UUWI ANG PERA
+cod_you_can_see_expected	COD na nakikita mo: inaasahan, naiabot, utang sa bawat nagpapadala.
+rider_cash_end_of_run	Cash ng tagahatid, katapusan ng ruta
+rider	Tagahatid
+expected	Inaasahan
+handed_in	Naiabot
+a_14_drops	A · 14 na hatid
+b_9_drops	B · 9 na hatid
+short_200_on_rider_b	Kulang ng ₹ 200 si Tagahatid B — may pangalan, hindi nawawala sa kabuuan.
+cod_register	Talaan ng COD
+collected_against_paid_out_per	Nakolekta laban sa nailabas, bawat nagpapadala, kasama ang mga batch ng padala ng pera.
+rider_settlement	Pag-aayos ng tagahatid
+expected_against_handed_in_and	Inaasahan laban sa naiabot, at ang slip ng komisyon.
+books_that_close	Mga librong naisasara
+day_book_month_bill_per	Talaan ng araw, buwanang singil bawat account, at CSV ng buod ng GST para sa accountant mo.
+n_8_internet_down	8 · WALANG INTERNET?
+keep_booking	Tuloy ang booking.
+booking_labels_scanning_cod_and	Tumatakbo sa mga device mo ang booking, etiketa, pag-scan, COD at mga libro. Kapag nawala ang internet, walang naghihintay sa kaunter.
+office_router_no_internet	Router ng opisina: walang internet
+desk_still_booking	Mesa ng kaunter: patuloy sa booking
+second_counter_and_rider_phone	Ikalawang kaunter at telepono ng tagahatid: nakakonekta sa Wi-Fi ng opisina
+free_forever_on_your_devices	Libre habambuhay sa mga device mo
+nothing_per_rider_user_or	Walang bayad bawat tagahatid, user o parsela. Opsyonal na Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/taon, hindi kasama ang buwis — /shop.
+n_9_start	9 · SIMULA
+one_courier_os_your_parcels	Isang courier OS. Ang mga parsela mo. Ang mga libro mo.
+moklanjo_is_a_complete_courier	Ang Moklanjo ay isang kumpletong sistema ng operasyon para sa courier sa ilalim ng Kumkaj — Android, Windows at Linux. Ginagamit ng mga tagahatid ang parehong app sa mode ng tagahatid.
+trademark	TATAK-PANGKALAKAL
+memon_for_find_it_pronounced	Sa Memon, “hanapin ito” · bigkas: go-tee-geen
+company	KUMPANYA
+brand	TATAK
+concrete_business_operating_system	Mga app ng tunay na sistema ng operasyon ng negosyo
+product	PRODUKTO
+courier_operating_system_under	Sistema ng operasyon para sa courier sa ilalim ng Kumkaj
+privacy	Pagkapribado
+terms	Mga tuntunin
+cancellation	Pagkansela
+cloud_shop	Tindahan sa cloud
+account	Akawnt
+weigh_it_right	Timbangin nang tama
+price_it	Lagyan ng presyo
+label_it	Lagyan ng etiketa
+track_and_prove	Subaybayan at patunayan
+money_comes_home	Uuwi ang pera
+internet_down	Walang internet
+bead_hand	Iabot
+bead_offline_short	Walang linya
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Sa timbangan: {kg} kg
+weight_scale_wins	Ang timbang sa timbangan ang nagtatakda ng singil.
+cta_installers_note	Ilalagay dito ang mga installer kapag pumasa na ang bawat isa sa pag-install sa malinis na makina. Hanggang doon, humingi ng demo sa WhatsApp.
+cta_whatsapp_soon	Malapit nang magbukas ang linya ng demo sa WhatsApp. Ganito ang magiging mensahe mo: “{message}”.
+acct_page_title	Akawnt — Moklanjo
+acct_lede	Isang account para sa site at mga app — parehong form bago ka man o bumabalik.
+acct_email	E-mail
+acct_name_optional	Pangalan (opsyonal)
+acct_password	Kontrasenyas
+acct_continue	Magpatuloy
+acct_forgot	Nakalimutan ang kontrasenyas?
+acct_reset_hint	Magpapadala kami ng link para sa pag-reset sa e-mail. Gamitin ang parehong address na ginamit mo sa pag-sign up.
+acct_send_reset	Ipadala ang link sa pag-reset
+acct_cancel	Kanselahin
+acct_or_continue	o magpatuloy gamit ang
+acct_phone	Telepono
+acct_mobile	Numero ng mobile
+acct_send_sms	Ipadala ang SMS code
+acct_sms_code	Code sa SMS
+acct_sms_expired	Nag-expire na ang SMS session — humingi ng bagong code.
+acct_auth_timeout	Hindi makakonekta sa mga serbisyo ng pag-sign in. Tingnan ang koneksyon mo sa internet at i-refresh ang pahina.
+acct_confirm_code	Kumpirmahin ang code
+acct_signed_in	Naka-sign in
+acct_signed_in_as	Naka-sign in bilang
+acct_status	Katayuan
+acct_sign_in_methods	Mga paraan ng pag-sign in
+acct_cloud_username	Username sa cloud
+acct_plan	Plano
+acct_resend_verify	Ipadala muli ang e-mail ng beripikasyon
+acct_sign_out	Mag-sign out
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Kasalukuyang kontrasenyas
+acct_email_for_password	E-mail para sa pag-sign in gamit ang kontrasenyas
+acct_new_password	Bagong kontrasenyas
+acct_confirm_new_password	Kumpirmahin ang bagong kontrasenyas
+acct_add_way	Magdagdag ng ibang paraan ng pag-sign in
+acct_link_hint	Iugnay ang mga paraan sa iisang account para mabawi mo ang access kung pumalya ang isa.
+acct_link_google	Iugnay ang Google
+acct_link_microsoft	Iugnay ang Microsoft
+acct_link_github	Iugnay ang GitHub
+acct_link_phone	Iugnay ang telepono
+acct_send_sms_link	Magpadala ng SMS para iugnay
+acct_confirm_link_phone	Kumpirmahin at iugnay ang telepono
+shop_page_title	Tindahan — Moklanjo
+shop_lede	Mga taunang plano sa cloud — idinadagdag ang buwis sa pagbabayad. Libre habambuhay ang buong Moklanjo app sa sarili mong mga device, walang ads.
+shop_cart	Kariton
+shop_cart_empty_hint	Walang laman ang kariton mo. Magdagdag ng Steady, Swift o Priority.
+shop_checkout	Magbayad
+shop_clear	Burahin
+shop_checkout_hint	Ipapasok ka muna ng pagbabayad sa Akawnt, saka sisimulan ang bayad.
+acct_billing_hint	Mga taunang plano — idinadagdag ng gateway ang buwis sa pagbabayad. Libre habambuhay ang lokal na paggamit. Ang Pasadya ay isang kuwotasyon (maaaring mas mababa sa Steady o mas mataas sa Priority).
+shop_cloud_plans	Mga plano sa cloud
+acct_federated	Pinagsanib na pag-sign in
+acct_err_invalid_email	Maglagay ng wastong e-mail address.
+acct_err_weak_password	Gumamit ng kontrasenyas na may hindi bababa sa 6 na karakter.
+acct_err_wrong_password	Mali ang kontrasenyas.
+acct_err_invalid_credential	Mali ang e-mail o kontrasenyas.
+acct_err_popup_closed	Nasara ang window ng pag-sign in.
+acct_err_popup_cancelled	Kinansela ang pag-sign in.
+acct_err_unauthorized_domain	Hindi awtorisado ang domain na ito para sa Firebase Auth.
+acct_err_method_disabled	Hindi pa naka-enable ang paraang iyon ng pag-sign in.
+acct_err_too_many	Masyadong maraming pagsubok. Subukang muli mamaya.
+acct_err_phone_format	Gumamit ng buong numero ng telepono na may code ng bansa (hal. +91…).
+acct_err_sms_code	Mali o expired na ang SMS code na iyon.
+acct_err_no_account	Walang account sa e-mail na iyon. Magpatuloy para gumawa ng isa, o gumamit ng ibang paraan.
+acct_err_recent_login	Para sa seguridad, mag-sign in muli, saka ulitin ang pagbabagong ito.
+acct_err_credential_in_use	Ginagamit na ng ibang account ang paraang iyon ng pag-sign in.
+acct_err_email_in_use	Ginagamit na ng ibang account ang e-mail na iyon.
+acct_err_already_linked	Nakaugnay na sa account na ito ang paraang iyon.
+acct_err_exists_other_method	May account nang gumagamit ng e-mail na ito sa ibang paraan ng pag-sign in. Mag-sign in muna gamit ang paraang iyon, saka iugnay ito mula sa pahina ng iyong account.
+acct_err_generic	May nangyaring mali.
+acct_method_password	E-mail at kontrasenyas
+acct_pw_hint_change	Palitan ang kontrasenyas mo. Kukumpirmahin mo ito gamit ang kasalukuyan.
+acct_pw_hint_add	Magdagdag ng kontrasenyas para makapag-sign in ka rin gamit ang e-mail (kapaki-pakinabang kung hindi magamit ang isang provider).
+acct_pw_change	Palitan ang kontrasenyas
+acct_pw_add	Magdagdag ng kontrasenyas
+acct_billing_off	Hindi pa naka-enable ang paniningil sa cloud API.
+price_quote	Kuwotasyon
+price_per_year	₹{amount}/taon, hindi kasama ang buwis
+acct_pay_received	Natanggap ang bayad — nire-refresh ang plano mo…
+acct_pay_declined	Tinanggihan o pumalya ang bayad
+acct_pay_failed_detail	{detail}. Hindi nabago ang plano mo.
+acct_checkout_closed	Isinara ang pagbabayad — walang natapos na bayad. Hindi nagbago ang plano mo.
+acct_checkout_failed	Pumalya ang pagbabayad
+acct_pay_with	Magbayad gamit ang {provider}
+acct_plan_until	{plan} · hanggang {date}
+acct_unavailable	Hindi available
+acct_continue_hint	Magpatuloy gamit ang e-mail, isang provider, o telepono.
+acct_signed_in_fallback	(naka-sign in)
+acct_email_verified	Na-verify ang e-mail
+acct_email_unverified	Hindi pa na-verify ang e-mail — tingnan ang inbox mo
+acct_signed_in_phone	Naka-sign in gamit ang telepono
+acct_none_listed	Wala pang nakalista
+acct_signed_in_status	Naka-sign in ka na.
+acct_created	Nagawa ang account. Tingnan ang e-mail mo para mag-verify kapag kaya mo na.
+acct_reset_sent	Kung may account para sa e-mail na iyon, papunta na ang link sa pag-reset. Tingnan ang inbox mo.
+acct_another_method	ibang paraan
+acct_exists_via	May account na para sa {email} sa pamamagitan ng {method}. Mag-sign in muna sa paraang iyon, saka iugnay ang provider na ito mula sa pahina ng iyong account.
+acct_enter_current_pw	Ilagay ang kasalukuyang kontrasenyas mo.
+acct_relogin_retry	Mag-sign out at mag-sign in muli, saka subukang muli.
+acct_pw_mismatch	Hindi magkatugma ang bagong kontrasenyas at ang kumpirmasyon.
+acct_pw_updated	Na-update ang kontrasenyas.
+acct_enter_email_pw	Maglagay ng e-mail na gagamitin sa pag-sign in gamit ang kontrasenyas.
+acct_pw_added	Naidagdag ang kontrasenyas. Makakapag-sign in ka na rin gamit ang e-mail.
+acct_method_linked	Naiugnay ang paraan ng pag-sign in.
+acct_phone_linked	Naiugnay ang telepono sa account na ito.
+acct_verify_sent	Naipadala ang e-mail ng beripikasyon — tingnan ang inbox mo.
+shop_pricing_soon	Paparating ang presyo
+shop_request_quote	Humingi ng kuwotasyon
+shop_add_to_cart	Idagdag sa kariton
+shop_notify_later	Abisuhan ako mamaya
+shop_included	Kasama
+shop_in_cart	Nasa kariton mo ang {plan}.
+shop_remove	Alisin
+shop_cart_is_empty	Walang laman ang kariton.
+shop_prices_unpublished	Hindi pa nailalathala ang presyong pang-self-serve para sa produktong ito. Humingi ng kuwotasyong Pasadya o bumalik mamaya.
+shop_cart_cleared	Nabura ang laman ng kariton.
+plan_free_title	Libre habambuhay
+plan_free_blurb	Buong lokal na produkto sa mga device mo. Walang bayad sa cloud.
+plan_steady_blurb	Live na cloud · 10 GB · mas mababang bandwidth
+plan_swift_blurb	Live na cloud · 25 GB · katamtamang bandwidth
+plan_priority_blurb	Live na cloud · 50 GB · pinakamataas na karaniwang bandwidth
+plan_custom_title	Pasadya
+plan_custom_blurb	Napagkasunduang quota at bandwidth. Maaaring mas mababa sa Steady o mas mataas sa Priority ang kuwotasyon.
+boot_aria	Nilo-load ang Moklanjo
+boot_line_desk	I-book. Lagyan ng etiketa. Iabot. Subaybayan. Ayusin.
+boot_line_offline	Iisang kaunter ng courier, may internet man o wala
+boot_line_books	Mga account, libro, COD, etiketa at pagsubaybay
+boot_loading	Nilo-load…
+boot_loading_percent	Nilo-load {percent}%
+boot_starting	Sinisimulan…
+boot_slow	Maaaring medyo matagalan kung mabagal ang koneksyon.
+boot_failed_network	Hindi ma-load ang pahinang ito. Tingnan ang koneksyon mo.
+boot_failed_status	Hindi ma-load ang pahinang ito ({status}).
+boot_failed_start	Hindi masimulan ang pahinang ito.
+boot_no_webgl	Kailangan ng pahinang ito ang WebGL, na naka-off sa browser na ito.
+boot_reload	I-reload
+lang_search_placeholder	Maghanap sa {n} wika…
+lang_search_label	Maghanap ng wika
+lang_no_match	Walang tumutugma

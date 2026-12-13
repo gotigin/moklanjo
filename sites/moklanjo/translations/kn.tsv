@@ -1,0 +1,271 @@
+# Kannada — ಕನ್ನಡ (kn). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	ಉದಾಹರಣೆ
+length	ಉದ್ದ
+download_free	ಉಚಿತವಾಗಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ
+whatsapp_for_a_demo	ಡೆಮೊಗಾಗಿ WhatsApp ಮಾಡಿ
+free_on_android_windows_and	Android, Windows ಮತ್ತು Linux ನಲ್ಲಿ ಉಚಿತ.
+courier_operating_system	ಕೊರಿಯರ್ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್
+parcel_journey	ಪಾರ್ಸಲ್ ಪ್ರಯಾಣ
+walk_in	ವಾಕ್-ಇನ್
+weigh	ತೂಕ
+price	ದರ
+label	ಲೇಬಲ್
+hand_over	ಹಸ್ತಾಂತರ
+track	ಟ್ರ್ಯಾಕ್
+offline	ಆಫ್‌ಲೈನ್
+start	ಆರಂಭಿಸಿ
+moklanjo_courier_operating_system	MOKLANJO · ಕೊರಿಯರ್ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್
+book_move_and_settle_every	ಪ್ರತಿ ಪಾರ್ಸಲ್ ಬುಕ್ ಮಾಡಿ, ಕಳುಹಿಸಿ ಮತ್ತು ಲೆಕ್ಕ ಚುಕ್ತಾ ಮಾಡಿ — ನಿಮ್ಮ ಸ್ವಂತ ಸಾಧನಗಳಲ್ಲಿ ಒಂದೇ ಕೊರಿಯರ್ OS.
+parties_books_cod_labels_awb	ಪಾರ್ಟಿಗಳು, ಲೆಕ್ಕದ ಪುಸ್ತಕಗಳು, COD, ಲೇಬಲ್‌ಗಳು, AWB ಪೂಲ್‌ಗಳು, ಟ್ರ್ಯಾಕಿಂಗ್, ರೈಡರ್‌ಗಳು ಮತ್ತು ಬಿಲ್ಲಿಂಗ್ — ಕೌಂಟರ್‌ನಿಂದ ಲೆಕ್ಕ ಚುಕ್ತಾ ಆಗುವವರೆಗಿನ ಪೂರ್ಣ ಚಕ್ರ, ಇಂಟರ್ನೆಟ್ ಇದ್ದರೂ ಇಲ್ಲದಿದ್ದರೂ. ನಿಮ್ಮ ಸಾಧನಗಳಲ್ಲಿ ಉಚಿತ.
+the_walk_in_loop	ವಾಕ್-ಇನ್ ಚಕ್ರ
+actual_and_volumetric_side_by	ನಿಜವಾದ ಮತ್ತು ಗಾತ್ರ ಆಧಾರಿತ ತೂಕ, ಅಕ್ಕಪಕ್ಕದಲ್ಲಿ.
+charge	ಶುಲ್ಕ
+your_rate_card_cash_or	ನಿಮ್ಮ ದರ ಕಾರ್ಡ್, ನಗದು ಅಥವಾ ಖಾತೆ.
+next_booking	ಮುಂದಿನ ಬುಕಿಂಗ್
+one_tap_clears_the_counter	ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಕೌಂಟರ್ ಮುಂದಿನ ಗ್ರಾಹಕರಿಗೆ ಸಿದ್ಧ.
+scroll_the_parcel_journey_rail	ಸ್ಕ್ರಾಲ್ ಮಾಡಿ — ಮೇಲಿನ ಪಾರ್ಸಲ್ ಪ್ರಯಾಣ ಪಟ್ಟಿ ನೀವು ಕಥೆಯಲ್ಲಿ ಎಲ್ಲಿದ್ದೀರಿ ಎಂದು ತೋರಿಸುತ್ತದೆ.
+n_2_weigh_it_right	2 · ಸರಿಯಾದ ತೂಕ
+actual_or_volumetric_whichever_is	ನಿಜವಾದ ಅಥವಾ ಗಾತ್ರ ಆಧಾರಿತ — ಯಾವುದು ಹೆಚ್ಚೋ ಅದು, ನಿಮ್ಮ ರೀತಿಯಲ್ಲಿ ರೌಂಡ್ ಮಾಡಿ.
+try_a_box	ಒಂದು ಪೆಟ್ಟಿಗೆ ಪ್ರಯತ್ನಿಸಿ
+domestic	ದೇಶೀಯ
+international	ಅಂತರರಾಷ್ಟ್ರೀಯ
+breadth	ಅಗಲ
+height	ಎತ್ತರ
+weight_on_the_scale	ತಕ್ಕಡಿಯ ಮೇಲಿನ ತೂಕ
+chargeable_weight	ಶುಲ್ಕ ವಿಧಿಸುವ ತೂಕ
+the_box_s_size_sets	ಪೆಟ್ಟಿಗೆಯ ಗಾತ್ರವೇ ಶುಲ್ಕ ನಿರ್ಧರಿಸುತ್ತದೆ.
+higher_of_the_two_rounded	ಎರಡರಲ್ಲಿ ಹೆಚ್ಚಿನದು, ಮುಂದಿನ 0.5 kg ವರೆಗೆ ಮೇಲಕ್ಕೆ ರೌಂಡ್ ಮಾಡಿ.
+in_the_app_the_divisor	ಆ್ಯಪ್‌ನಲ್ಲಿ ಭಾಜಕ, ರೌಂಡಿಂಗ್ ಹಂತ ಮತ್ತು ನಿಮ್ಮ ಘಟಕಗಳನ್ನು (cm ಅಥವಾ ಇಂಚು, kg ಅಥವಾ lb) ಅಂಗಡಿಯೇ ನಿರ್ಧರಿಸುತ್ತದೆ. “ಅಂತರರಾಷ್ಟ್ರೀಯ” ಚಿಪ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮುಟ್ಟದೆ ಒಂದು ಬುಕಿಂಗ್‌ಗೆ ÷6000 ಮಾಡುತ್ತದೆ.
+n_3_price_it	3 · ದರ ನಿಗದಿ
+your_rate_cards_your_party	ನಿಮ್ಮ ದರ ಕಾರ್ಡ್‌ಗಳು, ನಿಮ್ಮ ಪಾರ್ಟಿ ದರಗಳು — ಮತ್ತು ಪ್ರತಿ ಡಾಕೆಟ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಮಾರ್ಜಿನ್.
+rate_card	ದರ ಕಾರ್ಡ್
+zone_service	ವಲಯ · ಸೇವೆ
+first_0_5_kg	ಮೊದಲ 0.5 kg
+each_0_5_kg	ಪ್ರತಿ 0.5 kg
+local_surface	ಲೋಕಲ್ · ಸರ್ಫೇಸ್
+within_state_express	ರಾಜ್ಯದೊಳಗೆ · ಎಕ್ಸ್‌ಪ್ರೆಸ್
+metro_air	ಮೆಟ್ರೋ · ಏರ್
+zone_service_weight_slab	ವಲಯ × ಸೇವೆ × ತೂಕದ ಸ್ಲ್ಯಾಬ್
+first_slab_and_each_extra	ಮೊದಲ ಸ್ಲ್ಯಾಬ್ ಮತ್ತು ಪ್ರತಿ ಹೆಚ್ಚುವರಿ ಸ್ಲ್ಯಾಬ್, ವಲಯ ಮತ್ತು ಸೇವೆವಾರು.
+a_consignor_s_own_card	ಕಳುಹಿಸುವವರ ಸ್ವಂತ ಕಾರ್ಡ್
+regular_senders_get_their_rates	ನಿಯಮಿತವಾಗಿ ಕಳುಹಿಸುವವರಿಗೆ ಅವರದೇ ದರಗಳು; ಉಳಿದ ಎಲ್ಲರಿಗೂ ಡೀಫಾಲ್ಟ್ ಕಾರ್ಡ್.
+margin_at_the_desk	ಡೆಸ್ಕ್‌ನಲ್ಲೇ ಮಾರ್ಜಿನ್
+your_sell_price_against_the	ಪ್ರತಿ ಡಾಕೆಟ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಮಾರಾಟ ದರ ವಿರುದ್ಧ ಕ್ಯಾರಿಯರ್ ದರ.
+n_4_label_it	4 · ಲೇಬಲ್ ಹಾಕಿ
+awb_from_your_own_number	ನಿಮ್ಮ ಸ್ವಂತ ಸಂಖ್ಯಾ ಪೂಲ್‌ಗಳಿಂದ AWB. ಲೇಬಲ್, ಸ್ಕ್ಯಾನ್, ಹುಡುಕಿ.
+number_pools_per_carrier	ಪ್ರತಿ ಕ್ಯಾರಿಯರ್‌ಗೆ ಸಂಖ್ಯಾ ಪೂಲ್‌ಗಳು
+enter_each_carrier_s_start	ಪ್ರತಿ ಕ್ಯಾರಿಯರ್‌ನ ಆರಂಭ–ಅಂತ್ಯ ಸರಣಿಯನ್ನು ಒಮ್ಮೆ ನಮೂದಿಸಿ; ಪ್ರತಿ ಬುಕಿಂಗ್ ಮುಂದಿನ ಸಂಖ್ಯೆ ಪಡೆಯುತ್ತದೆ.
+code_128_labels	Code 128 ಲೇಬಲ್‌ಗಳು
+the_awb_goes_on_the	AWB ಪೆಟ್ಟಿಗೆಯ ಮೇಲೆ ಬಾರ್‌ಕೋಡ್ ಆಗಿ ಮತ್ತು ಸಾದಾ ಅಂಕಿಗಳಲ್ಲಿ ಬರುತ್ತದೆ.
+scan_to_find	ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ಹುಡುಕಿ
+scan_a_label_to_open	ಲೇಬಲ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿದರೆ ಅದರ ಡಾಕೆಟ್ ತೆರೆಯುತ್ತದೆ, ಅಲ್ಲಿಂದಲೇ ಕ್ರಮ ಕೈಗೊಳ್ಳಿ.
+n_5_hand_over	5 · ಹಸ್ತಾಂತರ
+hand_it_to_a_carrier	ಕ್ಯಾರಿಯರ್‌ಗೆ ಒಪ್ಪಿಸಿ, ಅಥವಾ ನಿಮ್ಮ ಸ್ವಂತ ರೈಡರ್ ಕಳುಹಿಸಿ. ಒಂದೇ ಸಿಸ್ಟಮ್.
+into_a_carrier_bag	ಕ್ಯಾರಿಯರ್ ಚೀಲಕ್ಕೆ
+the_manifest_holds_exactly_the	ಮ್ಯಾನಿಫೆಸ್ಟ್‌ನಲ್ಲಿ ನೀವು ಆರಿಸಿದ ಪಾರ್ಸಲ್‌ಗಳು ಮಾತ್ರ ಇರುತ್ತವೆ — ಎಲ್ಲವೂ ಅಥವಾ ಯಾವುದೂ ಇಲ್ಲ. ಬೇರೆ ಕ್ಯಾರಿಯರ್‌ನಲ್ಲಿ ಬುಕ್ ಆದ ಪಾರ್ಸಲ್ ಈ ಚೀಲಕ್ಕೆ ಸೇರಲಾರದು.
+onto_your_own_rider_s	ನಿಮ್ಮ ಸ್ವಂತ ರೈಡರ್‌ನ ಸುತ್ತಿಗೆ
+pick_the_parcels_print_the	ಪಾರ್ಸಲ್‌ಗಳನ್ನು ಆರಿಸಿ, ರನ್ ಶೀಟ್ ಮುದ್ರಿಸಿ, ಮತ್ತು ರೈಡರ್ ಅದೇ ಆ್ಯಪ್‌ನಲ್ಲಿ ರೈಡರ್ ಮೋಡ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಾರೆ — ವಿತರಣೆಯ ಪುರಾವೆಯೊಂದಿಗೆ.
+n_6_track_and_prove	6 · ಟ್ರ್ಯಾಕ್ ಮಾಡಿ, ಸಾಬೀತುಪಡಿಸಿ
+every_move_recorded_and_only	ಪ್ರತಿ ಚಲನೆ ದಾಖಲಾಗುತ್ತದೆ — ಅರ್ಥವಿರುವ ಚಲನೆಗಳು ಮಾತ್ರ.
+booked	ಬುಕ್ ಆಗಿದೆ
+with_carrier	ಕ್ಯಾರಿಯರ್ ಬಳಿ
+out_for_delivery	ತಲುಪಿಸಲು ಹೊರಗೆ
+delivered	ತಲುಪಿಸಲಾಗಿದೆ
+booked_with_carrier_out_for	ಬುಕ್ ಆಗಿದೆ → ಕ್ಯಾರಿಯರ್ ಬಳಿ → ತಲುಪಿಸಲು ಹೊರಗೆ → ತಲುಪಿಸಲಾಗಿದೆ
+failed	ವಿಫಲ
+reason_out_again_or_return	→ ಕಾರಣ → ಮತ್ತೆ ಹೊರಗೆ, ಅಥವಾ ಕಳುಹಿಸಿದವರಿಗೆ ಹಿಂತಿರುಗಿಸಿ.
+impossible_moves_refused	ಅಸಾಧ್ಯ ಚಲನೆಗಳನ್ನು ತಿರಸ್ಕರಿಸಲಾಗುತ್ತದೆ
+delivered_returned_and_cancelled	ತಲುಪಿಸಲಾಗಿದೆ, ಹಿಂತಿರುಗಿದೆ ಮತ್ತು ರದ್ದಾಗಿದೆ — ಇವು ಅಂತಿಮ.
+proof_of_delivery	ವಿತರಣೆಯ ಪುರಾವೆ
+a_photo_and_the_receiver	ಡಾಕೆಟ್‌ನಲ್ಲಿ ಒಂದು ಫೋಟೋ ಮತ್ತು ಸ್ವೀಕರಿಸಿದವರ ಸಹಿ.
+failed_deliveries	ವಿಫಲ ವಿತರಣೆಗಳು
+reasons_attempts_out_again_or	ಕಾರಣಗಳು, ಪ್ರಯತ್ನಗಳು, ಮತ್ತೆ ಹೊರಗೆ, ಅಥವಾ ಕಳುಹಿಸಿದವರಿಗೆ ಹಿಂತಿರುಗಿ.
+n_7_money_comes_home	7 · ಹಣ ಮನೆಗೆ ಬರುತ್ತದೆ
+cod_you_can_see_expected	ಕಾಣುವ COD: ನಿರೀಕ್ಷಿತ, ಒಪ್ಪಿಸಿದ್ದು, ಪ್ರತಿ ಕಳುಹಿಸುವವರಿಗೆ ಕೊಡಬೇಕಾದ್ದು.
+rider_cash_end_of_run	ಸುತ್ತಿನ ಕೊನೆಯಲ್ಲಿ ರೈಡರ್ ನಗದು
+rider	ರೈಡರ್
+expected	ನಿರೀಕ್ಷಿತ
+handed_in	ಒಪ್ಪಿಸಿದ್ದು
+a_14_drops	A · 14 ವಿತರಣೆಗಳು
+b_9_drops	B · 9 ವಿತರಣೆಗಳು
+short_200_on_rider_b	ರೈಡರ್ B ಬಳಿ ₹ 200 ಕಡಿಮೆ — ಹೆಸರಿನೊಂದಿಗೆ ಹೇಳಲಾಗಿದೆ, ಒಟ್ಟು ಮೊತ್ತದಲ್ಲಿ ಮರೆಯಾಗಿಲ್ಲ.
+cod_register	COD ರಿಜಿಸ್ಟರ್
+collected_against_paid_out_per	ವಸೂಲಿ ವಿರುದ್ಧ ಪಾವತಿ, ಕಳುಹಿಸುವವರವಾರು, ರವಾನೆ ಬ್ಯಾಚ್‌ಗಳೊಂದಿಗೆ.
+rider_settlement	ರೈಡರ್ ಲೆಕ್ಕ ಚುಕ್ತಾ
+expected_against_handed_in_and	ನಿರೀಕ್ಷಿತ ವಿರುದ್ಧ ಒಪ್ಪಿಸಿದ್ದು, ಮತ್ತು ಕಮಿಷನ್ ಸ್ಲಿಪ್.
+books_that_close	ಸರಿಯಾಗಿ ಮುಗಿಯುವ ಲೆಕ್ಕಗಳು
+day_book_month_bill_per	ದಿನ ಪುಸ್ತಕ, ಪ್ರತಿ ಖಾತೆಗೆ ಮಾಸಿಕ ಬಿಲ್, ಮತ್ತು ನಿಮ್ಮ ಲೆಕ್ಕಪರಿಶೋಧಕರಿಗೆ GST ಸಾರಾಂಶ CSV.
+n_8_internet_down	8 · ಇಂಟರ್ನೆಟ್ ಇಲ್ಲವೇ?
+keep_booking	ಬುಕಿಂಗ್ ಮುಂದುವರಿಸಿ.
+booking_labels_scanning_cod_and	ಬುಕಿಂಗ್, ಲೇಬಲ್‌ಗಳು, ಸ್ಕ್ಯಾನಿಂಗ್, COD ಮತ್ತು ಲೆಕ್ಕದ ಪುಸ್ತಕಗಳು ಎಲ್ಲವೂ ನಿಮ್ಮ ಸಾಧನಗಳಲ್ಲಿ ನಡೆಯುತ್ತವೆ. ಇಂಟರ್ನೆಟ್ ಹೋದರೂ ಕೌಂಟರ್‌ನಲ್ಲಿ ಯಾವುದೂ ಅದಕ್ಕಾಗಿ ಕಾಯುವುದಿಲ್ಲ.
+office_router_no_internet	ಕಚೇರಿ ರೂಟರ್: ಇಂಟರ್ನೆಟ್ ಇಲ್ಲ
+desk_still_booking	ಡೆಸ್ಕ್: ಬುಕಿಂಗ್ ಮುಂದುವರಿದಿದೆ
+second_counter_and_rider_phone	ಎರಡನೇ ಕೌಂಟರ್ ಮತ್ತು ರೈಡರ್ ಫೋನ್: ಕಚೇರಿ Wi-Fi ನಲ್ಲಿ ಸೇರಿವೆ
+free_forever_on_your_devices	ನಿಮ್ಮ ಸಾಧನಗಳಲ್ಲಿ ಎಂದೆಂದೂ ಉಚಿತ
+nothing_per_rider_user_or	ರೈಡರ್, ಬಳಕೆದಾರ ಅಥವಾ ಪಾರ್ಸಲ್‌ಗೆ ಏನೂ ಇಲ್ಲ. ಐಚ್ಛಿಕ Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/ವರ್ಷ, ತೆರಿಗೆ ಹೊರತುಪಡಿಸಿ — /shop.
+n_9_start	9 · ಆರಂಭಿಸಿ
+one_courier_os_your_parcels	ಒಂದೇ ಕೊರಿಯರ್ OS. ನಿಮ್ಮ ಪಾರ್ಸಲ್‌ಗಳು. ನಿಮ್ಮ ಲೆಕ್ಕಗಳು.
+moklanjo_is_a_complete_courier	Moklanjo ಎಂಬುದು Kumkaj ಅಡಿಯಲ್ಲಿ ಸಂಪೂರ್ಣ ಕೊರಿಯರ್ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ — Android, Windows ಮತ್ತು Linux ನಲ್ಲಿ. ರೈಡರ್‌ಗಳು ಅದೇ ಆ್ಯಪ್ ಅನ್ನು ರೈಡರ್ ಮೋಡ್‌ನಲ್ಲಿ ಬಳಸುತ್ತಾರೆ.
+trademark	ಟ್ರೇಡ್‌ಮಾರ್ಕ್
+memon_for_find_it_pronounced	ಮೆಮನ್ ಭಾಷೆಯಲ್ಲಿ “ಹುಡುಕು” · ಉಚ್ಚಾರ ಗೋ-ಟೀ-ಗೀನ್
+company	ಕಂಪನಿ
+brand	ಬ್ರ್ಯಾಂಡ್
+concrete_business_operating_system	ನೈಜ ವ್ಯಾಪಾರ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಆ್ಯಪ್‌ಗಳು
+product	ಉತ್ಪನ್ನ
+courier_operating_system_under	Kumkaj ಅಡಿಯಲ್ಲಿ ಕೊರಿಯರ್ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್
+privacy	ಗೌಪ್ಯತೆ
+terms	ನಿಯಮಗಳು
+cancellation	ರದ್ದತಿ ನೀತಿ
+cloud_shop	ಕ್ಲೌಡ್ ಶಾಪ್
+account	ಖಾತೆ
+weigh_it_right	ಸರಿಯಾದ ತೂಕ
+price_it	ದರ ನಿಗದಿ
+label_it	ಲೇಬಲ್ ಹಾಕಿ
+track_and_prove	ಟ್ರ್ಯಾಕ್ ಮಾಡಿ, ಸಾಬೀತುಪಡಿಸಿ
+money_comes_home	ಹಣ ಮನೆಗೆ ಬರುತ್ತದೆ
+internet_down	ಇಂಟರ್ನೆಟ್ ಇಲ್ಲ
+bead_hand	ಹಸ್ತಾಂತರ
+bead_offline_short	ಆಫ್‌ಲೈನ್
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	ತಕ್ಕಡಿಯಲ್ಲಿ: {kg} kg
+weight_scale_wins	ತಕ್ಕಡಿಯ ತೂಕವೇ ಶುಲ್ಕ ನಿರ್ಧರಿಸುತ್ತದೆ.
+cta_installers_note	ಪ್ರತಿ ಇನ್‌ಸ್ಟಾಲರ್ ಸ್ವಚ್ಛ ಯಂತ್ರದ ಇನ್‌ಸ್ಟಾಲ್ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಪಾಸ್ ಆದ ತಕ್ಷಣ ಇಲ್ಲಿ ಬರುತ್ತದೆ. ಅಲ್ಲಿಯವರೆಗೆ WhatsApp ನಲ್ಲಿ ಡೆಮೊ ಕೇಳಿ.
+cta_whatsapp_soon	WhatsApp ಡೆಮೊ ಲೈನ್ ಶೀಘ್ರದಲ್ಲೇ ಆರಂಭವಾಗುತ್ತದೆ. ನಿಮ್ಮ ಸಂದೇಶ ಹೀಗಿರುತ್ತದೆ: “{message}”.
+acct_page_title	ಖಾತೆ — Moklanjo
+acct_lede	ಸೈಟ್ ಮತ್ತು ಆ್ಯಪ್‌ಗಳಿಗೆ ಒಂದೇ ಖಾತೆ — ಹೊಸಬರಾಗಲಿ ಮರಳಿ ಬಂದವರಾಗಲಿ, ಅದೇ ಫಾರ್ಮ್.
+acct_email	ಇಮೇಲ್
+acct_name_optional	ಹೆಸರು (ಐಚ್ಛಿಕ)
+acct_password	ಪಾಸ್‌ವರ್ಡ್
+acct_continue	ಮುಂದುವರಿಸಿ
+acct_forgot	ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ?
+acct_reset_hint	ನಾವು ಮರುಹೊಂದಿಕೆ ಲಿಂಕ್ ಇಮೇಲ್ ಮಾಡುತ್ತೇವೆ. ನೀವು ಸೈನ್ ಅಪ್ ಮಾಡಿದ ಅದೇ ವಿಳಾಸ ಬಳಸಿ.
+acct_send_reset	ಮರುಹೊಂದಿಕೆ ಲಿಂಕ್ ಕಳುಹಿಸಿ
+acct_cancel	ರದ್ದು
+acct_or_continue	ಅಥವಾ ಇದರ ಮೂಲಕ ಮುಂದುವರಿಸಿ
+acct_phone	ಫೋನ್
+acct_mobile	ಮೊಬೈಲ್ ಸಂಖ್ಯೆ
+acct_send_sms	SMS ಕೋಡ್ ಕಳುಹಿಸಿ
+acct_sms_code	SMS ಕೋಡ್
+acct_sms_expired	SMS ಸೆಷನ್ ಅವಧಿ ಮುಗಿದಿದೆ — ಹೊಸ ಕೋಡ್ ಕೇಳಿ.
+acct_auth_timeout	ಸೈನ್-ಇನ್ ಸೇವೆಗಳನ್ನು ತಲುಪಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ, ಪುಟವನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ.
+acct_confirm_code	ಕೋಡ್ ದೃಢೀಕರಿಸಿ
+acct_signed_in	ಸೈನ್ ಇನ್ ಆಗಿದೆ
+acct_signed_in_as	ಸೈನ್ ಇನ್ ಆದ ಖಾತೆ
+acct_status	ಸ್ಥಿತಿ
+acct_sign_in_methods	ಸೈನ್-ಇನ್ ವಿಧಾನಗಳು
+acct_cloud_username	ಕ್ಲೌಡ್ ಬಳಕೆದಾರಹೆಸರು
+acct_plan	ಪ್ಲಾನ್
+acct_resend_verify	ಪರಿಶೀಲನಾ ಇಮೇಲ್ ಮತ್ತೆ ಕಳುಹಿಸಿ
+acct_sign_out	ಸೈನ್ ಔಟ್
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	ಈಗಿನ ಪಾಸ್‌ವರ್ಡ್
+acct_email_for_password	ಪಾಸ್‌ವರ್ಡ್ ಸೈನ್-ಇನ್‌ಗಾಗಿ ಇಮೇಲ್
+acct_new_password	ಹೊಸ ಪಾಸ್‌ವರ್ಡ್
+acct_confirm_new_password	ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ
+acct_add_way	ಸೈನ್ ಇನ್ ಮಾಡಲು ಇನ್ನೊಂದು ವಿಧಾನ ಸೇರಿಸಿ
+acct_link_hint	ವಿಧಾನಗಳನ್ನು ಒಂದೇ ಖಾತೆಗೆ ಲಿಂಕ್ ಮಾಡಿ, ಒಂದು ವಿಫಲವಾದರೂ ಪ್ರವೇಶ ಮರಳಿ ಪಡೆಯಬಹುದು.
+acct_link_google	Google ಲಿಂಕ್ ಮಾಡಿ
+acct_link_microsoft	Microsoft ಲಿಂಕ್ ಮಾಡಿ
+acct_link_github	GitHub ಲಿಂಕ್ ಮಾಡಿ
+acct_link_phone	ಫೋನ್ ಲಿಂಕ್ ಮಾಡಿ
+acct_send_sms_link	ಲಿಂಕ್ ಮಾಡಲು SMS ಕಳುಹಿಸಿ
+acct_confirm_link_phone	ದೃಢೀಕರಿಸಿ ಫೋನ್ ಲಿಂಕ್ ಮಾಡಿ
+shop_page_title	ಶಾಪ್ — Moklanjo
+shop_lede	ವಾರ್ಷಿಕ ಕ್ಲೌಡ್ ಪ್ಲಾನ್‌ಗಳು — ತೆರಿಗೆ ಚೆಕ್‌ಔಟ್‌ನಲ್ಲಿ ಸೇರುತ್ತದೆ. ನಿಮ್ಮ ಸ್ವಂತ ಸಾಧನಗಳಲ್ಲಿ ಪೂರ್ಣ Moklanjo ಆ್ಯಪ್ ಎಂದೆಂದೂ ಉಚಿತ, ಜಾಹೀರಾತುಗಳಿಲ್ಲದೆ.
+shop_cart	ಕಾರ್ಟ್
+shop_cart_empty_hint	ನಿಮ್ಮ ಕಾರ್ಟ್ ಖಾಲಿಯಾಗಿದೆ. Steady, Swift ಅಥವಾ Priority ಸೇರಿಸಿ.
+shop_checkout	ಚೆಕ್‌ಔಟ್
+shop_clear	ಅಳಿಸಿ
+shop_checkout_hint	ಚೆಕ್‌ಔಟ್ ನಿಮ್ಮನ್ನು ಖಾತೆಯಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿಸುತ್ತದೆ, ನಂತರ ಪಾವತಿ ಆರಂಭಿಸುತ್ತದೆ.
+acct_billing_hint	ವಾರ್ಷಿಕ ಪ್ಲಾನ್‌ಗಳು — ಚೆಕ್‌ಔಟ್‌ನಲ್ಲಿ ಗೇಟ್‌ವೇ ತೆರಿಗೆ ಸೇರಿಸುತ್ತದೆ. ಲೋಕಲ್ ಬಳಕೆ ಎಂದೆಂದೂ ಉಚಿತ. ಕಸ್ಟಮ್‌ಗೆ ದರಪಟ್ಟಿ (Steady ಗಿಂತ ಕಡಿಮೆ ಅಥವಾ Priority ಗಿಂತ ಹೆಚ್ಚು ಇರಬಹುದು).
+shop_cloud_plans	ಕ್ಲೌಡ್ ಪ್ಲಾನ್‌ಗಳು
+acct_federated	ಫೆಡರೇಟೆಡ್ ಸೈನ್-ಇನ್
+acct_err_invalid_email	ಸರಿಯಾದ ಇಮೇಲ್ ವಿಳಾಸ ನಮೂದಿಸಿ.
+acct_err_weak_password	ಕನಿಷ್ಠ 6 ಅಕ್ಷರಗಳ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಿ.
+acct_err_wrong_password	ತಪ್ಪು ಪಾಸ್‌ವರ್ಡ್.
+acct_err_invalid_credential	ಇಮೇಲ್ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ತಪ್ಪಾಗಿದೆ.
+acct_err_popup_closed	ಸೈನ್-ಇನ್ ವಿಂಡೋ ಮುಚ್ಚಲಾಯಿತು.
+acct_err_popup_cancelled	ಸೈನ್-ಇನ್ ರದ್ದಾಯಿತು.
+acct_err_unauthorized_domain	ಈ ಡೊಮೇನ್‌ಗೆ Firebase Auth ಅಧಿಕಾರವಿಲ್ಲ.
+acct_err_method_disabled	ಆ ಸೈನ್-ಇನ್ ವಿಧಾನ ಇನ್ನೂ ಸಕ್ರಿಯವಾಗಿಲ್ಲ.
+acct_err_too_many	ತುಂಬಾ ಪ್ರಯತ್ನಗಳು. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+acct_err_phone_format	ದೇಶದ ಕೋಡ್‌ನೊಂದಿಗೆ ಪೂರ್ಣ ಫೋನ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ (ಉದಾ. +91…).
+acct_err_sms_code	ಆ SMS ಕೋಡ್ ತಪ್ಪಾಗಿದೆ ಅಥವಾ ಅವಧಿ ಮುಗಿದಿದೆ.
+acct_err_no_account	ಆ ಇಮೇಲ್‌ನಲ್ಲಿ ಖಾತೆ ಇಲ್ಲ. ಹೊಸದನ್ನು ರಚಿಸಲು ಮುಂದುವರಿಸಿ, ಅಥವಾ ಬೇರೆ ವಿಧಾನ ಬಳಸಿ.
+acct_err_recent_login	ಸುರಕ್ಷತೆಗಾಗಿ ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ, ನಂತರ ಈ ಬದಲಾವಣೆಯನ್ನು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+acct_err_credential_in_use	ಆ ಸೈನ್-ಇನ್ ವಿಧಾನ ಈಗಾಗಲೇ ಬೇರೊಂದು ಖಾತೆಯಲ್ಲಿ ಬಳಕೆಯಲ್ಲಿದೆ.
+acct_err_email_in_use	ಆ ಇಮೇಲ್ ಈಗಾಗಲೇ ಬೇರೊಂದು ಖಾತೆಯಲ್ಲಿ ಬಳಕೆಯಲ್ಲಿದೆ.
+acct_err_already_linked	ಆ ವಿಧಾನ ಈಗಾಗಲೇ ಈ ಖಾತೆಗೆ ಲಿಂಕ್ ಆಗಿದೆ.
+acct_err_exists_other_method	ಈ ಇಮೇಲ್‌ನಲ್ಲಿ ಬೇರೆ ಸೈನ್-ಇನ್ ವಿಧಾನದ ಖಾತೆ ಈಗಾಗಲೇ ಇದೆ. ಮೊದಲು ಆ ವಿಧಾನದಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ, ನಂತರ ನಿಮ್ಮ ಖಾತೆ ಪುಟದಿಂದ ಇದನ್ನು ಲಿಂಕ್ ಮಾಡಿ.
+acct_err_generic	ಏನೋ ತಪ್ಪಾಯಿತು.
+acct_method_password	ಇಮೇಲ್ ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್
+acct_pw_hint_change	ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಬದಲಿಸಿ. ಈಗಿನ ಪಾಸ್‌ವರ್ಡ್‌ನಿಂದ ದೃಢೀಕರಿಸುತ್ತೀರಿ.
+acct_pw_hint_add	ಪಾಸ್‌ವರ್ಡ್ ಸೇರಿಸಿ, ಆಗ ಇಮೇಲ್‌ನಿಂದಲೂ ಸೈನ್ ಇನ್ ಮಾಡಬಹುದು (ಯಾವುದೇ ಪೂರೈಕೆದಾರ ಲಭ್ಯವಿಲ್ಲದಾಗ ಉಪಯುಕ್ತ).
+acct_pw_change	ಪಾಸ್‌ವರ್ಡ್ ಬದಲಿಸಿ
+acct_pw_add	ಪಾಸ್‌ವರ್ಡ್ ಸೇರಿಸಿ
+acct_billing_off	ಕ್ಲೌಡ್ API ನಲ್ಲಿ ಬಿಲ್ಲಿಂಗ್ ಇನ್ನೂ ಸಕ್ರಿಯವಾಗಿಲ್ಲ.
+price_quote	ದರಪಟ್ಟಿ
+price_per_year	₹{amount}/ವರ್ಷ, ತೆರಿಗೆ ಹೊರತುಪಡಿಸಿ
+acct_pay_received	ಪಾವತಿ ಬಂದಿದೆ — ನಿಮ್ಮ ಪ್ಲಾನ್ ನವೀಕರಿಸಲಾಗುತ್ತಿದೆ…
+acct_pay_declined	ಪಾವತಿ ತಿರಸ್ಕರಿಸಲಾಯಿತು ಅಥವಾ ವಿಫಲವಾಯಿತು
+acct_pay_failed_detail	{detail}. ನಿಮ್ಮ ಪ್ಲಾನ್ ಬದಲಾಗಿಲ್ಲ.
+acct_checkout_closed	ಚೆಕ್‌ಔಟ್ ಮುಚ್ಚಲಾಯಿತು — ಯಾವುದೇ ಪಾವತಿ ಪೂರ್ಣಗೊಂಡಿಲ್ಲ. ನಿಮ್ಮ ಪ್ಲಾನ್ ಹಾಗೆಯೇ ಇದೆ.
+acct_checkout_failed	ಚೆಕ್‌ಔಟ್ ವಿಫಲವಾಯಿತು
+acct_pay_with	{provider} ಮೂಲಕ ಪಾವತಿಸಿ
+acct_plan_until	{plan} · {date} ವರೆಗೆ
+acct_unavailable	ಲಭ್ಯವಿಲ್ಲ
+acct_continue_hint	ಇಮೇಲ್, ಪೂರೈಕೆದಾರ ಅಥವಾ ಫೋನ್ ಮೂಲಕ ಮುಂದುವರಿಸಿ.
+acct_signed_in_fallback	(ಸೈನ್ ಇನ್ ಆಗಿದೆ)
+acct_email_verified	ಇಮೇಲ್ ಪರಿಶೀಲಿಸಲಾಗಿದೆ
+acct_email_unverified	ಇಮೇಲ್ ಇನ್ನೂ ಪರಿಶೀಲಿಸಿಲ್ಲ — ನಿಮ್ಮ ಇನ್‌ಬಾಕ್ಸ್ ನೋಡಿ
+acct_signed_in_phone	ಫೋನ್ ಮೂಲಕ ಸೈನ್ ಇನ್ ಆಗಿದೆ
+acct_none_listed	ಇನ್ನೂ ಯಾವುದೂ ಇಲ್ಲ
+acct_signed_in_status	ನೀವು ಸೈನ್ ಇನ್ ಆಗಿದ್ದೀರಿ.
+acct_created	ಖಾತೆ ರಚಿಸಲಾಗಿದೆ. ಸಮಯ ಸಿಕ್ಕಾಗ ಪರಿಶೀಲನೆಗಾಗಿ ನಿಮ್ಮ ಇಮೇಲ್ ನೋಡಿ.
+acct_reset_sent	ಆ ಇಮೇಲ್‌ಗೆ ಖಾತೆ ಇದ್ದರೆ, ಮರುಹೊಂದಿಕೆ ಲಿಂಕ್ ಬರುತ್ತಿದೆ. ನಿಮ್ಮ ಇನ್‌ಬಾಕ್ಸ್ ನೋಡಿ.
+acct_another_method	ಬೇರೊಂದು ವಿಧಾನ
+acct_exists_via	{email} ಗೆ ಈಗಾಗಲೇ {method} ಮೂಲಕ ಖಾತೆ ಇದೆ. ಮೊದಲು ಆ ರೀತಿಯಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ, ನಂತರ ನಿಮ್ಮ ಖಾತೆ ಪುಟದಿಂದ ಈ ಪೂರೈಕೆದಾರರನ್ನು ಲಿಂಕ್ ಮಾಡಿ.
+acct_enter_current_pw	ನಿಮ್ಮ ಈಗಿನ ಪಾಸ್‌ವರ್ಡ್ ನಮೂದಿಸಿ.
+acct_relogin_retry	ಸೈನ್ ಔಟ್ ಮಾಡಿ ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
+acct_pw_mismatch	ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು ದೃಢೀಕರಣ ಹೊಂದುತ್ತಿಲ್ಲ.
+acct_pw_updated	ಪಾಸ್‌ವರ್ಡ್ ಬದಲಾಗಿದೆ.
+acct_enter_email_pw	ಪಾಸ್‌ವರ್ಡ್ ಸೈನ್-ಇನ್‌ಗಾಗಿ ಒಂದು ಇಮೇಲ್ ನಮೂದಿಸಿ.
+acct_pw_added	ಪಾಸ್‌ವರ್ಡ್ ಸೇರಿಸಲಾಗಿದೆ. ಈಗ ಇಮೇಲ್‌ನಿಂದಲೂ ಸೈನ್ ಇನ್ ಮಾಡಬಹುದು.
+acct_method_linked	ಸೈನ್-ಇನ್ ವಿಧಾನ ಲಿಂಕ್ ಆಗಿದೆ.
+acct_phone_linked	ಫೋನ್ ಈ ಖಾತೆಗೆ ಲಿಂಕ್ ಆಗಿದೆ.
+acct_verify_sent	ಪರಿಶೀಲನಾ ಇಮೇಲ್ ಕಳುಹಿಸಲಾಗಿದೆ — ನಿಮ್ಮ ಇನ್‌ಬಾಕ್ಸ್ ನೋಡಿ.
+shop_pricing_soon	ದರಗಳು ಶೀಘ್ರದಲ್ಲೇ
+shop_request_quote	ದರಪಟ್ಟಿ ಕೇಳಿ
+shop_add_to_cart	ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಿ
+shop_notify_later	ನಂತರ ತಿಳಿಸಿ
+shop_included	ಸೇರಿದೆ
+shop_in_cart	{plan} ನಿಮ್ಮ ಕಾರ್ಟ್‌ನಲ್ಲಿದೆ.
+shop_remove	ತೆಗೆದುಹಾಕಿ
+shop_cart_is_empty	ಕಾರ್ಟ್ ಖಾಲಿಯಾಗಿದೆ.
+shop_prices_unpublished	ಈ ಉತ್ಪನ್ನದ ಸ್ವ-ಸೇವಾ ದರಗಳನ್ನು ಇನ್ನೂ ಪ್ರಕಟಿಸಿಲ್ಲ. ಕಸ್ಟಮ್ ದರಪಟ್ಟಿ ಕೇಳಿ ಅಥವಾ ನಂತರ ನೋಡಿ.
+shop_cart_cleared	ಕಾರ್ಟ್ ಖಾಲಿ ಮಾಡಲಾಗಿದೆ.
+plan_free_title	ಎಂದೆಂದೂ ಉಚಿತ
+plan_free_blurb	ನಿಮ್ಮ ಸಾಧನಗಳಲ್ಲಿ ಪೂರ್ಣ ಲೋಕಲ್ ಉತ್ಪನ್ನ. ಕ್ಲೌಡ್ ಶುಲ್ಕವಿಲ್ಲ.
+plan_steady_blurb	ಲೈವ್ ಕ್ಲೌಡ್ · 10 GB · ಕಡಿಮೆ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್
+plan_swift_blurb	ಲೈವ್ ಕ್ಲೌಡ್ · 25 GB · ಮಧ್ಯಮ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್
+plan_priority_blurb	ಲೈವ್ ಕ್ಲೌಡ್ · 50 GB · ಅತಿ ಹೆಚ್ಚಿನ ಪ್ರಮಾಣಿತ ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್
+plan_custom_title	ಕಸ್ಟಮ್
+plan_custom_blurb	ಒಪ್ಪಿದ ಕೋಟಾ ಮತ್ತು ಬ್ಯಾಂಡ್‌ವಿಡ್ತ್. ದರಪಟ್ಟಿ Steady ಗಿಂತ ಕಡಿಮೆ ಅಥವಾ Priority ಗಿಂತ ಹೆಚ್ಚು ಇರಬಹುದು.
+boot_aria	Moklanjo ಲೋಡ್ ಆಗುತ್ತಿದೆ
+boot_line_desk	ಬುಕ್ ಮಾಡಿ. ಲೇಬಲ್ ಹಾಕಿ. ಹಸ್ತಾಂತರಿಸಿ. ಟ್ರ್ಯಾಕ್ ಮಾಡಿ. ಲೆಕ್ಕ ಚುಕ್ತಾ ಮಾಡಿ.
+boot_line_offline	ಒಂದೇ ಕೊರಿಯರ್ ಡೆಸ್ಕ್, ಇಂಟರ್ನೆಟ್ ಇದ್ದರೂ ಇಲ್ಲದಿದ್ದರೂ
+boot_line_books	ಪಾರ್ಟಿಗಳು, ಲೆಕ್ಕದ ಪುಸ್ತಕಗಳು, COD, ಲೇಬಲ್‌ಗಳು ಮತ್ತು ಟ್ರ್ಯಾಕಿಂಗ್
+boot_loading	ಲೋಡ್ ಆಗುತ್ತಿದೆ…
+boot_loading_percent	ಲೋಡ್ ಆಗುತ್ತಿದೆ {percent}%
+boot_starting	ಪ್ರಾರಂಭವಾಗುತ್ತಿದೆ…
+boot_slow	ಸಂಪರ್ಕ ನಿಧಾನವಾಗಿದ್ದರೆ ಸ್ವಲ್ಪ ಹೆಚ್ಚು ಸಮಯ ತೆಗೆದುಕೊಳ್ಳಬಹುದು.
+boot_failed_network	ಈ ಪುಟವನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.
+boot_failed_status	ಈ ಪುಟವನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ ({status}).
+boot_failed_start	ಈ ಪುಟವನ್ನು ಪ್ರಾರಂಭಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.
+boot_no_webgl	ಈ ಪುಟಕ್ಕೆ WebGL ಬೇಕು, ಆದರೆ ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಅದನ್ನು ಆಫ್ ಮಾಡಲಾಗಿದೆ.
+boot_reload	ಮರುಲೋಡ್ ಮಾಡಿ
+lang_search_placeholder	{n} ಭಾಷೆಗಳಲ್ಲಿ ಹುಡುಕಿ…
+lang_search_label	ಭಾಷೆಗಳನ್ನು ಹುಡುಕಿ
+lang_no_match	ಯಾವುದೂ ಹೊಂದುವುದಿಲ್ಲ

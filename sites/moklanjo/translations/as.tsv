@@ -1,0 +1,271 @@
+# Assamese — অসমীয়া (as). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	উদাহৰণ
+length	দৈৰ্ঘ্য
+download_free	বিনামূলীয়াকৈ ডাউনলোড কৰক
+whatsapp_for_a_demo	ডেমোৰ বাবে WhatsApp কৰক
+free_on_android_windows_and	Android, Windows আৰু Linux-ত বিনামূলীয়া।
+courier_operating_system	কুৰিয়াৰ অপাৰেটিং চিষ্টেম
+parcel_journey	পাৰ্চেলৰ যাত্ৰা
+walk_in	ৱাক-ইন
+weigh	ওজন
+price	দাম
+label	লেবেল
+hand_over	হস্তান্তৰ
+track	ট্ৰেক
+offline	অফলাইন
+start	আৰম্ভ কৰক
+moklanjo_courier_operating_system	MOKLANJO · কুৰিয়াৰ অপাৰেটিং চিষ্টেম
+book_move_and_settle_every	প্ৰতিটো পাৰ্চেল বুক কৰক, পঠিয়াওক আৰু হিচাপ মিলাওক — আপোনাৰ নিজৰ ডিভাইচত এটা কুৰিয়াৰ OS।
+parties_books_cod_labels_awb	পাৰ্টি, হিচাপৰ বহী, COD, লেবেল, AWB পুল, ট্ৰেকিং, ৰাইডাৰ আৰু বিলিং — কাউণ্টাৰৰ পৰা হিচাপ মিলোৱালৈকে সম্পূৰ্ণ চক্ৰ, ইণ্টাৰনেট থাকক বা নাথাকক। আপোনাৰ ডিভাইচত বিনামূলীয়া।
+the_walk_in_loop	ৱাক-ইনৰ চক্ৰ
+actual_and_volumetric_side_by	প্ৰকৃত আৰু ভলিউমেট্ৰিক, কাষে কাষে।
+charge	মাচুল
+your_rate_card_cash_or	আপোনাৰ ৰেট কাৰ্ড, নগদ বা খাতা।
+next_booking	পৰৱৰ্তী বুকিং
+one_tap_clears_the_counter	এক টেপতে কাউণ্টাৰ পৰৱৰ্তী ৱাক-ইনৰ বাবে খালী হয়।
+scroll_the_parcel_journey_rail	স্ক্ৰ’ল কৰক — ওপৰৰ পাৰ্চেল যাত্ৰাৰ ৰেইলে কাহিনীৰ ক’ত আছে দেখুৱায়।
+n_2_weigh_it_right	2 · সঠিককৈ ওজন কৰক
+actual_or_volumetric_whichever_is	প্ৰকৃত বা ভলিউমেট্ৰিক — যিটো বেছি, আপোনাৰ নিয়মেৰে পূৰ্ণাংক কৰা।
+try_a_box	এটা বাকচ চাওক
+domestic	দেশীয়
+international	আন্তঃৰাষ্ট্ৰীয়
+breadth	প্ৰস্থ
+height	উচ্চতা
+weight_on_the_scale	তুলাচনীত ওজন
+chargeable_weight	মাচুলযোগ্য ওজন
+the_box_s_size_sets	বাকচৰ আকাৰে মাচুল নিৰ্ধাৰণ কৰে।
+higher_of_the_two_rounded	দুয়োটাৰ ভিতৰত যিটো বেছি, পৰৱৰ্তী 0.5 kg-লৈ বঢ়াই লোৱা।
+in_the_app_the_divisor	এপত ভাজক, পূৰ্ণাংক কৰাৰ ধাপ আৰু আপোনাৰ একক (cm বা ইঞ্চি, kg বা lb) দোকানে নিজে ঠিক কৰে। আন্তঃৰাষ্ট্ৰীয় চিপে ছেটিংছ নুচুকাকৈ এটা বুকিঙৰ বাবে ÷6000 লৈ সলায়।
+n_3_price_it	3 · দাম ঠিক কৰক
+your_rate_cards_your_party	আপোনাৰ ৰেট কাৰ্ড, আপোনাৰ পাৰ্টিৰ ৰেট — আৰু প্ৰতিখন ডকেটত আপোনাৰ লাভ।
+rate_card	ৰেট কাৰ্ড
+zone_service	জ’ন · সেৱা
+first_0_5_kg	প্ৰথম 0.5 kg
+each_0_5_kg	প্ৰতি 0.5 kg
+local_surface	স্থানীয় · ছাৰফেচ
+within_state_express	ৰাজ্যৰ ভিতৰত · এক্সপ্ৰেছ
+metro_air	মেট্ৰ’ · এয়াৰ
+zone_service_weight_slab	জ’ন × সেৱা × ওজনৰ স্লেব
+first_slab_and_each_extra	প্ৰথম স্লেব আৰু প্ৰতিটো অতিৰিক্ত স্লেব, জ’ন আৰু সেৱা অনুসৰি।
+a_consignor_s_own_card	পঠাওঁতাৰ নিজৰ কাৰ্ড
+regular_senders_get_their_rates	নিয়মীয়া পঠাওঁতাই নিজৰ ৰেট পায়; বাকী সকলোৰে বাবে ডিফল্ট কাৰ্ড।
+margin_at_the_desk	ডেস্কতে লাভ
+your_sell_price_against_the	কেৰিয়াৰৰ দামৰ বিপৰীতে আপোনাৰ বিক্ৰীৰ দাম, প্ৰতিখন ডকেটত।
+n_4_label_it	4 · লেবেল লগাওক
+awb_from_your_own_number	আপোনাৰ নিজৰ নম্বৰ পুলৰ পৰা AWB। লেবেল, স্কেন, বিচাৰক।
+number_pools_per_carrier	কেৰিয়াৰ অনুসৰি নম্বৰ পুল
+enter_each_carrier_s_start	প্ৰতিটো কেৰিয়াৰৰ আৰম্ভ–শেষ ছিৰিজ এবাৰ দিয়ক; প্ৰতিটো বুকিঙে পৰৱৰ্তী নম্বৰ লয়।
+code_128_labels	Code 128 লেবেল
+the_awb_goes_on_the	AWB বাকচত বাৰক’ড আৰু সাধাৰণ অংক — দুয়োধৰণে থাকে।
+scan_to_find	বিচাৰিবলৈ স্কেন কৰক
+scan_a_label_to_open	এটা লেবেল স্কেন কৰি তাৰ ডকেট খোলক আৰু কাম কৰক।
+n_5_hand_over	5 · হস্তান্তৰ
+hand_it_to_a_carrier	কেৰিয়াৰক দিয়ক, বা আপোনাৰ নিজৰ ৰাইডাৰ পঠিয়াওক। একেটা চিষ্টেম।
+into_a_carrier_bag	কেৰিয়াৰৰ বেগত
+the_manifest_holds_exactly_the	মেনিফেষ্টত আপুনি বাছি লোৱা পাৰ্চেলবোৰহে থাকে — সকলো, নহ’লে একোৱেই নহয়। আন কেৰিয়াৰৰ সৈতে বুক কৰা পাৰ্চেল এই বেগত সোমাব নোৱাৰে।
+onto_your_own_rider_s	আপোনাৰ নিজৰ ৰাইডাৰৰ ৰাউণ্ডত
+pick_the_parcels_print_the	পাৰ্চেল বাছক, ৰান শ্বীট ছপা কৰক, আৰু ৰাইডাৰে একেটা এপতে ৰাইডাৰ মোডত কাম কৰে — ডেলিভাৰীৰ প্ৰমাণ সহিতে।
+n_6_track_and_prove	6 · ট্ৰেক আৰু প্ৰমাণ
+every_move_recorded_and_only	প্ৰতিটো গতি লিখা থাকে — আৰু কেৱল যুক্তিসংগত গতিহে।
+booked	বুক হৈছে
+with_carrier	কেৰিয়াৰৰ হাতত
+out_for_delivery	ডেলিভাৰীৰ বাবে বাহিৰত
+delivered	পৌঁছাই দিয়া হ’ল
+booked_with_carrier_out_for	বুক হৈছে → কেৰিয়াৰৰ হাতত → ডেলিভাৰীৰ বাবে বাহিৰত → পৌঁছাই দিয়া হ’ল
+failed	বিফল
+reason_out_again_or_return	→ কাৰণ → আকৌ বাহিৰলৈ, বা প্ৰেৰকলৈ ঘূৰাই পঠিয়াওক।
+impossible_moves_refused	অসম্ভৱ গতি নাকচ কৰা হয়
+delivered_returned_and_cancelled	পৌঁছাই দিয়া, ঘূৰাই পঠোৱা আৰু বাতিল — এইবোৰ চূড়ান্ত।
+proof_of_delivery	ডেলিভাৰীৰ প্ৰমাণ
+a_photo_and_the_receiver	ডকেটত এখন ফটো আৰু প্ৰাপকৰ চহী।
+failed_deliveries	বিফল ডেলিভাৰী
+reasons_attempts_out_again_or	কাৰণ, চেষ্টা, আকৌ বাহিৰলৈ, বা প্ৰেৰকলৈ ঘূৰাই।
+n_7_money_comes_home	7 · পইচা ঘৰলৈ আহে
+cod_you_can_see_expected	দেখিব পৰা COD: প্ৰত্যাশিত, জমা দিয়া, প্ৰতিজন পঠাওঁতাক দিবলগীয়া।
+rider_cash_end_of_run	ৰাউণ্ডৰ শেষত ৰাইডাৰৰ নগদ
+rider	ৰাইডাৰ
+expected	প্ৰত্যাশিত
+handed_in	জমা দিয়া
+a_14_drops	A · 14টা ডেলিভাৰী
+b_9_drops	B · 9টা ডেলিভাৰী
+short_200_on_rider_b	ৰাইডাৰ B-ৰ ₹ 200 কম — নাম লৈ কোৱা, মুঠৰ মাজত হেৰাই যোৱা নাই।
+cod_register	COD পঞ্জী
+collected_against_paid_out_per	সংগ্ৰহ বনাম পৰিশোধ, প্ৰতিজন পঠাওঁতা অনুসৰি, ৰেমিটেন্স বেচৰ সৈতে।
+rider_settlement	ৰাইডাৰৰ হিচাপ মিলোৱা
+expected_against_handed_in_and	প্ৰত্যাশিত বনাম জমা দিয়া, আৰু কমিচনৰ স্লিপ।
+books_that_close	মিলি যোৱা হিচাপৰ বহী
+day_book_month_bill_per	দিন বহী, প্ৰতিটো খাতাৰ মাহেকীয়া বিল, আৰু আপোনাৰ একাউণ্টেণ্টৰ বাবে GST সাৰাংশ CSV।
+n_8_internet_down	8 · ইণ্টাৰনেট নাই?
+keep_booking	বুকিং চলাই থাকক।
+booking_labels_scanning_cod_and	বুকিং, লেবেল, স্কেনিং, COD আৰু হিচাপৰ বহী — সকলো আপোনাৰ ডিভাইচত চলে। ইণ্টাৰনেট গ’লেও কাউণ্টাৰত একোৱেই তাৰ বাবে অপেক্ষা নকৰে।
+office_router_no_internet	অফিচৰ ৰাউটাৰ: ইণ্টাৰনেট নাই
+desk_still_booking	ডেস্ক: বুকিং চলি আছে
+second_counter_and_rider_phone	দ্বিতীয় কাউণ্টাৰ আৰু ৰাইডাৰৰ ফোন: অফিচৰ Wi-Fi-ত সংযুক্ত
+free_forever_on_your_devices	আপোনাৰ ডিভাইচত চিৰদিন বিনামূলীয়া
+nothing_per_rider_user_or	ৰাইডাৰ, ব্যৱহাৰকাৰী বা পাৰ্চেল প্ৰতি একো নালাগে। ঐচ্ছিক Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/বছৰ, কৰৰ বাহিৰে — /shop।
+n_9_start	9 · আৰম্ভ কৰক
+one_courier_os_your_parcels	এটা কুৰিয়াৰ OS। আপোনাৰ পাৰ্চেল। আপোনাৰ হিচাপৰ বহী।
+moklanjo_is_a_complete_courier	Moklanjo হৈছে Kumkaj-ৰ অধীনত এটা সম্পূৰ্ণ কুৰিয়াৰ অপাৰেটিং চিষ্টেম — Android, Windows আৰু Linux-ত। ৰাইডাৰসকলে একেটা এপ ৰাইডাৰ মোডত ব্যৱহাৰ কৰে।
+trademark	ট্ৰেডমাৰ্ক
+memon_for_find_it_pronounced	মেমন ভাষাত “বিচাৰি লোৱা” · উচ্চাৰণ গো-টী-গীন
+company	কোম্পানী
+brand	ব্ৰেণ্ড
+concrete_business_operating_system	বাস্তৱ কামৰ ব্যৱসায় অপাৰেটিং চিষ্টেম এপ
+product	প্ৰডাক্ট
+courier_operating_system_under	Kumkaj-ৰ অধীনত কুৰিয়াৰ অপাৰেটিং চিষ্টেম
+privacy	গোপনীয়তা
+terms	চৰ্তাৱলী
+cancellation	বাতিল নীতি
+cloud_shop	ক্লাউড দোকান
+account	একাউণ্ট
+weigh_it_right	সঠিককৈ ওজন
+price_it	দাম ঠিক কৰক
+label_it	লেবেল লগাওক
+track_and_prove	ট্ৰেক আৰু প্ৰমাণ
+money_comes_home	পইচা ঘৰলৈ আহে
+internet_down	ইণ্টাৰনেট নাই
+bead_hand	হস্তান্তৰ
+bead_offline_short	অফলাইন
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	তুলাচনীত: {kg} kg
+weight_scale_wins	তুলাচনীৰ ওজনেই মাচুল নিৰ্ধাৰণ কৰে।
+cta_installers_note	প্ৰতিটো ইনষ্টলাৰ পৰিষ্কাৰ মেচিনত ইনষ্টলৰ পৰীক্ষাত উত্তীৰ্ণ হোৱাৰ লগে লগে ইয়াত আহিব। তেতিয়ালৈকে WhatsApp-ত ডেমো বিচাৰক।
+cta_whatsapp_soon	WhatsApp ডেমো লাইন সোনকালে খোল খাব। আপোনাৰ বাৰ্তা এনে হ’ব: “{message}”।
+acct_page_title	একাউণ্ট — Moklanjo
+acct_lede	চাইট আৰু এপৰ বাবে এটাই একাউণ্ট — নতুন হওক বা ঘূৰি অহা, একেখন ফৰ্ম।
+acct_email	ইমেইল
+acct_name_optional	নাম (ঐচ্ছিক)
+acct_password	পাছৱৰ্ড
+acct_continue	আগবাঢ়ক
+acct_forgot	পাছৱৰ্ড পাহৰিলে?
+acct_reset_hint	আমি এটা ৰিছেট লিংক ইমেইল কৰিম। যি ঠিকনাৰে ছাইন আপ কৰিছিল সেইটোকে ব্যৱহাৰ কৰক।
+acct_send_reset	ৰিছেট লিংক পঠিয়াওক
+acct_cancel	বাতিল
+acct_or_continue	বা ইয়াৰে আগবাঢ়ক
+acct_phone	ফোন
+acct_mobile	মোবাইল নম্বৰ
+acct_send_sms	SMS ক’ড পঠিয়াওক
+acct_sms_code	SMS ক’ড
+acct_sms_expired	এছএমএছ ছেছন শেষ হৈছে — নতুন ক'ড অনুৰোধ কৰক।
+acct_auth_timeout	ছাইন-ইন সেৱাসমূহৰ সৈতে সংযোগ কৰিব পৰা নগ’ল। আপোনাৰ ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰি পৃষ্ঠাটো পুনৰ লোড কৰক।
+acct_confirm_code	ক’ড নিশ্চিত কৰক
+acct_signed_in	ছাইন ইন হৈ আছে
+acct_signed_in_as	ছাইন ইন কৰা একাউণ্ট
+acct_status	স্থিতি
+acct_sign_in_methods	ছাইন-ইনৰ উপায়
+acct_cloud_username	ক্লাউড ইউজাৰনেম
+acct_plan	প্লেন
+acct_resend_verify	সত্যাপন ইমেইল আকৌ পঠিয়াওক
+acct_sign_out	ছাইন আউট
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	বৰ্তমানৰ পাছৱৰ্ড
+acct_email_for_password	পাছৱৰ্ড ছাইন-ইনৰ বাবে ইমেইল
+acct_new_password	নতুন পাছৱৰ্ড
+acct_confirm_new_password	নতুন পাছৱৰ্ড নিশ্চিত কৰক
+acct_add_way	ছাইন ইনৰ আন এটা উপায় যোগ কৰক
+acct_link_hint	উপায়বোৰ একেটা একাউণ্টৰ লগত সংযোগ কৰক, যাতে এটা বিফল হ’লেও প্ৰৱেশ ঘূৰাই পাব পাৰে।
+acct_link_google	Google সংযোগ কৰক
+acct_link_microsoft	Microsoft সংযোগ কৰক
+acct_link_github	GitHub সংযোগ কৰক
+acct_link_phone	ফোন সংযোগ কৰক
+acct_send_sms_link	সংযোগৰ বাবে SMS পঠিয়াওক
+acct_confirm_link_phone	নিশ্চিত কৰি ফোন সংযোগ কৰক
+shop_page_title	দোকান — Moklanjo
+shop_lede	বাৰ্ষিক ক্লাউড প্লেন — কৰ চেকআউটত যোগ হয়। আপোনাৰ নিজৰ ডিভাইচত সম্পূৰ্ণ Moklanjo এপ চিৰদিন বিনামূলীয়া, বিজ্ঞাপন নোহোৱাকৈ।
+shop_cart	কাৰ্ট
+shop_cart_empty_hint	আপোনাৰ কাৰ্ট খালী। Steady, Swift বা Priority যোগ কৰক।
+shop_checkout	চেকআউট
+shop_clear	মচক
+shop_checkout_hint	চেকআউটে আপোনাক একাউণ্টত ছাইন ইন কৰায়, তাৰ পিছত পৰিশোধ আৰম্ভ কৰে।
+acct_billing_hint	বাৰ্ষিক প্লেন — চেকআউটত গেটৱেই কৰ যোগ কৰে। লোকেল ব্যৱহাৰ চিৰদিন বিনামূলীয়া। কাষ্টমৰ বাবে কোটেচন (Steady-তকৈ কম বা Priority-তকৈ বেছি হ’ব পাৰে)।
+shop_cloud_plans	ক্লাউড প্লেন
+acct_federated	ফেডাৰেটেড ছাইন-ইন
+acct_err_invalid_email	সঠিক ইমেইল ঠিকনা দিয়ক।
+acct_err_weak_password	অন্ততঃ 6টা আখৰৰ পাছৱৰ্ড ব্যৱহাৰ কৰক।
+acct_err_wrong_password	ভুল পাছৱৰ্ড।
+acct_err_invalid_credential	ইমেইল বা পাছৱৰ্ড ভুল।
+acct_err_popup_closed	ছাইন-ইন উইণ্ড’ বন্ধ হ’ল।
+acct_err_popup_cancelled	ছাইন-ইন বাতিল হ’ল।
+acct_err_unauthorized_domain	এই ড’মেইন Firebase Auth-ৰ বাবে অনুমোদিত নহয়।
+acct_err_method_disabled	এই ছাইন-ইন উপায় এতিয়াও সক্ৰিয় হোৱা নাই।
+acct_err_too_many	বহুত বেছি চেষ্টা। পিছত আকৌ চেষ্টা কৰক।
+acct_err_phone_format	দেশৰ ক’ডৰ সৈতে সম্পূৰ্ণ ফোন নম্বৰ দিয়ক (যেনে +91…)।
+acct_err_sms_code	সেই SMS ক’ড ভুল বা ম্যাদ উকলিছে।
+acct_err_no_account	সেই ইমেইলত কোনো একাউণ্ট নাই। নতুন বনাবলৈ আগবাঢ়ক, বা আন উপায় ব্যৱহাৰ কৰক।
+acct_err_recent_login	সুৰক্ষাৰ বাবে আকৌ ছাইন ইন কৰক, তাৰ পিছত এই সলনি আকৌ কৰক।
+acct_err_credential_in_use	সেই ছাইন-ইন উপায় আন এটা একাউণ্টে ইতিমধ্যে ব্যৱহাৰ কৰিছে।
+acct_err_email_in_use	সেই ইমেইল আন এটা একাউণ্টে ইতিমধ্যে ব্যৱহাৰ কৰিছে।
+acct_err_already_linked	সেই উপায় ইতিমধ্যে এই একাউণ্টৰ লগত সংযোগ কৰা আছে।
+acct_err_exists_other_method	এই ইমেইলৰ এটা একাউণ্ট আন এটা ছাইন-ইন উপায়েৰে ইতিমধ্যে আছে। প্ৰথমে সেই উপায়েৰে ছাইন ইন কৰক, তাৰ পিছত আপোনাৰ একাউণ্ট পৃষ্ঠাৰ পৰা এইটো সংযোগ কৰক।
+acct_err_generic	কিবা এটা ভুল হ’ল।
+acct_method_password	ইমেইল আৰু পাছৱৰ্ড
+acct_pw_hint_change	আপোনাৰ পাছৱৰ্ড সলাওক। বৰ্তমানৰটোৰে নিশ্চিত কৰিব লাগিব।
+acct_pw_hint_add	এটা পাছৱৰ্ড যোগ কৰক যাতে ইমেইলেৰেও ছাইন ইন কৰিব পাৰে (কোনো প্ৰভাইডাৰ উপলব্ধ নহ’লে কামত আহে)।
+acct_pw_change	পাছৱৰ্ড সলাওক
+acct_pw_add	পাছৱৰ্ড যোগ কৰক
+acct_billing_off	ক্লাউড API-ত বিলিং এতিয়াও সক্ৰিয় কৰা হোৱা নাই।
+price_quote	কোটেচন
+price_per_year	₹{amount}/বছৰ, কৰৰ বাহিৰে
+acct_pay_received	পৰিশোধ পোৱা গ’ল — আপোনাৰ প্লেন নতুনকৈ লোড হৈ আছে…
+acct_pay_declined	পৰিশোধ নাকচ হ’ল বা বিফল হ’ল
+acct_pay_failed_detail	{detail}। আপোনাৰ প্লেন সলনি কৰা হোৱা নাই।
+acct_checkout_closed	চেকআউট বন্ধ হ’ল — কোনো পৰিশোধ সম্পূৰ্ণ নহ’ল। আপোনাৰ প্লেন সলনি হোৱা নাই।
+acct_checkout_failed	চেকআউট বিফল হ’ল
+acct_pay_with	{provider}-ৰে পৰিশোধ কৰক
+acct_plan_until	{plan} · {date} লৈকে
+acct_unavailable	উপলব্ধ নহয়
+acct_continue_hint	ইমেইল, প্ৰভাইডাৰ বা ফোনেৰে আগবাঢ়ক।
+acct_signed_in_fallback	(ছাইন ইন হৈ আছে)
+acct_email_verified	ইমেইল সত্যাপিত
+acct_email_unverified	ইমেইল এতিয়াও সত্যাপিত হোৱা নাই — আপোনাৰ ইনবক্স চাওক
+acct_signed_in_phone	ফোনেৰে ছাইন ইন কৰা হৈছে
+acct_none_listed	এতিয়ালৈকে একো তালিকাভুক্ত নাই
+acct_signed_in_status	আপুনি ছাইন ইন কৰিছে।
+acct_created	একাউণ্ট বনোৱা হ’ল। সুবিধামতে সত্যাপনৰ বাবে আপোনাৰ ইমেইল চাওক।
+acct_reset_sent	সেই ইমেইলৰ একাউণ্ট থাকিলে, ৰিছেট লিংক আহি আছে। আপোনাৰ ইনবক্স চাওক।
+acct_another_method	আন এটা উপায়
+acct_exists_via	{email}-ৰ একাউণ্ট {method}-ৰ জৰিয়তে ইতিমধ্যে আছে। প্ৰথমে সেইদৰে ছাইন ইন কৰক, তাৰ পিছত আপোনাৰ একাউণ্ট পৃষ্ঠাৰ পৰা এই প্ৰভাইডাৰ সংযোগ কৰক।
+acct_enter_current_pw	আপোনাৰ বৰ্তমানৰ পাছৱৰ্ড দিয়ক।
+acct_relogin_retry	ছাইন আউট কৰি আকৌ ছাইন ইন কৰক, তাৰ পিছত পুনৰ চেষ্টা কৰক।
+acct_pw_mismatch	নতুন পাছৱৰ্ড আৰু নিশ্চিতকৰণ নিমিলে।
+acct_pw_updated	পাছৱৰ্ড আপডেট কৰা হ’ল।
+acct_enter_email_pw	পাছৱৰ্ড ছাইন-ইনৰ বাবে এটা ইমেইল দিয়ক।
+acct_pw_added	পাছৱৰ্ড যোগ কৰা হ’ল। এতিয়া ইমেইলেৰেও ছাইন ইন কৰিব পাৰে।
+acct_method_linked	ছাইন-ইন উপায় সংযোগ কৰা হ’ল।
+acct_phone_linked	ফোন এই একাউণ্টৰ লগত সংযোগ কৰা হ’ল।
+acct_verify_sent	সত্যাপন ইমেইল পঠোৱা হ’ল — আপোনাৰ ইনবক্স চাওক।
+shop_pricing_soon	দাম সোনকালে আহিব
+shop_request_quote	কোটেচন বিচাৰক
+shop_add_to_cart	কাৰ্টত যোগ কৰক
+shop_notify_later	পিছত মোক জনাব
+shop_included	অন্তৰ্ভুক্ত
+shop_in_cart	{plan} আপোনাৰ কাৰ্টত আছে।
+shop_remove	আঁতৰাওক
+shop_cart_is_empty	কাৰ্ট খালী।
+shop_prices_unpublished	এই প্ৰডাক্টৰ নিজে কিনিব পৰা দাম এতিয়াও প্ৰকাশ কৰা হোৱা নাই। কাষ্টম কোটেচন বিচাৰক বা পিছত আকৌ চাওক।
+shop_cart_cleared	কাৰ্ট মচা হ’ল।
+plan_free_title	চিৰদিন বিনামূলীয়া
+plan_free_blurb	আপোনাৰ ডিভাইচত সম্পূৰ্ণ লোকেল প্ৰডাক্ট। ক্লাউডৰ মাচুল নাই।
+plan_steady_blurb	লাইভ ক্লাউড · 10 GB · কম বেণ্ডৱিথ
+plan_swift_blurb	লাইভ ক্লাউড · 25 GB · মধ্যম বেণ্ডৱিথ
+plan_priority_blurb	লাইভ ক্লাউড · 50 GB · সৰ্বোচ্চ মানক বেণ্ডৱিথ
+plan_custom_title	কাষ্টম
+plan_custom_blurb	সন্মত কোটা আৰু বেণ্ডৱিথ। কোটেচন Steady-তকৈ কম বা Priority-তকৈ বেছি হ’ব পাৰে।
+boot_aria	Moklanjo লোড হৈ আছে
+boot_line_desk	বুক কৰক। লেবেল লগাওক। হস্তান্তৰ কৰক। ট্ৰেক কৰক। হিচাপ মিলাওক।
+boot_line_offline	এটা কুৰিয়াৰ ডেস্ক, ইণ্টাৰনেট থাকক বা নাথাকক
+boot_line_books	পাৰ্টি, হিচাপৰ বহী, COD, লেবেল আৰু ট্ৰেকিং
+boot_loading	লোড হৈ আছে…
+boot_loading_percent	লোড হৈ আছে {percent}%
+boot_starting	আৰম্ভ হৈ আছে…
+boot_slow	লেহেমীয়া সংযোগত অলপ বেছি সময় লাগিব পাৰে।
+boot_failed_network	এই পৃষ্ঠাটো লোড কৰিব পৰা নগ’ল। সংযোগ পৰীক্ষা কৰক।
+boot_failed_status	এই পৃষ্ঠাটো লোড কৰিব পৰা নগ’ল ({status})।
+boot_failed_start	এই পৃষ্ঠাটো আৰম্ভ কৰিব পৰা নগ’ল।
+boot_no_webgl	এই পৃষ্ঠাটোৰ বাবে WebGL লাগে, কিন্তু এই ব্ৰাউজাৰত ই বন্ধ কৰি ৰখা হৈছে।
+boot_reload	পুনৰ লোড কৰক
+lang_search_placeholder	{n}টা ভাষাত বিচাৰক…
+lang_search_label	ভাষা বিচাৰক
+lang_no_match	একো নিমিলিল

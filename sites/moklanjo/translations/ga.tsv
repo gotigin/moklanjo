@@ -1,0 +1,271 @@
+# Irish — Gaeilge (ga). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Sampla
+length	Fad
+download_free	Íoslódáil saor in aisce
+whatsapp_for_a_demo	Taispeántas ar WhatsApp
+free_on_android_windows_and	Saor in aisce ar Android, Windows agus Linux.
+courier_operating_system	córas oibriúcháin cúiréireachta
+parcel_journey	TURAS AN BHEARTÁIN
+walk_in	Custaiméir ag an gcuntar
+weigh	Meá
+price	Praghas
+label	Lipéad
+hand_over	Tabhairt ar láimh
+track	Rianú
+offline	As líne
+start	Tús
+moklanjo_courier_operating_system	MOKLANJO · CÓRAS OIBRIÚCHÁIN CÚIRÉIREACHTA
+book_move_and_settle_every	Cláraigh, bog agus socraigh gach beartán — córas cúiréireachta amháin ar do ghléasanna féin.
+parties_books_cod_labels_awb	Páirtithe, leabhair, íoc ar sheachadadh, lipéid, sraitheanna AWB, rianú, cúiréirí agus billeáil — an lúb iomlán ón gcuntar go dtí an socrú, le hidirlíon nó gan é. Saor in aisce ar do ghléasanna.
+the_walk_in_loop	LÚB AN CHUNTAIR
+actual_and_volumetric_side_by	Meáchan iarbhír agus toirtmhéadrach, taobh le taobh.
+charge	Táille
+your_rate_card_cash_or	Do chárta rátaí, airgead tirim nó ar chuntas.
+next_booking	An chéad chlárú eile
+one_tap_clears_the_counter	Glanann tapáil amháin an cuntar don chéad chustaiméir eile.
+scroll_the_parcel_journey_rail	Scrollaigh — taispeánann barra thuras an bheartáin thuas cá bhfuil tú sa scéal.
+n_2_weigh_it_right	2 · MEÁ I GCEART É
+actual_or_volumetric_whichever_is	Iarbhír nó toirtmhéadrach — cibé acu is airde, slánaithe ar do bhealach féin.
+try_a_box	Bain triail as bosca
+domestic	Intíre
+international	Idirnáisiúnta
+breadth	Leithead
+height	Airde
+weight_on_the_scale	Meáchan ar an meá
+chargeable_weight	MEÁCHAN INMHUIRIRITHE
+the_box_s_size_sets	Socraíonn méid an bhosca an táille.
+higher_of_the_two_rounded	An ceann is airde den dá cheann, slánaithe suas go dtí an chéad 0.5 kg eile.
+in_the_app_the_divisor	San aip, socraíonn an siopa an roinnteoir, an chéim shlánaithe agus d’aonaid (cm nó orlaí, kg nó lb). Athraíonn an cnaipe Idirnáisiúnta go ÷6000 do chlárú amháin gan Socruithe a athrú.
+n_3_price_it	3 · CUIR PRAGHAS AIR
+your_rate_cards_your_party	Do chártaí rátaí, rátaí do pháirtithe — agus do chorrlach ar gach duillín seachadta.
+rate_card	Cárta rátaí
+zone_service	Crios · seirbhís
+first_0_5_kg	An chéad 0.5 kg
+each_0_5_kg	Gach 0.5 kg
+local_surface	Áitiúil · Talamh
+within_state_express	Laistigh den stát · Mear
+metro_air	Cathair mhór · Aer
+zone_service_weight_slab	Crios × seirbhís × leac meáchain
+first_slab_and_each_extra	An chéad leac agus gach leac bhreise, in aghaidh an chreasa agus na seirbhíse.
+a_consignor_s_own_card	Cárta féin an choinsíneora
+regular_senders_get_their_rates	Faigheann seoltóirí rialta a rátaí féin; clúdaíonn an cárta réamhshocraithe gach duine eile.
+margin_at_the_desk	Corrlach ag an deasc
+your_sell_price_against_the	Do phraghas díola i gcomparáid le praghas an iompróra, ar gach duillín seachadta.
+n_4_label_it	4 · CUIR LIPÉAD AIR
+awb_from_your_own_number	AWB ó do shraitheanna uimhreacha féin. Lipéad, scanadh, aimsiú.
+number_pools_per_carrier	Sraitheanna uimhreacha in aghaidh an iompróra
+enter_each_carrier_s_start	Cuir isteach sraith tosaigh–deiridh gach iompróra uair amháin; glacann gach clárú an chéad uimhir eile.
+code_128_labels	Lipéid Code 128
+the_awb_goes_on_the	Téann an AWB ar an mbosca mar bharrachód agus i ndigití simplí.
+scan_to_find	Scan le haimsiú
+scan_a_label_to_open	Scan lipéad chun a dhuillín seachadta a oscailt agus gníomhú air.
+n_5_hand_over	5 · TABHAIR AR LÁIMH
+hand_it_to_a_carrier	Tabhair d’iompróir é, nó seol do chúiréir féin. An córas céanna.
+into_a_carrier_bag	Isteach i mála iompróra
+the_manifest_holds_exactly_the	Coinníonn an léiriú lasta díreach na beartáin a roghnaigh tú — iad go léir nó gan ceann ar bith. Ní féidir le beartán a cláraíodh le hiompróir eile sleamhnú isteach sa mhála seo.
+onto_your_own_rider_s	Ar bhealach do chúiréara féin
+pick_the_parcels_print_the	Roghnaigh na beartáin, priontáil an bhileog bhealaigh, agus oibríonn an cúiréir ón aip chéanna i mód cúiréara — cruthúnas seachadta san áireamh.
+n_6_track_and_prove	6 · RIANAIGH AGUS CRUTHAIGH
+every_move_recorded_and_only	Gach gluaiseacht taifeadta — agus gluaiseachtaí a bhfuil ciall leo amháin.
+booked	Cláraithe
+with_carrier	Ag an iompróir
+out_for_delivery	Á sheachadadh
+delivered	Seachadta
+booked_with_carrier_out_for	Cláraithe → Ag an iompróir → Á sheachadadh → Seachadta
+failed	Theip
+reason_out_again_or_return	→ cúis → amach arís, nó ar ais chuig an seoltóir.
+impossible_moves_refused	Diúltaítear do ghluaiseachtaí dodhéanta
+delivered_returned_and_cancelled	Tá seachadta, curtha ar ais agus cealaithe críochnaitheach.
+proof_of_delivery	Cruthúnas seachadta
+a_photo_and_the_receiver	Grianghraf agus síniú an fhaighteora ar an duillín seachadta.
+failed_deliveries	Seachadtaí ar theip orthu
+reasons_attempts_out_again_or	Cúiseanna, iarrachtaí, amach arís, nó ar ais chuig an seoltóir.
+n_7_money_comes_home	7 · TAGANN AN tAIRGEAD ABHAILE
+cod_you_can_see_expected	Íoc ar sheachadadh is féidir leat a fheiceáil: ag súil leis, tugtha isteach, dlite do gach coinsíneoir.
+rider_cash_end_of_run	Airgead tirim an chúiréara, deireadh an bhealaigh
+rider	Cúiréir
+expected	Ag súil leis
+handed_in	Tugtha isteach
+a_14_drops	A · 14 sheachadadh
+b_9_drops	B · 9 seachadadh
+short_200_on_rider_b	₹ 200 in easnamh ag cúiréir B — ainmnithe, gan a bheith caillte in iomlán.
+cod_register	Clár íoc ar sheachadadh
+collected_against_paid_out_per	Bailithe i gcomparáid le híoctha amach, in aghaidh an choinsíneora, le baisceanna seolta airgid.
+rider_settlement	Socrú cúiréirí
+expected_against_handed_in_and	Ag súil leis i gcomparáid le tugtha isteach, agus an duillín coimisiúin.
+books_that_close	Leabhair a dhúnann
+day_book_month_bill_per	Leabhar lae, bille míosa in aghaidh an chuntais, agus achoimre GST i CSV do do chuntasóir.
+n_8_internet_down	8 · AN IDIRLÍON THÍOS?
+keep_booking	Coinnigh ort ag clárú.
+booking_labels_scanning_cod_and	Ritheann clárú, lipéid, scanadh, íoc ar sheachadadh agus na leabhair ar fad ar do ghléasanna. Nuair a thiteann an t-idirlíon, níl aon rud ag an gcuntar ag fanacht leis.
+office_router_no_internet	Ródaire na hoifige: gan idirlíon
+desk_still_booking	Deasc: fós ag clárú
+second_counter_and_rider_phone	Dara cuntar agus fón an chúiréara: ceangailte thar Wi-Fi na hoifige
+free_forever_on_your_devices	Saor in aisce go deo ar do ghléasanna
+nothing_per_rider_user_or	Faic in aghaidh an chúiréara, an úsáideora ná an bheartáin. Kumkaj Cloud roghnach: Steady ₹6k · Swift ₹14k · Priority ₹28k/bliain gan cháin — /shop.
+n_9_start	9 · TOSAIGH
+one_courier_os_your_parcels	Córas cúiréireachta amháin. Do bheartáin. Do leabhair.
+moklanjo_is_a_complete_courier	Is córas oibriúcháin cúiréireachta iomlán é Moklanjo faoi Kumkaj — Android, Windows agus Linux. Úsáideann cúiréirí an aip chéanna i mód cúiréara.
+trademark	TRÁDMHARC
+memon_for_find_it_pronounced	Memon ar “aimsigh é” · fuaimnítear go-tee-geen
+company	COMHLACHT
+brand	BRANDA
+concrete_business_operating_system	Aipeanna córas oibriúcháin gnó nithiúla
+product	TÁIRGE
+courier_operating_system_under	Córas oibriúcháin cúiréireachta faoi Kumkaj
+privacy	Príobháideacht
+terms	Téarmaí
+cancellation	Cealú
+cloud_shop	Siopa néil
+account	Cuntas
+weigh_it_right	Meá i gceart é
+price_it	Cuir praghas air
+label_it	Cuir lipéad air
+track_and_prove	Rianaigh agus cruthaigh
+money_comes_home	Tagann an t-airgead abhaile
+internet_down	Idirlíon thíos
+bead_hand	Tabhairt ar láimh
+bead_offline_short	As líne
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Ar an meá: {kg} kg
+weight_scale_wins	Socraíonn an meáchan ar an meá an táille.
+cta_installers_note	Cuirfear na suiteálaithe suas anseo a luaithe a éiríonn le gach ceann acu suiteáil ar mheaisín glan. Go dtí sin, iarr taispeántas ar WhatsApp.
+cta_whatsapp_soon	Osclóidh líne thaispeántais WhatsApp go luath. Seo a déarfaidh do theachtaireacht: “{message}”.
+acct_page_title	Cuntas — Moklanjo
+acct_lede	Cuntas amháin don suíomh agus do na haipeanna — an fhoirm chéanna cibé an bhfuil tú nua nó ag filleadh.
+acct_email	Ríomhphost
+acct_name_optional	Ainm (roghnach)
+acct_password	Pasfhocal
+acct_continue	Lean ar aghaidh
+acct_forgot	Pasfhocal dearmadta?
+acct_reset_hint	Seolfaimid nasc athshocraithe chugat ar ríomhphost. Úsáid an seoladh céanna lenar chláraigh tú.
+acct_send_reset	Seol nasc athshocraithe
+acct_cancel	Cealaigh
+acct_or_continue	nó lean ar aghaidh le
+acct_phone	Fón
+acct_mobile	Uimhir fóin póca
+acct_send_sms	Seol cód SMS
+acct_sms_code	Cód SMS
+acct_sms_expired	Tá seisiún SMS imithe in éag — iarr cód nua.
+acct_auth_timeout	Níorbh fhéidir teagmháil a dhéanamh leis na seirbhísí logála isteach. Seiceáil do nasc idirlín agus athnuaigh an leathanach.
+acct_confirm_code	Deimhnigh an cód
+acct_signed_in	Logáilte isteach
+acct_signed_in_as	Logáilte isteach mar
+acct_status	Stádas
+acct_sign_in_methods	Modhanna logála isteach
+acct_cloud_username	Ainm úsáideora néil
+acct_plan	Plean
+acct_resend_verify	Athsheol ríomhphost fíoraithe
+acct_sign_out	Logáil amach
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Pasfhocal reatha
+acct_email_for_password	Ríomhphost le haghaidh logáil isteach le pasfhocal
+acct_new_password	Pasfhocal nua
+acct_confirm_new_password	Deimhnigh an pasfhocal nua
+acct_add_way	Cuir bealach eile le logáil isteach leis
+acct_link_hint	Nasc modhanna leis an gcuntas céanna ionas gur féidir leat rochtain a fháil ar ais má theipeann ar cheann acu.
+acct_link_google	Nasc Google
+acct_link_microsoft	Nasc Microsoft
+acct_link_github	Nasc GitHub
+acct_link_phone	Nasc fón
+acct_send_sms_link	Seol SMS le nascadh
+acct_confirm_link_phone	Deimhnigh agus nasc fón
+shop_page_title	Siopa — Moklanjo
+shop_lede	Pleananna néil bliantúla — cuirtear cáin leis ag an tseiceáil amach. Fanann aip iomlán Moklanjo ar do ghléasanna féin saor in aisce go deo, gan fógraí.
+shop_cart	Ciseán
+shop_cart_empty_hint	Tá do chiseán folamh. Cuir Steady, Swift nó Priority leis.
+shop_checkout	Seiceáil amach
+shop_clear	Glan
+shop_checkout_hint	Logálann an tseiceáil amach isteach thú ar leathanach do chuntais ar dtús, ansin tosaíonn an íocaíocht.
+acct_billing_hint	Pleananna bliantúla — cuireann an tairseach íocaíochta an cháin leis ag an tseiceáil amach. Fanann úsáid áitiúil saor in aisce go deo. Is luachan é an plean saincheaptha (d’fhéadfadh sé a bheith faoi Steady nó os cionn Priority).
+shop_cloud_plans	Pleananna néil
+acct_federated	Logáil isteach chónasctha
+acct_err_invalid_email	Cuir isteach seoladh ríomhphoist bailí.
+acct_err_weak_password	Úsáid pasfhocal ina bhfuil 6 charachtar ar a laghad.
+acct_err_wrong_password	Pasfhocal mícheart.
+acct_err_invalid_credential	Tá an ríomhphost nó an pasfhocal mícheart.
+acct_err_popup_closed	Dúnadh an fhuinneog logála isteach.
+acct_err_popup_cancelled	Cealaíodh an logáil isteach.
+acct_err_unauthorized_domain	Níl an fearann seo údaraithe le haghaidh Firebase Auth.
+acct_err_method_disabled	Níl an modh logála isteach sin cumasaithe fós.
+acct_err_too_many	An iomarca iarrachtaí. Bain triail eile as ar ball.
+acct_err_phone_format	Úsáid uimhir fóin iomlán le cód tíre (m.sh. +91…).
+acct_err_sms_code	Tá an cód SMS sin mícheart nó imithe in éag.
+acct_err_no_account	Níl aon chuntas leis an ríomhphost sin. Lean ar aghaidh chun ceann a chruthú, nó úsáid modh eile.
+acct_err_recent_login	Ar mhaithe le slándáil, logáil isteach arís, ansin bain triail eile as an athrú seo.
+acct_err_credential_in_use	Tá an modh logála isteach sin in úsáid ag cuntas eile cheana.
+acct_err_email_in_use	Tá an ríomhphost sin in úsáid ag cuntas eile cheana.
+acct_err_already_linked	Tá an modh sin nasctha leis an gcuntas seo cheana.
+acct_err_exists_other_method	Tá cuntas leis an ríomhphost seo ann cheana le modh logála isteach eile. Logáil isteach leis an modh sin ar dtús, ansin nasc an ceann seo ó leathanach do chuntais.
+acct_err_generic	Chuaigh rud éigin amú.
+acct_method_password	Ríomhphost agus pasfhocal
+acct_pw_hint_change	Athraigh do phasfhocal. Deimhneoidh tú leis an gceann reatha.
+acct_pw_hint_add	Cuir pasfhocal leis ionas gur féidir leat logáil isteach le ríomhphost freisin (úsáideach mura bhfuil soláthraí ar fáil).
+acct_pw_change	Athraigh pasfhocal
+acct_pw_add	Cuir pasfhocal leis
+acct_billing_off	Níl billeáil cumasaithe ar API an néil fós.
+price_quote	Luachan
+price_per_year	₹{amount}/bliain gan cháin
+acct_pay_received	Íocaíocht faighte — do phlean á athnuachan…
+acct_pay_declined	Diúltaíodh don íocaíocht nó theip uirthi
+acct_pay_failed_detail	{detail}. Níor athraíodh do phlean.
+acct_checkout_closed	Dúnadh an tseiceáil amach — níor críochnaíodh aon íocaíocht. Níl aon athrú ar do phlean.
+acct_checkout_failed	Theip ar an tseiceáil amach
+acct_pay_with	Íoc le {provider}
+acct_plan_until	{plan} · go dtí {date}
+acct_unavailable	Níl sé ar fáil
+acct_continue_hint	Lean ar aghaidh le ríomhphost, soláthraí nó fón.
+acct_signed_in_fallback	(logáilte isteach)
+acct_email_verified	Ríomhphost fíoraithe
+acct_email_unverified	Níl an ríomhphost fíoraithe fós — féach ar do bhosca isteach
+acct_signed_in_phone	Logáilte isteach le fón
+acct_none_listed	Níl aon cheann liostaithe fós
+acct_signed_in_status	Tá tú logáilte isteach.
+acct_created	Cuntas cruthaithe. Seiceáil do ríomhphost chun é a fhíorú nuair is féidir leat.
+acct_reset_sent	Má tá cuntas ann don ríomhphost sin, tá nasc athshocraithe ar a bhealach. Féach ar do bhosca isteach.
+acct_another_method	modh eile
+acct_exists_via	Tá cuntas do {email} ann cheana trí {method}. Logáil isteach ar an mbealach sin ar dtús, ansin nasc an soláthraí seo ó leathanach do chuntais.
+acct_enter_current_pw	Cuir isteach do phasfhocal reatha.
+acct_relogin_retry	Logáil amach agus isteach arís, ansin bain triail eile as.
+acct_pw_mismatch	Ní hionann an pasfhocal nua agus an deimhniú.
+acct_pw_updated	Pasfhocal nuashonraithe.
+acct_enter_email_pw	Cuir isteach ríomhphost le húsáid le logáil isteach le pasfhocal.
+acct_pw_added	Pasfhocal curtha leis. Is féidir leat logáil isteach le ríomhphost anois freisin.
+acct_method_linked	Modh logála isteach nasctha.
+acct_phone_linked	Fón nasctha leis an gcuntas seo.
+acct_verify_sent	Ríomhphost fíoraithe seolta — féach ar do bhosca isteach.
+shop_pricing_soon	Praghsanna ag teacht go luath
+shop_request_quote	Iarr luachan
+shop_add_to_cart	Cuir sa chiseán
+shop_notify_later	Cuir in iúl dom níos déanaí
+shop_included	San áireamh
+shop_in_cart	Tá {plan} i do chiseán.
+shop_remove	Bain
+shop_cart_is_empty	Tá an ciseán folamh.
+shop_prices_unpublished	Níl praghsanna féinseirbhíse foilsithe don táirge seo fós. Iarr luachan saincheaptha nó seiceáil arís níos déanaí.
+shop_cart_cleared	Ciseán glanta.
+plan_free_title	Saor in aisce go deo
+plan_free_blurb	An táirge áitiúil iomlán ar do ghléasanna. Gan táille néil.
+plan_steady_blurb	Néal beo · 10 GB · bandaleithead níos ísle
+plan_swift_blurb	Néal beo · 25 GB · bandaleithead meánach
+plan_priority_blurb	Néal beo · 50 GB · an bandaleithead caighdeánach is airde
+plan_custom_title	Saincheaptha
+plan_custom_blurb	Cuóta agus bandaleithead comhaontaithe. D’fhéadfadh an luachan a bheith faoi Steady nó os cionn Priority.
+boot_aria	Moklanjo á lódáil
+boot_line_desk	Cláraigh. Cuir lipéad air. Tabhair ar láimh. Rianaigh. Socraigh.
+boot_line_offline	Deasc chúiréireachta amháin, le hidirlíon nó gan é
+boot_line_books	Páirtithe, leabhair, íoc ar sheachadadh, lipéid agus rianú
+boot_loading	Á lódáil…
+boot_loading_percent	Á lódáil {percent}%
+boot_starting	Á thosú…
+boot_slow	Má tá an nasc mall, d’fhéadfadh sé beagán níos faide a thógáil.
+boot_failed_network	Níorbh fhéidir an leathanach seo a lódáil. Seiceáil an nasc.
+boot_failed_status	Níorbh fhéidir an leathanach seo a lódáil ({status}).
+boot_failed_start	Níorbh fhéidir an leathanach seo a thosú.
+boot_no_webgl	Teastaíonn WebGL ón leathanach seo, ach tá sé múchta sa bhrabhsálaí seo.
+boot_reload	Athlódáil
+lang_search_placeholder	Cuardaigh {n} teanga…
+lang_search_label	Cuardaigh teangacha
+lang_no_match	Níl aon mheaitseáil

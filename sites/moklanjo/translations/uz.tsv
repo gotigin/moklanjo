@@ -1,0 +1,271 @@
+# Uzbek — Oʻzbekcha (uz). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Namuna
+length	Uzunlik
+download_free	Bepul yuklab olish
+whatsapp_for_a_demo	Namoyish uchun WhatsApp’ga yozing
+free_on_android_windows_and	Android, Windows va Linux’da bepul.
+courier_operating_system	kuryerlik operatsion tizimi
+parcel_journey	POSILKANING YOʻLI
+walk_in	Kelgan mijoz
+weigh	Tortish
+price	Narxlash
+label	Yorliq
+hand_over	Topshirish
+track	Kuzatish
+offline	Oflayn
+start	Boshlash
+moklanjo_courier_operating_system	MOKLANJO · KURYERLIK OPERATSION TIZIMI
+book_move_and_settle_every	Har bir posilkani qabul qiling, yetkazing va hisob-kitob qiling — oʻz qurilmalaringizda bitta kuryerlik tizimi.
+parties_books_cod_labels_awb	Kontragentlar, daftarlar, naqd toʻlov, yorliqlar, AWB raqam havzalari, kuzatish, kuryerlar va hisob — kassadan hisob-kitobgacha toʻliq sikl, internet bilan ham, internetsiz ham. Qurilmalaringizda bepul.
+the_walk_in_loop	KELGAN MIJOZ SIKLI
+actual_and_volumetric_side_by	Haqiqiy va hajmiy vazn, yonma-yon.
+charge	Toʻlov
+your_rate_card_cash_or	Tarif kartangiz, naqd yoki hisobga.
+next_booking	Keyingi joʻnatma
+one_tap_clears_the_counter	Bitta teginish kassani keyingi mijoz uchun boʻshatadi.
+scroll_the_parcel_journey_rail	Aylantiring — yuqoridagi posilka yoʻli chizigʻi hikoyaning qayerida ekaningizni kuzatadi.
+n_2_weigh_it_right	2 · TOʻGʻRI TORTING
+actual_or_volumetric_whichever_is	Haqiqiy yoki hajmiy — qaysi biri koʻp boʻlsa, sizning usulingizda yaxlitlanadi.
+try_a_box	Quti sinab koʻring
+domestic	Mamlakat ichida
+international	Xalqaro
+breadth	Eni
+height	Balandligi
+weight_on_the_scale	Tarozidagi vazn
+chargeable_weight	TOʻLOV HISOBLANADIGAN VAZN
+the_box_s_size_sets	Qutining oʻlchami toʻlovni belgilaydi.
+higher_of_the_two_rounded	Ikkisidan kattasi, keyingi 0,5 kg gacha yuqoriga yaxlitlanadi.
+in_the_app_the_divisor	Ilovada boʻluvchi, yaxlitlash qadami va birliklaringiz (cm yoki dyuym, kg yoki funt) doʻkon tomonidan belgilanadi. Xalqaro tugmasi Sozlamalarga tegmasdan bitta joʻnatma uchun ÷6000 ga oʻtkazadi.
+n_3_price_it	3 · NARXLANG
+your_rate_cards_your_party	Tarif kartalaringiz, kontragent narxlaringiz — va har bir yuk xatidagi ustamangiz.
+rate_card	Tarif kartasi
+zone_service	Hudud · xizmat
+first_0_5_kg	Birinchi 0,5 kg
+each_0_5_kg	Har 0,5 kg
+local_surface	Mahalliy · Quruqlik
+within_state_express	Viloyat ichida · Tezkor
+metro_air	Metropoliya · Havo
+zone_service_weight_slab	Hudud × xizmat × vazn bosqichi
+first_slab_and_each_extra	Hudud va xizmat boʻyicha birinchi bosqich va har bir qoʻshimcha bosqich.
+a_consignor_s_own_card	Joʻnatuvchining oʻz kartasi
+regular_senders_get_their_rates	Doimiy joʻnatuvchilar oʻz narxlarini oladi; standart karta qolgan hammani qamraydi.
+margin_at_the_desk	Kassadagi ustama
+your_sell_price_against_the	Har bir yuk xatida sotish narxingiz tashuvchi narxi bilan solishtiriladi.
+n_4_label_it	4 · YORLIQ YOPISHTIRING
+awb_from_your_own_number	Oʻz raqam havzalaringizdan AWB. Yorliq, skanerlash, topish.
+number_pools_per_carrier	Har bir tashuvchi uchun raqam havzasi
+enter_each_carrier_s_start	Har bir tashuvchining boshlanish–tugash seriyasini bir marta kiriting; har bir joʻnatma keyingi raqamni oladi.
+code_128_labels	Code 128 yorliqlari
+the_awb_goes_on_the	AWB qutiga shtrix-kod va oddiy raqamlar shaklida bosiladi.
+scan_to_find	Topish uchun skanerlash
+scan_a_label_to_open	Yorliqni skanerlab, yuk xatini oching va ish bajaring.
+n_5_hand_over	5 · TOPSHIRING
+hand_it_to_a_carrier	Tashuvchiga topshiring yoki oʻz kuryeringizni yuboring. Oʻsha tizim.
+into_a_carrier_bag	Tashuvchining qopiga
+the_manifest_holds_exactly_the	Manifestda aynan siz tanlagan posilkalar boʻladi — yo hammasi, yo hech biri. Boshqa tashuvchida qabul qilingan posilka bu qopga tushib qola olmaydi.
+onto_your_own_rider_s	Oʻz kuryeringiz marshrutiga
+pick_the_parcels_print_the	Posilkalarni tanlang, marshrut varaqasini chop eting; kuryer oʻsha ilovada kuryer rejimida ishlaydi — yetkazish dalili bilan.
+n_6_track_and_prove	6 · KUZATING VA ISBOTLANG
+every_move_recorded_and_only	Har bir harakat yoziladi — faqat mantiqli harakatlar.
+booked	Qabul qilindi
+with_carrier	Tashuvchida
+out_for_delivery	Yetkazib berish uchun chiqdi
+delivered	Yetkazildi
+booked_with_carrier_out_for	Qabul qilindi → Tashuvchida → Yetkazib berish uchun chiqdi → Yetkazildi
+failed	Amalga oshmadi
+reason_out_again_or_return	→ sabab → qayta chiqish yoki joʻnatuvchiga qaytarish.
+impossible_moves_refused	Imkonsiz harakatlar rad etiladi
+delivered_returned_and_cancelled	Yetkazildi, qaytarildi va bekor qilindi — yakuniy holatlar.
+proof_of_delivery	Yetkazish dalili
+a_photo_and_the_receiver	Yuk xatida rasm va qabul qiluvchining imzosi.
+failed_deliveries	Amalga oshmagan yetkazishlar
+reasons_attempts_out_again_or	Sabablar, urinishlar, qayta chiqish yoki joʻnatuvchiga qaytarish.
+n_7_money_comes_home	7 · PUL UYGA QAYTADI
+cod_you_can_see_expected	Koʻrinadigan naqd toʻlov: kutilgan, topshirilgan, har bir joʻnatuvchiga qarz.
+rider_cash_end_of_run	Kuryerning naqdi, marshrut oxiri
+rider	Kuryer
+expected	Kutilgan
+handed_in	Topshirilgan
+a_14_drops	A · 14 ta yetkazish
+b_9_drops	B · 9 ta yetkazish
+short_200_on_rider_b	B kuryerida ₹ 200 kamomad — ismi bilan, umumiy summada yoʻqolmaydi.
+cod_register	Naqd toʻlov reyestri
+collected_against_paid_out_per	Joʻnatuvchi boʻyicha yigʻilgan va toʻlangan, oʻtkazma partiyalari bilan.
+rider_settlement	Kuryer bilan hisob-kitob
+expected_against_handed_in_and	Kutilgan va topshirilganni solishtirish hamda komissiya cheki.
+books_that_close	Yopiladigan daftarlar
+day_book_month_bill_per	Kunlik daftar, har bir hisob boʻyicha oylik hisob-faktura va buxgalteringiz uchun GST xulosasi CSV.
+n_8_internet_down	8 · INTERNET UZILDIMI?
+keep_booking	Qabul qilishda davom eting.
+booking_labels_scanning_cod_and	Qabul, yorliqlar, skanerlash, naqd toʻlov va daftarlar — hammasi qurilmalaringizda ishlaydi. Internet uzilganda kassada hech narsa uni kutmaydi.
+office_router_no_internet	Ofis routeri: internet yoʻq
+desk_still_booking	Kassa: qabul qilishda davom etmoqda
+second_counter_and_rider_phone	Ikkinchi kassa va kuryer telefoni: ofis Wi-Fi orqali ulangan
+free_forever_on_your_devices	Qurilmalaringizda abadiy bepul
+nothing_per_rider_user_or	Kuryer, foydalanuvchi yoki posilka uchun hech narsa yoʻq. Ixtiyoriy Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/yil, soliqsiz — /shop.
+n_9_start	9 · BOSHLANG
+one_courier_os_your_parcels	Bitta kuryerlik tizimi. Posilkalaringiz. Daftarlaringiz.
+moklanjo_is_a_complete_courier	Moklanjo — Kumkaj ostidagi toʻliq kuryerlik operatsion tizimi — Android, Windows va Linux. Kuryerlar oʻsha ilovani kuryer rejimida ishlatadi.
+trademark	SAVDO BELGISI
+memon_for_find_it_pronounced	Memon tilida «uni top» · talaffuzi go-tee-geen
+company	KOMPANIYA
+brand	BREND
+concrete_business_operating_system	Aniq biznes operatsion tizimi ilovalari
+product	MAHSULOT
+courier_operating_system_under	Kumkaj ostidagi kuryerlik operatsion tizimi
+privacy	Maxfiylik
+terms	Shartlar
+cancellation	Bekor qilish
+cloud_shop	Bulut doʻkoni
+account	Hisob
+weigh_it_right	Toʻgʻri torting
+price_it	Narxlang
+label_it	Yorliq yopishtiring
+track_and_prove	Kuzating va isbotlang
+money_comes_home	Pul uyga qaytadi
+internet_down	Internet yoʻq
+bead_hand	Topshirish
+bead_offline_short	Oflayn
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Tarozida: {kg} kg
+weight_scale_wins	Tarozidagi vazn toʻlovni belgilaydi.
+cta_installers_note	Oʻrnatuvchilar har biri toza kompyuterda oʻrnatish sinovidan oʻtgach, shu yerga joylanadi. Ungacha WhatsApp’da namoyish soʻrang.
+cta_whatsapp_soon	WhatsApp namoyish liniyasi tez orada ochiladi. Xabaringiz shunday boʻladi: «{message}».
+acct_page_title	Hisob — Moklanjo
+acct_lede	Sayt va ilovalar uchun bitta hisob — yangi boʻlsangiz ham, qaytgan boʻlsangiz ham bir xil shakl.
+acct_email	Elektron pochta
+acct_name_optional	Ism (ixtiyoriy)
+acct_password	Parol
+acct_continue	Davom etish
+acct_forgot	Parolni unutdingizmi?
+acct_reset_hint	Tiklash havolasini elektron pochtaga yuboramiz. Roʻyxatdan oʻtgan manzilingizdan foydalaning.
+acct_send_reset	Tiklash havolasini yuborish
+acct_cancel	Bekor qilish
+acct_or_continue	yoki shu bilan davom eting
+acct_phone	Telefon
+acct_mobile	Mobil raqam
+acct_send_sms	SMS kodni yuborish
+acct_sms_code	SMS kod
+acct_sms_expired	SMS seansi muddati tugadi — yangi kod so'rang.
+acct_auth_timeout	Kirish xizmatlariga ulanib boʻlmadi. Internet aloqasini tekshiring va sahifani yangilang.
+acct_confirm_code	Kodni tasdiqlash
+acct_signed_in	Kirildi
+acct_signed_in_as	Kirgan hisob
+acct_status	Holat
+acct_sign_in_methods	Kirish usullari
+acct_cloud_username	Bulutdagi foydalanuvchi nomi
+acct_plan	Tarif
+acct_resend_verify	Tasdiqlash xatini qayta yuborish
+acct_sign_out	Chiqish
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Joriy parol
+acct_email_for_password	Parol bilan kirish uchun pochta
+acct_new_password	Yangi parol
+acct_confirm_new_password	Yangi parolni tasdiqlang
+acct_add_way	Boshqa kirish usulini qoʻshish
+acct_link_hint	Biri ishlamay qolsa, kirishni tiklash uchun usullarni bitta hisobga bogʻlang.
+acct_link_google	Google’ni bogʻlash
+acct_link_microsoft	Microsoft’ni bogʻlash
+acct_link_github	GitHub’ni bogʻlash
+acct_link_phone	Telefonni bogʻlash
+acct_send_sms_link	Bogʻlash uchun SMS yuborish
+acct_confirm_link_phone	Tasdiqlab, telefonni bogʻlash
+shop_page_title	Doʻkon — Moklanjo
+shop_lede	Yillik bulut tariflari — soliq toʻlovda qoʻshiladi. Oʻz qurilmalaringizdagi toʻliq Moklanjo ilovasi abadiy bepul va reklamasiz.
+shop_cart	Savat
+shop_cart_empty_hint	Savatingiz boʻsh. Steady, Swift yoki Priority qoʻshing.
+shop_checkout	Toʻlov
+shop_clear	Tozalash
+shop_checkout_hint	Toʻlov avval sizni Hisob boʻlimiga kiritadi, soʻng toʻlovni boshlaydi.
+acct_billing_hint	Yillik tariflar — soliqni toʻlovda toʻlov shlyuzi qoʻshadi. Mahalliy foydalanish abadiy bepul. Maxsus tarif — narx taklifi (Steady’dan past yoki Priority’dan yuqori boʻlishi mumkin).
+shop_cloud_plans	Bulut tariflari
+acct_federated	Birlashgan kirish
+acct_err_invalid_email	Toʻgʻri elektron pochta manzilini kiriting.
+acct_err_weak_password	Kamida 6 belgili parol ishlating.
+acct_err_wrong_password	Parol notoʻgʻri.
+acct_err_invalid_credential	Elektron pochta yoki parol notoʻgʻri.
+acct_err_popup_closed	Kirish oynasi yopildi.
+acct_err_popup_cancelled	Kirish bekor qilindi.
+acct_err_unauthorized_domain	Bu domenga Firebase Auth ruxsat bermagan.
+acct_err_method_disabled	Bu kirish usuli hali yoqilmagan.
+acct_err_too_many	Urinishlar juda koʻp. Keyinroq qayta urinib koʻring.
+acct_err_phone_format	Davlat kodi bilan toʻliq telefon raqamini ishlating (masalan, +91…).
+acct_err_sms_code	Bu SMS kod notoʻgʻri yoki muddati oʻtgan.
+acct_err_no_account	Bu pochta bilan hisob yoʻq. Yaratish uchun davom eting yoki boshqa usuldan foydalaning.
+acct_err_recent_login	Xavfsizlik uchun qayta kiring, soʻng bu oʻzgarishni takrorlang.
+acct_err_credential_in_use	Bu kirish usuli allaqachon boshqa hisobda ishlatilmoqda.
+acct_err_email_in_use	Bu elektron pochta allaqachon boshqa hisobda ishlatilmoqda.
+acct_err_already_linked	Bu usul allaqachon shu hisobga bogʻlangan.
+acct_err_exists_other_method	Bu pochta bilan boshqa kirish usulidan foydalanadigan hisob allaqachon mavjud. Avval oʻsha usul bilan kiring, soʻng buni hisob sahifangizdan bogʻlang.
+acct_err_generic	Nimadir xato ketdi.
+acct_method_password	Elektron pochta va parol
+acct_pw_hint_change	Parolingizni oʻzgartiring. Joriy parol bilan tasdiqlaysiz.
+acct_pw_hint_add	Elektron pochta bilan ham kira olish uchun parol qoʻshing (provayder mavjud boʻlmaganda foydali).
+acct_pw_change	Parolni oʻzgartirish
+acct_pw_add	Parol qoʻshish
+acct_billing_off	Bulut API’da toʻlov tizimi hali yoqilmagan.
+price_quote	Narx taklifi
+price_per_year	₹{amount}/yil, soliqsiz
+acct_pay_received	Toʻlov qabul qilindi — tarifingiz yangilanmoqda…
+acct_pay_declined	Toʻlov rad etildi yoki amalga oshmadi
+acct_pay_failed_detail	{detail}. Tarifingiz oʻzgarmadi.
+acct_checkout_closed	Toʻlov oynasi yopildi — toʻlov yakunlanmadi. Tarifingiz oʻzgarmagan.
+acct_checkout_failed	Toʻlov amalga oshmadi
+acct_pay_with	{provider} orqali toʻlash
+acct_plan_until	{plan} · {date} gacha
+acct_unavailable	Mavjud emas
+acct_continue_hint	Elektron pochta, provayder yoki telefon bilan davom eting.
+acct_signed_in_fallback	(kirildi)
+acct_email_verified	Pochta tasdiqlangan
+acct_email_unverified	Pochta hali tasdiqlanmagan — kiruvchi qutini tekshiring
+acct_signed_in_phone	Telefon bilan kirildi
+acct_none_listed	Hozircha hech narsa yoʻq
+acct_signed_in_status	Siz kirdingiz.
+acct_created	Hisob yaratildi. Imkoningiz boʻlganda tasdiqlash uchun pochtangizni tekshiring.
+acct_reset_sent	Bu pochta uchun hisob boʻlsa, tiklash havolasi yoʻlda. Kiruvchi qutini tekshiring.
+acct_another_method	boshqa usul
+acct_exists_via	{email} uchun hisob allaqachon {method} orqali mavjud. Avval oʻsha yoʻl bilan kiring, soʻng bu provayderni hisob sahifangizdan bogʻlang.
+acct_enter_current_pw	Joriy parolingizni kiriting.
+acct_relogin_retry	Chiqib, qayta kiring, soʻng yana urinib koʻring.
+acct_pw_mismatch	Yangi parol va tasdiq mos kelmaydi.
+acct_pw_updated	Parol yangilandi.
+acct_enter_email_pw	Parol bilan kirishda ishlatiladigan pochtani kiriting.
+acct_pw_added	Parol qoʻshildi. Endi pochta bilan ham kira olasiz.
+acct_method_linked	Kirish usuli bogʻlandi.
+acct_phone_linked	Telefon shu hisobga bogʻlandi.
+acct_verify_sent	Tasdiqlash xati yuborildi — kiruvchi qutini tekshiring.
+shop_pricing_soon	Narxlar tez orada
+shop_request_quote	Narx taklifini soʻrash
+shop_add_to_cart	Savatga qoʻshish
+shop_notify_later	Keyinroq xabar bering
+shop_included	Kiritilgan
+shop_in_cart	{plan} savatingizda.
+shop_remove	Olib tashlash
+shop_cart_is_empty	Savat boʻsh.
+shop_prices_unpublished	Bu mahsulot uchun oʻz-oʻziga xizmat narxlari hali eʼlon qilinmagan. Maxsus narx taklifini soʻrang yoki keyinroq qayta qarang.
+shop_cart_cleared	Savat tozalandi.
+plan_free_title	Abadiy bepul
+plan_free_blurb	Qurilmalaringizda toʻliq mahalliy mahsulot. Bulut toʻlovi yoʻq.
+plan_steady_blurb	Jonli bulut · 10 GB · past oʻtkazuvchanlik
+plan_swift_blurb	Jonli bulut · 25 GB · oʻrtacha oʻtkazuvchanlik
+plan_priority_blurb	Jonli bulut · 50 GB · eng yuqori standart oʻtkazuvchanlik
+plan_custom_title	Maxsus
+plan_custom_blurb	Kelishilgan kvota va oʻtkazuvchanlik. Taklif Steady’dan past yoki Priority’dan yuqori boʻlishi mumkin.
+boot_aria	Moklanjo yuklanmoqda
+boot_line_desk	Qabul qiling. Yorliq chiqaring. Topshiring. Kuzating. Hisob-kitob qiling.
+boot_line_offline	Bitta kuryerlik kassasi, internet bilan ham, internetsiz ham
+boot_line_books	Kontragentlar, daftarlar, naqd toʻlov, yorliqlar va kuzatish
+boot_loading	Yuklanmoqda…
+boot_loading_percent	Yuklanmoqda {percent}%
+boot_starting	Ishga tushmoqda…
+boot_slow	Aloqa sekin boʻlsa, biroz koʻproq vaqt ketishi mumkin.
+boot_failed_network	Bu sahifani yuklab boʻlmadi. Aloqani tekshiring.
+boot_failed_status	Bu sahifani yuklab boʻlmadi ({status}).
+boot_failed_start	Bu sahifani ishga tushirib boʻlmadi.
+boot_no_webgl	Bu sahifa uchun WebGL kerak, lekin u ushbu brauzerda oʻchirilgan.
+boot_reload	Qayta yuklash
+lang_search_placeholder	{n} til orasidan qidirish…
+lang_search_label	Tillarni qidirish
+lang_no_match	Mos natija yoʻq

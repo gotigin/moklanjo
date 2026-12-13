@@ -1,0 +1,271 @@
+# Galician — Galego (gl). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Exemplo
+length	Lonxitude
+download_free	Descargar de balde
+whatsapp_for_a_demo	Demostración por WhatsApp
+free_on_android_windows_and	De balde para Android, Windows e Linux.
+courier_operating_system	sistema operativo para mensaxería
+parcel_journey	O CAMIÑO DO PAQUETE
+walk_in	Cliente no mostrador
+weigh	Pesaxe
+price	Prezo
+label	Etiqueta
+hand_over	Traspaso
+track	Seguimento
+offline	Sen conexión
+start	Inicio
+moklanjo_courier_operating_system	MOKLANJO · SISTEMA OPERATIVO PARA MENSAXERÍA
+book_move_and_settle_every	Rexistra, move e liquida cada paquete — un só sistema de mensaxería nos teus propios dispositivos.
+parties_books_cod_labels_awb	Partes, libros, contra reembolso, etiquetas, series de AWB, seguimento, repartidores e facturación — todo o ciclo do mostrador á liquidación, con internet ou sen el. De balde nos teus dispositivos.
+the_walk_in_loop	O CICLO DO MOSTRADOR
+actual_and_volumetric_side_by	Peso real e volumétrico, un xunto ao outro.
+charge	Importe
+your_rate_card_cash_or	A túa tarifa, en efectivo ou a conta.
+next_booking	Seguinte envío
+one_tap_clears_the_counter	Un toque deixa o mostrador libre para o seguinte cliente.
+scroll_the_parcel_journey_rail	Desprázate — a barra «O camiño do paquete» de arriba indica en que punto da historia estás.
+n_2_weigh_it_right	2 · PÉSAO BEN
+actual_or_volumetric_whichever_is	Real ou volumétrico — o que sexa maior, redondeado á túa maneira.
+try_a_box	Proba unha caixa
+domestic	Nacional
+international	Internacional
+breadth	Largura
+height	Altura
+weight_on_the_scale	Peso na báscula
+chargeable_weight	PESO FACTURABLE
+the_box_s_size_sets	O tamaño da caixa fixa o importe.
+higher_of_the_two_rounded	O maior dos dous, redondeado á alza ata o seguinte 0,5 kg.
+in_the_app_the_divisor	Na aplicación, o divisor, o paso de redondeo e as unidades (cm ou polgadas, kg ou lb) fíxaos o negocio. O botón «Internacional» activa ÷6000 para un só envío sen tocar os Axustes.
+n_3_price_it	3 · PONLLE PREZO
+your_rate_cards_your_party	As túas tarifas, os teus prezos para cada parte — e a túa marxe en cada albará.
+rate_card	Tarifa
+zone_service	Zona · servizo
+first_0_5_kg	Primeiros 0,5 kg
+each_0_5_kg	Cada 0,5 kg
+local_surface	Local · Terrestre
+within_state_express	Dentro do estado · Exprés
+metro_air	Metrópole · Aéreo
+zone_service_weight_slab	Zona × servizo × tramo de peso
+first_slab_and_each_extra	O primeiro tramo e cada tramo adicional, por zona e servizo.
+a_consignor_s_own_card	A tarifa propia dun remitente
+regular_senders_get_their_rates	Os remitentes habituais teñen as súas tarifas; a tarifa por defecto cobre a todos os demais.
+margin_at_the_desk	Marxe no mostrador
+your_sell_price_against_the	O teu prezo de venda fronte ao prezo do transportista, en cada albará.
+n_4_label_it	4 · ETIQUÉTAO
+awb_from_your_own_number	AWB das túas propias series de números. Etiqueta, escanea, atopa.
+number_pools_per_carrier	Series de números por transportista
+enter_each_carrier_s_start	Introduce unha vez a serie inicial–final de cada transportista; cada envío colle o seguinte número.
+code_128_labels	Etiquetas Code 128
+the_awb_goes_on_the	O AWB vai na caixa como código de barras e en cifras normais.
+scan_to_find	Escanea para atopar
+scan_a_label_to_open	Escanea unha etiqueta para abrir o seu albará e actuar.
+n_5_hand_over	5 · TRASPÁSAO
+hand_it_to_a_carrier	Dálle o paquete a un transportista ou envía o teu repartidor. O mesmo sistema.
+into_a_carrier_bag	Na saca do transportista
+the_manifest_holds_exactly_the	O manifesto contén exactamente os paquetes que escolliches — todos ou ningún. Un paquete rexistrado con outro transportista non pode colarse nesta saca.
+onto_your_own_rider_s	Na ruta do teu repartidor
+pick_the_parcels_print_the	Escolle os paquetes, imprime a folla de ruta, e o repartidor traballa desde a mesma aplicación en modo repartidor — con proba de entrega incluída.
+n_6_track_and_prove	6 · SEGUE E DEMOSTRA
+every_move_recorded_and_only	Cada movemento rexistrado — e só os movementos que teñen sentido.
+booked	Rexistrado
+with_carrier	Co transportista
+out_for_delivery	En reparto
+delivered	Entregado
+booked_with_carrier_out_for	Rexistrado → Co transportista → En reparto → Entregado
+failed	Fallido
+reason_out_again_or_return	→ motivo → de novo en reparto ou devolución ao remitente.
+impossible_moves_refused	Movementos imposibles rexeitados
+delivered_returned_and_cancelled	Entregado, devolto e cancelado son estados finais.
+proof_of_delivery	Proba de entrega
+a_photo_and_the_receiver	Unha foto e a sinatura do destinatario no albará.
+failed_deliveries	Entregas fallidas
+reasons_attempts_out_again_or	Motivos, intentos, de novo en reparto ou de volta ao remitente.
+n_7_money_comes_home	7 · OS CARTOS VOLVEN Á CASA
+cod_you_can_see_expected	Reembolsos á vista: previstos, ingresados e debidos a cada remitente.
+rider_cash_end_of_run	Efectivo do repartidor, fin da ruta
+rider	Repartidor
+expected	Previsto
+handed_in	Ingresado
+a_14_drops	A · 14 entregas
+b_9_drops	B · 9 entregas
+short_200_on_rider_b	Faltan ₹ 200 ao repartidor B — con nome, non perdidos nun total.
+cod_register	Rexistro de reembolsos
+collected_against_paid_out_per	Cobrado fronte a pagado, por remitente, con lotes de transferencias.
+rider_settlement	Liquidación de repartidores
+expected_against_handed_in_and	Previsto fronte a ingresado, e o recibo da comisión.
+books_that_close	Libros que cadran
+day_book_month_bill_per	Libro do día, factura mensual por conta e un resumo de GST en CSV para o teu xestor.
+n_8_internet_down	8 · CAEU INTERNET?
+keep_booking	Segue rexistrando.
+booking_labels_scanning_cod_and	O rexistro, as etiquetas, o escaneo, os reembolsos e os libros funcionan nos teus dispositivos. Cando cae internet, nada no mostrador o agarda.
+office_router_no_internet	Enrutador da oficina: sen internet
+desk_still_booking	Mostrador: segue rexistrando
+second_counter_and_rider_phone	Segundo mostrador e teléfono do repartidor: conectados pola wifi da oficina
+free_forever_on_your_devices	De balde para sempre nos teus dispositivos
+nothing_per_rider_user_or	Nada por repartidor, usuario ou paquete. Kumkaj Cloud opcional: Steady ₹6k · Swift ₹14k · Priority ₹28k/ano sen impostos — /shop.
+n_9_start	9 · COMEZA
+one_courier_os_your_parcels	Un sistema de mensaxería. Os teus paquetes. Os teus libros.
+moklanjo_is_a_complete_courier	Moklanjo é un sistema operativo completo para mensaxería baixo a marca Kumkaj — Android, Windows e Linux. Os repartidores usan a mesma aplicación en modo repartidor.
+trademark	MARCA REXISTRADA
+memon_for_find_it_pronounced	En memon significa «atópao» · pronúnciase go-tee-geen
+company	EMPRESA
+brand	MARCA
+concrete_business_operating_system	Aplicacións concretas de sistema operativo para empresas
+product	PRODUTO
+courier_operating_system_under	Sistema operativo para mensaxería baixo a marca Kumkaj
+privacy	Privacidade
+terms	Condicións
+cancellation	Cancelación
+cloud_shop	Tenda da nube
+account	Conta
+weigh_it_right	Pésao ben
+price_it	Ponlle prezo
+label_it	Etiquétao
+track_and_prove	Segue e demostra
+money_comes_home	Os cartos volven á casa
+internet_down	Sen internet
+bead_hand	Traspaso
+bead_offline_short	Sen rede
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Na báscula: {kg} kg
+weight_scale_wins	O peso na báscula fixa o importe.
+cta_installers_note	Os instaladores aparecerán aquí cando cada un supere a proba de instalación nunha máquina limpa. Mentres, pide unha demostración por WhatsApp.
+cta_whatsapp_soon	A liña de demostración de WhatsApp abrirá pronto. A túa mensaxe dirá: «{message}».
+acct_page_title	Conta — Moklanjo
+acct_lede	Unha soa conta para o sitio web e as aplicacións — o mesmo formulario tanto se es novo como se volves.
+acct_email	Correo electrónico
+acct_name_optional	Nome (opcional)
+acct_password	Contrasinal
+acct_continue	Continuar
+acct_forgot	Esqueciches o contrasinal?
+acct_reset_hint	Enviarémosche unha ligazón de restablecemento por correo. Usa o mesmo enderezo co que te rexistraches.
+acct_send_reset	Enviar ligazón de restablecemento
+acct_cancel	Anular
+acct_or_continue	ou continúa con
+acct_phone	Teléfono
+acct_mobile	Número de móbil
+acct_send_sms	Enviar código por SMS
+acct_sms_code	Código SMS
+acct_sms_expired	A sesión de SMS caducou: solicita un código novo.
+acct_auth_timeout	Non se puido conectar cos servizos de inicio de sesión. Comproba a túa conexión a internet e actualiza a páxina.
+acct_confirm_code	Confirmar código
+acct_signed_in	Sesión iniciada
+acct_signed_in_as	Sesión iniciada como
+acct_status	Estado
+acct_sign_in_methods	Métodos de inicio de sesión
+acct_cloud_username	Nome de usuario na nube
+acct_plan	Plan contratado
+acct_resend_verify	Reenviar o correo de verificación
+acct_sign_out	Pechar sesión
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Contrasinal actual
+acct_email_for_password	Correo para iniciar sesión con contrasinal
+acct_new_password	Contrasinal novo
+acct_confirm_new_password	Confirma o contrasinal novo
+acct_add_way	Engadir outro xeito de iniciar sesión
+acct_link_hint	Vincula varios métodos á mesma conta para poder recuperar o acceso se un falla.
+acct_link_google	Vincular Google
+acct_link_microsoft	Vincular Microsoft
+acct_link_github	Vincular GitHub
+acct_link_phone	Vincular teléfono
+acct_send_sms_link	Enviar SMS para vincular
+acct_confirm_link_phone	Confirmar e vincular o teléfono
+shop_page_title	Tenda — Moklanjo
+shop_lede	Plans anuais na nube — os impostos engádense ao pagar. A aplicación Moklanjo completa nos teus propios dispositivos segue de balde para sempre, sen anuncios.
+shop_cart	Cesta
+shop_cart_empty_hint	A túa cesta está baleira. Engade Steady, Swift ou Priority.
+shop_checkout	Finalizar a compra
+shop_clear	Baleirar
+shop_checkout_hint	Ao finalizar a compra, primeiro inicias sesión en Conta e logo comeza o pagamento.
+acct_billing_hint	Plans anuais — a pasarela de pagamento engade os impostos ao pagar. O uso local segue de balde para sempre. O plan personalizado é por orzamento (pode ser inferior a Steady ou superior a Priority).
+shop_cloud_plans	Plans da nube
+acct_federated	Inicio de sesión federado
+acct_err_invalid_email	Introduce un enderezo de correo válido.
+acct_err_weak_password	Usa un contrasinal de polo menos 6 caracteres.
+acct_err_wrong_password	Contrasinal incorrecto.
+acct_err_invalid_credential	O correo ou o contrasinal son incorrectos.
+acct_err_popup_closed	Pechouse a xanela de inicio de sesión.
+acct_err_popup_cancelled	Cancelouse o inicio de sesión.
+acct_err_unauthorized_domain	Este dominio non está autorizado para Firebase Auth.
+acct_err_method_disabled	Este método de inicio de sesión aínda non está activado.
+acct_err_too_many	Demasiados intentos. Téntao de novo máis tarde.
+acct_err_phone_format	Usa o número de teléfono completo co prefixo do país (p. ex. +91…).
+acct_err_sms_code	Ese código SMS é incorrecto ou caducou.
+acct_err_no_account	Non hai ningunha conta con ese correo. Continúa para crear unha ou usa outro método.
+acct_err_recent_login	Por seguridade, inicia sesión de novo e despois repite este cambio.
+acct_err_credential_in_use	Ese método de inicio de sesión xa o usa outra conta.
+acct_err_email_in_use	Ese correo xa o usa outra conta.
+acct_err_already_linked	Ese método xa está vinculado a esta conta.
+acct_err_exists_other_method	Xa existe unha conta con este correo que usa outro método de inicio de sesión. Inicia sesión primeiro con ese método e despois vincula este desde a páxina da túa conta.
+acct_err_generic	Algo saíu mal.
+acct_method_password	Correo e contrasinal
+acct_pw_hint_change	Cambia o teu contrasinal. Confirmarás co actual.
+acct_pw_hint_add	Engade un contrasinal para poder iniciar sesión tamén co correo (útil se un provedor non está dispoñible).
+acct_pw_change	Cambiar o contrasinal
+acct_pw_add	Engadir contrasinal
+acct_billing_off	A facturación aínda non está activada na API da nube.
+price_quote	Orzamento
+price_per_year	₹{amount}/ano sen impostos
+acct_pay_received	Pagamento recibido — actualizando o teu plan…
+acct_pay_declined	O pagamento foi rexeitado ou fallou
+acct_pay_failed_detail	{detail}. O teu plan non cambiou.
+acct_checkout_closed	Pechouse a compra — non se completou ningún pagamento. O teu plan non cambiou.
+acct_checkout_failed	A compra fallou
+acct_pay_with	Pagar con {provider}
+acct_plan_until	{plan} · ata o {date}
+acct_unavailable	Non dispoñible
+acct_continue_hint	Continúa co correo, un provedor ou o teléfono.
+acct_signed_in_fallback	(sesión iniciada)
+acct_email_verified	Correo verificado
+acct_email_unverified	O correo aínda non está verificado — revisa a caixa de entrada
+acct_signed_in_phone	Sesión iniciada co teléfono
+acct_none_listed	Aínda non hai ningún
+acct_signed_in_status	Iniciaches sesión.
+acct_created	Conta creada. Revisa o correo para verificala cando poidas.
+acct_reset_sent	Se hai unha conta con ese correo, a ligazón de restablecemento está en camiño. Revisa a caixa de entrada.
+acct_another_method	outro método
+acct_exists_via	Xa existe unha conta para {email} mediante {method}. Inicia sesión primeiro dese xeito e despois vincula este provedor desde a páxina da túa conta.
+acct_enter_current_pw	Introduce o teu contrasinal actual.
+acct_relogin_retry	Pecha sesión, volve iniciala e téntao de novo.
+acct_pw_mismatch	O contrasinal novo e a confirmación non coinciden.
+acct_pw_updated	Contrasinal actualizado.
+acct_enter_email_pw	Introduce un correo para iniciar sesión con contrasinal.
+acct_pw_added	Contrasinal engadido. Agora tamén podes iniciar sesión co correo.
+acct_method_linked	Método de inicio de sesión vinculado.
+acct_phone_linked	Teléfono vinculado a esta conta.
+acct_verify_sent	Correo de verificación enviado — revisa a caixa de entrada.
+shop_pricing_soon	Prezos en breve
+shop_request_quote	Pedir orzamento
+shop_add_to_cart	Engadir á cesta
+shop_notify_later	Avisarme máis tarde
+shop_included	Incluído
+shop_in_cart	{plan} está na túa cesta.
+shop_remove	Quitar
+shop_cart_is_empty	A cesta está baleira.
+shop_prices_unpublished	Os prezos de autoservizo deste produto aínda non se publicaron. Pide un orzamento personalizado ou volve máis tarde.
+shop_cart_cleared	Cesta baleirada.
+plan_free_title	De balde para sempre
+plan_free_blurb	O produto local completo nos teus dispositivos. Sen cota de nube.
+plan_steady_blurb	Nube activa · 10 GB · menor largura de banda
+plan_swift_blurb	Nube activa · 25 GB · largura de banda media
+plan_priority_blurb	Nube activa · 50 GB · a maior largura de banda estándar
+plan_custom_title	Personalizado
+plan_custom_blurb	Cota e largura de banda acordadas. O orzamento pode ser inferior a Steady ou superior a Priority.
+boot_aria	Cargando Moklanjo
+boot_line_desk	Rexistra. Etiqueta. Traspasa. Segue. Liquida.
+boot_line_offline	Un só mostrador de mensaxería, con internet ou sen el
+boot_line_books	Partes, libros, contra reembolso, etiquetas e seguimento
+boot_loading	Cargando…
+boot_loading_percent	Cargando {percent} %
+boot_starting	Iniciando…
+boot_slow	Cunha conexión lenta pode tardar un pouco máis.
+boot_failed_network	Non se puido cargar esta páxina. Comproba a conexión.
+boot_failed_status	Non se puido cargar esta páxina ({status}).
+boot_failed_start	Non se puido iniciar esta páxina.
+boot_no_webgl	Esta páxina necesita WebGL, que está desactivado neste navegador.
+boot_reload	Recargar
+lang_search_placeholder	Busca entre {n} linguas…
+lang_search_label	Buscar linguas
+lang_no_match	Ningunha coincidencia

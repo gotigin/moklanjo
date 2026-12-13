@@ -1,0 +1,957 @@
+# Thai — ไทย (th). One key<TAB>text per line, in en() order; keep {placeholders}.
+app_tagline	บัญชี​ขนส่ง + โต๊ะ​รับ​ส่ง ฟรี​ออฟ​ไลน์
+unlock	ปลด​ล็อก
+pin_hint	PIN เจ้าของ​เริ่ม​ต้น​ที่ 0000
+sell	การ​จอง
+nav_board	บอร์ด
+board	บอร์ด
+park_draft	พัก​เป็น​ฉบับ​ร่าง
+board_help	ฉบับ​ร่าง​ที่​เปิด​อยู่ (เก็บ​ไว้​จนกว่า​คุณ​จะ​แตะ «ทิ้ง» หรือ «รับ​ชำระ​เงิน») และ​ยอด​ขาย​ที่​รับ​ฝาก​วัน​นี้ ที่ «การ​จอง» แตะ «พัก​เป็น​ฉบับ​ร่าง» ระหว่าง​ทำงาน (บันทึก​ไว้​ที่​นี่ ไม่​ลง​สมุด​บัญชี) แตะ​ฉบับ​ร่าง​เพื่อ​ทำ​ต่อ
+board_empty	ยัง​ไม่มี​การ์ด
+board_park_nothing	ไม่มี​อะไร​ให้​พัก — เพิ่ม​ค่า​บริการ​หรือ​ราย​ละเอียด​การ​จอง​ก่อน
+board_parked	พัก​ไว้​บน «บอร์ด» แล้ว — โต๊ะ​ทำงาน​ว่าง
+board_draft	ร่าง
+board_booked	รับ​ฝาก​แล้ว
+board_filter_all	ทั้งหมด
+board_filter_draft	ร่าง
+board_filter_booked	รับ​ฝาก​แล้ว
+board_cols_fmt	{n} คอลัมน์
+board_summary_fmt	{total} การ์ด · {drafts} ร่าง · {booked} รับ​ฝาก​แล้ว
+board_card_no_charges	ยัง​ไม่มี​ค่า​บริการ
+board_card_charges	ค่า​บริการ
+board_card_booked	การ​จอง
+board_draft_gone	ฉบับ​ร่าง​นั้น​ไม่​อยู่​บน «บอร์ด» แล้ว
+board_draft_closed	ฉบับ​ร่าง​นั้น​เสร็จ​แล้ว​หรือ​ถูก​ทิ้ง​ไป​แล้ว
+board_discard	ทิ้ง
+board_discarded	ทิ้ง​ฉบับ​ร่าง​แล้ว
+buy	จ่าย​ออก
+books	สมุด​ราย​วัน
+books_help	สถานะ​วัน​นี้ การ​จอง = พัสดุ​เข้า การ​จ่าย​ออก = บิล​ผู้​ขนส่ง​และ​ค่า​ใช้​จ่าย คู่​ค้า = ผู้​ส่ง​และ​ผู้​ขนส่ง
+buy_help	ใบ​ค่า​ใช้​จ่าย​และ​บิล​ผู้​ขนส่ง (เงิน​ออก) รายการ​ลง​บัญชี​คง​อยู่​ใน​บัญชี​คู่​ค้า
+sell_money_in	จอง​พัสดุ
+buy_money_out	ค่า​ใช้​จ่าย / บิล​ผู้​ขนส่ง
+record_purchase	บันทึก​ซื้อ
+add_expense	ใบ​ค่า​ใช้​จ่าย
+bank_book	สมุด​ธนาคาร
+credit_help	รหัส​คู่​ค้า​ไม่​ซ้ำ (ชื่อ​ซ้ำ​ได้) บทบาท: ผู้​ส่ง (AR), ผู้​ขนส่ง (AP), หรือ​ทั้ง​สอง​ใน​รหัส​เดียว บัญชี​แยก​กัน รายงาน​แสดง​ยอด​สุทธิ
+party_kind_ph	บทบาท​กำหนด​เอง (ไม่​บังคับ) — หรือ​แตะ​ชิป​ด้าน​บน
+parties_list_heading	คู่​ค้า​ที่​บันทึก
+reports_help	สมุด​ราย​วัน ลูก​หนี้​และ​เจ้า​หนี้ สมุด​ธนาคาร ใบ​ค่า​ใช้​จ่าย กำไร​และ​ขาดทุน
+reports_today	สมุด​ราย​วัน (วัน​นี้)
+reports_month	กำไร​และ​ขาดทุน (เดือน)
+reports_aging	ค้าง​ชำระ / Dr-Cr
+reports_balance_sheet	งบดุล
+reports	สมุด​ธนาคาร​และ​กำไร​ขาดทุน
+refresh	รีเฟรช
+undo	เลิก​ทำ
+start_tracking	เริ่ม​นับ
+stock_minus	− สต็​อก
+stock_plus	+ สต็​อก
+settle_cash	ชำระ​เงินสด
+settle_card	ชำระ​บัตร
+items	อัตรา​และ​บริการ
+nav_items	อัตรา
+more	เพิ่ม​เติม
+your_items	อัตรา​ของ​คุณ
+items_help	แต่ละ​แถว​คือ​อัตรา (เช่น Surface Zone A) หน่วย​โดย​ทั่วไป​คือ kg แตะ​เพื่อ​แก้ไข
+add_item	เพิ่ม​อัตรา
+new_item	อัตรา​ใหม่
+adding_item	กำลัง​เพิ่ม​อัตรา​ใหม่
+editing_item	กำลัง​แก้ไข
+save	บันทึก
+remove	ลบ​ออก
+empty_catalog	ยัง​ไม่มี​อัตรา
+counter_sale	จอง​ที่​เคาน์เตอร์
+total	รวม
+cash	เงินสด
+upi	UPI
+card	บัตร
+credit	คู่​ค้า
+clear	ล้าง
+ready_to_sell	พร้อม​จอง
+today_prefix	วัน​นี้
+today_mid	วัน​นี้
+owed	ค้าง
+round_word	ปัดเศษ
+back	กลับ
+sold_out	ไม่มี
+restock	ทำ​เครื่องหมาย​ว่า​มี
+not_tracked	ไม่​นับ
+in_stock	ใน​สต็​อก
+marked_sold_out	ทำ​เครื่องหมาย​ว่า​ไม่มี
+add_upper	เพิ่ม
+na	ไม่มี
+qty	จำนวน
+unit_at	ราคา
+actual	จริง
+applied	ที่​ใช้
+note_ph	หมายเหตุ (ไม่​บังคับ)
+rounded	ปัด​แล้ว
+split	แบ่ง
+counter	เคาน์เตอร์
+parcel	พัสดุ
+order	ออ​เด​อร์
+sales	การ​จอง
+sales_refunds	การ​จอง​และ​การ​คืน​เงิน
+day_close	ปิด​วัน
+reports_expenses	รายงาน​และ​ค่า​ใช้​จ่าย
+nav_reports	รายงาน
+nav_settings	การ​ตั้ง​ค่า
+nav_lock	ล็อก
+sidebar_settings	การ​ตั้ง​ค่า​แถบ​ด้าน​ข้าง
+sidebar_settings_help	ไอคอน​เหมือน​กับ​แถบ​ด้าน​ข้าง ลาก​แถว​เพื่อ​จัด​ลำดับ​ใหม่ เปิด​หรือ​ปิด​สวิตช์​เพื่อ​แสดง​หรือ​ซ่อน การ​ตั้ง​ค่า​และ​ล็อค​จะ​อยู่​บน​แถบ​เสมอ
+sidebar_always_on_short	เปิด​ใช้​งาน​เสมอ
+sidebar_back_settings	กลับ
+sidebar_shown	แสดงออก
+sidebar_hidden	ซ่อน
+sidebar_always_on	เสมอ​ที่​บาร์
+sidebar_shown_hint	แสดง​ที่​แถบ​ด้าน​ข้าง / แท็​บด้าน​ล่าง
+sidebar_hidden_hint	ซ่อน​จาก​บาร์
+sidebar_menu_items	อัตรา
+sidebar_enable_all	เปิด​ใช้​งาน​ทั้งหมด
+sidebar_disable_all	ปิด​ใช้​งาน​ทั้งหมด
+sidebar_order_saved	คำ​สั่ง​ซื้อ​ใน​แถบ​ด้าน​ข้าง​บันทึก​แล้ว
+sidebar_visibility_saved	ความ​โปร่งใส​ของ​แถบ​ด้าน​ข้าง​บันทึก​แล้ว
+amounts_hide	ซ่อน
+amounts_show	แสดง
+no_sale_yet	ยัง​ไม่มี​การ​ขาย
+favorites	รายการ​โปรด
+favorites_help	สินค้า​ที่​คุณ​ขาย​บ่อย บันทึก​ไว้​สำหรับ​บัญชี​ของ​คุณ เพิ่ม​หนึ่ง​รายการ​ลง​บิล หรือ​สร้าง​รายการ​จาก​สินค้า​ทั้งหมด​ด้าน​ล่าง
+your_favorites	รายการ​โปรด​ของ​คุณ
+all_items	สินค้า​ทั้งหมด
+no_favorites	ยัง​ไม่มี​รายการ​โปรด — เพิ่มสิน​ค้า​จาก​รายการ​ด้าน​ล่าง
+add_to_bill	เพิ่ม​ลง​บิล
+added	เพิ่ม​แล้ว
+owes_word	เป็น​หนี้
+selected_word	เลือก​แล้ว
+chip_clear_credit	เคลียร์ — ให้​เครดิต​หรือ​รับ​เงิน​ล่วง​หน้า
+chip_missing_customer	ไม่​พบ​ลูกค้า​ที่​เลือก — เลือก​อีก​ครั้ง
+chip_no_customer	ยัง​ไม่มี​ลูกค้า — เขียน​ชื่อ แล้ว​แตะ​เครดิต
+credit_summary_fmt	{} ลูกค้า · เครดิต​เปิด {} · เงิน​ล่วง​หน้าที่​เก็บ {}
+recent_label	ล่าสุด:
+inventory	สต็​อก
+inventory_stock	สต็​อก​และ​การ​นับ
+branches	สาขา
+branches_org	สาขา​และ​องค์กร
+credit_customers	คู่​ค้า (ลูก​หนี้​และ​เจ้า​หนี้)
+customer_name_ph	ชื่อ​คู่​ค้า
+new_customer_ph	ชื่อ​คู่​ค้า​ใหม่
+item_name_ph	ชื่อ​อัตรา (เช่น Surface Zone A)
+item_price_ph	ต่อ kg / ช่วง​แรก
+start_template	สินค้า
+next_booking	การ​จอง​ถัด​ไป
+destination_ph	เมือง / โซน​ปลาย​ทาง
+consignee_ph	ผู้รับ
+consignee_phone_ph	โทรศัพท์​ผู้รับ
+consignee_address_ph	ที่​อยู่​จัด​ส่ง
+origin_name_ph	ชื่อ​ผู้​ส่ง
+origin_phone_ph	โทรศัพท์​ผู้​ส่ง
+origin_address_ph	ที่​อยู่​รับ​ของ / ต้นทาง
+booking_consignor_heading	ผู้​ส่ง (ลูกค้า)
+booking_consignee_heading	ผู้รับ
+booking_consignor_hint	เลือก​คู่​ค้า​เพื่อ​เติม​ข้อมูล หรือ​เว้น​ว่าง​สำหรับ​ลูกค้า​หน้า​ร้าน จำเป็น​สำหรับ​รับ​พัสดุ​ถึง​บ้าน​และ RTO
+booking_consignee_hint	ผู้รับ​พัสดุ เว้น​ว่าง​ไว้​สำหรับ​พัสดุ​ที่​ลูกค้า​นำ​มา​ส่ง​ที่​เคาน์เตอร์​เอง
+weight_kg_ph	กก. จริง
+length_cm_ph	ยาว cm
+breadth_cm_ph	กว้าง cm
+height_cm_ph	สูง cm
+chargeable_kg	กก. คิด​เงิน
+awb_label	AWB
+booking_help	ผู้​ส่ง + ผู้รับ (ว่าง​ได้) → จุด​หมาย → ชั่ง → เลือก​ราคา → บัญชี/เงินสด → ชำระ ระหว่าง​ทำ: «พัก​เป็น​ฉบับ​ร่าง» (บันทึก​บน​บอร์ด ไม่​เข้า​สมุด) แล้ว​บริการ​ลูกค้า​คน​ถัด​ไป; แตะ​ฉบับ​ร่าง​บน​บอร์ด​เพื่อ​ทำ​ต่อ AWB พิมพ์​บน​ใบ​เสร็จ การ​จอง​ถัด​ไป​เคลียร์​โต๊ะ
+cart_empty_hint	โต๊ะ​ว่าง — ตั้ง​ปลาย​ทาง​และ​น้ำ​หนัก แตะ เพิ่ม ที่​อัตรา แล้ว​ชำระ​เงิน
+team	ทีม
+team_pins	ทีม​และ PIN
+my_pin_settings	PIN ของ​ฉัน
+settings_hub_help_my_pin	เปลี่ยน PIN ปลด​ล็อก​ของ​คน​ที่​ลงชื่อ​เข้า​ใช้บน​อุปกรณ์​นี้
+team_self_help	มี​เพียง​คุณ​ที่​เปลี่ยน PIN ปลด​ล็อก​ของ​ตัว​เอง​ได้ (และ​รหัส​ผ่าน​เข้า​ใช้​ถ้า​มี) ถาม​เจ้าของ​ถ้า​ต้องการ​หน้า​จอ​หรือ​สิทธิ์​อื่น
+backup_settings	สำรอง​และ​การ​ตั้ง​ค่า
+lock_app	ล็อก
+pick	เลือก
+select	เลือก
+advance	เงิน​ล่วง​หน้า
+owner	เจ้าของ
+staff	พนักงาน
+photo	รูป
+auto	อัตโนมัติ
+prev	ก่อน​หน้า
+next	ถัด​ไป
+ok	ตกลง
+this_shop	โหมด​เซิร์ฟเวอร์
+extra_till	โหมด​ไคล​เอน​ต์
+off	ปิด
+server	เซิร์ฟเวอร์
+client	ไคล​เอน​ต์
+language_currency	ภาษา​และ​สกุล​เงิน
+language	ภาษา
+choose_language	เลือก​ภาษา​ของ​คุณ
+language_setup_hint	ใช้​ภาษา​ของ​อุปกรณ์​นี้ หรือ​เลือก​เอง
+lang_follow_platform	ใช้​ภาษา​ของ​อุปกรณ์
+lang_pick_user	ใช้​ภาษา​ที่​เลือก
+lang_platform_now	ภาษา​อุปกรณ์​ตอน​นี้
+selected_language	ที่​เลือก
+continue	ดำเนิน​การ​ต่อ
+this_device	อุปกรณ์​นี้
+device_use_q	อุปกรณ์​นี้​จะ​ใช้​อย่างไร
+choose_server	เลือก​เซิร์ฟเวอร์
+choose_server_hint	อุปกรณ์​นี้​มี​เซิร์ฟเวอร์​อยู่​แล้ว เปิด​หนึ่ง​เครื่อง หรือ​สร้าง​เซิร์ฟเวอร์​ใหม่​สำหรับ​ธุรกิจ​อื่น
+create_new_server	สร้าง​เซิร์ฟเวอร์​ใหม่
+open_server	เปิด
+new_server_name_ph	ชื่อ​เซิร์ฟเวอร์​ใหม่ (ไม่​บังคับ)
+server_remove_pin_ph	Owner PIN เพื่อ​ลบ​เซิร์ฟเวอร์
+only_owner_remove_server	เฉพาะ Owner เท่านั้น​ที่​ลบ​เซิร์ฟเวอร์​ได้
+owner_pin_remove_server	ต้อง​ใช้ Owner PIN เพื่อ​ลบ​เซิร์ฟเวอร์​นี้
+device_setup_help	เซิร์ฟเวอร์​เก็บ​สมุด​ไว้​ที่​นี่ ไคล​เอน​ต์​จับ​คู่​กับ​เซิร์ฟเวอร์ ยัง​ไม่มี​เซิร์ฟเวอร์ «คืน​ค่า​การ​สำรอง» จะ​เปิด​สมุด​จาก​ไฟล์​ที่​คุณ​เลือก (ตรวจ​เช่น​เดียว​กับ​การ​คืน​ค่า​ใน​การ​ตั้ง​ค่า)
+currency	สกุล​เงิน
+backup	สำรอง​ข้อมูล
+settings_sec_diag	การ​วินิจฉัย
+settings_sec_privacy	ความ​เป็น​ส่วน​ตัว
+privacy_policy_help	PRIVACY.md เดียว​กับ https://moklanjo.com/privacy — ไม่ใช่​สำเนา​แยก
+dont_use	ไม่​ใช้
+receipt_printers_dd	เครื่องพิมพ์​บน​อุปกรณ์​นี้ · ใบ​เสร็จ
+receipt_printers_dd_n	{n} · เครื่องพิมพ์​บน​อุปกรณ์​นี้ · ใบ​เสร็จ
+label_printers_dd	เครื่องพิมพ์​บน​อุปกรณ์​นี้ · ป้าย AWB
+label_printers_dd_n	{n} · เครื่องพิมพ์​บน​อุปกรณ์​นี้ · ป้าย AWB
+settings_hub_help	เปิด​ที​ละ​ส่วน — เลื่อน​น้อย​ลง ตัว​เลือก​ชัด​ขึ้น
+settings_sec_devices	เคาน์เตอร์​เสริม​และ​สาขา
+settings_sec_alerts	การ​แจ้ง​เตือน
+alerts_help	ข้อความ​สถานะ​จะ​แสดง​บน​จอ​นาน​เท่าใด​สำหรับ​คุณ (การ​เข้า​สู่​ระบบ​นี้)
+snack_secs_ph	วินาที (3–60 ค่า​เริ่ม​ต้น 10)
+snack_secs_save	บันทึก​เวลา​แจ้ง​เตือน
+snack_secs_saved	บันทึก​เวลา​แจ้ง​เตือน​แล้ว — {n} วินาที
+snack_secs_bad	ใส่​วินาที​เป็น​ตัวเลข (3–60)
+cancelled	ยกเลิก​แล้ว
+cancelling	กำลัง​ยกเลิก…
+cancel	ยกเลิก
+press_back_again_exit	กด​กลับ​อีก​ครั้ง​เพื่อ​ออก
+opening_client	เปิด​ลูกค้า…
+preparing_desk	เตรียม​โต๊ะ…
+opening_server	เปิด​พนักงาน​เสิร์ฟ…
+creating_server	สร้าง​พนักงาน​เสิร์ฟ…
+setup_restoring	กำลัง​คืน​ค่า​ข้อมูล​สำรอง…
+setup_restored	คืน​ค่า​แล้ว — ปลด​ล็อก​ด้วย PIN เจ้าของ​จาก​ข้อมูล​สำรอง​นั้น
+diag_privacy_help	บันทึก​จะ​อยู่​บน​อุปกรณ์​นี้​เท่านั้น ข้อมูล​ลับ (รหัส​ผ่าน, รหัส​ผ่าน) จะ​ไม่​ถูก​เก็บ​ไว้ การ​แบ่ง​ปัน​แพ็ก​เก​จอ​อก​จาก​อุปกรณ์​ต้องการ​การ​อนุมัติ​ของ​คุณ​ทุก​ครั้ง — ไม่​เคย​ขาย​หรือ​มอบ​ให้​บุคคล​ที่​สาม
+diag_level	ระดับ​ราย​ละเอียด
+diag_level_error	ข้อ​ผิด​พลาด
+diag_level_warn	คำ​เตือน
+diag_level_info	ข้อมูล
+diag_level_debug	แก้ไข​ข้อ​บกพร่อง
+diag_support_start	เริ่ม​เซสชัน​สนับสนุน 30 นาที
+diag_support_stop	จบ​เซสชัน​สนับสนุน
+diag_support_started	เปิด​ใช้​งาน​เซสชัน​สนับสนุน — ราย​ละเอียด​การ​แก้ไข​ข้อ​บกพร่อง​เป็น​เวลา 30 นาที
+diag_support_ended	เซสชัน​สนับสนุน​สิ้น​สุด​ลง
+diag_export_local	ส่ง​สำเนา​ไป​ยัง​ที่​เก็บ​ข้อมูล​ท้อง​ถิ่น
+diag_export_local_done	สำรอง​ข้อมูล​พร้อม​ใช้​งาน​ที่ {path} — เลือก​ตำแหน่ง​ที่​จะบัน​ทึก​สำเนา
+diag_approve_send	อนุมัติ​การ​แบ่ง​ปัน​ออก​จาก​อุปกรณ์​นี้
+diag_send_heading	แชร์​ออก​จาก​อุปกรณ์​นี้
+diag_send_help	การ​อนุมัติ​เป็น​หนึ่ง​แพ็ก​เกจแล้ว​จะ​หมด​อายุ​ชั่วคราว ใช้​เฉพาะ​เพื่อ​แก้ไข​ปัญหา​หรือ​ปรับปรุง​ผลิตภัณฑ์ ไม่​ถูก​แบ่ง​ปัน​กับ​บุคคล​ที่​สาม ทำงาน​บน Linux, Windows, macOS และ Android
+optional_login_heading	เข้า​สู่​ระบบ​แบบ​เลือก​ได้
+rights_heading	สิทธิ์
+booking_scope_heading	ใน​ประเทศ / ระหว่าง​ประเทศ
+diag_send_approved	แบ่ง​ปัน​ได้​รับ​การ​อนุมัติ​สำหรับ​หนึ่ง​แพ็ก​เกจ (ใกล้​หมด​อายุ)
+diag_export_send	สร้าง​แพ็ก​เกจแบ่ง​ปัน (ต้องการ​การ​อนุมัติ)
+diag_export_send_done	แพ็ก​เกจแบ่ง​ปัน​พร้อม​ใช้​งาน​ที่ {path} — เลือก​ตำแหน่ง​ที่​จะบัน​ทึก แล้ว​ส่ง​เฉพาะ​ไป​ยัง​ทีม​สนับสนุน Kumkaj
+diag_save_bundle	บันทึก​สำเนา​สำรอง​ข้อมูล
+diag_bundle_saved	บันทึก​สำเนา​สำรอง​ข้อมูล​ไป​ที่ {path}
+diag_bundle_failed	ไม่​สามารถ​บันทึก​สำเนา​สำรอง​ข้อมูล​ได้ — ลอง​อีก​ครั้ง
+diag_clear	ลบ​บันทึก​การ​วินิจฉัย
+diag_cleared	ลบ​บันทึก​การ​วินิจฉัย​แล้ว
+use	ใช้
+add_branch	เพิ่ม​สาขา
+add_conversion	เพิ่ม​การ​แปลง
+add_item_plain	เพิ่ม​รายการ
+add_note	เพิ่ม​หมายเหตุ
+add_opening_balance	เพิ่ม​ยอด​ยก​มา
+add_rider	เพิ่ม​ไร​เด​อร์
+add_staff	เพิ่ม​พนักงาน
+add_unit	เพิ่ม​หน่วย
+add_use_name	เพิ่ม / ใช้​ชื่อ​นี้
+allow_extra_tills	อนุญาต​เคาน์เตอร์​เสริม
+amend	แก้ไข
+apply_country_pack	ใช้​แพ็ก​ประเทศ
+datetime_appearance	การ​ปรากฏ​ของ​วัน​ที่​และ​เวลา
+datetime_appearance_help	สมุด​เก็บ​วัน​ที่​แบบ​ปี​นำ​หน้า RFC3339 ไว้​ภายใน สิ่ง​นี้​เปลี่ยน​เพียง​วิธี​ที่​วัน​และ​นาฬิกา​แสดง​บน​ใบ​เสร็จ ฉลาก รายงาน และ​หน้า​จอ
+datetime_example	ตัวอย่าง​ตอน​นี้: {ex}
+date_order	ลำดับ​วัน​ที่
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	นาฬิกา
+time_format_24h	24 ชั่วโมง
+time_format_12h	12 ชั่วโมง
+attach_bill_photo	แนบ​รูป​บิล
+attach_pdf	แนบ PDF
+attach_photo	แนบ​รูป
+bank	ธนาคาร
+bank_in	เข้า​ธนาคาร
+bank_out	ออก​จาก​ธนาคาร
+bank_to_till	ธนาคาร → เคาน์เตอร์
+till_to_bank	เคาน์เตอร์ → ธนาคาร
+mark_cleared	ทำ​เครื่องหมาย​เคลียร์
+unmark	ยกเลิก​เครื่องหมาย
+role_both	ทั้ง​สอง
+role_carrier	ผู้​ขนส่ง
+role_cashier	แคชเชียร์
+role_consignor	ผู้​ส่ง
+role_manager	ผู้​จัดการ
+role_supplier	ผู้​จัดหา
+branch_name_sell_ph	ชื่อ​สาขา​ที่​จะ​ขาย
+bring_my_book	นำ​สมุด​ของ​ฉัน​มา
+business_tax_id_ph	เลข​ภาษี​ธุรกิจ
+card_amount_ph	ยอด​บัตร
+cash_amount_ph	ยอด​เงินสด
+upi_amount_ph	ยอด UPI
+carrier_cost_ph	ต้นทุน​ผู้​ขนส่ง
+carrier_party_ph	คู่​ค้า​ผู้​ขนส่ง
+choose_icon	เลือก​ไอคอน
+choose_logo	เลือก​โลโก้
+choose_receipt_stamp	เลือก​ตรา​ประทับ​ใบ​เสร็จ
+choose_payment_qr	เลือก QR ชำระ​เงิน
+clear_icon	ลบ​ไอคอน
+clear_logo	ลบ​โลโก้
+clear_photo	ลบ​รูป
+clear_stamp	ล้าง​ตรา​ประทับ
+clear_payment_qr	ล้าง QR ชำระ​เงิน
+print_faces	รูป​แบบ​พิมพ์ (ใบ​เสร็จ / บิล​ตาม​รอบ)
+print_faces_help	ตรา​ประทับ​และ QR ชำระ​เงิน (ไม่​บังคับ) ข้าง​โลโก้​บน​ใบรับ​ฝาก​และ​บิล​ตาม​รอบ
+awb_pools_heading	ชุด​เลข AWB ของ​ผู้​ขนส่ง
+add_awb_pool	เพิ่ม​ชุด​เลข AWB
+awb_pool_carrier_ph	ชื่อ​ผู้​ขนส่ง
+awb_pool_start_ph	เลข​เริ่ม​ต้น
+awb_pool_end_ph	เลข​สุดท้าย
+awb_pool_prefix_ph	คำนำ​หน้า (ไม่​บังคับ)
+awb_pool_label_ph	ป้าย​ชื่อ (ไม่​บังคับ)
+pieces_ph	จำนวน​ชิ้น (ว่าง = 1) — ขยาย​สำหรับ​สินค้า / หลาย​ชิ้น
+bulk_awbs_ph	AWB หลาย​รายการ — วาง​หลาย​เลข (ขึ้น​บรรทัด​ใหม่​หรือ​จุลภาค) เพื่อ​เลื่อน​สถานะ​พร้อม​กัน
+tds_cut_ph	หัก TDS (ไม่​บังคับ)
+discount_ph	ส่วนลด (ไม่​บังคับ)
+cheque_no_ph	เลข​ที่​เช็ค (ไม่​บังคับ)
+bill_reminder_chase	รายการ​ทวง​บิล
+month_mix_report	รายงาน​ส่วน​ผสม​เดือน
+copy_month_gst_csv	คัด​ลอก CSV GST เดือน
+domestic	ใน​ประเทศ
+international	ระหว่าง​ประเทศ
+pick_logo	เลือก​โลโก้
+booking_scope_hint_domestic	ปริมาตร ÷5000 (ใน​ประเทศ) — ระหว่าง​ประเทศ ÷6000
+booking_scope_hint_intl	ปริมาตร ÷6000 (ระหว่าง​ประเทศ) — ใน​ประเทศ ÷5000
+cod_register	ทะเบียน COD
+collect_cod	เก็บ COD (AWB)
+consignments_dispatch	พัสดุ​และ​การ​จัด​ส่ง
+consignor_party_ph	ผู้​ส่ง / ชื่อ​คู่​ค้า
+copy_day_book_csv	คัด​ลอก CSV สมุด​ราย​วัน
+copy_day_close	คัด​ลอก​ปิด​วัน
+copy_items_csv	คัด​ลอก CSV รายการ
+copy_outstanding_csv	คัด​ลอก CSV ค้าง​ชำระ
+copy_parties_csv	คัด​ลอก CSV คู่​ค้า
+copy_party_ledger_csv	คัด​ลอก CSV บัญชี​คู่​ค้า
+copy_receipt	คัด​ลอก​ใบ​เสร็จ
+copy_report	คัด​ลอก​รายงาน
+counted_cash_ph	เงินสด​ที่​นับ​ใน​ลิ้น​ชัก
+close_shift_print	ปิด​กะ​และ​พิมพ์​ใบ
+shift_handover	ส่ง​กะ
+shift_counted_ph	เงินสด​ที่​นับ​ตอน​ส่ง​กะ
+shift_since	กะ​นี้​เริ่ม
+expected_in_drawer	ควร​มี​ใน​ลิ้น​ชัก
+lock_books_through_month	ล็อก​สมุด​บัญชี​ถึง​สิ้น​เดือน
+books_lock_month_ph	YYYY-MM
+lock_books_month_btn	ล็อก​ถึง​สิ้น​เดือน​นี้
+books_locked_none	ยัง​ไม่​ได้​ล็อก​เดือน​ใด
+books_locked_through	ล็อก​ถึง​สิ้น​เดือน
+counter_agency_ph	ชื่อ​เคาน์เตอร์ / ตัวแทน (ไม่​บังคับ)
+create_backup	สร้าง​ข้อมูล​สำรอง
+day_close_summary	สรุป​ปิด​วัน
+delete_party	ลบ​คู่​ค้า​ที่​เลือก
+dispatch_to_rider	จอง​แล้ว → ให้​ไร​เด​อร์
+docket_charge_ph	ค่า​ธรรมเนียม​ใบ​ส่ง
+declared_value_ph	มูลค่า​ที่​แจ้ง
+contents_ph	เนื้อหา
+eway_ph	เลข e-way bill
+insurance_label	ประกัน (ใช่/ไม่)
+yes_label	ใช่
+no_label	ไม่
+print_route_label	เส้น​ทาง​พิมพ์
+new_party_kind_label	ประเภท​คู่​ค้า​ใหม่
+done_open_books	เสร็จ — เปิด​บัญชี
+export_day	ส่ง​ออก​วัน
+extra_note_expense_ph	หมายเหตุ​เพิ่ม​ใน​ค่า​ใช้​จ่าย​ล่าสุด
+extra_note_awb_ph	หมายเหตุ​เพิ่ม​ใน AWB / การ​ขาย​นี้
+failed_delivery	ส่ง​ไม่​สำเร็จ
+find_scan_awb	ค้นหา / สแกน AWB
+forget_shop	ลืม​ร้าน​นี้
+fuel_ph	เชื้อ​เพลิง
+handover_carrier	จอง​แล้ว → ให้​ผู้​ขนส่ง
+import_day	นำ​เข้า​วัน
+import_items_csv	นำ​เข้า CSV รายการ / อัตรา…
+import_parties_csv	นำ​เข้า CSV คู่​ค้า…
+import_pincodes_csv	นำ​เข้า CSV รหัส​ไปรษณีย์…
+import_carrier_bill_csv	นำ​เข้า CSV บิล​ผู้​ขนส่ง…
+copy_carrier_bill_report	คัด​ลอก​รายงาน​บิล​ผู้​ขนส่ง​ล่าสุด
+use_carrier_cost	ใช้​ต้นทุน​ผู้​ขนส่ง
+rate_carrier_ph	ผู้​ขนส่ง (ว่าง = อัตรา​ขาย​ของ​เรา)
+rate_party_ph	คู่​ค้า (ว่าง = ลูกค้า​ทั้งหมด)
+carrier_pick_ph	ผู้​ขนส่ง​สำหรับ​ต้นทุน (จาก​เปรียบ​เทียบ)
+item_name	ชื่อ​รายการ
+load_bulk_row	โหลด​แถว​จำนวน​มาก → โต๊ะ
+login_id_ph	รหัส​เข้า​สู่​ระบบ
+mark_delivered	ทำ​เครื่องหมาย​ส่ง​แล้ว
+manifest_cod_total	ยอด COD
+manifest_received_by	ผู้รับ
+manifest_sign	ลาย​เซ็น
+ndr_address_wrong	ที่​อยู่​ผิด
+ndr_customer_unavailable	ลูกค้า​ไม่​อยู่
+ndr_door_locked	ประตู​ล็อก
+ndr_other	อื่น ๆ
+ndr_refused	ปฏิเสธ
+out_for_delivery	ออก​ส่ง​แล้ว
+print_drs	พิมพ์ DRS
+print_run_sheet	พิมพ์​ใบ​จัด​ส่ง
+reattempt	พยายาม​อีก
+rider_cod_handed_ph	COD ที่​ไร​เด​อร์​ส่ง
+settle_rider_cod	เคลียร์ COD ไร​เด​อร์
+mode_desk	โต๊ะ
+mode_rider	ไร​เด​อร์
+waiting_office	รอ​ถึง​สำนักงาน
+capture_signature	เก็บ​ลาย​เซ็น
+incoming_manifest	ใบ​รายการ​เข้า
+pickup_request	คำขอ​รับ​พัสดุ
+pickup_run	รอบ​รับ​พัสดุ
+auto_assign_area	มอบ​หมาย​พื้นที่​อัตโนมัติ
+reorder_stops	เรียง​จุด​แวะ​ใหม่
+settle_rider_pay	เคลียร์​ค่า​แรง​ไร​เด​อร์
+vehicle_inspect	ตรวจ​รถ
+print_docket	พิมพ์​ดocket
+franchise_statement	รา​ยการแฟ​รน​ไชส์
+tally_export	ส่ง​ออก​ใบ Tally
+open_whatsapp	เปิด WhatsApp
+copy_sms	คัด​ลอก​ข้อความ SMS
+pick_barcode_image	เลือก​รูป​เพื่อ​สแกน
+share_receipt_whatsapp	แชร์​ใบ​เสร็จ​ทาง WhatsApp
+delivery_feedback	ความ​คิด​เห็น​การ​ส่ง
+lan_self_book	จอง​เอง​บน LAN
+new_party_clear	คู่​ค้า​ใหม่ (ล้าง​ฟอร์ม)
+new_party_kind_ph	ประเภท​คู่​ค้า​ใหม่ (ผู้​จัดหา / ผู้​ขนส่ง)
+next_country	ประเทศ​ถัด​ไป
+prev_country	ประเทศ​ก่อน​หน้า
+note_gstin_ph	หมายเหตุ / GSTIN / เตือน​ข้อ​ตกลง
+note_pod_ph	หมายเหตุ / POD (ไม่​บังคับ)
+on_account_ap	ลง​บัญชี (AP)
+org_optional_ph	องค์กร (ไม่​บังคับ)
+paid_now	จ่าย​แล้ว​ตอน​นี้
+pairing_code_ph	รหัส​จับ​คู่
+pair_now	จับ​คู่​ตอน​นี้
+party_name_selected_ph	ชื่อ​คู่​ค้า (หรือ​ใช้​ที่​เลือก)
+password_ph	รหัส​ผ่าน
+pay_ap_card	จ่าย AP ด้วย​บัตร
+pay_ap_cash	จ่าย AP เงินสด
+pay_ap_upi	จ่าย AP ด้วย UPI
+period_bill	บิล​ตาม​รอบ
+period_bill_party	บิล​ตาม​รอบ (คู่​ค้า)
+period_bill_generate	สร้าง​ใบ​แจ้ง​หนี้
+period_bill_generate_print	สร้าง​และ​พิมพ์
+booking_bulk_preview	พร้อม {ok} · ผิด​พลาด {bad}
+pick_pod_photo	เลือก​รูป POD
+print_awb_label	พิมพ์​ฉลาก AWB
+print_open	พิมพ์ / เปิด
+reason_amend_ph	เหตุผล​แก้ / ยกเลิก / คืน​เงิน
+reason_note_ph	เหตุผล / หมายเหตุ (เสีย​หาย นับ ฯลฯ)
+record_day_close	บันทึก​ปิด​วัน
+refresh_from_shop	รีเฟรช​จาก​ร้าน
+refund	คืน​เงิน
+remit_cod	ส่ง COD (คู่​ค้า)
+remove_selected	ลบ​ที่​เลือก
+restore_backup	กู้​คืน​ข้อมูล​สำรอง
+rider_name_ph	ชื่อ​ไร​เด​อร์
+rider_phone_ph	โทร​ศัพท์​ไร​เด​อร์
+riders	ไร​เด​อร์
+riders_own_fleet	ไร​เด​อร์ (กอง​รถ​ของ​เรา)
+rollup	รวม​ยอด
+save_booking_measures	บันทึก​ขนาด​การ​จอง
+save_brand	บันทึก​แบรนด์
+save_business_id	บันทึก​เลข​ภาษี​และ % บริการ
+save_business_name	บันทึก​ชื่อ​ธุรกิจ
+save_features	บันทึก​การ​ตั้ง​ค่า​งาน
+save_names	บันทึก​ชื่อ
+server_ip_ph	IP เซิร์ฟเวอร์ (เช่น 192.168.1.10)
+set_credit_limit	ตั้ง​วงเงิน​เครดิต
+set_login_selected	ตั้ง​ค่า​ล็อกอิน​ให้​ที่​เลือก
+set_login_named	ใช้​ล็อกอิน​กับ {name}
+shop	ร้าน
+start_fresh	เริ่ม​ใหม่
+stop_extra_tills	หยุด​เคาน์เตอร์​เสริม
+backup_auto	สำรอง​อัตโนมัติ​ทุก​วัน · ล่าสุด {when} · เก็บ 14 วัน​ล่าสุด​ไว้​ใน {dir}
+backup_auto_none	สำรอง​อัตโนมัติ​ทุก​วัน — ครั้ง​แรก​จะ​เริ่ม​ใน​ไม่​ช้า
+backup_copy_to	สำเนา​จะ​ไป​ที่ {dir} ด้วย
+backup_copy_btn	คัด​ลอก​ข้อมูล​สำรอง​ไป​ยัง​โฟลเดอร์​ด้วย…
+autostart_off	เริ่ม​พร้อม​คอมพิวเตอร์​เครื่อง​นี้
+autostart_on	เริ่ม​พร้อม​คอมพิวเตอร์ ✓ — แตะ​เพื่อ​หยุด
+autostart_done_on	ตอน​นี้​แอป​จะ​เปิด​เมื่อ​คอมพิวเตอร์​เปิด — เซิร์ฟเวอร์​กลับ​มา​หลัง​ไฟ​ดับ
+autostart_done_off	คอมพิวเตอร์​จะ​ไม่​เปิด​แอป​เมื่อ​เปิด​เครื่อง​อีก​ต่อ​ไป
+right_allowed	อนุญาต
+right_with_approval	ต้อง​อนุมัติ
+right_denied	ไม่​อนุญาต
+editing_staff	สิทธิ์​สำหรับ
+team_pick_ph	ชื่อ​พนักงาน​ที่​จะ​แก้ไข
+select_staff	เลือก​พนักงาน​นี้
+rights_help	สิทธิ์ — แตะ​เพื่อ​เปลี่ยน: อนุญาต → ต้อง​อนุมัติ (PIN ผู้​จัดการ​ใน​ขณะ​นั้น) → ไม่​อนุญาต
+right_void_refund	ยกเลิก​หรือ​คืน​เงิน​การ​จอง
+right_amend_sale	แก้ไข​การ​จอง​ที่​บันทึก​แล้ว
+find_server	ค้นหา​เซิร์ฟเวอร์​ของ​ร้าน
+finding_server	กำลัง​ค้นหา​เซิร์ฟเวอร์​ของ​ร้าน​ใน Wi‑Fi นี้…
+no_server_found	ไม่​พบ​เซิร์ฟเวอร์ ตรวจ​ว่า​เครื่อง​ของ​ร้าน​อยู่ Wi‑Fi เดียวกัน​และ​อนุญาต​เครื่อง​เพิ่ม​แล้ว หรือ​พิมพ์ IP
+servers_found_pick	แตะ​ร้าน​ที่​ต้องการ​เชื่อม​ต่อ
+server_host_selected	กำลัง​ใช้ {host} — ใส่​รหัส​จับ​คู่ แล้ว​แตะ​จับ​คู่​เลย
+device_forgotten	ร้าน​ลบ​อุปกรณ์​นี้​แล้ว — จับ​คู่​ใหม่​ด้วย​รหัส​ปัจจุบัน​ของ​ร้าน คำ​สั่ง​ที่​รอ​อยู่​ยัง​เก็บ​ไว้
+forget_device	ลืม
+last_seen	ล่าสุด
+new_pair_code	รหัส​จับ​คู่​ใหม่
+lan_offline	ออฟ​ไลน์
+lan_offline_waiting	ออฟ​ไลน์ · รอ {n} รายการ
+lan_connecting	กำลัง​เชื่อม​ต่อ​กับ​ร้าน…
+pair_finishing	กำลัง​จับ​คู่​ให้​เสร็จ… กำลัง​ใช้​สมุด​ของ​สำนักงาน
+pair_opening	กำลัง​เปิด​สำนักงาน…
+lan_live	สด
+lan_sending	กำลัง​ส่ง {n} รายการ
+lan_sign_in_to_send	ลงชื่อ​เข้า​ใช้​อีก​ครั้ง​เพื่อ​ส่ง {n}
+lan_pair_again	จับ​คู่​อุปกรณ์​นี้​อีก​ครั้ง
+lan_update_app	อัปเดต​แอป — อุปกรณ์​นี้​กับ​เซิร์ฟเวอร์​ของ​สำนักงาน​คนละ​เวอร์ชัน
+allow_firewall	อนุญาต​ให้​อุปกรณ์​อื่น​เชื่อม​ต่อ
+firewall_blocked	ไฟร์วอลล์​ของ​คอมพิวเตอร์​นี้​กำลัง​บล็อก​อุปกรณ์​อื่น — แตะ “อนุญาต​ให้​อุปกรณ์​อื่น​เชื่อม​ต่อ”
+firewall_waiting	กำลัง​รอ​การ​ยืนยัน​จาก​ผู้​ดูแล…
+lan_join_help	อุปกรณ์​อื่น​เชื่อม​ต่อ​กับ​เครื่อง​นี้​ได้ — รหัส​จับ​คู่ {code} บน​อุปกรณ์​อีก​เครื่อง​ให้​เลือก​โหมด​ไคล​เอน​ต์ แล้ว​แตะ​ค้นหา​เซิร์ฟเวอร์​ของ​ร้าน หรือ​พิมพ์​ที่​อยู่​นี้: {addr}
+lan_pair_status	ไวไฟ {addr}
+lan_join_help_no_addr	เชื่อม​ต่อ​อุปกรณ์​นี้​กับ Wi‑Fi เพื่อ​รับ​ที่​อยู่
+lan_no_address	เครื่อง​นี้​ยัง​ไม่มี​ที่​อยู่ Wi‑Fi — เชื่อม​ต่อ​กับ Wi‑Fi ของ​ร้าน
+lan_not_listening	ตอน​นี้​ยัง​รับ​อุปกรณ์​ไม่​ได้ — อาจ​มี​โปรแกรม​อื่น​ใช้​พอร์ต {port} อยู่ ให้​เปิด​แอป​ใหม่
+lan_tills_off	เคาน์เตอร์​เสริม​ปิด​อยู่ บัญชี​ของ​สำนักงาน​อยู่​ใน​เครื่อง​นี้ อนุญาต​เคาน์เตอร์​เสริม​หาก​อุปกรณ์​อื่น​ต้อง​รับ​ฝาก​พัสดุ​หรือ​รับ​เงิน​ด้วย
+paired_with	จับ​คู่​กับ​ร้าน​ที่ {url} แล้ว
+not_paired	ยัง​ไม่​ได้​จับ​คู่ — เชื่อม​ต่อ​กับ​เซิร์ฟเวอร์​ของ​ร้าน
+choose_device_use	เลือก​เซิร์ฟเวอร์​หรือ​ไคล​เอน​ต์
+paired_note	จับ​คู่​แล้ว ปลด​ล็อก​เพื่อ​ขาย หรือ​รีเฟรช​เพื่อ​ดึง​ข้อมูล​ล่าสุด​จาก​ร้าน
+last_update_at	อัปเดต​ล่าสุด​จาก​ร้าน: {time}
+pair_intro	ค้นหา​เซิร์ฟเวอร์ หรือ​พิมพ์​ที่​อยู่​และ​รหัส​จับ​คู่
+queue_waiting	รอ​ส่ง​ถึง​ร้าน ({n}):
+queue_tries	ลอง {n} ครั้ง · คำ​ตอบ​ล่าสุด: {e}
+save_backup_copy	บันทึก​สำเนา​ข้อมูล​สำรอง…
+backup_copy_saved	บันทึก​สำเนา​ข้อมูล​สำรอง​แล้ว — เก็บ​ไว้​นอก​อุปกรณ์​นี้ (USB หรือ​อุปกรณ์​อื่น)
+backup_copy_overdue	ไม่มี​สำเนา​ข้อมูล​สำรอง​ออก​จาก​อุปกรณ์​นี้​มา {n} วัน — การ​ตั้ง​ค่า → สำรอง​ข้อมูล
+backup_copy_failed	บันทึก​สำเนา​ข้อมูล​สำรอง​ที่​นั่น​ไม่​ได้ — เลือก​ที่​อื่น
+clock_off	นาฬิกา​ของ​อุปกรณ์​นี้​ต่าง​จาก​เซิร์ฟเวอร์​ของ​ร้าน {min} นาที — ตั้ง​เวลา​ให้​ถูก​ต้อง​บน​อุปกรณ์​นี้
+printers_heading	เครื่องพิมพ์​บน​อุปกรณ์​นี้
+printers_help	เพิ่ม​เครื่องพิมพ์​ที​ละ​เครื่อง แล้ว​เลือก​ที่​พิมพ์​ใบ​เสร็จ​และ​ป้าย AWB — ตัว​แรก​ใน​รายการ​ลอง​ก่อน ล้ม​เหลว​แล้ว​ตัว​ถัด​ไป เส้น​ทาง​ว่าง = ไม่​พิมพ์​ฟีเจอร์​นั้น ปลาย​ทาง​ว่าง (ค่า​เริ่ม​ต้น) ชื่อ​ระบบ หรือ​ที่​อยู่​เครือ​ข่าย (เช่น 192.168.1.50) แต่ละ​อุปกรณ์​เก็บ​เครื่องพิมพ์​ของ​ตัว​เอง
+job_width	ความ​กว้าง​เนื้อหา (มม.)
+job_width_ph	หรือ​พิมพ์​ความ​กว้าง 40–210 mm
+job_layout	เลย์​เอา​ต์
+job_delivery	วิธี​การ​ส่ง​งาน
+job_size	ขนาด​ฟอนต์
+job_size_ph	เช่น 18, 20, 26…
+test_receipt_format	ทดสอบ​ใบ​เสร็จ
+test_label_format	ทดสอบ​ฉลาก
+paper_heading	กระดาษ​เสมือน
+paper_size	{w} × {h} mm
+paper_roll	ม้วน {w} mm
+paper_not_set	ยัง​ไม่​ทราบ​กระดาษ
+virtual_width_mm	ความ​กว้าง​เสมือน (mm)
+virtual_length_mm	ความ​ยาว​เสมือน (mm)
+reported_width_mm	ความ​กว้าง​ที่​รายงาน (mm)
+reported_length_mm	ความ​ยาว​ที่​รายงาน (mm)
+reported_paper	ที่​รายงาน: {paper}
+virtual_paper	เสมือน: {paper}
+printer_paper_help	ที่​รายงาน​คือ​กระดาษ​ที่​ไดรเวอร์​ของ​เครื่องพิมพ์​นี้​ตั้ง​ไว้ แอป​เพียง​อ่าน​ค่า​เท่านั้น และ “ไม่มี” หมายความ​ว่า​ไม่มี​ไดรเวอร์​ให้​ถาม เสมือน​คือ​กระดาษ​ที่​คุณ​บอก​ว่า​อยู่​ใน​เครื่องพิมพ์​จริง ๆ เป็น mm ความ​ยาว​ว่าง​คือ​ม้วน เครื่องพิมพ์​พิมพ์​บน​กระดาษ​ของ​ตัว​เอง กระดาษ​เสมือน​บอก​แอป​ว่า​ส่วน​ไหน​เป็นก​ระ​ดาษ​จริง สำหรับ​ตัวอย่าง ความ​ยาว​หน้า และ​ตำแหน่ง​ของ​ใบ​เสร็จ ค้นหา​เครื่องพิมพ์ จะ​เติม​กระดาษ​เสมือน​ที่​ว่าง และ​ไม่​เปลี่ยน​กระดาษ​ที่​คุณ​ตั้ง​ไว้
+preview_help	ใบ​เสร็จ​นี้​ตาม​ที่​พิมพ์​ออก​มา​บน​เครื่องพิมพ์​ที่​เลือก​ด้าน​ล่าง ใน​ขนาด​จริง​บน​กระดาษ​เสมือน​ของ​เครื่อง สี​ขาว​คือ​ส่วน​ที่​พิมพ์ กระดาษ​สี​เทา​คือ​ส่วน​ที่​เครื่องพิมพ์​พิมพ์​ไม่​ถึง และ​หมึก​จาง​คือ​ส่วน​ที่​ถูก​ตัด ช่อง​เก้า​ช่อง​คือ​กระดาษ: แตะ​ตำแหน่ง​ที่​ต้องการ​วาง​ใบ​เสร็จ ใบ​เสร็จ​ยาว​จะ​ต่อ​ไป​ยัง​หน้า​ถัด​ไป การ​เลือก​เครื่องพิมพ์​เปลี่ยน​แค่​ตัวอย่าง
+slip_col_width	ความ​กว้าง (mm)
+no_printer_assigned	ไม่มี​เครื่องพิมพ์
+printer_target_default	เครื่องพิมพ์​เริ่ม​ต้น
+job_preview	ตัวอย่าง
+test_receipt_sent	ส่ง​ใบ​เสร็จ​ตัวอย่าง​แล้ว
+test_label_sent	ส่ง​ฉลาก​ตัวอย่าง​แล้ว
+test_print_no_printer	ไม่มี​เครื่องพิมพ์​สำหรับ​งาน​นั้น — เพิ่ม​ใต้​ที่​นี้
+printers_host_only	เครื่องพิมพ์​ตั้ง​บน​อุปกรณ์​ร้าน (Server) เครื่อง​เก็บ​เงิน​นี้​ส่ง​งาน​ไป​ที่​นั่น — ค้นหา / เพิ่ม / มอบ​หมาย​อยู่​ที่ Server หน้า​ทดสอบ​ไป​ที่ Server
+printers_pool_heading	เครื่องพิมพ์
+printers_routes_heading	พิมพ์​ที่ไหน
+printer_label_ph	ชื่อ (เช่น เคาน์เตอร์)
+printer_target_ph	host:9100 · bt:MAC · usb:VID:PID · ชื่อ​ใน​ระบบ
+printer_mode_heading	รูป​แบบ​สำหรับ​เส้น​ทาง​ที่​เลือก
+printer_mode_standard	มาตรฐาน​แนว​ตั้ง
+printer_mode_landscape	มาตรฐาน​แนว​นอน
+printer_mode_thermal	ความ​ร้อน
+printer_mode_standard_short	แนว​ตั้ง
+printer_mode_landscape_short	แนว​นอน
+printer_mode_thermal_short	ความ​ร้อน
+printer_format_custom	รูป​แบบ​กำหนด​เอง​ใหม่
+printer_format_custom_label	กำหนด​เอง
+printer_format_custom_added	เพิ่ม​รูป​แบบ​กำหนด​เอง​ให้​เส้น​ทาง​นี้​แล้ว
+add_printer	เพิ่ม​เครื่องพิมพ์
+remove_printer	ลบ​รายการ​ล่าสุด
+route_pick_ph	receipt หรือ label
+route_add_printer_ph	เพิ่ม​เครื่องพิมพ์​ใน​เส้น​ทาง​นี้
+route_receipt	ใบ​เสร็จ
+route_label	ป้าย AWB
+route_dont_print	ไม่มี​เครื่องพิมพ์​ที่​กำหนด
+route_add	เพิ่ม​ใน​เส้น​ทาง
+route_up	ขึ้น
+route_down	ลง
+route_remove	ลบ​รายการ​ล่าสุด
+route_clear	ล้าง​เครื่องพิมพ์​ของ​ที่​นี้
+save_printers	บันทึก​เครื่องพิมพ์
+print_test_page	พิมพ์​หน้า​ทดสอบ
+printers_saved	บันทึก​เครื่องพิมพ์​ของ​อุปกรณ์​นี้​แล้ว
+test_page_sent	ส่ง​หน้า​ทดสอบ​แล้ว — ตรวจ​ดู​เครื่องพิมพ์
+printers_found	พบ​ใน​อุปกรณ์​นี้: {list}
+find_printers	ค้นหา​เครื่องพิมพ์
+printers_looking	กำลัง​หา​เครื่องพิมพ์​บน​อุปกรณ์​นี้​และ Wi‑Fi…
+printers_tap_find	แตะ​หา​เครื่องพิมพ์​สำหรับ​คิว​ที่​รับ​งาน​และ​เครื่องพิมพ์​ใบ​เสร็จ​ใน​เครือ​ข่าย​บน Wi‑Fi นี้ (ไม่​นับ​ที่​ถอด​หรือ​ออฟ​ไลน์)
+printers_none_found	ไม่​พบ​เครื่องพิมพ์ — พิมพ์​ชื่อ​เครื่องพิมพ์​ของ​ระบบ หรือ​ที่​อยู่​เครือ​ข่าย (เช่น 192.168.1.50)
+receipt_printer_ph	เครื่องพิมพ์​ใบ​เสร็จ
+queue_refused	ร้าน​ไม่​รับ ({n}) — ตรวจ​ที​ละ​รายการ​ที่​เคาน์เตอร์:
+clear_not_accepted	ตรวจ​แล้ว — ล้าง​รายการ​นี้
+device_name_ph	ชื่อ​อุปกรณ์​นี้
+lan_last_update	อัปเดต​ล่าสุด {time}
+lan_not_accepted	ไม่​รับ {n} รายการ
+connected_now	เชื่อม​ต่อ​อยู่
+backup_failed	การ​สำรอง​ข้อมูล​อัตโนมัติ​ครั้ง​ล่าสุด​ล้ม​เหลว: {e}
+backup_overdue	ไม่​ได้​สำรอง​ข้อมูล​มา {n} วัน — เปิด​แอป​ค้าง​ไว้​ใน​เครื่อง​นี้​เพื่อ​ให้​สำรอง​ข้อมูล​ได้
+disk_low	เครื่อง​นี้​เหลือ​พื้นที่​ว่าง​เพียง {mb} MB — อีก​ไม่​นาน​จะ​สำรอง​ข้อมูล​ไม่​ได้ ช่วย​เคลียร์​พื้นที่
+last_seen_devices	ครั้ง​ล่าสุด​ที่​เห็น: {time}
+sync_interval	ซิงค์​ทุก {secs} วินาที
+connection_to_shop	การ​เชื่อม​ต่อ​กับ​ร้าน
+supplier_name_ph	ชื่อ​ผู้​จัดหา (หรือ​คู่​ค้า)
+supplier_ph	ผู้​จัดหา
+switch_device	สลับ​อุปกรณ์​นี้
+take_payment	รับ​ชำระ​เงิน
+tax_added_till	{tax} ไม่​รวม
+tax_inside_price	{tax} รวม
+today_books	บัญชี​วัน​นี้
+unlock_after_pairing	ใส่​รหัส PIN
+unlock_with_login	ปลด​ล็อก​ด้วย​การ​เข้า​สู่​ระบบ
+update_my_password	เปลี่ยน​รหัส​ผ่าน​ของ​ฉัน
+update_my_pin	เปลี่ยน PIN ของ​ฉัน
+duress_heading	PIN ปลด​ล็อก​ฉุกเฉิน (เจ้าของ​เท่านั้น)
+duress_help	เฉพาะ​เซิร์ฟเวอร์/ไคล​เอน​ต์​ออฟ​ไลน์​บน LAN — ไม่ใช่​ฟีเจอร์​คลา​วด์ ปิด​เป็น​ค่า​เริ่ม: เจ้าของ​เปิด​ครั้ง​เดียว​ด้วย​การ​บันทึก PIN นี้ (ทีม รวม​บน​เครื่อง​ไคล​เอน​ต์) ถ้า​พิมพ์ PIN นี้​ตอน​ปลด​ล็อก​แทน PIN พนักงาน​จริง รายการ​ใน​สมุด​บน​เซิร์ฟเวอร์​ถูก​ลบ และ​เครื่อง​เปิด​เป็น​เจ้าของ​ดู​ปกติ — อัตรา คู่​ค้า โซน พนักงาน และ​การ​ตั้ง​ค่า​คง​อยู่ ไม่​ลบสคี​มา​และ​การ​ตั้ง​ค่า อย่า​ให้​เหมือน PIN ของ​ใคร ปิด​ด้วย​ปุ่ม​ล้าง
+duress_pin_ph	PIN ฉุกเฉิน (4–12 หลัก)
+duress_confirm_ph	พิมพ์​อีก​ครั้ง​เพื่อ​ยืนยัน
+save_duress_pin	บันทึก PIN ฉุกเฉิน
+clear_duress_pin	ปิด PIN ฉุกเฉิน
+duress_on	PIN ปลด​ล็อก​ฉุกเฉิน​เปิด​อยู่
+duress_off	PIN ปลด​ล็อก​ฉุกเฉิน​ปิด​อยู่
+duress_saved	บันทึก PIN ปลด​ล็อก​ฉุกเฉิน​แล้ว
+duress_cleared	ปิด PIN ปลด​ล็อก​ฉุกเฉิน​แล้ว
+vehicle_ph	ยาน​พาหนะ
+void	ยกเลิก
+write_off_ap	ตัด AP
+write_off_nil	ตัด​หนี้ / ยอด​เป็น​ศูนย์
+zone_ph	โซน (ชื่อ​จาก​อัตรา)
+caption_today	วัน​นี้
+caption_bookings	การ​จอง
+caption_payments_today	การ​ชำระ​วัน​นี้
+caption_outstanding	ค้าง​ชำระ
+caption_bank	ธนาคาร
+paid_by	จ่าย​โดย
+second_way	วิธี​ที่​สอง
+weight_in	น้ำ​หนัก​ใน​หน่วย
+size_in	ขนาด​ใน​หน่วย
+goods_received	รับ​สินค้า​แล้ว
+expense_heading	ค่า​ใช้​จ่าย
+notes_attach_sale	หมายเหตุ​และ​ไฟล์​แนบ (การ​ขาย​ที่​เลือก)
+notes_attach_party	หมายเหตุ​และ​ไฟล์​แนบ (คู่​ค้า​ที่​เลือก)
+attachments_last_expense	ไฟล์​แนบ (ค่า​ใช้​จ่าย​ล่าสุด)
+credit_limit_heading	วงเงิน​เครดิต (คู่​ค้า​ที่​เลือก / ระบุ​ชื่อ)
+pay_selected_heading	จ่าย​ที่​เลือก (ชำระ​หนี้ / รับ​ล่วง​หน้า)
+write_off_heading	ตัด​หนี้ (เคลียร์​โดย​ไม่​จ่าย)
+adjustment_notes_heading	ใบ​ปรับปรุง​รายการ
+adj_note_amount_ph	จำนวน​เงิน
+adj_note_reason_ph	เหตุผล (จำเป็น)
+adj_note_awb_ph	AWB ที่​เกี่ยวข้อง (ไม่​บังคับ)
+credit_note_btn	ใบ​ลด​หนี้
+debit_note_btn	ใบ​เพิ่ม​หนี้
+bill_later_heading	เรียก​เก็บ​ภาย​หลัง (ค่า​ใช้​จ่าย​เพิ่ม​หลัง​การ​จอง)
+bill_later_amount_ph	จำนวน​เงิน​เพิ่ม
+bill_later_party_ph	คู่​ค้า (เฉพาะ​เมื่อ​การ​จอง​ยัง​ไม่มี)
+bill_later_btn	เรียก​เก็บ​ภาย​หลัง
+bill_later_extra_oda	ODA
+bill_later_extra_packing	ค่า​บรรจุ​หีบห่อ
+bill_later_extra_other	อื่น ๆ
+pay_ap_heading	จ่าย​ที่​เรา​ติด​หนี้​เขา (AP)
+country_tax	ประเทศ​และ​ภาษี
+extra_tills_heading	เคาน์เตอร์​เสริม
+other_devices_help_heading	ตั้ง​ค่า​อุปกรณ์​อื่น
+other_devices_help	บน​อุปกรณ์​นี้ (เซิร์ฟเวอร์): อุปกรณ์​อื่น → อนุญาต​เครื่อง​คิด​เงิน​เพิ่ม จด​รหัส​จับ​คู่​และ​ที่​อยู่ Wi‑Fi แตะ​อนุญาต​ให้​อุปกรณ์​อื่น​เชื่อม​ต่อ​ถ้า​ปรากฏ บน​คอมพิวเตอร์​แตะ​เริ่ม​ด้วย​คอมพิวเตอร์​นี้ บน​อุปกรณ์​อื่น​แต่ละ​เครื่อง: ติด​ตั้ง​แอป เลือก​โหมด​ไคล​เอน​ต์ หา​เซิร์ฟเวอร์​ของ​ร้าน (หรือ​พิมพ์​ที่​อยู่) ใส่​รหัส​จับ​คู่ จับ​คู่​ตอน​นี้ ออ​เด​อร์​รอ​ใน​อุปกรณ์​ถ้า Wi‑Fi หลุด และ​ไป​ต่อ​เมื่อ​เซิร์ฟเวอร์​ตอบ​อีก​ครั้ง
+your_brand	แบรนด์​ของ​คุณ (ใน​แอป)
+units_heading	หน่วย
+booking_measures	ขนาด​การ​จอง
+drawer_count	นับ​ลิ้น​ชัก (ไม่​บังคับ)
+spreadsheet_csv	สเปรดชีต (CSV)
+bank_reconciliation	กระทบ​ยอด​ธนาคาร
+book_add_product	จอง — เพิ่มสิน​ค้า / อัตรา
+book_opening_credit	จอง — เครดิต​เริ่ม​ต้น
+account_kind	ประเภท​บัญชี (แตะ​หนึ่ง)
+active_ledger	บัญชี​ที่​ใช้​งาน
+actual_total_cap	ยอด​จริง
+amend_help	เลือก​การ​ขาย​เพื่อ​แก้ ยกเลิก หรือ​คืน​เงิน การ​แก้​เก็บ​ประวัติ​ครบ ยอด​ปัด​เริ่ม​เท่ากับ​ที่​ยืนยัน — แก้​เฉพาะ​เพื่อ​ปัด ยกเลิก​และ​คืน​เงิน​อาจ​ต้อง​ใช้ PIN เจ้าของ​หรือ​ผู้​จัดการ (พิมพ์​ด้าน​บน บันทึก​พร้อม​ชื่อ​คุณ)
+applied_total_cap	ยอด​ที่​ใช้
+bank_balance	ยอด​ธนาคาร
+bank_net_today	ยอด​ธนาคาร​สุทธิ​วัน​นี้
+branch_export_help	ส่ง​ออก​เขียน​ภาพ​รวม​ของ​วัน​ลง​โฟลเดอร์​สำรอง​และ​คัด​ลอก​ไป​คลิปบอร์ด หาก​จะ​นำ​เข้า​วัน​ของ​สาขา​อื่น ให้​บันทึก​ไฟล์​เป็น import_branch_snapshot.json ใน​โฟลเดอร์​นั้น แล้ว​แตะ​นำ​เข้า
+brand_shown_help	แสดง​บน​หน้า​จอ​ภายใน​แอป ชื่อ​และ​ไอคอน​ของ​แอป​ที่​ติด​ตั้ง​บน​อุปกรณ์​นี้​คง​เดิม​ตาม​รายการ​แพลตฟอร์ม
+app_icon	ไอคอน​แอป
+logo_help	โลโก้​ร้าน​ค้า​แบบ​เลือก​ได้​บน​หน้า​จอ​ใน​แอป
+onboard_layout	สิ่ง​ที่​คุณ​ได้​รับ
+item_photo_help	เลือก​ได้ หาก​ไม่มี​รูปภาพ เรา​จะ​แสดง​ตัว​อักษร​ย่อ​จาก​ชื่อ​รายการ
+cash_in_hand	เงินสด​ใน​มือ (เคาน์เตอร์)
+change_my_pin_heading	เปลี่ยน PIN ของ​ฉัน (เฉพาะ​ของ​คุณ)
+connect_to_server	เชื่อม​ต่อ​เซิร์ฟเวอร์
+counter_locked	เคาน์เตอร์ 01 · ล็อก
+country_pack_help	แพ็ก​ประเทศ​กำหนด​ชื่อ​ภาษี​และ​การ​คำนวณ ช่อง​ทาง​ชำระ​เงิน​ทันที และ​เลข​ภาษี​ที่​พิมพ์​บน​บิล Kumkaj ไม่​ยื่น​ภาษี​หรือ​ออก​ใบ​กำกับ​ภาษี​อิเล็กทรอนิกส์​ของ​รัฐ​ที่​ใด
+currency_use_help	เลื่อน​และ​แตะ​ใช้​สำหรับ​สกุล​เงิน​ที่​รองรับ
+day_close_help	การ​บันทึก​ปิด​วัน​จะบัน​ทึก​สรุป​นี้ (และ​ส่วน​ต่าง​ลิ้น​ชัก​หาก​นับ) ลง​บันทึก​การ​ตรวจ​สอบ ไม่​หยุด​การ​ขาย
+expenses_word	ค่า​ใช้​จ่าย
+feature_access_help	สิทธิ์​ใช้​ฟีเจอร์​ของ​พนักงาน​ที่​เลือก (แตะ​หลัง​เพิ่ม)
+footer_local	SQLite ท้อง​ถิ่น · ฟรี​ตลอด​ไป · ไม่​มี​คลา​วด์
+fresh_book_moklanjo	Fresh = แค็ต​ตา​ล็อก​ว่าง (เพิ่ม​รายการ​ภาย​หลัง) Book = พิมพ์​สต็​อก​เปิด​และ​ผู้​ที่​ติด​ค้าง​คุณ​ด้าน​ล่าง
+fresh_selected	เลือก Fresh — แคตตา​ล็อก​จะ​ว่าง แตะ เสร็จ​สิ้น เมื่อ​พร้อม
+gross_word	รวม​ยอด
+how_start	คุณ​ต้องการ​เริ่ม​ต้น​อย่างไร
+later_country_pack	ภาย​หลัง: การ​ตั้ง​ค่า → ใช้​แพ็ก​ประเทศ​สำหรับ​ป้าย​ภาษี​และ​การ​ชำระ​เงิน
+local_badge	ท้อง​ถิ่น
+measures_help_moklanjo	วิธี​วัด​พัสดุ​ที่​โต๊ะ พิมพ์​ขนาด​และ​น้ำ​หนัก​ใน​หน่วย​ที่​คุณ​ใช้ — มาตรฐาน (cm, m, in, ft · kg, g, lb, oz) หรือ​หน่วย​ของ​คุณ​เอง​ที่​เชื่อม​กับ cm / kg ด้าน​บน (โดยตรง​หรือ​ผ่าน​หน่วย​อื่น) บัญชี​บันทึก​เป็น kg เสมอ เว้น​ช่อง​ว่าง​เพื่อ​คง​ไว้
+mix_type_hint_moklanjo	พิมพ์​จำนวน​ใน​แต่ละ​ช่อง (เงินสด / UPI / บัตร / เครดิต) ต้อง​เท่ากับ​บิล เครดิต​ต้อง​มี​ลูกค้า​ด้าน​บน
+money_in_sales	เงิน​เข้า (ยอด​ขาย)
+more_help_moklanjo	แคตตา​ล็อก ยอด​ขาย เครดิต ทีม สำรอง — รวม​ถึง​สต็​อก​และ​เคาน์เตอร์​เสริม​เมื่อ​จำเป็น
+net_word	สุทธิ
+offline_badge	ออฟ​ไลน์
+optional_login_help	เข้า​สู่​ระบบ​เสริม (รหัส + รหัส​ผ่าน) เจ้าของ​ตั้ง​ครั้ง​เดียว หลัง​จาก​นั้น​เฉพาะ​ผู้​ใช้​เท่านั้น​ที่​เปลี่ยน​รหัส​ผ่าน​ได้
+or_unlock_login	หรือ​ปลด​ล็อก​ด้วย​รหัส​เข้า​สู่​ระบบ + รหัส​ผ่าน
+or_unlock_shop_login	หรือ​ปลด​ล็อก​ด้วย​การ​เข้า​สู่​ระบบ​ร้าน
+shop_login_help	ไม่​บังคับ: ปลด​ล็อก​ด้วย​ชื่อ​ผู้​ใช้​และ​รหัส​ผ่าน​พนักงาน​ร้าน​นี้​แทน PIN (ใช้ได้​แบบ​ออฟ​ไลน์)
+cloud_account_title	บัญชี Moklanjo
+cloud_account_help	ลง​ทะเบียน​หรือ​เข้า​สู่​ระบบ​ด้วย​บัญชี​เดียว​กับ moklanjo.com/account สร้าง​รหัส​คลา​วด์​และ​แผน​ฟรี
+cloud_name_ph	ชื่อ (ไม่​บังคับ)
+cloud_email_ph	อีเมล
+cloud_password_ph	รหัส​ผ่าน
+cloud_continue	ดำเนิน​การ​ต่อ
+cloud_forgot	ลืม​รหัส​ผ่าน?
+cloud_web_methods	Google และ​วิธี​อื่น​บน​เว็บไซต์
+cloud_signing_in	กำลัง​เข้า​สู่​ระบบ…
+cloud_sending_reset	กำลัง​ส่ง​ลิงก์​รีเซ็ต…
+cloud_forgot_sent	หาก​อีเมล​นั้น​มี​บัญชี ลิงก์​รีเซ็ต​กำลัง​ส่ง​ไป
+cloud_welcome	เข้า​สู่​ระบบ​แล้ว​ใน​ชื่อ {user} · {plan}
+cloud_created	สร้าง​บัญชี​แล้ว ตรวจ​สอบ​อีเมล​เพื่อ​ยืนยัน​เมื่อ​สะดวก
+cloud_cancel	ยกเลิก
+permission_preset	ตำแหน่ง
+preset_help_moklanjo	แคชเชียร์: ขาย ผู้​จัดการ: ขาย + รายการ + ยกเลิก/แก้ไข
+product_locked_moklanjo	Moklanjo
+product_only_moklanjo	แอป​นี้​เป็น Moklanjo เท่านั้น — บัญชี​และ​เคาน์เตอร์​รับ​ฝาก ธุรกิจ​อื่น​จะ​มี​ผลิตภัณฑ์​แยก​ใน​ภาย​หลัง
+purchases_cogs	ซื้อ (COGS)
+qty_cap	จำนวน
+restore_help	กู้​คืน: เลือก​ไฟล์​สำรอง สมุด​บัญชี​จะ​เปิด​ตาม​ตอน​นั้น สมุด​ปัจจุบัน​จะ​ถูก​บันทึก​ไว้​ก่อน จึง​ย้อน​กลับ​ได้
+wipe_data_heading	ลบ​ข้อมูล​ใน​เครื่อง
+wipe_data_help	เจ้าของ​เท่านั้น — ตัว​เลือก​เหมือน​ถอน Windows บันทึก​ธุรกิจ​ล้าง​ประวัติ​และ​เก็บ​อัตรา/ตั้ง​ค่า ตั้ง​ค่า​ร้าน​ลบ​สมุด ค่า​กำหนด​หน้า​จอ: หน้าต่าง/ภาษา ยืนยัน​ด้วย PIN เจ้าของ
+wipe_trading	บันทึก​ธุรกิจ
+wipe_schema	ตั้ง​ค่า​ร้าน
+wipe_ui	ค่า​กำหนด​หน้า​จอ
+wipe_owner_pin_ph	PIN เจ้าของ​เพื่อ​ลบ
+wipe_delete_selected	ลบ​ที่​เลือก
+wipe_owner_only	มี​แค่​เจ้าของ​ที่​ลบ​ข้อมูล​ใน​เครื่อง​ได้
+restore_owner_only	มี​แค่​เจ้าของ​ที่​กู้​คืน​ข้อมูล​สำรอง​ได้
+wipe_owner_pin_needed	ใส่ PIN เจ้าของ​เพื่อ​ลบ​ข้อมูล​ใน​เครื่อง
+wipe_nothing_selected	เลือก​ว่า​จะ​ลบ​อะไร​ก่อน
+wipe_done	ลบ​ข้อมูล​ใน​เครื่อง​ที่​เลือก​แล้ว
+wipe_schema_done	ล้าง​การ​ตั้ง​ค่า​ร้าน​แล้ว — เลือก Server หรือ Client เพื่อ​ไป​ต่อ
+rounded_total	ยอด​ปัดเศษ
+setup_app_moklanjo	ตั้ง​ค่า Moklanjo
+shop_logo_optional	โลโก้​ร้าน (ไม่​บังคับ)
+stock_type_help	พิมพ์​ชื่อ​รายการ (บาง​ส่วน​ก็​พอ) จำนวน แล้ว​ปรับ รายการ​ที่​ยัง​ไม่​ได้​นับ​ต้อง​เริ่ม​นับ​หนึ่ง​ครั้ง
+team_owner_help	จ้าง: เลือก​ตำแหน่ง (แคชเชียร์ / ผู้​จัดการ) ชื่อ + PIN เริ่ม​ต้น แล้ว​เพิ่ม เฉพาะ​เมื่อ​คน​นี้​ต่าง​ออก​ไป: เปิด​หน้า​จอ​และ​สิทธิ์​ด้าน​ล่าง แล้ว​บันทึก​การ​ตั้ง​ค่า​งาน ทุก​คน​เปลี่ยน PIN ของ​ตัว​เอง​ด้าน​ล่าง — เจ้าของ​เปลี่ยน PIN ของ​คน​อื่น​ไม่​ได้
+they_owe_us	พวก​เขา​ติด​หนี้​เรา
+unit_at_cap	ราคา​ต่อ​หน่วย
+units_help	รหัส​สำหรับ​ฉลาก​รายการ (kg, piece, bag) ทุก​หน่วย​ต้อง​เชื่อม — โดยตรง​หรือ​ผ่าน​หน่วย​อื่น — กับ​มาตรฐาน (kg · cm · ml · pc) เช่น 1 crate = 2 box และ 1 box = 20 cm การ​แปลง: 1 from = factor to สกุล​เงิน​ไม่​เคย​เป็น​หน่วย
+we_owe_them	เรา​ติด​หนี้​เขา
+who_unlocking	ใคร​กำลัง​ปลด​ล็อก
+locked_word	ล็อก
+show_pin	แสดง PIN
+hide_pin	ซ่อน PIN
+set_owner_pin	ตั้ง PIN เจ้าของ
+enter_owner_passcode	ใส่​รหัส​เจ้าของ
+enter_staff_passcode	ใส่​รหัส​พนักงาน
+pin_count_zero	0 / 12 หลัก · อย่าง​น้อย 4 แล้ว​ตกลง
+pin_count_need	{} / 12 หลัก · ต้อง​อีก {}
+pin_count_full	12 / 12 หลัก · กด​ตกลง
+pin_count_ready	{} / 12 หลัก · กด​ตกลง​เมื่อ​พร้อม
+pin_hint_choose	เลือก 4–12 หลัก (แป้น​พิมพ์​หรือ​แผ่น) · Enter/ตกลง เพื่อ​บันทึก
+pin_hint_new	PIN เจ้าของ​ใหม่ 4–12 หลัก (แป้น​พิมพ์​หรือ​แผ่น) · Enter/ตกลง
+pin_hint_shop_code	อุปกรณ์​ร้าน · รหัส​จับ​คู่ {}
+pin_hint_books	อุปกรณ์​นี้​เก็บ​บัญชี
+pin_hint_paired	เคาน์เตอร์​เสริม​จับ​คู่​แล้ว — ปลด​ล็อก​เพื่อ​ขาย
+pin_hint_pair_first	เคาน์เตอร์​เสริม — จับ​คู่​กับ​อุปกรณ์​ร้าน​ก่อน
+unlock_to_continue	ปลด​ล็อก​เพื่อ​ดำเนิน​การ​ต่อ
+no_staff_yet	ยัง​ไม่มี​พนักงาน — ปลด​ล็อก​ใน​ฐานะ​เจ้าของ แล้ว​ทีม
+icon_new_selected	ไอคอน: เลือก​ไฟล์​ใหม่​แล้ว — แตะ​บันทึก​แบรนด์
+icon_custom	ไอคอน: เครื่องหมาย​ร้าน​ของ​คุณ​เอง
+icon_default	ไอคอน: เครื่องหมาย Kumkaj (ค่า​เริ่ม​ต้น) — เลือก​ของ​คุณ​เอง
+logo_yours	โลโก้: โลโก้​ร้าน​ของ​คุณ — แสดง​บน​หน้า​จอ​และ​ใบ​เสร็จ
+logo_default	โลโก้: เครื่องหมาย Kumkaj (ค่า​เริ่ม​ต้น) — เลือก​ของ​คุณ​เอง​ถ้า​มี
+tmpl_current	ปัจจุบัน: {} — {}
+tmpl_selected	ที่​เลือก: {} — {}
+setup_complete	ตั้ง​ค่า​เสร็จ​สมบูรณ์
+onboard_fresh_tmpl	ใหม่ · {} — แคตตา​ล็อก​เริ่ม​ว่าง​เปล่า; เพิ่มสิน​ค้า​ใน​สินค้า แล้ว​แตะ​เสร็จ​สิ้น
+onboard_book_tmpl	สมุด · {} — เพิ่มสิน​ค้า​และ​เครดิต​เริ่ม​ต้น แล้ว​แตะ​เสร็จ​สิ้น
+onboard_template_tmpl	ตั้ง​ชื่อ​ร้าน​ได้​ถ้า​ต้องการ แล้ว​เลือก​วิธี​เริ่ม​ต้น
+tmpl_blurb	บัญชี​ขนส่ง​พัสดุ​และ​เคาน์เตอร์​รับ​ฝาก: ผู้​ส่ง ผู้​ขนส่ง สมุด​ราย​วัน AWB
+tmpl_how	รับ​ฝาก​พัสดุ​ที่​เคาน์เตอร์ สมุด​ราย​วัน​สำหรับ​วัน​นี้ แท็บ​สำหรับ​อัตรา คู่​ค้า รายงาน
+app_template_heading	เทมเพลต​ร้าน
+app_template_blurb	เลือก​โต๊ะ​ทำงาน​เริ่ม​ต้น หาก​แตะ «ข้าม​ไป​ก่อน» ราย​ชื่อ​คู่​ค้า​จะ​ว่าง​ไว้
+app_template_skip	ข้าม​ไป​ก่อน
+app_template_status	เซิร์ฟเวอร์​พร้อม​แล้ว — นำ​เข้า​เทมเพลต หรือ​ข้าม
+app_template_importing	กำลัง​ใช้ {title}…
+app_template_public_hdr	เทมเพลต
+app_template_import_selected	นำ​เข้า​รายการ​ที่​เลือก
+app_template_wipe_warn	การ​ดำเนิน​การ​นี้​จะ​ล้าง​ข้อมูล​การ​ค้า​ใน​สมุด​บัญชี (การ​จอง, บัญชี​แยก​ประเภท) และ​ใช้​การ​ตั้ง​ค่า​ร้าน​ของ​เทมเพลต ดำเนิน​การ​ต่อ​หรือ​ไม่
+app_template_wipe_continue	ดำเนิน​การ​ต่อ
+app_template_wipe_cancel	ยกเลิก
+public_tmpl_help	แพ็ก​ตัวแทน​ที่มา​พร้อม​แอป​สำหรับ​ร้าน​นี้ ไม่​ต้อง​ดาวน์โหลด
+business_day	«วัน​นี้» เริ่ม​ใหม่​เมื่อ​ใด
+business_day_help	เมื่อ​เลือก «จนกว่า​จะ​ปิด​วัน» ส่วน «สมุด​ราย​วัน» จะ​นับ​ต่อ​เนื่อง​เลย​เที่ยง​คืน​ไป​จนกว่า​คุณ​จะบัน​ทึก​ปิด​วัน เมื่อ​เลือก «เที่ยง​คืน​ตาม​ปฏิทิน» วัน​จะ​ตัด​ที่ 00:00 น. ตาม​เวลา​ท้อง​ถิ่น
+biz_day_until_close	จนกว่า​จะ​ปิด​วัน
+biz_day_midnight	เที่ยง​คืน​ตาม​ปฏิทิน
+business_day_saved	บันทึก​วัน​ทำการ​แล้ว
+report_day_lens	ดู «วัน​นี้» ตาม
+report_day_lens_help	ใช้​ดู​เท่านั้น — ไม่​เปลี่ยน​เวลา​ที่ «ปิด​วัน» เริ่ม «วัน​นี้» ใหม่ โดย «ตาม​การ​ปิด​วัน» นับ​จาก​การ​ปิด​วัน​ครั้ง​ล่าสุด ส่วน «ตาม​เที่ยง​คืน» ตัด​ที่ 00:00 น. ตาม​เวลา​ท้อง​ถิ่น
+report_lens_day_close	ตาม​การ​ปิด​วัน
+report_lens_midnight	ตาม​เที่ยง​คืน
+trk_booked	รับ​ฝาก​แล้ว
+trk_picked_up	รับ​พัสดุ​แล้ว
+trk_in_transit	ระหว่าง​ขนส่ง
+trk_delivered	ส่ง​ถึง​แล้ว
+trk_rto	กำลัง​ตี​กลับ​ผู้​ส่ง
+lane_to_dispatch	รอ​ส่ง​ออก
+lane_with_carrier	อยู่​กับ​ผู้​ขนส่ง
+lane_failed	ไม่​สำเร็จ
+lane_done_today	เสร็จ​วัน​นี้
+ops_board_help	พัสดุ​แบ่ง​ตาม​ขั้น​ตอน​ของ​งาน​วัน​นี้ แตะ​พัสดุ (หรือ​สแกน) เพื่อ​เลือก แล้ว​ดำเนิน​การ​กับ​ทุก​ชิ้น​ที่​เลือก​พร้อม​กัน — แต่ละ​ช่อง​มี​เฉพาะ​ขั้น​ตอน​ที่​เหมาะ​กับ​ช่อง​นั้น
+lane_empty	ตอน​นี้​ยัง​ไม่มี​อะไร
+picked_fmt	เลือก {n}
+pick_all	เลือก​ทั้งหมด
+bag_for_carrier	ส่ง​มอบ​ให้​ผู้​ขนส่ง
+send_with_rider	ส่ง​ไป​กับ​ไร​เด​อร์
+out_again	ออก​ส่ง​อีก​ครั้ง
+return_to_sender	ตี​กลับ​ผู้​ส่ง
+runs_bags_heading	รอบ​ส่ง​และ​ถุง​ล่าสุด
+print_word	พิมพ์
+bag_word	ถุง​ส่ง​ผู้​ขนส่ง
+run_word	รอบ​ส่ง​ของ​ไร​เด​อร์
+parcels_fmt	{n} ชิ้น
+parcel_history	ประวัติ
+attempt_fmt	ครั้ง​ที่ {n}
+pieces_short_fmt	{n} ชิ้น
+note_reason_ph	หมายเหตุ​หรือ​เหตุผล
+ops_pick_first	เลือก​พัสดุ​ก่อน — แตะ​หรือ​สแกน
+cod_to_collect	ส่ง​แล้ว — COD ที่​ต้อง​เก็บ
+cod_on_road	COD ยัง​อยู่​ระหว่าง​ทาง
+cod_owed_consignors	เก็บ​แล้ว — ต้อง​จ่าย​ให้​ผู้​ส่ง
+cod_rto_fees	ค่า​ธรรมเนียม RTO ที่​ต้อง​เก็บ
+cod_to_hand_in	COD ที่​ต้อง​ส่ง​คืน
+parcel_one_fmt	{n} ชิ้น
+facet_bank_title	รายงาน
+facet_bank_help	สมุด​ราย​วัน อายุ​หนี้​คู่​ค้า รายการ​ธนาคาร และ​กำไร​ขาดทุน​งวด
+facet_ops_title	การ​จัด​ส่ง​และ​นำ​จ่าย
+facet_ops_help	สแกน​หรือ​พิมพ์ AWB → ค้นหา แล้ว​ดำเนิน​การ​ต่อ / พิมพ์​ฉลาก / COD ส่ง​ให้​ไร​เด​อร์​หรือ​ผู้​ขนส่ง
+facet_cod_title	ทะเบียน COD
+facet_cod_help	เก็บ​เงิน​ปลาย​ทาง แล้ว​ส่ง​คืน​ผู้​ส่ง
+facet_riders_title	ไร​เด​อร์ (ทีม​ของ​ตนเอง)
+facet_riders_help	เพิ่ม​ไร​เด​อร์ แล้ว​ส่ง AWB ที่​จอง​ไว้​จาก Ops
+against_bill_ph	สำหรับ​ใบ​เรียก​เก็บ # ด้าน​บน (ไม่​บังคับ)
+aliases_ph	ชื่อ​อื่น — คั่น​ด้วย​เครื่องหมาย​จุลภาค
+amount_blank_full_ph	จำนวน​เงิน (ว่าง = ยอด​คง​เหลือ​ทั้งหมด)
+amount_owed_ph	จำนวน​เงิน​ที่​ค้าง
+amount_ph	จำนวน​เงิน
+amount_received_ph	จำนวน​เงิน​ที่​ได้​รับ
+amount_we_pay_ph	จำนวน​เงิน​ที่​เรา​จ่าย
+awb_scan_ph	AWB / สแกน​บาร์​โค้ด
+bulk_csv_ph	CSV จำนวน​มาก — destination,consignee,kg,cod_paise,note
+business_name_ph	ชื่อ​ธุรกิจ
+category_new_ph	หมวด​หมู่ (ไม่​บังคับ สร้าง​ใหม่​หาก​ยัง​ไม่มี)
+cod_amount_ph	จำนวน​เงิน COD
+code_bag_ph	รหัส (กระสอบ)
+conv_factor_ph	ตัวประกอบ (25 = 1 bag → 25 kg)
+country_code_ph	รหัส​ประเทศ เช่น IN, GB, US, AE, BR
+credit_khata_amount_ph	จำนวน​เครดิต / บัญชี
+credit_limit_ph	วงเงิน​เครดิต (0 = ไม่มี)
+dim_unit_code_ph	รหัส​หน่วย​มิติ (ซม.)
+divisor_ph	ตัว​หาร​ปริมาตร (5000)
+extra_per_kg_ph	พิเศษ / กก.
+first_amount_ph	จำนวน​เงิน​แรก
+first_kg_ph	กก. แรก (ขั้น)
+from_code_ph	รหัส​จาก (กระสอบ)
+item_name_lang_ph	ชื่อ​สินค้า — พิมพ์​ใน​ภาษา​ของ​คุณ
+login_id_opt_ph	รหัส​เข้า​สู่​ระบบ (ไม่​บังคับ)
+manager_pin_ph	PIN ผู้​จัดการ (เฉพาะ​เมื่อ​คุณ​ไม่​สามารถ​ยกเลิก​ได้)
+new_branch_name_ph	ชื่อ​สาขา​ใหม่
+new_password_ph	รหัส​ผ่าน​ใหม่ (ไม่​บังคับ)
+new_pin_ph	PIN ใหม่ (4–12 หลัก)
+note_bank_ph	หมายเหตุ (ฝาก ถอน …)
+note_buy_expense_ph	หมายเหตุ (เชื้อ​เพลิง ค่า​เช่า …)
+note_expense_ph	หมายเหตุ (เชื้อ​เพลิง สำนักงาน …)
+notify_phone_ph	โทรศัพท์​แจ้ง​เตือน (ฮุก WhatsApp/SMS)
+options_moklanjo_ph	ตัว​เลือก (ไม่​บังคับ) — Large=20, Gift wrap=10
+part_second_way_ph	ส่วน​ด้วย​วิธี​ที่​สอง (ไม่​บังคับ)
+phone_ph	โทรศัพท์
+address_ph	ที่​อยู่
+party_custom_fields_heading	ฟิลด์​กำหนด​เอง (คู่​ค้า​ที่​เลือก)
+party_custom_help	เพิ่ม​ป้าย​และ​ค่า​ใด​ก็ได้​บน​คู่​ค้า​ราย​นี้ — WhatsApp, GSTIN, รหัส​เส้น​ทาง…
+party_custom_key_ph	ชื่อ​ฟิลด์ (เช่น WhatsApp)
+party_custom_value_ph	ค่า
+party_custom_add	เพิ่ม/อัปเดต​ฟิลด์
+party_custom_remove	ลบ​ฟิลด์
+party_custom_empty	ยัง​ไม่มี​ฟิลด์​กำหนด​เอง
+party_custom_pick_first	เลือก​คู่​ค้า​เพื่อ​เพิ่ม​ฟิลด์​กำหนด​เอง
+place_name_ph	ชื่อ​สถาน​ที่​นี้
+price_ph	ราคา
+qty_example_ph	ปริมาณ (เช่น 1.5 สำหรับ​กก.)
+quantity_ph	ปริมาณ
+reason_required_ph	เหตุผล (จำเป็น)
+role_title_ph	ตำแหน่ง​งาน (เช่น Barista)
+service_pct_ph	บริการ % ไม่​บังคับ 0/10/12
+short_code_ph	รหัส​สั้น (MG02)
+slab_kg_ph	ขั้น​ที่​คิด​ค่า​บริการ​เป็น กก. (0.5)
+staff_name_ph	ชื่อ / รหัส​พนักงาน
+starting_password_ph	รหัส​ผ่าน​เริ่ม​ต้น (ไม่​บังคับ)
+starting_pin_ph	PIN เริ่ม​ต้น (4–12 หลัก)
+tax_rate_ph	ชื่อ​อัตรา​ภาษี​หรือ % — Standard, Reduced, 0, 5, 12, 18, 20
+to_code_ph	รหัส​ถึง (kg)
+uncleared_no_ph	หมายเลข​ที่​ยัง​ไม่​เคลียร์​ด้าน​บน
+unit_cost_ph	ต้นทุน​ต่อ​หน่วย
+unit_kg_blank_ph	หน่วย (กก. หรือ​ว่าง)
+unit_name_bag_ph	ชื่อ (กระสอบ)
+weight_unit_code_ph	รหัส​หน่วย​น้ำ​หนัก (กก.)
+zone_name_ph	ชื่อ​โซน
+pay_credit	เครดิต
+book_kind_today	สมุด​วัน​นี้
+book_kind_month	สมุด​เดือน​นี้
+book_kind_aging	ค้าง​ชำระ / เดบิต-เครดิต
+book_kind_balance	งบดุล
+ops_desk_help	สแกน AWB ด้วย​เครื่อง​สแกน​บาร์​โค้ด USB (หรือ​พิมพ์) → ค้นหา จาก​นั้น​ดำเนิน​การ​ต่อ พิมพ์​ฉลาก หรือ​เก็บ COD ฉลาก​พิมพ์​เป็น Code 128
+role_help_consignor	บทบาท: ผู้​ส่ง — AR (พวก​เขา​เป็น​หนี้​เรา) บริษัท​เดียวกัน​เป็น​ผู้​ขนส่ง​ด้วย​ก็ได้
+role_help_carrier	บทบาท: ผู้​ขนส่ง — AP (เรา​เป็น​หนี้​พวก​เขา) บริษัท​เดียวกัน​เป็น​ผู้​ส่ง​ด้วย​ก็ได้
+role_help_both	บทบาท: ผู้​ฝาก​ส่ง + ผู้​ขนส่ง — คู่​ค้า​เดียว บัญชี AR และ AP ยอด​สุทธิ​ใน​รายงาน
+role_help_supplier	บทบาท: ผู้​จัด​ส่ง — เจ้า​หนี้​สำหรับ​การ​ซื้อ
+lane_declared_label	จอง​เข้า​บัญชี
+lane_owner_label	จอง​เงินสด
+money_lane_bill	ใบ​แจ้ง​หนี้: {lane}
+sel_copy	คัด​ลอก
+sel_select_all	เลือก​ทั้งหมด
+sel_copied	คัด​ลอก​แล้ว
+nav_loading	กำลัง​โหลด…
+print_head_dots	ความ​กว้าง​หัว​พิมพ์ (จุด)
+print_head_dots_help	จำนวน​จุด​ตลอด​ความ​กว้าง​หัว​พิมพ์​ความ​ร้อน — 384 ใน​เครื่องพิมพ์ 58 mm ส่วน​ใหญ่, 576 ใน 80 mm ส่วน​ใหญ่, 832 ใน 104 mm บาง​รุ่น (ดู​คู่มือ) ใช้​กับ ESC/POS เท่านั้น ใบ​เสร็จ​ที่​กว้าง​กว่า​นี้​จะ​ถูก​ตัด​ที่​ขอบ​หัว​พิมพ์ ไม่​ขึ้น​บรรทัด​ถัด​ไป เว้น​ว่าง: ส่ง​ตาม​ที่​วาด
+settings_sec_sms	SMS ใน​ร้าน
+sms_local_help	บน​โทรศัพท์: เปิด SMS Gateway อนุญาต​แอป​ใหม่ แล้ว​ใส่​รหัส 6 หลัก Wi-Fi เดียวกัน ถ้า​ไม่​จับ​คู่​โทรศัพท์ SMS ค้าง​คิว และ​เคาน์เตอร์​ทำงาน​ต่อ
+sms_local_code_ph	รหัส​อนุญาต 6 หลัก
+sms_local_pair	จับ​คู่​โทรศัพท์
+sms_local_forget	ลืม​โทรศัพท์
+sms_local_unpaired	ยัง​ไม่​จับ​คู่​โทรศัพท์ — SMS ค้าง​คิว
+sms_local_paired	จับ​คู่​แล้ว: {url}
+sms_local_server_only	จับ​คู่​โทรศัพท์ SMS บน​เครื่อง​ของ​ร้าน
+sms_local_pairing	กำลัง​หา​โทรศัพท์​ใน Wi-Fi...
+sms_local_paired_ok	จับ​คู่​โทรศัพท์​แล้ว SMS ใน​คิว​จะ​ถูก​ส่ง
+sms_local_forgotten	ลืม​โทรศัพท์ SMS แล้ว ข้อความ​ยัง​ค้าง​คิว
+sms_local_bad_code	ใส่​รหัส 6 หลัก​จาก SMS Gateway
+sms_local_busy	กำลัง​หา​โทรศัพท์​อยู่​แล้ว
+sms_local_not_allowed	ไม่มี​สิทธิ์​เปลี่ยน​การ​จับ​คู่ SMS

@@ -1,0 +1,271 @@
+# Amharic — አማርኛ (am). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	ምሳሌ
+length	ርዝመት
+download_free	በነፃ ያውርዱ
+whatsapp_for_a_demo	ለማሳያ በWhatsApp
+free_on_android_windows_and	በAndroid፣ Windows እና Linux ላይ ነፃ።
+courier_operating_system	የእሽግ ማድረሻ ሥርዓት
+parcel_journey	የእሽግ ጉዞ
+walk_in	የደንበኛ መምጣት
+weigh	መመዘን
+price	ዋጋ
+label	ተለጣፊ
+hand_over	ማስረከብ
+track	መከታተል
+offline	ከመስመር ውጭ
+start	ጀምር
+moklanjo_courier_operating_system	MOKLANJO · የእሽግ ማድረሻ ሥርዓት
+book_move_and_settle_every	እያንዳንዱን እሽግ ይመዝግቡ፣ ያንቀሳቅሱ እና ሂሳቡን ይዝጉ — በራስዎ መሣሪያዎች ላይ አንድ የእሽግ ሥርዓት።
+parties_books_cod_labels_awb	ተዋዋዮች፣ መዝገቦች፣ COD፣ ተለጣፊዎች፣ የAWB የቁጥር ክምችቶች፣ ክትትል፣ አድራሾች እና ሂሳብ — ከካውንተር እስከ ሂሳብ መዝጊያ ሙሉው ዑደት፣ ኢንተርኔት ቢኖርም ባይኖርም። በመሣሪያዎችዎ ላይ ነፃ።
+the_walk_in_loop	የካውንተር ደንበኛ ዑደት
+actual_and_volumetric_side_by	ትክክለኛ ክብደት እና የመጠን ክብደት፣ ጎን ለጎን።
+charge	ክፍያ ይቀበሉ
+your_rate_card_cash_or	የዋጋ ሰንጠረዥዎ፣ በጥሬ ገንዘብ ወይም በዱቤ ሂሳብ።
+next_booking	ቀጣይ ምዝገባ
+one_tap_clears_the_counter	አንድ ንክኪ ካውንተሩን ለቀጣዩ ደንበኛ ያጸዳል።
+scroll_the_parcel_journey_rail	ወደ ታች ይሸብልሉ — ከላይ ያለው የእሽግ ጉዞ መስመር በታሪኩ ውስጥ የት እንዳሉ ያሳያል።
+n_2_weigh_it_right	2 · በትክክል ይመዝኑ
+actual_or_volumetric_whichever_is	ትክክለኛ ወይም የመጠን ክብደት — ከሁለቱ የሚበልጠው፣ በፈለጉት መንገድ ተጠጋግቶ።
+try_a_box	ሳጥን ይሞክሩ
+domestic	የሀገር ውስጥ
+international	ዓለም አቀፍ
+breadth	ስፋት
+height	ቁመት
+weight_on_the_scale	በሚዛኑ ላይ ያለ ክብደት
+chargeable_weight	የሚከፈልበት ክብደት
+the_box_s_size_sets	የሳጥኑ መጠን ክፍያውን ይወስናል።
+higher_of_the_two_rounded	ከሁለቱ የሚበልጠው፣ ወደ ቀጣዩ 0.5 kg ተጠጋግቶ።
+in_the_app_the_divisor	በመተግበሪያው ውስጥ አካፋዩን፣ የማጠጋጊያ ደረጃውን እና መለኪያዎችዎን (cm ወይም ኢንች፣ kg ወይም lb) ሱቁ ያዘጋጃል። የዓለም አቀፍ ቁልፉ ቅንብሮችን ሳይነካ ለአንድ ምዝገባ ÷6000 ይጠቀማል።
+n_3_price_it	3 · ዋጋ ይስጡ
+your_rate_cards_your_party	የዋጋ ሰንጠረዦችዎ፣ የተዋዋዮችዎ ዋጋዎች — እና በእያንዳንዱ የእሽግ ሰነድ ላይ ያለዎት ትርፍ።
+rate_card	የዋጋ ሰንጠረዥ
+zone_service	ዞን · አገልግሎት
+first_0_5_kg	የመጀመሪያው 0.5 kg
+each_0_5_kg	እያንዳንዱ 0.5 kg
+local_surface	አካባቢያዊ · በየብስ
+within_state_express	በክልል ውስጥ · ፈጣን
+metro_air	ትልቅ ከተማ · በአየር
+zone_service_weight_slab	ዞን × አገልግሎት × የክብደት ደረጃ
+first_slab_and_each_extra	የመጀመሪያው ደረጃ እና እያንዳንዱ ተጨማሪ ደረጃ፣ በዞን እና በአገልግሎት።
+a_consignor_s_own_card	የላኪው የራሱ ሰንጠረዥ
+regular_senders_get_their_rates	መደበኛ ላኪዎች የራሳቸውን ዋጋ ያገኛሉ፤ ነባሪው ሰንጠረዥ ሌሎቹን ሁሉ ይሸፍናል።
+margin_at_the_desk	በካውንተሩ ላይ ትርፍ
+your_sell_price_against_the	የመሸጫ ዋጋዎ ከአጓጓዡ ዋጋ ጋር ሲነጻጸር፣ በእያንዳንዱ የእሽግ ሰነድ ላይ።
+n_4_label_it	4 · ተለጣፊ ይለጥፉ
+awb_from_your_own_number	AWB ከራስዎ የቁጥር ክምችቶች። ተለጣፊ ይለጥፉ፣ ይቃኙ፣ ያግኙ።
+number_pools_per_carrier	ለእያንዳንዱ አጓጓዥ የቁጥር ክምችቶች
+enter_each_carrier_s_start	የእያንዳንዱን አጓጓዥ የመጀመሪያ–የመጨረሻ ተከታታይ ቁጥር አንድ ጊዜ ያስገቡ፤ እያንዳንዱ ምዝገባ ቀጣዩን ቁጥር ይወስዳል።
+code_128_labels	Code 128 ተለጣፊዎች
+the_awb_goes_on_the	AWB በሳጥኑ ላይ እንደ ባርኮድ እና በግልጽ ቁጥሮች ይሰፍራል።
+scan_to_find	ለማግኘት ይቃኙ
+scan_a_label_to_open	የእሽግ ሰነዱን ለመክፈት እና እርምጃ ለመውሰድ ተለጣፊውን ይቃኙ።
+n_5_hand_over	5 · ያስረክቡ
+hand_it_to_a_carrier	ለአጓጓዥ ያስረክቡ፣ ወይም የራስዎን አድራሽ ይላኩ። ያው ሥርዓት።
+into_a_carrier_bag	ወደ አጓጓዥ ከረጢት
+the_manifest_holds_exactly_the	የእሽግ ዝርዝሩ የመረጧቸውን እሽጎች ብቻ ይይዛል — ወይ ሁሉም ይገባሉ ወይ አንዱም አይገባም። ከሌላ አጓጓዥ ጋር የተመዘገበ እሽግ ወደዚህ ከረጢት ሊገባ አይችልም።
+onto_your_own_rider_s	ወደ ራስዎ አድራሽ ጉዞ
+pick_the_parcels_print_the	እሽጎቹን ይምረጡ፣ የጉዞ ወረቀቱን ያትሙ፣ አድራሹም በአድራሽ ሁነታ በዚያው መተግበሪያ ይሰራል — የማድረስ ማረጋገጫን ጨምሮ።
+n_6_track_and_prove	6 · ይከታተሉ እና ያረጋግጡ
+every_move_recorded_and_only	እያንዳንዱ እንቅስቃሴ ይመዘገባል — ትርጉም ያላቸው እንቅስቃሴዎች ብቻ።
+booked	ተመዝግቧል
+with_carrier	በአጓጓዥ እጅ
+out_for_delivery	ለማድረስ ወጥቷል
+delivered	ደርሷል
+booked_with_carrier_out_for	ተመዝግቧል → በአጓጓዥ እጅ → ለማድረስ ወጥቷል → ደርሷል
+failed	አልተሳካም
+reason_out_again_or_return	→ ምክንያት → እንደገና ይወጣል፣ ወይም ወደ ላኪው ይመለሳል።
+impossible_moves_refused	የማይቻሉ እንቅስቃሴዎች ውድቅ ይደረጋሉ
+delivered_returned_and_cancelled	ደርሷል፣ ተመልሷል እና ተሰርዟል የመጨረሻ ናቸው።
+proof_of_delivery	የማድረስ ማረጋገጫ
+a_photo_and_the_receiver	በእሽግ ሰነዱ ላይ ፎቶ እና የተቀባዩ ፊርማ።
+failed_deliveries	ያልተሳኩ ማድረሶች
+reasons_attempts_out_again_or	ምክንያቶች፣ ሙከራዎች፣ እንደገና መውጣት፣ ወይም ወደ ላኪው መመለስ።
+n_7_money_comes_home	7 · ገንዘብ ወደ ቤት ይመለሳል
+cod_you_can_see_expected	የሚታይ COD፦ የሚጠበቀው፣ የተረከበው፣ ለእያንዳንዱ ላኪ የሚከፈለው።
+rider_cash_end_of_run	የአድራሽ ጥሬ ገንዘብ፣ በጉዞው መጨረሻ
+rider	አድራሽ
+expected	የሚጠበቀው
+handed_in	የተረከበው
+a_14_drops	A · 14 ማድረሶች
+b_9_drops	B · 9 ማድረሶች
+short_200_on_rider_b	በአድራሽ B ላይ ₹ 200 ጉድለት — በስም ተገልጿል፣ በድምሩ ውስጥ አልጠፋም።
+cod_register	የCOD መዝገብ
+collected_against_paid_out_per	የተሰበሰበው ከተከፈለው ጋር ሲነጻጸር፣ በላኪ፣ ከገንዘብ ማስተላለፊያ ቡድኖች ጋር።
+rider_settlement	የአድራሽ ሂሳብ መዝጊያ
+expected_against_handed_in_and	የሚጠበቀው ከተረከበው ጋር ሲነጻጸር፣ እና የኮሚሽን ወረቀቱ።
+books_that_close	የሚዘጉ መዝገቦች
+day_book_month_bill_per	የቀን መዝገብ፣ ለእያንዳንዱ ተዋዋይ የወር ሂሳብ፣ እና ለሂሳብ ባለሙያዎ የGST ማጠቃለያ CSV።
+n_8_internet_down	8 · ኢንተርኔት ተቋርጧል?
+keep_booking	መመዝገብዎን ይቀጥሉ።
+booking_labels_scanning_cod_and	ምዝገባ፣ ተለጣፊዎች፣ ቅኝት፣ COD እና መዝገቦቹ ሁሉም በመሣሪያዎችዎ ላይ ይሰራሉ። ኢንተርኔት ሲቋረጥ በካውንተሩ ላይ ምንም ነገር አይጠብቀውም።
+office_router_no_internet	የቢሮ ራውተር፦ ኢንተርኔት የለም
+desk_still_booking	ጠረጴዛ፦ አሁንም እየመዘገበ ነው
+second_counter_and_rider_phone	ሁለተኛው ካውንተር እና የአድራሹ ስልክ፦ በቢሮው Wi-Fi ተገናኝተዋል
+free_forever_on_your_devices	በመሣሪያዎችዎ ላይ ለዘላለም ነፃ
+nothing_per_rider_user_or	በአድራሽ፣ በተጠቃሚ ወይም በእሽግ ክፍያ የለም። አማራጭ Kumkaj Cloud፦ Steady ₹6k · Swift ₹14k · Priority ₹28k/በዓመት ግብርን ሳይጨምር — /shop።
+n_9_start	9 · ይጀምሩ
+one_courier_os_your_parcels	አንድ የእሽግ ሥርዓት። የእርስዎ እሽጎች። የእርስዎ መዝገቦች።
+moklanjo_is_a_complete_courier	Moklanjo በKumkaj ስር የሚገኝ ሙሉ የእሽግ ማድረሻ ሥርዓት ነው — Android፣ Windows እና Linux። አድራሾችም ያንኑ መተግበሪያ በአድራሽ ሁነታ ይጠቀማሉ።
+trademark	የንግድ ምልክት
+memon_for_find_it_pronounced	በሜሞን ቋንቋ «ፈልገው ያግኙት» ማለት ነው · አጠራሩ go-tee-geen
+company	ኩባንያ
+brand	የንግድ ስም
+concrete_business_operating_system	ተጨባጭ የንግድ ሥራ ማስኬጃ ሥርዓት መተግበሪያዎች
+product	ምርት
+courier_operating_system_under	በKumkaj ስር ያለ የእሽግ ማድረሻ ሥርዓት
+privacy	ግላዊነት
+terms	ውሎች
+cancellation	ስረዛ
+cloud_shop	የደመና ሱቅ
+account	መለያ
+weigh_it_right	በትክክል ይመዝኑ
+price_it	ዋጋ ይስጡ
+label_it	ተለጣፊ ይለጥፉ
+track_and_prove	ይከታተሉ እና ያረጋግጡ
+money_comes_home	ገንዘብ ወደ ቤት ይመለሳል
+internet_down	ኢንተርኔት ተቋርጧል
+bead_hand	ማስረከብ
+bead_offline_short	ከመስመር ውጭ
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	በሚዛኑ ላይ፦ {kg} kg
+weight_scale_wins	በሚዛኑ ላይ ያለው ክብደት ክፍያውን ይወስናል።
+cta_installers_note	እያንዳንዱ ጫኚ በንጹህ ማሽን ላይ የመጫን ሙከራን ሲያልፍ እዚህ ይቀመጣል። እስከዚያው ድረስ በWhatsApp ማሳያ ይጠይቁ።
+cta_whatsapp_soon	የWhatsApp ማሳያ መስመሩ በቅርቡ ይከፈታል። መልእክትዎ እንዲህ ይላል፦ «{message}»።
+acct_page_title	መለያ — Moklanjo
+acct_lede	ለድረ-ገጹ እና ለመተግበሪያዎቹ አንድ መለያ — አዲስ ይሁኑ ተመላሽ ተመሳሳይ ቅጽ።
+acct_email	ኢሜይል
+acct_name_optional	ስም (አማራጭ)
+acct_password	የይለፍ ቃል
+acct_continue	ቀጥል
+acct_forgot	የይለፍ ቃልዎን ረሱ?
+acct_reset_hint	የዳግም ማስጀመሪያ አገናኝ በኢሜይል እንልካለን። የተመዘገቡበትን ተመሳሳይ አድራሻ ይጠቀሙ።
+acct_send_reset	የዳግም ማስጀመሪያ አገናኝ ላክ
+acct_cancel	ሰርዝ
+acct_or_continue	ወይም በዚህ ይቀጥሉ
+acct_phone	ስልክ
+acct_mobile	የሞባይል ቁጥር
+acct_send_sms	የSMS ኮድ ላክ
+acct_sms_code	የSMS ኮድ
+acct_sms_expired	የኤስኤምኤስ ክፍለ ጊዜ አብቅቷል — አዲስ ኮድ ይጠይቁ።
+acct_auth_timeout	ወደ መግቢያ አገልግሎቶች መድረስ አልተቻለም። የኢንተርኔት ግንኙነትዎን ያረጋግጡና ገጹን ያድሱ።
+acct_confirm_code	ኮዱን አረጋግጥ
+acct_signed_in	ገብተዋል
+acct_signed_in_as	በዚህ መለያ ገብተዋል፦
+acct_status	ሁኔታ
+acct_sign_in_methods	የመግቢያ ዘዴዎች
+acct_cloud_username	የደመና ተጠቃሚ ስም
+acct_plan	ዕቅድ
+acct_resend_verify	የማረጋገጫ ኢሜይሉን እንደገና ላክ
+acct_sign_out	ውጣ
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	የአሁኑ የይለፍ ቃል
+acct_email_for_password	በይለፍ ቃል ለመግባት ኢሜይል
+acct_new_password	አዲስ የይለፍ ቃል
+acct_confirm_new_password	አዲሱን የይለፍ ቃል አረጋግጥ
+acct_add_way	ሌላ የመግቢያ መንገድ አክል
+acct_link_hint	አንዱ ካልሰራ መዳረሻዎን መልሰው ማግኘት እንዲችሉ ዘዴዎችን ከተመሳሳይ መለያ ጋር ያገናኙ።
+acct_link_google	Googleን አገናኝ
+acct_link_microsoft	Microsoftን አገናኝ
+acct_link_github	GitHubን አገናኝ
+acct_link_phone	ስልክ አገናኝ
+acct_send_sms_link	ለማገናኘት SMS ላክ
+acct_confirm_link_phone	አረጋግጥ እና ስልኩን አገናኝ
+shop_page_title	ሱቅ — Moklanjo
+shop_lede	ዓመታዊ የደመና ዕቅዶች — ግብር በክፍያ ጊዜ ይታከላል። በራስዎ መሣሪያዎች ላይ ያለው ሙሉው የMoklanjo መተግበሪያ ያለ ማስታወቂያ ለዘላለም ነፃ ሆኖ ይቆያል።
+shop_cart	ጋሪ
+shop_cart_empty_hint	ጋሪዎ ባዶ ነው። Steady፣ Swift ወይም Priority ያክሉ።
+shop_checkout	ክፍያ
+shop_clear	አጽዳ
+shop_checkout_hint	ክፍያ በመለያ ውስጥ ያስገባዎታል፣ ከዚያም ክፍያውን ይጀምራል።
+acct_billing_hint	ዓመታዊ ዕቅዶች — ግብር በክፍያ ጊዜ በክፍያ መግቢያው ይታከላል። በመሣሪያዎ ላይ መጠቀም ለዘላለም ነፃ ሆኖ ይቆያል። ብጁ ዕቅድ የዋጋ ግምት ነው (ከSteady በታች ወይም ከPriority በላይ ሊሆን ይችላል)።
+shop_cloud_plans	የደመና ዕቅዶች
+acct_federated	በሌላ መለያ መግባት
+acct_err_invalid_email	ትክክለኛ የኢሜይል አድራሻ ያስገቡ።
+acct_err_weak_password	ቢያንስ 6 ቁምፊዎች ያሉት የይለፍ ቃል ይጠቀሙ።
+acct_err_wrong_password	የተሳሳተ የይለፍ ቃል።
+acct_err_invalid_credential	ኢሜይሉ ወይም የይለፍ ቃሉ የተሳሳተ ነው።
+acct_err_popup_closed	የመግቢያ መስኮቱ ተዘግቷል።
+acct_err_popup_cancelled	መግባት ተሰርዟል።
+acct_err_unauthorized_domain	ይህ ጎራ ለFirebase Auth አልተፈቀደም።
+acct_err_method_disabled	ያ የመግቢያ ዘዴ ገና አልነቃም።
+acct_err_too_many	በጣም ብዙ ሙከራዎች። ቆይተው እንደገና ይሞክሩ።
+acct_err_phone_format	ሙሉ ስልክ ቁጥር ከሀገር ኮድ ጋር ይጠቀሙ (ለምሳሌ +91…)።
+acct_err_sms_code	ያ የSMS ኮድ የተሳሳተ ነው ወይም ጊዜው አልፎበታል።
+acct_err_no_account	በዚያ ኢሜይል መለያ የለም። አዲስ ለመፍጠር ይቀጥሉ፣ ወይም ሌላ ዘዴ ይጠቀሙ።
+acct_err_recent_login	ለደህንነት ሲባል እንደገና ይግቡ፣ ከዚያም ይህን ለውጥ እንደገና ይሞክሩ።
+acct_err_credential_in_use	ያ የመግቢያ ዘዴ በሌላ መለያ ጥቅም ላይ ውሏል።
+acct_err_email_in_use	ያ ኢሜይል በሌላ መለያ ጥቅም ላይ ውሏል።
+acct_err_already_linked	ያ ዘዴ ቀድሞውኑ ከዚህ መለያ ጋር ተገናኝቷል።
+acct_err_exists_other_method	በዚህ ኢሜይል ሌላ የመግቢያ ዘዴ የሚጠቀም መለያ አስቀድሞ አለ። መጀመሪያ በዚያ ዘዴ ይግቡ፣ ከዚያም ይህንን ከመለያ ገጽዎ ያገናኙ።
+acct_err_generic	የሆነ ችግር ተፈጥሯል።
+acct_method_password	ኢሜይል እና የይለፍ ቃል
+acct_pw_hint_change	የይለፍ ቃልዎን ይቀይሩ። በአሁኑ የይለፍ ቃል ያረጋግጣሉ።
+acct_pw_hint_add	በኢሜይልም መግባት እንዲችሉ የይለፍ ቃል ያክሉ (አቅራቢ በማይገኝበት ጊዜ ጠቃሚ ነው)።
+acct_pw_change	የይለፍ ቃል ቀይር
+acct_pw_add	የይለፍ ቃል አክል
+acct_billing_off	ክፍያ በደመና API ላይ ገና አልነቃም።
+price_quote	የዋጋ ግምት
+price_per_year	₹{amount}/በዓመት ግብርን ሳይጨምር
+acct_pay_received	ክፍያ ተቀብለናል — ዕቅድዎ እየታደሰ ነው…
+acct_pay_declined	ክፍያው ውድቅ ተደርጓል ወይም አልተሳካም
+acct_pay_failed_detail	{detail}። ዕቅድዎ አልተቀየረም።
+acct_checkout_closed	ክፍያው ተዘግቷል — ምንም ክፍያ አልተጠናቀቀም። ዕቅድዎ አልተቀየረም።
+acct_checkout_failed	ክፍያ አልተሳካም
+acct_pay_with	በ{provider} ይክፈሉ
+acct_plan_until	{plan} · እስከ {date}
+acct_unavailable	አይገኝም
+acct_continue_hint	በኢሜይል፣ በአቅራቢ ወይም በስልክ ይቀጥሉ።
+acct_signed_in_fallback	(ገብተዋል)
+acct_email_verified	ኢሜይል ተረጋግጧል
+acct_email_unverified	ኢሜይል ገና አልተረጋገጠም — የገቢ መልእክት ሳጥንዎን ይመልከቱ
+acct_signed_in_phone	በስልክ ገብተዋል
+acct_none_listed	እስካሁን ምንም አልተዘረዘረም
+acct_signed_in_status	ገብተዋል።
+acct_created	መለያ ተፈጥሯል። ሲመችዎ ለማረጋገጥ ኢሜይልዎን ይመልከቱ።
+acct_reset_sent	ለዚያ ኢሜይል መለያ ካለ፣ የዳግም ማስጀመሪያ አገናኝ በመንገድ ላይ ነው። የገቢ መልእክት ሳጥንዎን ይመልከቱ።
+acct_another_method	ሌላ ዘዴ
+acct_exists_via	ለ{email} መለያ በ{method} በኩል አስቀድሞ አለ። መጀመሪያ በዚያ መንገድ ይግቡ፣ ከዚያም ይህንን አቅራቢ ከመለያ ገጽዎ ያገናኙ።
+acct_enter_current_pw	የአሁኑን የይለፍ ቃልዎን ያስገቡ።
+acct_relogin_retry	ወጥተው እንደገና ይግቡ፣ ከዚያም እንደገና ይሞክሩ።
+acct_pw_mismatch	አዲሱ የይለፍ ቃል እና ማረጋገጫው አይዛመዱም።
+acct_pw_updated	የይለፍ ቃል ተዘምኗል።
+acct_enter_email_pw	በይለፍ ቃል ለመግባት የሚጠቀሙበትን ኢሜይል ያስገቡ።
+acct_pw_added	የይለፍ ቃል ታክሏል። አሁን በኢሜይልም መግባት ይችላሉ።
+acct_method_linked	የመግቢያ ዘዴ ተገናኝቷል።
+acct_phone_linked	ስልክ ከዚህ መለያ ጋር ተገናኝቷል።
+acct_verify_sent	የማረጋገጫ ኢሜይል ተልኳል — የገቢ መልእክት ሳጥንዎን ይመልከቱ።
+shop_pricing_soon	ዋጋ በቅርቡ ይወጣል
+shop_request_quote	የዋጋ ግምት ይጠይቁ
+shop_add_to_cart	ወደ ጋሪ አክል
+shop_notify_later	በኋላ አሳውቀኝ
+shop_included	ተካትቷል
+shop_in_cart	{plan} በጋሪዎ ውስጥ ነው።
+shop_remove	አስወግድ
+shop_cart_is_empty	ጋሪው ባዶ ነው።
+shop_prices_unpublished	ለዚህ ምርት በራስ የሚገዙበት ዋጋ ገና አልወጣም። ብጁ የዋጋ ግምት ይጠይቁ ወይም በኋላ ተመልሰው ይመልከቱ።
+shop_cart_cleared	ጋሪው ጸድቷል።
+plan_free_title	ለዘላለም ነፃ
+plan_free_blurb	በመሣሪያዎችዎ ላይ ሙሉ ምርት። የደመና ክፍያ የለም።
+plan_steady_blurb	ቀጥታ ደመና · 10 GB · ዝቅተኛ የመተላለፊያ ፍጥነት
+plan_swift_blurb	ቀጥታ ደመና · 25 GB · መካከለኛ የመተላለፊያ ፍጥነት
+plan_priority_blurb	ቀጥታ ደመና · 50 GB · ከፍተኛው መደበኛ የመተላለፊያ ፍጥነት
+plan_custom_title	ብጁ
+plan_custom_blurb	የተስማሙበት ኮታ እና የመተላለፊያ ፍጥነት። የዋጋ ግምቱ ከSteady በታች ወይም ከPriority በላይ ሊሆን ይችላል።
+boot_aria	Moklanjo በመጫን ላይ
+boot_line_desk	ይመዝግቡ። ተለጣፊ ይለጥፉ። ያስረክቡ። ይከታተሉ። ሂሳብ ይዝጉ።
+boot_line_offline	አንድ የእሽግ ካውንተር፣ ኢንተርኔት ቢኖርም ባይኖርም
+boot_line_books	ተዋዋዮች፣ መዝገቦች፣ COD፣ ተለጣፊዎች እና ክትትል
+boot_loading	በመጫን ላይ…
+boot_loading_percent	በመጫን ላይ {percent}%
+boot_starting	በመጀመር ላይ…
+boot_slow	ዘገምተኛ ግንኙነት ትንሽ ተጨማሪ ጊዜ ሊወስድ ይችላል።
+boot_failed_network	ይህ ገጽ ሊጫን አልቻለም። ግንኙነቱን ያረጋግጡ።
+boot_failed_status	ይህ ገጽ ሊጫን አልቻለም ({status})።
+boot_failed_start	ይህ ገጽ መጀመር አልቻለም።
+boot_no_webgl	ይህ ገጽ WebGL ያስፈልገዋል፤ ነገር ግን በዚህ አሳሽ ውስጥ ጠፍቷል።
+boot_reload	እንደገና ጫን
+lang_search_placeholder	ከ{n} ቋንቋዎች መካከል ይፈልጉ…
+lang_search_label	ቋንቋዎችን ይፈልጉ
+lang_no_match	የሚዛመድ የለም

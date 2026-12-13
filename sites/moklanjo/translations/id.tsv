@@ -1,0 +1,271 @@
+# Indonesian — Bahasa Indonesia (id). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Contoh
+length	Panjang
+download_free	Unduh gratis
+whatsapp_for_a_demo	WhatsApp untuk demo
+free_on_android_windows_and	Gratis di Android, Windows, dan Linux.
+courier_operating_system	sistem operasi kurir
+parcel_journey	PERJALANAN PAKET
+walk_in	Datang langsung
+weigh	Timbang
+price	Harga
+label	Beri label
+hand_over	Serahkan
+track	Lacak
+offline	Luring
+start	Mulai
+moklanjo_courier_operating_system	MOKLANJO · SISTEM OPERASI KURIR
+book_move_and_settle_every	Daftarkan, kirim, dan selesaikan setiap paket — satu OS kurir di perangkat Anda sendiri.
+parties_books_cod_labels_awb	Pihak, pembukuan, COD, label, kumpulan nomor AWB, pelacakan, kurir, dan penagihan — siklus lengkap dari konter sampai selesai, dengan atau tanpa internet. Gratis di perangkat Anda.
+the_walk_in_loop	SIKLUS PELANGGAN DATANG LANGSUNG
+actual_and_volumetric_side_by	Berat aktual dan volumetrik, berdampingan.
+charge	Ongkos
+your_rate_card_cash_or	Kartu tarif Anda, tunai atau akun.
+next_booking	Pendaftaran berikutnya
+one_tap_clears_the_counter	Satu ketukan mengosongkan konter untuk pelanggan berikutnya.
+scroll_the_parcel_journey_rail	Gulir — jalur perjalanan paket di atas menunjukkan posisi Anda dalam cerita.
+n_2_weigh_it_right	2 · TIMBANG DENGAN BENAR
+actual_or_volumetric_whichever_is	Aktual atau volumetrik — mana yang lebih besar, dibulatkan sesuai cara Anda.
+try_a_box	Coba sebuah kotak
+domestic	Domestik
+international	Internasional
+breadth	Lebar
+height	Tinggi
+weight_on_the_scale	Berat di timbangan
+chargeable_weight	BERAT YANG DITAGIH
+the_box_s_size_sets	Ukuran kotak menentukan ongkos.
+higher_of_the_two_rounded	Yang lebih besar dari keduanya, dibulatkan ke atas ke 0,5 kg berikutnya.
+in_the_app_the_divisor	Di aplikasi, pembagi, langkah pembulatan, dan satuan Anda (cm atau inci, kg atau lb) diatur oleh toko. Chip Internasional mengganti ke ÷6000 untuk satu pendaftaran tanpa menyentuh Pengaturan.
+n_3_price_it	3 · TENTUKAN HARGA
+your_rate_cards_your_party	Kartu tarif Anda, tarif per pihak — dan margin Anda di setiap resi.
+rate_card	Kartu tarif
+zone_service	Zona · layanan
+first_0_5_kg	0,5 kg pertama
+each_0_5_kg	Setiap 0,5 kg
+local_surface	Lokal · Darat
+within_state_express	Dalam provinsi · Ekspres
+metro_air	Kota besar · Udara
+zone_service_weight_slab	Zona × layanan × rentang berat
+first_slab_and_each_extra	Rentang pertama dan setiap rentang tambahan, per zona dan layanan.
+a_consignor_s_own_card	Kartu milik pengirim sendiri
+regular_senders_get_their_rates	Pengirim langganan mendapat tarifnya sendiri; kartu bawaan berlaku untuk yang lain.
+margin_at_the_desk	Margin di meja konter
+your_sell_price_against_the	Harga jual Anda dibanding harga pengangkut, di setiap resi.
+n_4_label_it	4 · BERI LABEL
+awb_from_your_own_number	AWB dari kumpulan nomor Anda sendiri. Label, pindai, temukan.
+number_pools_per_carrier	Kumpulan nomor per pengangkut
+enter_each_carrier_s_start	Masukkan rentang nomor awal–akhir setiap pengangkut sekali; setiap pendaftaran mengambil nomor berikutnya.
+code_128_labels	Label Code 128
+the_awb_goes_on_the	AWB ditempel di kotak sebagai barcode dan angka biasa.
+scan_to_find	Pindai untuk menemukan
+scan_a_label_to_open	Pindai label untuk membuka resinya dan menindaklanjutinya.
+n_5_hand_over	5 · SERAHKAN
+hand_it_to_a_carrier	Serahkan ke pengangkut, atau kirim kurir Anda sendiri. Sistem yang sama.
+into_a_carrier_bag	Masuk ke kantong pengangkut
+the_manifest_holds_exactly_the	Manifes berisi tepat paket yang Anda pilih — semuanya atau tidak sama sekali. Paket yang didaftarkan ke pengangkut lain tidak bisa terselip ke kantong ini.
+onto_your_own_rider_s	Masuk ke rute kurir Anda sendiri
+pick_the_parcels_print_the	Pilih paket, cetak lembar rute, dan kurir bekerja dari aplikasi yang sama dalam mode kurir — termasuk bukti pengiriman.
+n_6_track_and_prove	6 · LACAK DAN BUKTIKAN
+every_move_recorded_and_only	Setiap perpindahan tercatat — dan hanya perpindahan yang masuk akal.
+booked	Terdaftar
+with_carrier	Di pengangkut
+out_for_delivery	Dalam pengantaran
+delivered	Terkirim
+booked_with_carrier_out_for	Terdaftar → Di pengangkut → Dalam pengantaran → Terkirim
+failed	Gagal
+reason_out_again_or_return	→ alasan → antar lagi, atau kembalikan ke pengirim.
+impossible_moves_refused	Perpindahan mustahil ditolak
+delivered_returned_and_cancelled	Terkirim, dikembalikan, dan dibatalkan bersifat final.
+proof_of_delivery	Bukti pengiriman
+a_photo_and_the_receiver	Foto dan tanda tangan penerima pada resi.
+failed_deliveries	Pengiriman gagal
+reasons_attempts_out_again_or	Alasan, percobaan, antar lagi, atau kembali ke pengirim.
+n_7_money_comes_home	7 · UANG PULANG KE RUMAH
+cod_you_can_see_expected	COD yang bisa Anda lihat: seharusnya, disetor, terutang ke setiap pengirim.
+rider_cash_end_of_run	Tunai kurir, akhir rute
+rider	Kurir
+expected	Seharusnya
+handed_in	Disetor
+a_14_drops	A · 14 antaran
+b_9_drops	B · 9 antaran
+short_200_on_rider_b	Kurang ₹ 200 pada Kurir B — disebut namanya, tidak hilang dalam total.
+cod_register	Register COD
+collected_against_paid_out_per	Terkumpul dibanding dibayarkan, per pengirim, dengan batch pengiriman dana.
+rider_settlement	Penyelesaian kurir
+expected_against_handed_in_and	Seharusnya dibanding disetor, plus slip komisi.
+books_that_close	Pembukuan yang bisa ditutup
+day_book_month_bill_per	Buku harian, tagihan bulanan per akun, dan CSV ringkasan GST untuk akuntan Anda.
+n_8_internet_down	8 · INTERNET MATI?
+keep_booking	Terus daftarkan paket.
+booking_labels_scanning_cod_and	Pendaftaran, label, pemindaian, COD, dan pembukuan semuanya berjalan di perangkat Anda. Saat internet putus, tidak ada yang menunggu di konter.
+office_router_no_internet	Router kantor: tanpa internet
+desk_still_booking	Meja konter: tetap mendaftarkan paket
+second_counter_and_rider_phone	Konter kedua dan ponsel kurir: tersambung lewat Wi-Fi kantor
+free_forever_on_your_devices	Gratis selamanya di perangkat Anda
+nothing_per_rider_user_or	Tanpa biaya per kurir, pengguna, atau paket. Kumkaj Cloud opsional: Steady ₹6rb · Swift ₹14rb · Priority ₹28rb/thn belum termasuk pajak — /shop.
+n_9_start	9 · MULAI
+one_courier_os_your_parcels	Satu OS kurir. Paket Anda. Pembukuan Anda.
+moklanjo_is_a_complete_courier	Moklanjo adalah sistem operasi kurir lengkap di bawah Kumkaj — Android, Windows, dan Linux. Kurir memakai aplikasi yang sama dalam mode kurir.
+trademark	MEREK DAGANG
+memon_for_find_it_pronounced	Bahasa Memon untuk “temukan” · dibaca go-tee-geen
+company	PERUSAHAAN
+brand	MEREK
+concrete_business_operating_system	Aplikasi sistem operasi bisnis yang nyata
+product	PRODUK
+courier_operating_system_under	Sistem operasi kurir di bawah Kumkaj
+privacy	Privasi
+terms	Ketentuan
+cancellation	Pembatalan
+cloud_shop	Toko cloud
+account	Akun
+weigh_it_right	Timbang dengan benar
+price_it	Tentukan harga
+label_it	Beri label
+track_and_prove	Lacak dan buktikan
+money_comes_home	Uang pulang ke rumah
+internet_down	Internet mati
+bead_hand	Serah
+bead_offline_short	Luring
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Di timbangan: {kg} kg
+weight_scale_wins	Berat di timbangan menentukan ongkos.
+cta_installers_note	Penginstal akan dipasang di sini setelah masing-masing lolos uji instal di mesin bersih. Sampai saat itu, minta demo lewat WhatsApp.
+cta_whatsapp_soon	Jalur demo WhatsApp segera dibuka. Pesan Anda akan berbunyi: “{message}”.
+acct_page_title	Akun — Moklanjo
+acct_lede	Satu akun untuk situs dan aplikasi — formulir yang sama, baik Anda baru maupun kembali.
+acct_email	Alamat email
+acct_name_optional	Nama (opsional)
+acct_password	Kata sandi
+acct_continue	Lanjut
+acct_forgot	Lupa kata sandi?
+acct_reset_hint	Kami akan mengirim tautan atur ulang lewat email. Gunakan alamat yang sama dengan saat Anda mendaftar.
+acct_send_reset	Kirim tautan atur ulang
+acct_cancel	Batal
+acct_or_continue	atau lanjutkan dengan
+acct_phone	Telepon
+acct_mobile	Nomor ponsel
+acct_send_sms	Kirim kode SMS
+acct_sms_code	Kode SMS
+acct_sms_expired	Sesi SMS telah berakhir — minta kode baru.
+acct_auth_timeout	Tidak dapat menghubungi layanan masuk. Periksa koneksi internet Anda lalu muat ulang halaman.
+acct_confirm_code	Konfirmasi kode
+acct_signed_in	Sudah masuk
+acct_signed_in_as	Masuk sebagai
+acct_status	Status akun
+acct_sign_in_methods	Cara masuk
+acct_cloud_username	Nama pengguna cloud
+acct_plan	Paket
+acct_resend_verify	Kirim ulang email verifikasi
+acct_sign_out	Keluar
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Kata sandi saat ini
+acct_email_for_password	Email untuk masuk dengan kata sandi
+acct_new_password	Kata sandi baru
+acct_confirm_new_password	Konfirmasi kata sandi baru
+acct_add_way	Tambah cara masuk lain
+acct_link_hint	Tautkan beberapa cara ke akun yang sama agar Anda bisa memulihkan akses jika salah satunya gagal.
+acct_link_google	Tautkan Google
+acct_link_microsoft	Tautkan Microsoft
+acct_link_github	Tautkan GitHub
+acct_link_phone	Tautkan telepon
+acct_send_sms_link	Kirim SMS untuk menautkan
+acct_confirm_link_phone	Konfirmasi & tautkan telepon
+shop_page_title	Toko — Moklanjo
+shop_lede	Paket cloud tahunan — pajak ditambahkan saat checkout. Aplikasi Moklanjo lengkap di perangkat Anda tetap gratis selamanya, tanpa iklan.
+shop_cart	Keranjang
+shop_cart_empty_hint	Keranjang Anda kosong. Tambahkan Steady, Swift, atau Priority.
+shop_checkout	Bayar
+shop_clear	Kosongkan
+shop_checkout_hint	Pembayaran akan memasukkan Anda ke Akun, lalu memulai pembayaran.
+acct_billing_hint	Paket tahunan — pajak ditambahkan saat checkout oleh gateway. Pemakaian lokal tetap gratis selamanya. Khusus berupa penawaran harga (bisa di bawah Steady atau di atas Priority).
+shop_cloud_plans	Paket cloud
+acct_federated	Masuk terfederasi
+acct_err_invalid_email	Masukkan alamat email yang valid.
+acct_err_weak_password	Gunakan kata sandi minimal 6 karakter.
+acct_err_wrong_password	Kata sandi salah.
+acct_err_invalid_credential	Email atau kata sandi salah.
+acct_err_popup_closed	Jendela masuk ditutup.
+acct_err_popup_cancelled	Masuk dibatalkan.
+acct_err_unauthorized_domain	Domain ini tidak diizinkan untuk Firebase Auth.
+acct_err_method_disabled	Cara masuk itu belum diaktifkan.
+acct_err_too_many	Terlalu banyak percobaan. Coba lagi nanti.
+acct_err_phone_format	Gunakan nomor telepon lengkap dengan kode negara (mis. +91…).
+acct_err_sms_code	Kode SMS itu salah atau kedaluwarsa.
+acct_err_no_account	Tidak ada akun dengan email itu. Lanjutkan untuk membuatnya, atau gunakan cara lain.
+acct_err_recent_login	Demi keamanan, masuk lagi, lalu ulangi perubahan ini.
+acct_err_credential_in_use	Cara masuk itu sudah dipakai oleh akun lain.
+acct_err_email_in_use	Email itu sudah dipakai oleh akun lain.
+acct_err_already_linked	Cara itu sudah tertaut ke akun ini.
+acct_err_exists_other_method	Sudah ada akun dengan email ini yang memakai cara masuk berbeda. Masuk dengan cara itu dulu, lalu tautkan cara ini dari halaman akun Anda.
+acct_err_generic	Terjadi kesalahan.
+acct_method_password	Email & kata sandi
+acct_pw_hint_change	Ubah kata sandi Anda. Anda akan mengonfirmasi dengan kata sandi saat ini.
+acct_pw_hint_add	Tambahkan kata sandi agar Anda juga bisa masuk dengan email (berguna jika penyedia tidak tersedia).
+acct_pw_change	Ubah kata sandi
+acct_pw_add	Tambah kata sandi
+acct_billing_off	Penagihan belum diaktifkan di API cloud.
+price_quote	Penawaran harga
+price_per_year	₹{amount}/thn belum termasuk pajak
+acct_pay_received	Pembayaran diterima — memperbarui paket Anda…
+acct_pay_declined	Pembayaran ditolak atau gagal
+acct_pay_failed_detail	{detail}. Paket Anda tidak diubah.
+acct_checkout_closed	Checkout ditutup — tidak ada pembayaran yang selesai. Paket Anda tidak berubah.
+acct_checkout_failed	Checkout gagal
+acct_pay_with	Bayar dengan {provider}
+acct_plan_until	{plan} · sampai {date}
+acct_unavailable	Tidak tersedia
+acct_continue_hint	Lanjutkan dengan email, penyedia, atau telepon.
+acct_signed_in_fallback	(sudah masuk)
+acct_email_verified	Email terverifikasi
+acct_email_unverified	Email belum diverifikasi — periksa kotak masuk Anda
+acct_signed_in_phone	Masuk dengan telepon
+acct_none_listed	Belum ada
+acct_signed_in_status	Anda sudah masuk.
+acct_created	Akun dibuat. Periksa email Anda untuk verifikasi bila sempat.
+acct_reset_sent	Jika ada akun untuk email itu, tautan atur ulang sedang dikirim. Periksa kotak masuk Anda.
+acct_another_method	cara lain
+acct_exists_via	Akun untuk {email} sudah ada lewat {method}. Masuk dengan cara itu dulu, lalu tautkan penyedia ini dari halaman akun Anda.
+acct_enter_current_pw	Masukkan kata sandi Anda saat ini.
+acct_relogin_retry	Keluar lalu masuk lagi, kemudian coba ulang.
+acct_pw_mismatch	Kata sandi baru dan konfirmasinya tidak cocok.
+acct_pw_updated	Kata sandi diperbarui.
+acct_enter_email_pw	Masukkan email untuk masuk dengan kata sandi.
+acct_pw_added	Kata sandi ditambahkan. Sekarang Anda juga bisa masuk dengan email.
+acct_method_linked	Cara masuk ditautkan.
+acct_phone_linked	Telepon ditautkan ke akun ini.
+acct_verify_sent	Email verifikasi terkirim — periksa kotak masuk Anda.
+shop_pricing_soon	Harga segera hadir
+shop_request_quote	Minta penawaran
+shop_add_to_cart	Tambah ke keranjang
+shop_notify_later	Beri tahu saya nanti
+shop_included	Termasuk
+shop_in_cart	{plan} ada di keranjang Anda.
+shop_remove	Hapus
+shop_cart_is_empty	Keranjang kosong.
+shop_prices_unpublished	Harga swalayan untuk produk ini belum diterbitkan. Minta penawaran Khusus atau periksa lagi nanti.
+shop_cart_cleared	Keranjang dikosongkan.
+plan_free_title	Gratis selamanya
+plan_free_blurb	Produk lokal lengkap di perangkat Anda. Tanpa biaya cloud.
+plan_steady_blurb	Cloud langsung · 10 GB · bandwidth lebih rendah
+plan_swift_blurb	Cloud langsung · 25 GB · bandwidth menengah
+plan_priority_blurb	Cloud langsung · 50 GB · bandwidth standar tertinggi
+plan_custom_title	Khusus
+plan_custom_blurb	Kuota & bandwidth sesuai kesepakatan. Penawaran bisa di bawah Steady atau di atas Priority.
+boot_aria	Memuat Moklanjo
+boot_line_desk	Daftarkan. Beri label. Serahkan. Lacak. Selesaikan.
+boot_line_offline	Satu konter kurir, dengan atau tanpa internet
+boot_line_books	Pihak, pembukuan, COD, label, dan pelacakan
+boot_loading	Memuat…
+boot_loading_percent	Memuat {percent}%
+boot_starting	Memulai…
+boot_slow	Koneksi yang lambat bisa memakan waktu sedikit lebih lama.
+boot_failed_network	Halaman ini tidak dapat dimuat. Periksa koneksi Anda.
+boot_failed_status	Halaman ini tidak dapat dimuat ({status}).
+boot_failed_start	Halaman ini tidak dapat dimulai.
+boot_no_webgl	Halaman ini memerlukan WebGL, yang dinonaktifkan di peramban ini.
+boot_reload	Muat ulang
+lang_search_placeholder	Cari {n} bahasa…
+lang_search_label	Cari bahasa
+lang_no_match	Tidak ada yang cocok

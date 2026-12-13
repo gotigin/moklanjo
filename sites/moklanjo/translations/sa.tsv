@@ -1,0 +1,271 @@
+# Sanskrit — संस्कृतम् (sa). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	उदाहरणम्
+length	दैर्घ्यम्
+download_free	निःशुल्कम् अवतारयन्तु
+whatsapp_for_a_demo	प्रदर्शनाय WhatsApp कुर्वन्तु
+free_on_android_windows_and	Android, Windows, Linux इत्येतेषु निःशुल्कम्।
+courier_operating_system	कूरियर-सञ्चालन-तन्त्रम्
+parcel_journey	पोटलिकायाः यात्रा
+walk_in	प्रत्यक्षागमनम्
+weigh	तोलनम्
+price	मूल्यम्
+label	नामपत्रम्
+hand_over	समर्पणम्
+track	अनुसरणम्
+offline	अन्तर्जालरहितम्
+start	आरभन्ताम्
+moklanjo_courier_operating_system	MOKLANJO · कूरियर-सञ्चालन-तन्त्रम्
+book_move_and_settle_every	प्रत्येकां पोटलिकां पञ्जीकुर्वन्तु, प्रेषयन्तु, लेखां समापयन्तु च — स्वोपकरणेषु एकं कूरियर OS।
+parties_books_cod_labels_awb	पार्टी, लेखाः, COD, नामपत्राणि, AWB सङ्ग्रहाः, अनुसरणम्, दूताः, देयकव्यवस्था च — काउण्टर् तः लेखासमाप्तिपर्यन्तं सम्पूर्णं चक्रम्, अन्तर्जालेन सह वा विना वा। भवतः उपकरणेषु निःशुल्कम्।
+the_walk_in_loop	प्रत्यक्षागमन-चक्रम्
+actual_and_volumetric_side_by	वास्तविकं घनफलीयं च, पार्श्वे पार्श्वे।
+charge	शुल्कम्
+your_rate_card_cash_or	भवतः दरपत्रम्, नगदं खाता वा।
+next_booking	अग्रिमं प्रेषणम्
+one_tap_clears_the_counter	एकेन स्पर्शेन काउण्टर् अग्रिमाय आगन्तुकाय रिक्तं भवति।
+scroll_the_parcel_journey_rail	सरन्तु — उपरितनी पोटलिकायात्रा-पट्टिका कथायां भवन्तः कुत्र सन्ति इति दर्शयति।
+n_2_weigh_it_right	2 · सम्यक् तोलयन्तु
+actual_or_volumetric_whichever_is	वास्तविकं घनफलीयं वा — यत् अधिकं, भवतः नियमेन पूर्णाङ्कितम्।
+try_a_box	एकां मञ्जूषां परीक्षन्ताम्
+domestic	देशीयम्
+international	अन्ताराष्ट्रियम्
+breadth	विस्तारः
+height	औन्नत्यम्
+weight_on_the_scale	तुलायां भारः
+chargeable_weight	शुल्कयोग्यः भारः
+the_box_s_size_sets	मञ्जूषायाः आकारः शुल्कं निर्धारयति।
+higher_of_the_two_rounded	द्वयोः यत् अधिकम्, अग्रिमं 0.5 kg यावत् वर्धितम्।
+in_the_app_the_divisor	अनुप्रयोगे भाजकः, पूर्णाङ्कनसोपानं, भवतः एककानि (cm अथवा इञ्च्, kg अथवा lb) च आपणेन एव निर्धार्यन्ते। अन्ताराष्ट्रियम् इति चिप् सेटिंग्स् अस्पृष्ट्वा एकस्मै प्रेषणाय ÷6000 करोति।
+n_3_price_it	3 · मूल्यं निर्धारयन्तु
+your_rate_cards_your_party	भवतः दरपत्राणि, भवतः पार्टी-दराः — प्रत्येकस्मिन् डॉकेट् मध्ये भवतः लाभांशः च।
+rate_card	दरपत्रम्
+zone_service	क्षेत्रम् · सेवा
+first_0_5_kg	प्रथमम् 0.5 kg
+each_0_5_kg	प्रत्येकम् 0.5 kg
+local_surface	स्थानीयम् · भूमार्गः
+within_state_express	राज्यान्तः · त्वरितम्
+metro_air	महानगरम् · वायुमार्गः
+zone_service_weight_slab	क्षेत्रम् × सेवा × भारस्तरः
+first_slab_and_each_extra	प्रथमः स्तरः प्रत्येकः अतिरिक्तस्तरः च, क्षेत्रं सेवां च अनुसृत्य।
+a_consignor_s_own_card	प्रेषकस्य स्वदरपत्रम्
+regular_senders_get_their_rates	नियमितप्रेषकाः स्वदरान् प्राप्नुवन्ति; अन्येभ्यः सर्वेभ्यः पूर्वनिर्धारितं दरपत्रम्।
+margin_at_the_desk	काउण्टर् मध्ये एव लाभांशः
+your_sell_price_against_the	वाहकमूल्येन सह तुलितं भवतः विक्रयमूल्यम्, प्रत्येकस्मिन् डॉकेट् मध्ये।
+n_4_label_it	4 · नामपत्रं योजयन्तु
+awb_from_your_own_number	भवतः स्वसङ्ख्यासङ्ग्रहात् AWB। नामपत्रम्, स्कैन्, अन्वेषणम्।
+number_pools_per_carrier	प्रतिवाहकं सङ्ख्यासङ्ग्रहाः
+enter_each_carrier_s_start	प्रत्येकस्य वाहकस्य आरम्भ–अन्त-शृङ्खलाम् एकवारं लिखन्तु; प्रत्येकं प्रेषणम् अग्रिमां सङ्ख्यां गृह्णाति।
+code_128_labels	Code 128 नामपत्राणि
+the_awb_goes_on_the	AWB मञ्जूषायां बारकोड् रूपेण सरलाङ्करूपेण च तिष्ठति।
+scan_to_find	अन्वेषणाय स्कैन् कुर्वन्तु
+scan_a_label_to_open	नामपत्रं स्कैन् कृत्वा तस्य डॉकेट् उद्घाटयन्तु, कार्यं च कुर्वन्तु।
+n_5_hand_over	5 · समर्पणम्
+hand_it_to_a_carrier	वाहकाय यच्छन्तु, अथवा स्वदूतं प्रेषयन्तु। समानं तन्त्रम्।
+into_a_carrier_bag	वाहकस्य स्यूते
+the_manifest_holds_exactly_the	सूचीपत्रे भवद्भिः चिताः पोटलिकाः एव तिष्ठन्ति — सर्वाः, अथवा एकापि न। अन्येन वाहकेन पञ्जीकृता पोटलिका अस्मिन् स्यूते प्रवेष्टुं न शक्नोति।
+onto_your_own_rider_s	स्वदूतस्य परिक्रमायाम्
+pick_the_parcels_print_the	पोटलिकाः चिन्वन्तु, परिक्रमापत्रं मुद्रयन्तु, दूतः तस्मिन् एव अनुप्रयोगे दूतविधौ कार्यं करोति — समर्पणप्रमाणेन सह।
+n_6_track_and_prove	6 · अनुसरणं प्रमाणं च
+every_move_recorded_and_only	प्रत्येका गतिः लिखिता — युक्तियुक्ताः गतयः एव।
+booked	पञ्जीकृतम्
+with_carrier	वाहकस्य हस्ते
+out_for_delivery	समर्पणार्थं बहिः
+delivered	समर्पितम्
+booked_with_carrier_out_for	पञ्जीकृतम् → वाहकस्य हस्ते → समर्पणार्थं बहिः → समर्पितम्
+failed	विफलम्
+reason_out_again_or_return	→ कारणम् → पुनः बहिः, अथवा प्रेषकं प्रति प्रत्यावर्तनम्।
+impossible_moves_refused	असम्भवाः गतयः निषिद्धाः
+delivered_returned_and_cancelled	समर्पितम्, प्रत्यावर्तितम्, निरस्तं च — एतानि अन्तिमानि।
+proof_of_delivery	समर्पण-प्रमाणम्
+a_photo_and_the_receiver	डॉकेट् मध्ये एकं चित्रं प्राप्तकर्तुः हस्ताक्षरं च।
+failed_deliveries	विफलानि समर्पणानि
+reasons_attempts_out_again_or	कारणानि, प्रयत्नाः, पुनः बहिः, अथवा प्रेषकं प्रति प्रत्यागमनम्।
+n_7_money_comes_home	7 · धनं गृहम् आगच्छति
+cod_you_can_see_expected	दृश्यं COD: अपेक्षितम्, समर्पितम्, प्रत्येकस्मै प्रेषकाय देयम्।
+rider_cash_end_of_run	परिक्रमान्ते दूतस्य नगदम्
+rider	दूतः
+expected	अपेक्षितम्
+handed_in	समर्पितम्
+a_14_drops	A · 14 समर्पणानि
+b_9_drops	B · 9 समर्पणानि
+short_200_on_rider_b	दूते B ₹ 200 न्यूनम् — नाम्ना उक्तम्, योगफले न नष्टम्।
+cod_register	COD पञ्जी
+collected_against_paid_out_per	सङ्गृहीतं प्रदत्तं च, प्रतिप्रेषकम्, धनप्रेषणसमूहैः सह।
+rider_settlement	दूतस्य लेखासमाप्तिः
+expected_against_handed_in_and	अपेक्षितं समर्पितं च, आयोगपत्रं च।
+books_that_close	समाप्यमानाः लेखाः
+day_book_month_bill_per	दैनिकलेखा, प्रतिखाता मासिकं देयकम्, भवतः लेखाकाराय GST सारांश-CSV च।
+n_8_internet_down	8 · अन्तर्जालं नास्ति?
+keep_booking	प्रेषणं निरन्तरं कुर्वन्तु।
+booking_labels_scanning_cod_and	प्रेषणम्, नामपत्राणि, स्कैनिङ्ग्, COD, लेखाः च — सर्वं भवतः उपकरणेषु चलति। अन्तर्जालं गच्छति चेत् काउण्टर् मध्ये किमपि तत् न प्रतीक्षते।
+office_router_no_internet	कार्यालय-रूटर्: अन्तर्जालं नास्ति
+desk_still_booking	काउण्टर्: प्रेषणं प्रचलति
+second_counter_and_rider_phone	द्वितीयं काउण्टर् दूतस्य दूरभाषः च: कार्यालयस्य Wi-Fi मध्ये संयुक्तौ
+free_forever_on_your_devices	भवतः उपकरणेषु सर्वदा निःशुल्कम्
+nothing_per_rider_user_or	दूतम्, उपयोक्तारम्, पोटलिकां वा प्रति किमपि न। ऐच्छिकः Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/वर्षम्, करं विना — /shop।
+n_9_start	9 · आरभन्ताम्
+one_courier_os_your_parcels	एकं कूरियर OS। भवतः पोटलिकाः। भवतः लेखाः।
+moklanjo_is_a_complete_courier	Moklanjo Kumkaj अन्तर्गतं सम्पूर्णं कूरियर-सञ्चालन-तन्त्रम् अस्ति — Android, Windows, Linux च। दूताः तम् एव अनुप्रयोगं दूतविधौ प्रयुञ्जते।
+trademark	व्यापारचिह्नम्
+memon_for_find_it_pronounced	मेमन्-भाषायां “अन्विष्यतु” · उच्चारणं गो-टी-गीन्
+company	संस्था
+brand	ब्राण्ड्
+concrete_business_operating_system	वास्तविककार्याय व्यापार-सञ्चालन-तन्त्र-अनुप्रयोगाः
+product	उत्पादः
+courier_operating_system_under	Kumkaj अन्तर्गतं कूरियर-सञ्चालन-तन्त्रम्
+privacy	गोपनीयता
+terms	नियमाः
+cancellation	निरसन-नीतिः
+cloud_shop	मेघ-आपणम्
+account	खाता
+weigh_it_right	सम्यक् तोलनम्
+price_it	मूल्यनिर्धारणम्
+label_it	नामपत्रयोजनम्
+track_and_prove	अनुसरणं प्रमाणं च
+money_comes_home	धनं गृहम् आगच्छति
+internet_down	अन्तर्जालं नास्ति
+bead_hand	समर्पणम्
+bead_offline_short	निर्जालम्
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	तुलायाम्: {kg} kg
+weight_scale_wins	तुलायाः भारः शुल्कं निर्धारयति।
+cta_installers_note	प्रत्येकं संस्थापनसङ्कुलं शुद्धयन्त्रे संस्थापनपरीक्षायाम् उत्तीर्णं भवति चेत् अत्र आगमिष्यति। तावत् WhatsApp मध्ये प्रदर्शनं याचन्ताम्।
+cta_whatsapp_soon	WhatsApp प्रदर्शनरेखा शीघ्रम् उद्घटिष्यते। भवतः सन्देशः एवं भविष्यति: “{message}”।
+acct_page_title	खाता — Moklanjo
+acct_lede	जालस्थलाय अनुप्रयोगेभ्यः च एका खाता — नूतनाः वा पुनरागताः वा, समानं प्रपत्रम्।
+acct_email	ईपत्रम्
+acct_name_optional	नाम (ऐच्छिकम्)
+acct_password	गुप्तशब्दः
+acct_continue	निरन्तरं कुर्वन्तु
+acct_forgot	गुप्तशब्दं विस्मृतवन्तः?
+acct_reset_hint	वयं पुनःस्थापन-लिङ्कम् ईपत्रेण प्रेषयिष्यामः। येन सङ्केतेन पञ्जीकृतवन्तः तम् एव प्रयुञ्जताम्।
+acct_send_reset	पुनःस्थापन-लिङ्कं प्रेषयन्तु
+acct_cancel	निरस्यन्तु
+acct_or_continue	अथवा अनेन निरन्तरं कुर्वन्तु
+acct_phone	दूरभाषः
+acct_mobile	चलदूरभाष-सङ्ख्या
+acct_send_sms	SMS सङ्केतं प्रेषयन्तु
+acct_sms_code	SMS सङ्केतः
+acct_sms_expired	एसएमएस सत्रं समाप्तम् — नूतनं सङ्केतं याचत।
+acct_auth_timeout	प्रवेश-सेवाभिः सह सम्पर्कः न अभवत्। अन्तर्जाल-सम्पर्कं परीक्ष्य पृष्ठं नवीकुर्वन्तु।
+acct_confirm_code	सङ्केतं पुष्टीकुर्वन्तु
+acct_signed_in	प्रविष्टम्
+acct_signed_in_as	एतेन रूपेण प्रविष्टम्
+acct_status	स्थितिः
+acct_sign_in_methods	प्रवेश-विधयः
+acct_cloud_username	मेघ-उपयोक्तृनाम
+acct_plan	योजना
+acct_resend_verify	सत्यापन-ईपत्रं पुनः प्रेषयन्तु
+acct_sign_out	निर्गमनम्
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	वर्तमानः गुप्तशब्दः
+acct_email_for_password	गुप्तशब्द-प्रवेशाय ईपत्रम्
+acct_new_password	नूतनः गुप्तशब्दः
+acct_confirm_new_password	नूतनं गुप्तशब्दं पुष्टीकुर्वन्तु
+acct_add_way	प्रवेशाय अन्यं विधिं योजयन्तु
+acct_link_hint	विधीन् एकस्यां खातायां संयोजयन्तु, येन एकः विफलः चेत् अपि प्रवेशं पुनः प्राप्नुयुः।
+acct_link_google	Google संयोजयन्तु
+acct_link_microsoft	Microsoft संयोजयन्तु
+acct_link_github	GitHub संयोजयन्तु
+acct_link_phone	दूरभाषं संयोजयन्तु
+acct_send_sms_link	संयोजनाय SMS प्रेषयन्तु
+acct_confirm_link_phone	पुष्टीकृत्य दूरभाषं संयोजयन्तु
+shop_page_title	आपणम् — Moklanjo
+shop_lede	वार्षिकाः मेघयोजनाः — करः चेकआउट् समये योज्यते। भवतः स्वोपकरणेषु सम्पूर्णः Moklanjo अनुप्रयोगः सर्वदा निःशुल्कः, विज्ञापनैः विना।
+shop_cart	कार्ट्
+shop_cart_empty_hint	भवतः कार्ट् रिक्तम्। Steady, Swift, Priority वा योजयन्तु।
+shop_checkout	चेकआउट्
+shop_clear	मार्जयन्तु
+shop_checkout_hint	चेकआउट् भवन्तं खातायां प्रवेशयति, ततः भुगतानम् आरभते।
+acct_billing_hint	वार्षिकाः योजनाः — चेकआउट् समये द्वारमार्गः करं योजयति। स्थानीयः उपयोगः सर्वदा निःशुल्कः। अनुकूलितं मूल्योद्धरणम् (Steady तः न्यूनं Priority तः अधिकं वा भवितुम् अर्हति)।
+shop_cloud_plans	मेघ-योजनाः
+acct_federated	संघीय-प्रवेशः
+acct_err_invalid_email	शुद्धम् ईपत्र-सङ्केतं लिखन्तु।
+acct_err_weak_password	न्यूनातिन्यूनं 6 अक्षराणां गुप्तशब्दं प्रयुञ्जताम्।
+acct_err_wrong_password	अशुद्धः गुप्तशब्दः।
+acct_err_invalid_credential	ईपत्रं गुप्तशब्दः वा अशुद्धः।
+acct_err_popup_closed	प्रवेश-गवाक्षः पिहितः।
+acct_err_popup_cancelled	प्रवेशः निरस्तः अभवत्।
+acct_err_unauthorized_domain	एतत् डोमेन् Firebase Auth कृते अधिकृतं नास्ति।
+acct_err_method_disabled	अयं प्रवेशविधिः अद्यापि सक्रियः नास्ति।
+acct_err_too_many	अत्यधिकाः प्रयत्नाः। पश्चात् पुनः प्रयतन्ताम्।
+acct_err_phone_format	देशसङ्केतेन सह पूर्णां दूरभाषसङ्ख्यां लिखन्तु (यथा +91…)।
+acct_err_sms_code	सः SMS सङ्केतः अशुद्धः कालातीतः वा।
+acct_err_no_account	तेन ईपत्रेण खाता नास्ति। नूतनां कर्तुं निरन्तरं कुर्वन्तु, अथवा अन्यं विधिं प्रयुञ्जताम्।
+acct_err_recent_login	सुरक्षायै पुनः प्रविशन्तु, ततः इदं परिवर्तनं पुनः कुर्वन्तु।
+acct_err_credential_in_use	सः प्रवेशविधिः पूर्वमेव अन्यया खातया प्रयुज्यते।
+acct_err_email_in_use	तत् ईपत्रं पूर्वमेव अन्यया खातया प्रयुज्यते।
+acct_err_already_linked	सः विधिः पूर्वमेव अस्यां खातायां संयुक्तः।
+acct_err_exists_other_method	अनेन ईपत्रेण अन्येन प्रवेशविधिना खाता पूर्वमेव अस्ति। प्रथमं तेन विधिना प्रविशन्तु, ततः स्वखातापृष्ठात् इमं संयोजयन्तु।
+acct_err_generic	कश्चित् दोषः अभवत्।
+acct_method_password	ईपत्रं गुप्तशब्दः च
+acct_pw_hint_change	भवतः गुप्तशब्दं परिवर्तयन्तु। वर्तमानेन गुप्तशब्देन पुष्टीकर्तव्यम्।
+acct_pw_hint_add	गुप्तशब्दं योजयन्तु येन ईपत्रेण अपि प्रवेष्टुं शक्नुयुः (कोऽपि प्रदाता अनुपलब्धः चेत् उपयोगी)।
+acct_pw_change	गुप्तशब्दं परिवर्तयन्तु
+acct_pw_add	गुप्तशब्दं योजयन्तु
+acct_billing_off	मेघ-API मध्ये देयकव्यवस्था अद्यापि सक्रिया नास्ति।
+price_quote	मूल्योद्धरणम्
+price_per_year	₹{amount}/वर्षम्, करं विना
+acct_pay_received	भुगतानं प्राप्तम् — भवतः योजना नवीक्रियते…
+acct_pay_declined	भुगतानम् अस्वीकृतं विफलं वा
+acct_pay_failed_detail	{detail}। भवतः योजना न परिवर्तिता।
+acct_checkout_closed	चेकआउट् पिहितम् — किमपि भुगतानं न पूर्णम्। भवतः योजना अपरिवर्तिता।
+acct_checkout_failed	चेकआउट् विफलम्
+acct_pay_with	{provider} द्वारा भुगतानं कुर्वन्तु
+acct_plan_until	{plan} · {date} पर्यन्तम्
+acct_unavailable	अनुपलब्धम्
+acct_continue_hint	ईपत्रेण, प्रदात्रा, दूरभाषेण वा निरन्तरं कुर्वन्तु।
+acct_signed_in_fallback	(प्रविष्टम्)
+acct_email_verified	ईपत्रं सत्यापितम्
+acct_email_unverified	ईपत्रम् अद्यापि असत्यापितम् — स्व-इनबॉक्स् पश्यन्तु
+acct_signed_in_phone	दूरभाषेण प्रविष्टम्
+acct_none_listed	अद्यापि किमपि न सूचीकृतम्
+acct_signed_in_status	भवान् प्रविष्टः अस्ति।
+acct_created	खाता निर्मिता। यदा शक्नुवन्ति तदा सत्यापनाय स्व-ईपत्रं पश्यन्तु।
+acct_reset_sent	तस्य ईपत्रस्य खाता अस्ति चेत्, पुनःस्थापन-लिङ्कम् आगच्छति। स्व-इनबॉक्स् पश्यन्तु।
+acct_another_method	अन्यः विधिः
+acct_exists_via	{email} कृते खाता {method} द्वारा पूर्वमेव अस्ति। प्रथमं तथा प्रविशन्तु, ततः स्वखातापृष्ठात् इमं प्रदातारं संयोजयन्तु।
+acct_enter_current_pw	भवतः वर्तमानं गुप्तशब्दं लिखन्तु।
+acct_relogin_retry	निर्गम्य पुनः प्रविशन्तु, ततः पुनः प्रयतन्ताम्।
+acct_pw_mismatch	नूतनः गुप्तशब्दः तस्य पुष्टिः च समानौ न स्तः।
+acct_pw_updated	गुप्तशब्दः नवीकृतः।
+acct_enter_email_pw	गुप्तशब्द-प्रवेशाय एकम् ईपत्रं लिखन्तु।
+acct_pw_added	गुप्तशब्दः योजितः। इदानीम् ईपत्रेण अपि प्रवेष्टुं शक्नुवन्ति।
+acct_method_linked	प्रवेशविधिः संयुक्तः।
+acct_phone_linked	दूरभाषः अस्यां खातायां संयुक्तः।
+acct_verify_sent	सत्यापन-ईपत्रं प्रेषितम् — स्व-इनबॉक्स् पश्यन्तु।
+shop_pricing_soon	मूल्यानि शीघ्रम् आगमिष्यन्ति
+shop_request_quote	मूल्योद्धरणं याचन्ताम्
+shop_add_to_cart	कार्ट् मध्ये योजयन्तु
+shop_notify_later	पश्चात् मां सूचयन्तु
+shop_included	अन्तर्भूतम्
+shop_in_cart	{plan} भवतः कार्ट् मध्ये अस्ति।
+shop_remove	अपसारयन्तु
+shop_cart_is_empty	कार्ट् रिक्तम्।
+shop_prices_unpublished	अस्य उत्पादस्य स्वयंक्रय-मूल्यानि अद्यापि न प्रकाशितानि। अनुकूलितं मूल्योद्धरणं याचन्ताम्, अथवा पश्चात् पुनः पश्यन्तु।
+shop_cart_cleared	कार्ट् मार्जितम्।
+plan_free_title	सर्वदा निःशुल्कम्
+plan_free_blurb	भवतः उपकरणेषु सम्पूर्णः स्थानीयः उत्पादः। मेघशुल्कं नास्ति।
+plan_steady_blurb	सजीवः मेघः · 10 GB · न्यून-बैण्ड्विड्थ्
+plan_swift_blurb	सजीवः मेघः · 25 GB · मध्यम-बैण्ड्विड्थ्
+plan_priority_blurb	सजीवः मेघः · 50 GB · उच्चतम-मानक-बैण्ड्विड्थ्
+plan_custom_title	अनुकूलितम्
+plan_custom_blurb	सम्मतः कोटा बैण्ड्विड्थ् च। मूल्योद्धरणं Steady तः न्यूनं Priority तः अधिकं वा भवितुम् अर्हति।
+boot_aria	Moklanjo आरोप्यते
+boot_line_desk	पञ्जीकुर्वन्तु। नामपत्रं योजयन्तु। समर्पयन्तु। अनुसरन्तु। लेखां समापयन्तु।
+boot_line_offline	एकमेव कूरियर्-काउण्टर्, अन्तर्जालेन सह वा विना वा
+boot_line_books	पार्टी, लेखाः, COD, नामपत्राणि, अनुसरणं च
+boot_loading	आरोप्यते…
+boot_loading_percent	आरोप्यते {percent}%
+boot_starting	आरभ्यते…
+boot_slow	मन्दे सम्पर्के किञ्चित् अधिकः कालः अपेक्ष्येत।
+boot_failed_network	इदं पृष्ठम् आरोपयितुं न अशक्यत। सम्पर्कं परीक्षन्ताम्।
+boot_failed_status	इदं पृष्ठम् आरोपयितुं न अशक्यत ({status})।
+boot_failed_start	इदं पृष्ठम् आरब्धुं न अशक्यत।
+boot_no_webgl	अस्य पृष्ठस्य कृते WebGL आवश्यकम्, किन्तु अस्मिन् ब्राउजरे तत् निष्क्रियीकृतम् अस्ति।
+boot_reload	पुनः आरोपयन्तु
+lang_search_placeholder	{n} भाषासु अन्विष्यन्तु…
+lang_search_label	भाषाः अन्विष्यन्तु
+lang_no_match	किमपि अनुरूपं नास्ति

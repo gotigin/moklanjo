@@ -1,0 +1,271 @@
+# French — Français (fr). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Exemple
+length	Longueur
+download_free	Télécharger gratuitement
+whatsapp_for_a_demo	Démo sur WhatsApp
+free_on_android_windows_and	Gratuit sur Android, Windows et Linux.
+courier_operating_system	système d'exploitation pour coursiers
+parcel_journey	LE PARCOURS DU COLIS
+walk_in	Client au guichet
+weigh	Peser
+price	Prix
+label	Étiquette
+hand_over	Remise
+track	Suivi
+offline	Hors ligne
+start	Démarrer
+moklanjo_courier_operating_system	MOKLANJO · SYSTÈME D'EXPLOITATION POUR COURSIERS
+book_move_and_settle_every	Enregistrez, acheminez et réglez chaque colis — un seul système de messagerie sur vos propres appareils.
+parties_books_cod_labels_awb	Tiers, comptes, contre-remboursement, étiquettes, plages de numéros AWB, suivi, livreurs et facturation — la boucle complète du comptoir au règlement, avec ou sans internet. Gratuit sur vos appareils.
+the_walk_in_loop	LA BOUCLE DU GUICHET
+actual_and_volumetric_side_by	Poids réel et volumétrique, côte à côte.
+charge	Frais
+your_rate_card_cash_or	Votre grille tarifaire, en espèces ou en compte.
+next_booking	Enregistrement suivant
+one_tap_clears_the_counter	Une touche libère le comptoir pour le client suivant.
+scroll_the_parcel_journey_rail	Faites défiler — le rail du parcours du colis en haut indique où vous en êtes de l'histoire.
+n_2_weigh_it_right	2 · PESEZ JUSTE
+actual_or_volumetric_whichever_is	Réel ou volumétrique — le plus élevé des deux, arrondi à votre façon.
+try_a_box	Essayez un carton
+domestic	National
+international	À l'étranger
+breadth	Largeur
+height	Hauteur
+weight_on_the_scale	Poids sur la balance
+chargeable_weight	POIDS TAXABLE
+the_box_s_size_sets	La taille du carton fixe les frais.
+higher_of_the_two_rounded	Le plus élevé des deux, arrondi au 0,5 kg supérieur.
+in_the_app_the_divisor	Dans l'application, le diviseur, le pas d'arrondi et vos unités (cm ou pouces, kg ou lb) sont réglés par la boutique. La puce « À l'étranger » bascule ÷6000 pour un seul envoi sans toucher aux Réglages.
+n_3_price_it	3 · FIXEZ LE PRIX
+your_rate_cards_your_party	Vos grilles tarifaires, vos prix par client — et votre marge sur chaque bordereau.
+rate_card	Grille tarifaire
+zone_service	Zone · prestation
+first_0_5_kg	Premiers 0,5 kg
+each_0_5_kg	Chaque 0,5 kg
+local_surface	Local · Terrestre
+within_state_express	Dans l'État · Express
+metro_air	Métropole · Aérien
+zone_service_weight_slab	Zone × prestation × tranche de poids
+first_slab_and_each_extra	Première tranche et chaque tranche supplémentaire, par zone et par prestation.
+a_consignor_s_own_card	La grille propre d'un expéditeur
+regular_senders_get_their_rates	Les expéditeurs réguliers ont leurs tarifs ; la grille par défaut couvre tous les autres.
+margin_at_the_desk	La marge au guichet
+your_sell_price_against_the	Votre prix de vente face au prix du transporteur, sur chaque bordereau.
+n_4_label_it	4 · ÉTIQUETEZ
+awb_from_your_own_number	AWB issus de vos propres plages de numéros. Étiqueter, scanner, retrouver.
+number_pools_per_carrier	Plages de numéros par transporteur
+enter_each_carrier_s_start	Saisissez une fois la série début–fin de chaque transporteur ; chaque envoi prend le numéro suivant.
+code_128_labels	Étiquettes Code 128
+the_awb_goes_on_the	L'AWB figure sur le carton en code-barres et en chiffres lisibles.
+scan_to_find	Scanner pour retrouver
+scan_a_label_to_open	Scannez une étiquette pour ouvrir son bordereau et agir.
+n_5_hand_over	5 · REMETTEZ
+hand_it_to_a_carrier	Confiez-le à un transporteur ou envoyez votre propre livreur. Même système.
+into_a_carrier_bag	Dans un sac transporteur
+the_manifest_holds_exactly_the	Le manifeste contient exactement les colis choisis — tous ou aucun. Un colis enregistré chez un autre transporteur ne peut pas se glisser dans ce sac.
+onto_your_own_rider_s	Dans la tournée de votre livreur
+pick_the_parcels_print_the	Choisissez les colis, imprimez la feuille de tournée, et le livreur travaille dans la même application en mode livreur — preuve de livraison comprise.
+n_6_track_and_prove	6 · SUIVEZ ET PROUVEZ
+every_move_recorded_and_only	Chaque mouvement est enregistré — et seulement ceux qui ont du sens.
+booked	Enregistré
+with_carrier	Chez le transporteur
+out_for_delivery	En cours de livraison
+delivered	Livré
+booked_with_carrier_out_for	Enregistré → Chez le transporteur → En cours de livraison → Livré
+failed	Échec
+reason_out_again_or_return	→ motif → nouvelle sortie, ou retour à l'expéditeur.
+impossible_moves_refused	Mouvements impossibles refusés
+delivered_returned_and_cancelled	Livré, retourné et annulé sont définitifs.
+proof_of_delivery	Preuve de livraison
+a_photo_and_the_receiver	Une photo et la signature du destinataire sur le bordereau.
+failed_deliveries	Livraisons échouées
+reasons_attempts_out_again_or	Motifs, tentatives, nouvelle sortie ou retour à l'expéditeur.
+n_7_money_comes_home	7 · L'ARGENT RENTRE
+cod_you_can_see_expected	Un contre-remboursement visible : attendu, remis, dû à chaque expéditeur.
+rider_cash_end_of_run	Espèces du livreur, fin de tournée
+rider	Livreur
+expected	Attendu
+handed_in	Remis
+a_14_drops	A · 14 livraisons
+b_9_drops	B · 9 livraisons
+short_200_on_rider_b	Manque de ₹ 200 chez le livreur B — nommé, pas perdu dans un total.
+cod_register	Registre des contre-remboursements
+collected_against_paid_out_per	Encaissé face au reversé, par expéditeur, avec lots de virements.
+rider_settlement	Règlement des livreurs
+expected_against_handed_in_and	Attendu face au remis, et le bon de commission.
+books_that_close	Des comptes qui se bouclent
+day_book_month_bill_per	Livre du jour, facture mensuelle par compte et récapitulatif GST en CSV pour votre comptable.
+n_8_internet_down	8 · INTERNET EN PANNE ?
+keep_booking	Continuez d'enregistrer.
+booking_labels_scanning_cod_and	Enregistrement, étiquettes, scan, contre-remboursement et comptes tournent tous sur vos appareils. Quand internet tombe, rien au comptoir ne l'attend.
+office_router_no_internet	Routeur du bureau : pas d'internet
+desk_still_booking	Guichet : enregistre toujours
+second_counter_and_rider_phone	Deuxième comptoir et téléphone du livreur : connectés via le Wi-Fi du bureau
+free_forever_on_your_devices	Gratuit pour toujours sur vos appareils
+nothing_per_rider_user_or	Rien par livreur, utilisateur ou colis. Kumkaj Cloud en option : Steady ₹6k · Swift ₹14k · Priority ₹28k/an HT — /shop.
+n_9_start	9 · DÉMARREZ
+one_courier_os_your_parcels	Un système de messagerie. Vos colis. Vos comptes.
+moklanjo_is_a_complete_courier	Moklanjo est un système d'exploitation complet pour coursiers, sous Kumkaj — Android, Windows et Linux. Les livreurs utilisent la même application en mode livreur.
+trademark	MARQUE DÉPOSÉE
+memon_for_find_it_pronounced	« Trouve-le » en memon · se prononce go-tee-geen
+company	SOCIÉTÉ
+brand	MARQUE
+concrete_business_operating_system	Applications concrètes de système d'exploitation pour entreprises
+product	PRODUIT
+courier_operating_system_under	Système d'exploitation pour coursiers, sous Kumkaj
+privacy	Confidentialité
+terms	Conditions
+cancellation	Résiliation
+cloud_shop	Boutique cloud
+account	Compte
+weigh_it_right	Pesez juste
+price_it	Fixez le prix
+label_it	Étiquetez
+track_and_prove	Suivez et prouvez
+money_comes_home	L'argent rentre
+internet_down	Internet en panne
+bead_hand	Remise
+bead_offline_short	Hors ligne
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Sur la balance : {kg} kg
+weight_scale_wins	Le poids sur la balance fixe les frais.
+cta_installers_note	Les installateurs seront publiés ici dès que chacun aura réussi une installation sur une machine vierge. D'ici là, demandez une démo sur WhatsApp.
+cta_whatsapp_soon	La ligne de démo WhatsApp ouvre bientôt. Votre message sera : « {message} ».
+acct_page_title	Compte — Moklanjo
+acct_lede	Un seul compte pour le site et les applications — le même formulaire, que vous soyez nouveau ou de retour.
+acct_email	E-mail
+acct_name_optional	Nom (facultatif)
+acct_password	Mot de passe
+acct_continue	Continuer
+acct_forgot	Mot de passe oublié ?
+acct_reset_hint	Nous vous enverrons un lien de réinitialisation par e-mail. Utilisez l'adresse avec laquelle vous vous êtes inscrit.
+acct_send_reset	Envoyer le lien de réinitialisation
+acct_cancel	Annuler
+acct_or_continue	ou continuer avec
+acct_phone	Téléphone
+acct_mobile	Numéro de mobile
+acct_send_sms	Envoyer le code SMS
+acct_sms_code	Code SMS
+acct_sms_expired	La session SMS a expiré : demandez un nouveau code.
+acct_auth_timeout	Impossible de joindre les services de connexion. Vérifiez votre connexion internet et actualisez la page.
+acct_confirm_code	Confirmer le code
+acct_signed_in	Connecté
+acct_signed_in_as	Connecté en tant que
+acct_status	Statut
+acct_sign_in_methods	Méthodes de connexion
+acct_cloud_username	Nom d'utilisateur cloud
+acct_plan	Formule
+acct_resend_verify	Renvoyer l'e-mail de vérification
+acct_sign_out	Se déconnecter
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Mot de passe actuel
+acct_email_for_password	E-mail pour la connexion par mot de passe
+acct_new_password	Nouveau mot de passe
+acct_confirm_new_password	Confirmer le nouveau mot de passe
+acct_add_way	Ajouter un autre moyen de connexion
+acct_link_hint	Liez plusieurs méthodes au même compte pour pouvoir récupérer l'accès si l'une échoue.
+acct_link_google	Lier Google
+acct_link_microsoft	Lier Microsoft
+acct_link_github	Lier GitHub
+acct_link_phone	Lier un téléphone
+acct_send_sms_link	Envoyer un SMS pour lier
+acct_confirm_link_phone	Confirmer et lier le téléphone
+shop_page_title	Boutique — Moklanjo
+shop_lede	Formules cloud annuelles — taxes ajoutées au paiement. L'application Moklanjo complète sur vos propres appareils reste gratuite pour toujours, sans publicité.
+shop_cart	Panier
+shop_cart_empty_hint	Votre panier est vide. Ajoutez Steady, Swift ou Priority.
+shop_checkout	Paiement
+shop_clear	Vider
+shop_checkout_hint	Le paiement vous connecte d'abord à votre Compte, puis lance le règlement.
+acct_billing_hint	Formules annuelles — taxes ajoutées au paiement par la passerelle. L'usage local reste gratuit pour toujours. Sur mesure, c'est un devis (peut être inférieur à Steady ou supérieur à Priority).
+shop_cloud_plans	Formules cloud
+acct_federated	Connexion fédérée
+acct_err_invalid_email	Saisissez une adresse e-mail valide.
+acct_err_weak_password	Utilisez un mot de passe d'au moins 6 caractères.
+acct_err_wrong_password	Mot de passe incorrect.
+acct_err_invalid_credential	E-mail ou mot de passe incorrect.
+acct_err_popup_closed	La fenêtre de connexion a été fermée.
+acct_err_popup_cancelled	La connexion a été annulée.
+acct_err_unauthorized_domain	Ce domaine n'est pas autorisé pour Firebase Auth.
+acct_err_method_disabled	Cette méthode de connexion n'est pas encore activée.
+acct_err_too_many	Trop de tentatives. Réessayez plus tard.
+acct_err_phone_format	Utilisez un numéro de téléphone complet avec l'indicatif du pays (p. ex. +91…).
+acct_err_sms_code	Ce code SMS est incorrect ou a expiré.
+acct_err_no_account	Aucun compte avec cet e-mail. Continuez pour en créer un, ou utilisez une autre méthode.
+acct_err_recent_login	Par sécurité, reconnectez-vous, puis réessayez cette modification.
+acct_err_credential_in_use	Cette méthode de connexion est déjà utilisée par un autre compte.
+acct_err_email_in_use	Cet e-mail est déjà utilisé par un autre compte.
+acct_err_already_linked	Cette méthode est déjà liée à ce compte.
+acct_err_exists_other_method	Un compte existe déjà avec cet e-mail, avec une autre méthode de connexion. Connectez-vous d'abord avec cette méthode, puis liez celle-ci depuis la page de votre compte.
+acct_err_generic	Une erreur s'est produite.
+acct_method_password	E-mail et mot de passe
+acct_pw_hint_change	Changez votre mot de passe. Vous confirmerez avec l'actuel.
+acct_pw_hint_add	Ajoutez un mot de passe pour pouvoir aussi vous connecter par e-mail (utile si un fournisseur est indisponible).
+acct_pw_change	Changer le mot de passe
+acct_pw_add	Ajouter un mot de passe
+acct_billing_off	La facturation n'est pas encore activée sur l'API cloud.
+price_quote	Devis
+price_per_year	₹{amount}/an HT
+acct_pay_received	Paiement reçu — actualisation de votre formule…
+acct_pay_declined	Le paiement a été refusé ou a échoué
+acct_pay_failed_detail	{detail}. Votre formule n'a pas changé.
+acct_checkout_closed	Paiement fermé — aucun paiement effectué. Votre formule est inchangée.
+acct_checkout_failed	Échec du paiement
+acct_pay_with	Payer avec {provider}
+acct_plan_until	{plan} · jusqu'au {date}
+acct_unavailable	Indisponible
+acct_continue_hint	Continuez avec un e-mail, un fournisseur ou un téléphone.
+acct_signed_in_fallback	(connecté)
+acct_email_verified	E-mail vérifié
+acct_email_unverified	E-mail pas encore vérifié — consultez votre boîte de réception
+acct_signed_in_phone	Connecté par téléphone
+acct_none_listed	Aucun pour l'instant
+acct_signed_in_status	Vous êtes connecté.
+acct_created	Compte créé. Consultez vos e-mails pour le vérifier dès que possible.
+acct_reset_sent	Si un compte existe pour cet e-mail, un lien de réinitialisation est en route. Consultez votre boîte de réception.
+acct_another_method	une autre méthode
+acct_exists_via	Un compte pour {email} existe déjà via {method}. Connectez-vous d'abord de cette façon, puis liez ce fournisseur depuis la page de votre compte.
+acct_enter_current_pw	Saisissez votre mot de passe actuel.
+acct_relogin_retry	Déconnectez-vous et reconnectez-vous, puis réessayez.
+acct_pw_mismatch	Le nouveau mot de passe et la confirmation ne correspondent pas.
+acct_pw_updated	Mot de passe mis à jour.
+acct_enter_email_pw	Saisissez un e-mail à utiliser pour la connexion par mot de passe.
+acct_pw_added	Mot de passe ajouté. Vous pouvez maintenant aussi vous connecter par e-mail.
+acct_method_linked	Méthode de connexion liée.
+acct_phone_linked	Téléphone lié à ce compte.
+acct_verify_sent	E-mail de vérification envoyé — consultez votre boîte de réception.
+shop_pricing_soon	Tarifs bientôt disponibles
+shop_request_quote	Demander un devis
+shop_add_to_cart	Ajouter au panier
+shop_notify_later	Me prévenir plus tard
+shop_included	Inclus
+shop_in_cart	{plan} est dans votre panier.
+shop_remove	Retirer
+shop_cart_is_empty	Le panier est vide.
+shop_prices_unpublished	Les prix en libre-service ne sont pas encore publiés pour ce produit. Demandez un devis sur mesure ou revenez plus tard.
+shop_cart_cleared	Panier vidé.
+plan_free_title	Gratuit pour toujours
+plan_free_blurb	Le produit local complet sur vos appareils. Aucuns frais de cloud.
+plan_steady_blurb	Cloud actif · 10 Go · bande passante réduite
+plan_swift_blurb	Cloud actif · 25 Go · bande passante moyenne
+plan_priority_blurb	Cloud actif · 50 Go · bande passante standard la plus élevée
+plan_custom_title	Sur mesure
+plan_custom_blurb	Quota et bande passante convenus. Le devis peut être inférieur à Steady ou supérieur à Priority.
+boot_aria	Chargement de Moklanjo
+boot_line_desk	Enregistrez. Étiquetez. Remettez. Suivez. Réglez.
+boot_line_offline	Un seul comptoir de messagerie, avec ou sans internet
+boot_line_books	Tiers, comptes, contre-remboursement, étiquettes et suivi
+boot_loading	Chargement…
+boot_loading_percent	Chargement {percent} %
+boot_starting	Démarrage…
+boot_slow	Avec une connexion lente, cela peut prendre un peu plus de temps.
+boot_failed_network	Impossible de charger cette page. Vérifiez votre connexion.
+boot_failed_status	Impossible de charger cette page ({status}).
+boot_failed_start	Impossible de démarrer cette page.
+boot_no_webgl	Cette page nécessite WebGL, qui est désactivé dans ce navigateur.
+boot_reload	Actualiser
+lang_search_placeholder	Rechercher parmi {n} langues…
+lang_search_label	Rechercher une langue
+lang_no_match	Aucune langue ne correspond

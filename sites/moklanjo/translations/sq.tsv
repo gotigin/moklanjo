@@ -1,0 +1,271 @@
+# Albanian — Shqip (sq). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Shembull
+length	Gjatësia
+download_free	Shkarkoje falas
+whatsapp_for_a_demo	Demonstrim në WhatsApp
+free_on_android_windows_and	Falas për Android, Windows dhe Linux.
+courier_operating_system	sistem operativ për korrierë
+parcel_journey	RRUGA E PAKOS
+walk_in	Klient në banak
+weigh	Peshimi
+price	Çmimi
+label	Etiketa
+hand_over	Dorëzimi
+track	Gjurmimi
+offline	Pa lidhje
+start	Fillimi
+moklanjo_courier_operating_system	MOKLANJO · SISTEM OPERATIV PËR KORRIERË
+book_move_and_settle_every	Regjistro, lëviz dhe shlyej çdo pako — një sistem korrieri në pajisjet e tua.
+parties_books_cod_labels_awb	Palët, librat, pagesa në dorëzim, etiketat, seritë AWB, gjurmimi, korrierët dhe faturimi — gjithë cikli nga banaku deri te shlyerja, me ose pa internet. Falas në pajisjet e tua.
+the_walk_in_loop	CIKLI I BANAKUT
+actual_and_volumetric_side_by	Pesha reale dhe vëllimore, krah për krah.
+charge	Tarifa
+your_rate_card_cash_or	Tarifat e tua, para në dorë ose me llogari.
+next_booking	Regjistrimi tjetër
+one_tap_clears_the_counter	Një prekje e lë banakun të lirë për klientin tjetër.
+scroll_the_parcel_journey_rail	Lëviz — shiriti „Rruga e pakos“ lart tregon ku je në histori.
+n_2_weigh_it_right	2 · PESHOJE SAKTË
+actual_or_volumetric_whichever_is	Reale apo vëllimore — cilado që është më e lartë, e rrumbullakuar si të duash.
+try_a_box	Provo një kuti
+domestic	Brenda vendit
+international	Ndërkombëtare
+breadth	Gjerësia
+height	Lartësia
+weight_on_the_scale	Pesha në peshore
+chargeable_weight	PESHA E TARIFUESHME
+the_box_s_size_sets	Madhësia e kutisë përcakton tarifën.
+higher_of_the_two_rounded	Më e larta nga të dyja, e rrumbullakuar lart te 0,5 kg-ja e radhës.
+in_the_app_the_divisor	Në aplikacion pjesëtuesin, hapin e rrumbullakimit dhe njësitë (cm ose inç, kg ose lb) i cakton biznesi. Butoni „Ndërkombëtare“ ndërron në ÷6000 për një regjistrim pa prekur Cilësimet.
+n_3_price_it	3 · VENDOS ÇMIMIN
+your_rate_cards_your_party	Tarifat e tua, çmimet për palët e tua — dhe marzhi yt në çdo fletë-dërgesë.
+rate_card	Tarifat
+zone_service	Zona · shërbimi
+first_0_5_kg	0,5 kg e parë
+each_0_5_kg	Çdo 0,5 kg
+local_surface	Lokale · Tokësore
+within_state_express	Brenda shtetit · Ekspres
+metro_air	Metropol · Ajrore
+zone_service_weight_slab	Zona × shërbimi × shkalla e peshës
+first_slab_and_each_extra	Shkalla e parë dhe çdo shkallë shtesë, sipas zonës dhe shërbimit.
+a_consignor_s_own_card	Tarifat e veta të një dërguesi
+regular_senders_get_their_rates	Dërguesit e rregullt marrin çmimet e tyre; tarifat standarde mbulojnë të gjithë të tjerët.
+margin_at_the_desk	Marzhi në banak
+your_sell_price_against_the	Çmimi yt i shitjes kundrejt çmimit të transportuesit, në çdo fletë-dërgesë.
+n_4_label_it	4 · VENDOS ETIKETËN
+awb_from_your_own_number	AWB nga seritë e tua të numrave. Etiketo, skano, gjej.
+number_pools_per_carrier	Seri numrash për çdo transportues
+enter_each_carrier_s_start	Fut një herë serinë fillim–fund të çdo transportuesi; çdo regjistrim merr numrin e radhës.
+code_128_labels	Etiketa Code 128
+the_awb_goes_on_the	AWB-ja vendoset në kuti si barkod dhe me shifra të thjeshta.
+scan_to_find	Skano për të gjetur
+scan_a_label_to_open	Skano një etiketë për të hapur fletë-dërgesën e saj dhe për të vepruar.
+n_5_hand_over	5 · DORËZOJE
+hand_it_to_a_carrier	Jepja një transportuesi ose dërgo korrierin tënd. I njëjti sistem.
+into_a_carrier_bag	Në thesin e transportuesit
+the_manifest_holds_exactly_the	Manifesti përmban saktësisht pakot që zgjodhe — të gjitha ose asnjë. Një pako e regjistruar me një transportues tjetër nuk mund të futet në këtë thes.
+onto_your_own_rider_s	Në itinerarin e korrierit tënd
+pick_the_parcels_print_the	Zgjidh pakot, printo fletën e itinerarit, dhe korrieri punon nga i njëjti aplikacion në modalitetin korrier — me dëshmi dorëzimi.
+n_6_track_and_prove	6 · GJURMO DHE PROVO
+every_move_recorded_and_only	Çdo lëvizje e regjistruar — dhe vetëm lëvizjet që kanë kuptim.
+booked	Regjistruar
+with_carrier	Te transportuesi
+out_for_delivery	Në shpërndarje
+delivered	Dorëzuar
+booked_with_carrier_out_for	Regjistruar → Te transportuesi → Në shpërndarje → Dorëzuar
+failed	Dështoi
+reason_out_again_or_return	→ arsyeja → sërish në shpërndarje ose kthim te dërguesi.
+impossible_moves_refused	Lëvizjet e pamundura refuzohen
+delivered_returned_and_cancelled	Dorëzuar, kthyer dhe anuluar janë përfundimtare.
+proof_of_delivery	Dëshmi dorëzimi
+a_photo_and_the_receiver	Një foto dhe nënshkrimi i marrësit në fletë-dërgesë.
+failed_deliveries	Dorëzime të dështuara
+reasons_attempts_out_again_or	Arsyet, përpjekjet, sërish në shpërndarje ose kthim te dërguesi.
+n_7_money_comes_home	7 · PARATË KTHEHEN NË SHTËPI
+cod_you_can_see_expected	Pagesa në dorëzim që i sheh: të pritura, të dorëzuara, të detyruara për çdo dërgues.
+rider_cash_end_of_run	Paratë e korrierit, në fund të itinerarit
+rider	Korrieri
+expected	Të pritura
+handed_in	Të dorëzuara
+a_14_drops	A · 14 dorëzime
+b_9_drops	B · 9 dorëzime
+short_200_on_rider_b	Mungojnë ₹ 200 te korrieri B — me emër, jo të humbura në një total.
+cod_register	Regjistri i pagesave në dorëzim
+collected_against_paid_out_per	Të mbledhura kundrejt të paguarave, sipas dërguesit, me grupe transfertash.
+rider_settlement	Shlyerja e korrierëve
+expected_against_handed_in_and	Të pritura kundrejt të dorëzuarave, dhe fletëpagesa e komisionit.
+books_that_close	Libra që mbyllen
+day_book_month_bill_per	Libri i ditës, fatura mujore për çdo klient dhe përmbledhje GST në CSV për kontabilistin tënd.
+n_8_internet_down	8 · RA INTERNETI?
+keep_booking	Vazhdo regjistrimin.
+booking_labels_scanning_cod_and	Regjistrimi, etiketat, skanimi, pagesat në dorëzim dhe librat punojnë të gjitha në pajisjet e tua. Kur bie interneti, asgjë në banak nuk e pret.
+office_router_no_internet	Ruteri i zyrës: pa internet
+desk_still_booking	Banaku: vazhdon regjistrimin
+second_counter_and_rider_phone	Banaku i dytë dhe telefoni i korrierit: të lidhur përmes Wi-Fi-së së zyrës
+free_forever_on_your_devices	Falas përgjithmonë në pajisjet e tua
+nothing_per_rider_user_or	Asgjë për korrier, përdorues ose pako. Kumkaj Cloud opsional: Steady ₹6k · Swift ₹14k · Priority ₹28k/vit pa taksa — /shop.
+n_9_start	9 · FILLO
+one_courier_os_your_parcels	Një sistem korrieri. Pakot e tua. Librat e tu.
+moklanjo_is_a_complete_courier	Moklanjo është një sistem operativ i plotë për korrierë nën markën Kumkaj — Android, Windows dhe Linux. Korrierët përdorin të njëjtin aplikacion në modalitetin korrier.
+trademark	MARKË TREGTARE
+memon_for_find_it_pronounced	Në memon do të thotë „gjeje“ · shqiptohet go-tee-geen
+company	KOMPANIA
+brand	MARKA
+concrete_business_operating_system	Aplikacione konkrete të sistemeve operative për biznesin
+product	PRODUKTI
+courier_operating_system_under	Sistem operativ për korrierë nën markën Kumkaj
+privacy	Privatësia
+terms	Kushtet
+cancellation	Anulimi
+cloud_shop	Dyqani cloud
+account	Llogaria
+weigh_it_right	Peshoje saktë
+price_it	Vendos çmimin
+label_it	Vendos etiketën
+track_and_prove	Gjurmo dhe provo
+money_comes_home	Paratë kthehen në shtëpi
+internet_down	Pa internet
+bead_hand	Dorëzimi
+bead_offline_short	Pa lidhje
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Në peshore: {kg} kg
+weight_scale_wins	Pesha në peshore përcakton tarifën.
+cta_installers_note	Instaluesit do të shfaqen këtu sapo secili të kalojë instalimin në një makinë të pastër. Deri atëherë, kërko një demonstrim në WhatsApp.
+cta_whatsapp_soon	Linja e demonstrimit në WhatsApp hapet së shpejti. Mesazhi yt do të jetë: „{message}“.
+acct_page_title	Llogaria — Moklanjo
+acct_lede	Një llogari për faqen dhe aplikacionet — i njëjti formular, qoftë i ri apo i rikthyer.
+acct_email	Posta elektronike
+acct_name_optional	Emri (opsional)
+acct_password	Fjalëkalimi
+acct_continue	Vazhdo
+acct_forgot	Harrove fjalëkalimin?
+acct_reset_hint	Do të të dërgojmë me email një lidhje rivendosjeje. Përdor të njëjtën adresë me të cilën u regjistrove.
+acct_send_reset	Dërgo lidhjen e rivendosjes
+acct_cancel	Anulo
+acct_or_continue	ose vazhdo me
+acct_phone	Telefoni
+acct_mobile	Numri i celularit
+acct_send_sms	Dërgo kodin SMS
+acct_sms_code	Kodi SMS
+acct_sms_expired	Sesioni SMS ka skaduar — kërkoni një kod të ri.
+acct_auth_timeout	Nuk u arrit lidhja me shërbimet e hyrjes. Kontrollo lidhjen me internetin dhe rifresko faqen.
+acct_confirm_code	Konfirmo kodin
+acct_signed_in	Hyrja u krye
+acct_signed_in_as	Hyrje si
+acct_status	Statusi
+acct_sign_in_methods	Mënyrat e hyrjes
+acct_cloud_username	Emri i përdoruesit në cloud
+acct_plan	Plani
+acct_resend_verify	Ridërgo email-in e verifikimit
+acct_sign_out	Dil
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Fjalëkalimi aktual
+acct_email_for_password	Email për hyrje me fjalëkalim
+acct_new_password	Fjalëkalimi i ri
+acct_confirm_new_password	Konfirmo fjalëkalimin e ri
+acct_add_way	Shto një mënyrë tjetër hyrjeje
+acct_link_hint	Lidh disa mënyra me të njëjtën llogari që të rikuperosh qasjen nëse njëra dështon.
+acct_link_google	Lidh Google
+acct_link_microsoft	Lidh Microsoft
+acct_link_github	Lidh GitHub
+acct_link_phone	Lidh telefonin
+acct_send_sms_link	Dërgo SMS për lidhjen
+acct_confirm_link_phone	Konfirmo dhe lidh telefonin
+shop_page_title	Dyqani — Moklanjo
+shop_lede	Plane vjetore cloud — taksat shtohen në pagesë. Aplikacioni i plotë Moklanjo në pajisjet e tua mbetet falas përgjithmonë, pa reklama.
+shop_cart	Shporta
+shop_cart_empty_hint	Shporta jote është bosh. Shto Steady, Swift ose Priority.
+shop_checkout	Paguaj
+shop_clear	Pastro
+shop_checkout_hint	Pagesa fillimisht të identifikon te Llogaria, pastaj nis pagesën.
+acct_billing_hint	Plane vjetore — taksat i shton portali i pagesave në pagesë. Përdorimi lokal mbetet falas përgjithmonë. Plani i personalizuar bëhet me ofertë (mund të jetë nën Steady ose mbi Priority).
+shop_cloud_plans	Planet cloud
+acct_federated	Hyrje e federuar
+acct_err_invalid_email	Fut një adresë email të vlefshme.
+acct_err_weak_password	Përdor një fjalëkalim me të paktën 6 karaktere.
+acct_err_wrong_password	Fjalëkalim i gabuar.
+acct_err_invalid_credential	Email-i ose fjalëkalimi është i gabuar.
+acct_err_popup_closed	Dritarja e hyrjes u mbyll.
+acct_err_popup_cancelled	Hyrja u anulua.
+acct_err_unauthorized_domain	Ky domen nuk është i autorizuar për Firebase Auth.
+acct_err_method_disabled	Kjo mënyrë hyrjeje nuk është aktivizuar ende.
+acct_err_too_many	Shumë përpjekje. Provo përsëri më vonë.
+acct_err_phone_format	Përdor numrin e plotë të telefonit me kodin e vendit (p.sh. +91…).
+acct_err_sms_code	Ky kod SMS është i gabuar ose ka skaduar.
+acct_err_no_account	Nuk ka llogari me këtë email. Vazhdo për të krijuar një, ose përdor një mënyrë tjetër.
+acct_err_recent_login	Për siguri, hyr përsëri, pastaj provo sërish këtë ndryshim.
+acct_err_credential_in_use	Kjo mënyrë hyrjeje përdoret tashmë nga një llogari tjetër.
+acct_err_email_in_use	Ky email përdoret tashmë nga një llogari tjetër.
+acct_err_already_linked	Kjo mënyrë është tashmë e lidhur me këtë llogari.
+acct_err_exists_other_method	Ekziston tashmë një llogari me këtë email, por me një mënyrë tjetër hyrjeje. Hyr fillimisht me atë mënyrë, pastaj lidhe këtë nga faqja e llogarisë.
+acct_err_generic	Diçka shkoi keq.
+acct_method_password	Email dhe fjalëkalim
+acct_pw_hint_change	Ndrysho fjalëkalimin. Do ta konfirmosh me atë aktual.
+acct_pw_hint_add	Shto një fjalëkalim që të mund të hysh edhe me email (e dobishme nëse një ofrues nuk është i disponueshëm).
+acct_pw_change	Ndrysho fjalëkalimin
+acct_pw_add	Shto fjalëkalim
+acct_billing_off	Faturimi nuk është aktivizuar ende në API-në cloud.
+price_quote	Ofertë
+price_per_year	₹{amount}/vit pa taksa
+acct_pay_received	Pagesa u mor — po rifreskojmë planin tënd…
+acct_pay_declined	Pagesa u refuzua ose dështoi
+acct_pay_failed_detail	{detail}. Plani yt nuk u ndryshua.
+acct_checkout_closed	Pagesa u mbyll — asnjë pagesë nuk u krye. Plani yt mbetet i pandryshuar.
+acct_checkout_failed	Pagesa dështoi
+acct_pay_with	Paguaj me {provider}
+acct_plan_until	{plan} · deri më {date}
+acct_unavailable	I padisponueshëm
+acct_continue_hint	Vazhdo me email, një ofrues ose telefon.
+acct_signed_in_fallback	(hyrje e kryer)
+acct_email_verified	Email-i u verifikua
+acct_email_unverified	Email-i nuk është verifikuar ende — kontrollo kutinë postare
+acct_signed_in_phone	Hyrje me telefon
+acct_none_listed	Asnjë ende
+acct_signed_in_status	Ke hyrë.
+acct_created	Llogaria u krijua. Kontrollo email-in për ta verifikuar kur të mundesh.
+acct_reset_sent	Nëse ekziston një llogari për këtë email, lidhja e rivendosjes është rrugës. Kontrollo kutinë postare.
+acct_another_method	një mënyrë tjetër
+acct_exists_via	Një llogari për {email} ekziston tashmë përmes {method}. Hyr fillimisht në atë mënyrë, pastaj lidhe këtë ofrues nga faqja e llogarisë.
+acct_enter_current_pw	Fut fjalëkalimin aktual.
+acct_relogin_retry	Dil dhe hyr përsëri, pastaj provo sërish.
+acct_pw_mismatch	Fjalëkalimi i ri dhe konfirmimi nuk përputhen.
+acct_pw_updated	Fjalëkalimi u përditësua.
+acct_enter_email_pw	Fut një email për hyrjen me fjalëkalim.
+acct_pw_added	Fjalëkalimi u shtua. Tani mund të hysh edhe me email.
+acct_method_linked	Mënyra e hyrjes u lidh.
+acct_phone_linked	Telefoni u lidh me këtë llogari.
+acct_verify_sent	Email-i i verifikimit u dërgua — kontrollo kutinë postare.
+shop_pricing_soon	Çmimet së shpejti
+shop_request_quote	Kërko ofertë
+shop_add_to_cart	Shto në shportë
+shop_notify_later	Më njofto më vonë
+shop_included	Përfshirë
+shop_in_cart	{plan} është në shportën tënde.
+shop_remove	Hiq
+shop_cart_is_empty	Shporta është bosh.
+shop_prices_unpublished	Çmimet e vetëshërbimit për këtë produkt nuk janë publikuar ende. Kërko një ofertë të personalizuar ose kthehu më vonë.
+shop_cart_cleared	Shporta u pastrua.
+plan_free_title	Falas përgjithmonë
+plan_free_blurb	Produkti i plotë lokal në pajisjet e tua. Pa tarifë cloud.
+plan_steady_blurb	Cloud aktiv · 10 GB · gjerësi brezi më e ulët
+plan_swift_blurb	Cloud aktiv · 25 GB · gjerësi brezi mesatare
+plan_priority_blurb	Cloud aktiv · 50 GB · gjerësia më e lartë standarde e brezit
+plan_custom_title	I personalizuar
+plan_custom_blurb	Kuota dhe gjerësi brezi të rëna dakord. Oferta mund të jetë nën Steady ose mbi Priority.
+boot_aria	Po ngarkohet Moklanjo
+boot_line_desk	Regjistro. Etiketo. Dorëzo. Gjurmo. Shlyej.
+boot_line_offline	Një banak korrieri, me ose pa internet
+boot_line_books	Palët, librat, pagesa në dorëzim, etiketat dhe gjurmimi
+boot_loading	Po ngarkohet…
+boot_loading_percent	Po ngarkohet {percent}%
+boot_starting	Po niset…
+boot_slow	Me një lidhje të ngadaltë mund të zgjasë pak më shumë.
+boot_failed_network	Kjo faqe nuk mund të ngarkohej. Kontrollo lidhjen.
+boot_failed_status	Kjo faqe nuk mund të ngarkohej ({status}).
+boot_failed_start	Kjo faqe nuk mund të nisej.
+boot_no_webgl	Kjo faqe ka nevojë për WebGL, i cili është i çaktivizuar në këtë shfletues.
+boot_reload	Ringarko
+lang_search_placeholder	Kërko në {n} gjuhë…
+lang_search_label	Kërkimi i gjuhëve
+lang_no_match	Asnjë gjuhë nuk përputhet

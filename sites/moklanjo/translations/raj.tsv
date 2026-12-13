@@ -1,0 +1,271 @@
+# Rajasthani — राजस्थानी (raj). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	उदाहरण
+length	लंबाई
+download_free	मुफत डाउनलोड करो
+whatsapp_for_a_demo	डेमो रै वास्तै WhatsApp करो
+free_on_android_windows_and	Android, Windows अर Linux माथै मुफत।
+courier_operating_system	कूरियर ऑपरेटिंग सिस्टम
+parcel_journey	पार्सल रो सफर
+walk_in	वॉक-इन
+weigh	तोल
+price	कीमत
+label	लेबल
+hand_over	सूंपो
+track	ट्रैक
+offline	ऑफलाइन
+start	सरू करो
+moklanjo_courier_operating_system	MOKLANJO · कूरियर ऑपरेटिंग सिस्टम
+book_move_and_settle_every	हर पार्सल बुक करो, भेजो अर हिसाब करो — आपरै डिवाइस माथै एक कूरियर OS।
+parties_books_cod_labels_awb	पार्टी, बही, COD, लेबल, AWB पूल, ट्रैकिंग, राइडर अर बिलिंग — काउंटर सूं हिसाब तांई पूरो चक्कर, इंटरनेट हो या नीं हो। थांरै डिवाइस माथै मुफत।
+the_walk_in_loop	वॉक-इन रो चक्कर
+actual_and_volumetric_side_by	असली अर वॉल्यूमेट्रिक, आमनै-सामनै।
+charge	भाड़ो
+your_rate_card_cash_or	थांरो रेट कार्ड, नकद या खातो।
+next_booking	आगली बुकिंग
+one_tap_clears_the_counter	एक टैप में काउंटर आगलै वॉक-इन रै वास्तै खाली हो जावै छै।
+scroll_the_parcel_journey_rail	स्क्रॉल करो — ऊपर री पार्सल सफर वाळी पट्टी बतावै छै कै कहाणी में थे कठै छो।
+n_2_weigh_it_right	2 · सही तोलो
+actual_or_volumetric_whichever_is	असली या वॉल्यूमेट्रिक — जको बेसी हो, थांरै हिसाब सूं राउंड करियोड़ो।
+try_a_box	एक डब्बो आजमाओ
+domestic	घरेलू
+international	अंतरराष्ट्रीय
+breadth	चौड़ाई
+height	ऊंचाई
+weight_on_the_scale	तराजू माथै वजन
+chargeable_weight	भाड़ै वाळो वजन
+the_box_s_size_sets	डब्बै रो साइज भाड़ो तय करै छै।
+higher_of_the_two_rounded	दोनूं में जको बेसी, आगलै 0.5 kg तांई बधायो।
+in_the_app_the_divisor	ऐप में भाजक, राउंड करण रो कदम अर थांरी इकाइयां (cm या इंच, kg या lb) दुकान आपै तय करै छै। अंतरराष्ट्रीय चिप सेटिंग्स नै छुयां बिना एक बुकिंग रै वास्तै ÷6000 कर देवै छै।
+n_3_price_it	3 · कीमत तय करो
+your_rate_cards_your_party	थांरा रेट कार्ड, थांरी पार्टियां रा रेट — अर हर डॉकेट माथै थांरो मुनाफो।
+rate_card	रेट कार्ड
+zone_service	जोन · सेवा
+first_0_5_kg	पैलो 0.5 kg
+each_0_5_kg	हर 0.5 kg
+local_surface	लोकल · सरफेस
+within_state_express	राज्य रै मांय · एक्सप्रेस
+metro_air	मेट्रो · हवाई
+zone_service_weight_slab	जोन × सेवा × वजन स्लैब
+first_slab_and_each_extra	पैलो स्लैब अर हर बेसी स्लैब, जोन अर सेवा रै हिसाब सूं।
+a_consignor_s_own_card	भेजण वाळा रो आपरो कार्ड
+regular_senders_get_their_rates	नियमित भेजण वाळां नै आपरा रेट मिलै छै; बाकी सगळां रै वास्तै डिफॉल्ट कार्ड।
+margin_at_the_desk	डेस्क माथै ई मुनाफो
+your_sell_price_against_the	कैरियर री कीमत रै सामी थांरी बिक्री कीमत, हर डॉकेट माथै।
+n_4_label_it	4 · लेबल लगाओ
+awb_from_your_own_number	आपरै नंबर पूल सूं AWB। लेबल, स्कैन, खोज।
+number_pools_per_carrier	हर कैरियर रा नंबर पूल
+enter_each_carrier_s_start	हर कैरियर री सरू–आखिर सीरीज एक बार लिखो; हर बुकिंग आगलो नंबर लेवै छै।
+code_128_labels	Code 128 लेबल
+the_awb_goes_on_the	AWB डब्बै माथै बारकोड अर सादा अंकां दोनूं रूप में लागै छै।
+scan_to_find	खोजण रै वास्तै स्कैन करो
+scan_a_label_to_open	लेबल स्कैन कर नै उणरो डॉकेट खोलो अर काम करो।
+n_5_hand_over	5 · सूंपो
+hand_it_to_a_carrier	कैरियर नै सूंपो, या आपरो राइडर भेजो। वो ई सिस्टम।
+into_a_carrier_bag	कैरियर रै थैलै में
+the_manifest_holds_exactly_the	मैनिफेस्ट में फगत वै ई पार्सल रैवै जका थे चुण्या — सगळा, नींतर एक भी कोनी। दूजा कैरियर रै साथै बुक हुयोड़ो पार्सल इण थैलै में कोनी जा सकै।
+onto_your_own_rider_s	आपरै राइडर रै फेरै माथै
+pick_the_parcels_print_the	पार्सल चुणो, रन शीट छापो, अर राइडर उणी ऐप सूं राइडर मोड में काम करै छै — डिलीवरी रै सबूत समेत।
+n_6_track_and_prove	6 · ट्रैक अर सबूत
+every_move_recorded_and_only	हर कदम दर्ज — अर फगत वै ई कदम जका ठीक बैठै।
+booked	बुक हुयो
+with_carrier	कैरियर कनै
+out_for_delivery	डिलीवरी रै वास्तै बारै
+delivered	पहुँचा दियो
+booked_with_carrier_out_for	बुक हुयो → कैरियर कनै → डिलीवरी रै वास्तै बारै → पहुँचा दियो
+failed	असफल
+reason_out_again_or_return	→ कारण → फेर बारै, या भेजण वाळा नै लौटाओ।
+impossible_moves_refused	नामुमकिन कदम नामंजूर
+delivered_returned_and_cancelled	पहुंचायोड़ा, पाछा आयोड़ा अर रद्द — ऐ आखिरी छै।
+proof_of_delivery	डिलीवरी रो सबूत
+a_photo_and_the_receiver	डॉकेट माथै एक फोटो अर लेवण वाळा रा दस्तखत।
+failed_deliveries	असफल डिलीवरी
+reasons_attempts_out_again_or	कारण, कोसिसां, फेर बारै, या भेजण वाळा नै पाछो।
+n_7_money_comes_home	7 · पईसा घरै आवै छै
+cod_you_can_see_expected	दीखण वाळो COD: अपेक्षित, जमा करियो, हर भेजण वाळा नै देवणो।
+rider_cash_end_of_run	फेरै रै आखिर में राइडर रो नकद
+rider	राइडर
+expected	अपेक्षित
+handed_in	जमा करियो
+a_14_drops	A · 14 डिलीवरी
+b_9_drops	B · 9 डिलीवरी
+short_200_on_rider_b	राइडर B रा ₹ 200 कम — नांव लेय नै, किणी जोड़ में गमियोड़ा कोनी।
+cod_register	COD रजिस्टर
+collected_against_paid_out_per	वसूली बनाम भुगतान, हर भेजण वाळा रै हिसाब सूं, रेमिटेंस बैच रै साथै।
+rider_settlement	राइडर रो हिसाब
+expected_against_handed_in_and	अपेक्षित बनाम जमा करियो, अर कमीसन री स्लिप।
+books_that_close	मिलण वाळी बही
+day_book_month_bill_per	दिन री बही, हर खातै रो महीना रो बिल, अर थांरै अकाउंटेंट रै वास्तै GST सार CSV।
+n_8_internet_down	8 · इंटरनेट बंद?
+keep_booking	बुकिंग चालू राखो।
+booking_labels_scanning_cod_and	बुकिंग, लेबल, स्कैनिंग, COD अर बही — सगळो थांरै डिवाइस माथै चालै छै। इंटरनेट चल्यो जावै तो काउंटर माथै कीं भी उणरी उडीक कोनी करै।
+office_router_no_internet	दफ्तर रो राउटर: इंटरनेट कोनी
+desk_still_booking	डेस्क: बुकिंग चालू छै
+second_counter_and_rider_phone	दूजो काउंटर अर राइडर रो फोन: दफ्तर रै Wi-Fi माथै जुड़ियोड़ा
+free_forever_on_your_devices	थांरै डिवाइस माथै हमेशा मुफत
+nothing_per_rider_user_or	राइडर, यूजर या पार्सल माथै कीं कोनी। मरजी रो Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/साल, टैक्स छोड़ नै — /shop।
+n_9_start	9 · सरू करो
+one_courier_os_your_parcels	एक कूरियर OS। थांरा पार्सल। थांरी बही।
+moklanjo_is_a_complete_courier	Moklanjo Kumkaj रै तहत एक पूरो कूरियर ऑपरेटिंग सिस्टम छै — Android, Windows अर Linux माथै। राइडर उणी ऐप नै राइडर मोड में बरतै छै।
+trademark	ट्रेडमार्क
+memon_for_find_it_pronounced	मेमन भाषा में “खोजो” · उच्चारण गो-टी-गीन
+company	कंपनी
+brand	ब्रांड
+concrete_business_operating_system	असली काम रा बिजनेस ऑपरेटिंग सिस्टम ऐप
+product	प्रोडक्ट
+courier_operating_system_under	Kumkaj रै तहत कूरियर ऑपरेटिंग सिस्टम
+privacy	गोपनीयता
+terms	सरतां
+cancellation	रद्द करण रो नियम
+cloud_shop	क्लाउड दुकान
+account	खातो
+weigh_it_right	सही तोलो
+price_it	कीमत तय करो
+label_it	लेबल लगाओ
+track_and_prove	ट्रैक अर सबूत
+money_comes_home	पईसा घरै आवै छै
+internet_down	इंटरनेट बंद
+bead_hand	सूंपो
+bead_offline_short	ऑफलाइन
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	तराजू माथै: {kg} kg
+weight_scale_wins	तराजू रो वजन भाड़ो तय करै छै।
+cta_installers_note	हर इंस्टॉलर साफ मसीन माथै इंस्टॉल जांच पास करियां पछै अठै आसी। तद तांई WhatsApp माथै डेमो मांगो।
+cta_whatsapp_soon	WhatsApp डेमो लाइन जल्दी खुलसी। थांरो मैसेज इयां होसी: “{message}”।
+acct_page_title	खातो — Moklanjo
+acct_lede	साइट अर ऐप रै वास्तै एक ई खातो — नवा हो या पाछा आया हो, वो ई फॉर्म।
+acct_email	ईमेल
+acct_name_optional	नांव (मरजी रो)
+acct_password	पासवर्ड
+acct_continue	जारी राखो
+acct_forgot	पासवर्ड भूलग्या?
+acct_reset_hint	म्हे रीसेट लिंक ईमेल करस्यां। वो ई पतो बरतो जिणसूं साइन अप करियो हो।
+acct_send_reset	रीसेट लिंक भेजो
+acct_cancel	रद्द करो
+acct_or_continue	या इणसूं जारी राखो
+acct_phone	फोन
+acct_mobile	मोबाइल नंबर
+acct_send_sms	SMS कोड भेजो
+acct_sms_code	SMS कोड
+acct_sms_expired	एसएमएस सत्र खतम हो ग्यो — नयो कोड मंगावो।
+acct_auth_timeout	साइन-इन सेवा सूं संपर्क नीं हो सक्यो। थांरो इंटरनेट जांचो अर पानो ताजो करो।
+acct_confirm_code	कोड पक्को करो
+acct_signed_in	साइन इन हुयो
+acct_signed_in_as	साइन इन करियोड़ो खातो
+acct_status	स्थिति
+acct_sign_in_methods	साइन-इन रा तरीका
+acct_cloud_username	क्लाउड यूजरनेम
+acct_plan	प्लान
+acct_resend_verify	पुस्टि ईमेल फेरूं भेजो
+acct_sign_out	साइन आउट
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	अबार रो पासवर्ड
+acct_email_for_password	पासवर्ड साइन-इन रै वास्तै ईमेल
+acct_new_password	नवो पासवर्ड
+acct_confirm_new_password	नवो पासवर्ड पक्को करो
+acct_add_way	साइन इन करण रो एक और तरीको जोड़ो
+acct_link_hint	तरीकां नै एक ई खातै सूं जोड़ो, ताकि एक फेल हो तो भी पहुंच पाछी पा सको।
+acct_link_google	Google जोड़ो
+acct_link_microsoft	Microsoft जोड़ो
+acct_link_github	GitHub जोड़ो
+acct_link_phone	फोन जोड़ो
+acct_send_sms_link	जोड़ण रै वास्तै SMS भेजो
+acct_confirm_link_phone	पक्को कर नै फोन जोड़ो
+shop_page_title	दुकान — Moklanjo
+shop_lede	सालाना क्लाउड प्लान — टैक्स चेकआउट माथै जुड़ै छै। थांरै आपरै डिवाइस माथै पूरो Moklanjo ऐप हमेशा मुफत रैवै छै, बिना विज्ञापन रै।
+shop_cart	कार्ट
+shop_cart_empty_hint	थांरी कार्ट खाली छै। Steady, Swift या Priority जोड़ो।
+shop_checkout	चेकआउट
+shop_clear	मिटाओ
+shop_checkout_hint	चेकआउट थांनै खातै में साइन इन करावै छै, फेर भुगतान सरू करै छै।
+acct_billing_hint	सालाना प्लान — चेकआउट माथै गेटवे टैक्स जोड़ै छै। लोकल बरताव हमेशा मुफत रैवै छै। कस्टम एक कोटेसन छै (Steady सूं कम या Priority सूं बेसी हो सकै छै)।
+shop_cloud_plans	क्लाउड प्लान
+acct_federated	फेडरेटेड साइन-इन
+acct_err_invalid_email	सही ईमेल पतो लिखो।
+acct_err_weak_password	कम सूं कम 6 आखर रो पासवर्ड राखो।
+acct_err_wrong_password	गलत पासवर्ड।
+acct_err_invalid_credential	ईमेल या पासवर्ड गलत छै।
+acct_err_popup_closed	साइन-इन विंडो बंद हुयगी।
+acct_err_popup_cancelled	साइन-इन रद्द हुयग्यो।
+acct_err_unauthorized_domain	ओ डोमेन Firebase Auth रै वास्तै मंजूर कोनी।
+acct_err_method_disabled	ओ साइन-इन तरीको अबार तांई चालू कोनी।
+acct_err_too_many	घणी कोसिसां हुयगी। पछै फेर कोसिस करो।
+acct_err_phone_format	देस रै कोड रै साथै पूरो फोन नंबर लिखो (जियां +91…)।
+acct_err_sms_code	ओ SMS कोड गलत छै या इणरो बगत पूरो हुयग्यो।
+acct_err_no_account	इण ईमेल सूं कोई खातो कोनी। नवो बणावण रै वास्तै जारी राखो, या दूजो तरीको अपणाओ।
+acct_err_recent_login	सुरक्सा रै वास्तै फेरूं साइन इन करो, फेर ओ बदलाव दुबारा करो।
+acct_err_credential_in_use	ओ साइन-इन तरीको पैलां सूं दूजो खातो बरत रियो छै।
+acct_err_email_in_use	आ ईमेल पैलां सूं दूजो खातो बरत रियो छै।
+acct_err_already_linked	ओ तरीको पैलां सूं इण खातै सूं जुड़ियोड़ो छै।
+acct_err_exists_other_method	इण ईमेल रो खातो पैलां सूं दूजा साइन-इन तरीकै सूं बण्योड़ो छै। पैलां उणी तरीकै सूं साइन इन करो, फेर आपरै खातै रै पेज सूं ओ जोड़ो।
+acct_err_generic	कीं गड़बड़ हुयगी।
+acct_method_password	ईमेल अर पासवर्ड
+acct_pw_hint_change	आपरो पासवर्ड बदलो। अबार रै पासवर्ड सूं पक्को करणो पड़सी।
+acct_pw_hint_add	एक पासवर्ड जोड़ो ताकि ईमेल सूं भी साइन इन कर सको (कोई प्रोवाइडर नीं मिलै तो काम आसी)।
+acct_pw_change	पासवर्ड बदलो
+acct_pw_add	पासवर्ड जोड़ो
+acct_billing_off	क्लाउड API माथै बिलिंग अबार तांई चालू कोनी।
+price_quote	कोटेसन
+price_per_year	₹{amount}/साल, टैक्स छोड़ नै
+acct_pay_received	भुगतान मिलग्यो — थांरो प्लान ताजो हो रियो छै…
+acct_pay_declined	भुगतान नीं मान्यो ग्यो या फेल हुयग्यो
+acct_pay_failed_detail	{detail}। थांरो प्लान कोनी बदल्यो।
+acct_checkout_closed	चेकआउट बंद हुयग्यो — कोई भुगतान पूरो कोनी हुयो। थांरो प्लान वो ई छै।
+acct_checkout_failed	चेकआउट फेल हुयग्यो
+acct_pay_with	{provider} सूं भुगतान करो
+acct_plan_until	{plan} · {date} तांई
+acct_unavailable	उपलब्ध कोनी
+acct_continue_hint	ईमेल, प्रोवाइडर या फोन सूं जारी राखो।
+acct_signed_in_fallback	(साइन इन हुयो)
+acct_email_verified	ईमेल पक्की हुयगी
+acct_email_unverified	ईमेल अबार तांई पक्की कोनी — आपरो इनबॉक्स देखो
+acct_signed_in_phone	फोन सूं साइन इन हुयो
+acct_none_listed	अबार तांई कीं लिस्ट में कोनी
+acct_signed_in_status	थे साइन इन छो।
+acct_created	खातो बणग्यो। फुरसत में पुस्टि रै वास्तै आपरी ईमेल देखो।
+acct_reset_sent	जे इण ईमेल रो खातो छै, तो रीसेट लिंक आ रियो छै। आपरो इनबॉक्स देखो।
+acct_another_method	दूजो तरीको
+acct_exists_via	{email} रो खातो {method} सूं पैलां सूं छै। पैलां उणी तरीकै सूं साइन इन करो, फेर आपरै खातै रै पेज सूं ओ प्रोवाइडर जोड़ो।
+acct_enter_current_pw	आपरो अबार रो पासवर्ड लिखो।
+acct_relogin_retry	साइन आउट कर नै फेरूं साइन इन करो, फेर दुबारा कोसिस करो।
+acct_pw_mismatch	नवो पासवर्ड अर पुस्टि मेळ कोनी खावै।
+acct_pw_updated	पासवर्ड अपडेट हुयग्यो।
+acct_enter_email_pw	पासवर्ड साइन-इन रै वास्तै एक ईमेल लिखो।
+acct_pw_added	पासवर्ड जुड़ग्यो। अबै ईमेल सूं भी साइन इन कर सको छो।
+acct_method_linked	साइन-इन तरीको जुड़ग्यो।
+acct_phone_linked	फोन इण खातै सूं जुड़ग्यो।
+acct_verify_sent	पुस्टि ईमेल भेजी — आपरो इनबॉक्स देखो।
+shop_pricing_soon	कीमत जल्दी आसी
+shop_request_quote	कोटेसन मांगो
+shop_add_to_cart	कार्ट में जोड़ो
+shop_notify_later	पछै म्हनै बताज्यो
+shop_included	सामिल
+shop_in_cart	{plan} थांरी कार्ट में छै।
+shop_remove	हटाओ
+shop_cart_is_empty	कार्ट खाली छै।
+shop_prices_unpublished	इण प्रोडक्ट री आपै खरीदण वाळी कीमतां अबार तांई कोनी छपी। कस्टम कोटेसन मांगो या पछै फेर देखो।
+shop_cart_cleared	कार्ट खाली हुयगी।
+plan_free_title	हमेशा मुफत
+plan_free_blurb	थांरै डिवाइस माथै पूरो लोकल प्रोडक्ट। कोई क्लाउड फीस कोनी।
+plan_steady_blurb	लाइव क्लाउड · 10 GB · कम बैंडविड्थ
+plan_swift_blurb	लाइव क्लाउड · 25 GB · बिचली बैंडविड्थ
+plan_priority_blurb	लाइव क्लाउड · 50 GB · सगळां सूं ऊंची मानक बैंडविड्थ
+plan_custom_title	कस्टम
+plan_custom_blurb	तय कोटा अर बैंडविड्थ। कोटेसन Steady सूं कम या Priority सूं बेसी हो सकै छै।
+boot_aria	Moklanjo लोड हो रियो छै
+boot_line_desk	बुक करो। लेबल लगाओ। सूंपो। ट्रैक करो। हिसाब करो।
+boot_line_offline	एक कूरियर डेस्क, इंटरनेट हो या नीं हो
+boot_line_books	पार्टी, बही, COD, लेबल अर ट्रैकिंग
+boot_loading	लोड हो रियो छै…
+boot_loading_percent	लोड हो रियो छै {percent}%
+boot_starting	सरू हो रियो छै…
+boot_slow	धीमै कनेक्सन में थोड़ो बेसी बगत लाग सकै छै।
+boot_failed_network	ओ पानो लोड नीं हो सक्यो। कनेक्सन जांचो।
+boot_failed_status	ओ पानो लोड नीं हो सक्यो ({status})।
+boot_failed_start	ओ पानो सरू नीं हो सक्यो।
+boot_no_webgl	इण पानै नै WebGL चाइजै, जको इण ब्राउजर में बंद छै।
+boot_reload	फेरूं लोड करो
+lang_search_placeholder	{n} भाषावां में खोजो…
+lang_search_label	भाषावां खोजो
+lang_no_match	कीं कोनी मिल्यो

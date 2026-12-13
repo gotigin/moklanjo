@@ -1,0 +1,271 @@
+# Armenian — Հայերեն (hy). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Օրինակ
+length	Երկարություն
+download_free	Ներբեռնել անվճար
+whatsapp_for_a_demo	Ցուցադրում WhatsApp-ով
+free_on_android_windows_and	Անվճար Android-ում, Windows-ում և Linux-ում։
+courier_operating_system	առաքման օպերացիոն համակարգ
+parcel_journey	ԾԱՆՐՈՑԻ ՃԱՆԱՊԱՐՀԸ
+walk_in	Այցելու
+weigh	Կշռում
+price	Գին
+label	Պիտակ
+hand_over	Հանձնում
+track	Հետևում
+offline	Անցանց
+start	Սկիզբ
+moklanjo_courier_operating_system	MOKLANJO · ԱՌԱՔՄԱՆ ՕՊԵՐԱՑԻՈՆ ՀԱՄԱԿԱՐԳ
+book_move_and_settle_every	Գրանցեք, տեղափոխեք և հաշվարկեք յուրաքանչյուր ծանրոց՝ մեկ առաքման համակարգ ձեր սեփական սարքերում։
+parties_books_cod_labels_awb	Գործընկերներ, հաշվառում, COD, պիտակներ, AWB համարների ֆոնդեր, հետևում, առաքիչներ և հաշիվներ՝ ամբողջական ցիկլը վաճառասեղանից մինչև հաշվարկ, ինտերնետով կամ առանց դրա։ Անվճար ձեր սարքերում։
+the_walk_in_loop	ԱՅՑԵԼՈՒԻ ՑԻԿԼԸ
+actual_and_volumetric_side_by	Փաստացի և ծավալային քաշ՝ կողք կողքի։
+charge	Վճարում
+your_rate_card_cash_or	Ձեր սակագների աղյուսակը, կանխիկ կամ հաշվով։
+next_booking	Հաջորդ գրանցումը
+one_tap_clears_the_counter	Մեկ հպումը մաքրում է վաճառասեղանը հաջորդ այցելուի համար։
+scroll_the_parcel_journey_rail	Ոլորեք ներքև. վերևի ծանրոցի ճանապարհի գիծը ցույց է տալիս, թե պատմության որ հատվածում եք։
+n_2_weigh_it_right	2 · ՃԻՇՏ ԿՇՌԵՔ
+actual_or_volumetric_whichever_is	Փաստացի կամ ծավալային՝ որն ավելի մեծ է, կլորացված ձեր ձևով։
+try_a_box	Փորձեք տուփ
+domestic	Ներքին
+international	Միջազգային
+breadth	Լայնություն
+height	Բարձրություն
+weight_on_the_scale	Քաշը կշեռքի վրա
+chargeable_weight	ՎՃԱՐՎՈՂ ՔԱՇ
+the_box_s_size_sets	Տուփի չափն է որոշում վճարը։
+higher_of_the_two_rounded	Երկուսից մեծը՝ կլորացված դեպի հաջորդ 0,5 kg-ը։
+in_the_app_the_divisor	Հավելվածում բաժանարարը, կլորացման քայլը և ձեր միավորները (cm կամ դյույմ, kg կամ ֆունտ) կարգավորում է խանութը։ «Միջազգային» կոճակը մեկ գրանցման համար կիրառում է ÷6000՝ առանց կարգավորումները փոխելու։
+n_3_price_it	3 · ՍԱՀՄԱՆԵՔ ԳԻՆԸ
+your_rate_cards_your_party	Ձեր սակագների աղյուսակները, ձեր գործընկերների գները և ձեր մարժան յուրաքանչյուր բեռնագրում։
+rate_card	Սակագների աղյուսակ
+zone_service	Գոտի · ծառայություն
+first_0_5_kg	Առաջին 0,5 kg
+each_0_5_kg	Յուրաքանչյուր 0,5 kg
+local_surface	Տեղային · Ցամաքային
+within_state_express	Մարզի ներսում · Էքսպրես
+metro_air	Մեծ քաղաք · Օդային
+zone_service_weight_slab	Գոտի × ծառայություն × քաշի աստիճան
+first_slab_and_each_extra	Առաջին աստիճանը և յուրաքանչյուր հավելյալ աստիճան՝ ըստ գոտու և ծառայության։
+a_consignor_s_own_card	Ուղարկողի սեփական աղյուսակ
+regular_senders_get_their_rates	Մշտական ուղարկողները ստանում են իրենց գները. լռելյայն աղյուսակը ծածկում է մնացած բոլորին։
+margin_at_the_desk	Մարժա վաճառասեղանի մոտ
+your_sell_price_against_the	Ձեր վաճառքի գինը՝ փոխադրողի գնի համեմատ, յուրաքանչյուր բեռնագրում։
+n_4_label_it	4 · ՊԻՏԱԿԱՎՈՐԵՔ
+awb_from_your_own_number	AWB ձեր սեփական համարների ֆոնդերից։ Պիտակ, սկանավորում, որոնում։
+number_pools_per_carrier	Համարների ֆոնդեր ըստ փոխադրողի
+enter_each_carrier_s_start	Մեկ անգամ մուտքագրեք յուրաքանչյուր փոխադրողի սկզբի–վերջի շարքը. յուրաքանչյուր գրանցում վերցնում է հաջորդ համարը։
+code_128_labels	Code 128 պիտակներ
+the_awb_goes_on_the	AWB-ն տուփի վրա դրվում է որպես շտրիխ-կոդ և պարզ թվերով։
+scan_to_find	Սկանավորեք՝ գտնելու համար
+scan_a_label_to_open	Սկանավորեք պիտակը՝ դրա բեռնագիրը բացելու և գործելու համար։
+n_5_hand_over	5 · ՀԱՆՁՆԵՔ
+hand_it_to_a_carrier	Հանձնեք փոխադրողին կամ ուղարկեք ձեր սեփական առաքիչին։ Նույն համակարգը։
+into_a_carrier_bag	Փոխադրողի պարկի մեջ
+the_manifest_holds_exactly_the	Բեռնային ցուցակում ճիշտ այն ծանրոցներն են, որ ընտրել եք՝ բոլորը կամ ոչ մեկը։ Այլ փոխադրողի հետ գրանցված ծանրոցը չի կարող ընկնել այս պարկի մեջ։
+onto_your_own_rider_s	Ձեր սեփական առաքիչի երթուղում
+pick_the_parcels_print_the	Ընտրեք ծանրոցները, տպեք երթուղային թերթիկը, և առաքիչն աշխատում է նույն հավելվածում առաքիչի ռեժիմով՝ առաքման հաստատումը ներառյալ։
+n_6_track_and_prove	6 · ՀԵՏԵՎԵՔ ԵՎ ԱՊԱՑՈՒՑԵՔ
+every_move_recorded_and_only	Յուրաքանչյուր տեղաշարժ գրանցվում է՝ և միայն տրամաբանական տեղաշարժերը։
+booked	Գրանցված է
+with_carrier	Փոխադրողի մոտ է
+out_for_delivery	Առաքման ճանապարհին է
+delivered	Հանձնված է
+booked_with_carrier_out_for	Գրանցված է → Փոխադրողի մոտ է → Առաքման ճանապարհին է → Հանձնված է
+failed	Չհաջողվեց
+reason_out_again_or_return	→ պատճառ → կրկին դուրս, կամ վերադարձ ուղարկողին։
+impossible_moves_refused	Անհնար տեղաշարժերը մերժվում են
+delivered_returned_and_cancelled	Հանձնված, վերադարձված և չեղարկված կարգավիճակները վերջնական են։
+proof_of_delivery	Առաքման հաստատում
+a_photo_and_the_receiver	Լուսանկար և ստացողի ստորագրություն բեռնագրում։
+failed_deliveries	Ձախողված առաքումներ
+reasons_attempts_out_again_or	Պատճառներ, փորձեր, կրկին դուրս կամ վերադարձ ուղարկողին։
+n_7_money_comes_home	7 · ԳՈՒՄԱՐԸ ՎԵՐԱԴԱՌՆՈՒՄ Է
+cod_you_can_see_expected	COD, որ տեսնում եք՝ սպասվող, հանձնված, յուրաքանչյուր ուղարկողին հասանելիք։
+rider_cash_end_of_run	Առաքիչի կանխիկը՝ երթուղու վերջում
+rider	Առաքիչ
+expected	Սպասվող
+handed_in	Հանձնված
+a_14_drops	A · 14 առաքում
+b_9_drops	B · 9 առաքում
+short_200_on_rider_b	Առաքիչ B-ի մոտ պակասորդ՝ ₹ 200, անվանված է, չի կորել ընդհանուր գումարում։
+cod_register	COD գրանցամատյան
+collected_against_paid_out_per	Հավաքվածը՝ վճարվածի համեմատ, ըստ ուղարկողի, փոխանցման խմբաքանակներով։
+rider_settlement	Հաշվարկ առաքիչի հետ
+expected_against_handed_in_and	Սպասվողը՝ հանձնվածի համեմատ, և միջնորդավճարի կտրոնը։
+books_that_close	Հաշվառում, որը փակվում է
+day_book_month_bill_per	Օրվա մատյան, ամսական հաշիվ յուրաքանչյուր հաշվի համար և GST-ի ամփոփում CSV-ով ձեր հաշվապահի համար։
+n_8_internet_down	8 · ԻՆՏԵՐՆԵ՞ՏԸ ԱՆՋԱՏՎԵԼ Է
+keep_booking	Շարունակեք գրանցել։
+booking_labels_scanning_cod_and	Գրանցումը, պիտակները, սկանավորումը, COD-ը և հաշվառումն աշխատում են ձեր սարքերում։ Երբ ինտերնետն անջատվում է, վաճառասեղանի մոտ ոչինչ դրան չի սպասում։
+office_router_no_internet	Գրասենյակի երթուղիչ՝ ինտերնետ չկա
+desk_still_booking	Սեղան՝ դեռ գրանցում է
+second_counter_and_rider_phone	Երկրորդ վաճառասեղանը և առաքիչի հեռախոսը՝ միացված գրասենյակի Wi-Fi-ով
+free_forever_on_your_devices	Ընդմիշտ անվճար ձեր սարքերում
+nothing_per_rider_user_or	Ոչինչ ըստ առաքիչի, օգտատիրոջ կամ ծանրոցի։ Ընտրովի Kumkaj Cloud՝ Steady ₹6k · Swift ₹14k · Priority ₹28k/տարի առանց հարկի՝ /shop։
+n_9_start	9 · ՍԿԻԶԲ
+one_courier_os_your_parcels	Մեկ առաքման համակարգ։ Ձեր ծանրոցները։ Ձեր հաշվառումը։
+moklanjo_is_a_complete_courier	Moklanjo-ն ամբողջական առաքման օպերացիոն համակարգ է Kumkaj-ի ներքո՝ Android, Windows և Linux։ Առաքիչներն օգտագործում են նույն հավելվածը առաքիչի ռեժիմով։
+trademark	ԱՊՐԱՆՔԱՅԻՆ ՆՇԱՆ
+memon_for_find_it_pronounced	Մեմոներեն «գտիր» · արտասանվում է go-tee-geen
+company	ԸՆԿԵՐՈՒԹՅՈՒՆ
+brand	ԲՐԵՆԴ
+concrete_business_operating_system	Կոնկրետ բիզնեսի օպերացիոն համակարգերի հավելվածներ
+product	ԱՐՏԱԴՐԱՆՔ
+courier_operating_system_under	Առաքման օպերացիոն համակարգ Kumkaj-ի ներքո
+privacy	Գաղտնիություն
+terms	Պայմաններ
+cancellation	Չեղարկում
+cloud_shop	Ամպային խանութ
+account	Հաշիվ
+weigh_it_right	Ճիշտ կշռեք
+price_it	Սահմանեք գինը
+label_it	Պիտակավորեք
+track_and_prove	Հետևեք և ապացուցեք
+money_comes_home	Գումարը վերադառնում է
+internet_down	Ինտերնետն անջատված է
+bead_hand	Հանձնում
+bead_offline_short	Անցանց
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Կշեռքի վրա՝ {kg} kg
+weight_scale_wins	Կշեռքի վրայի քաշն է որոշում վճարը։
+cta_installers_note	Տեղադրիչները կհայտնվեն այստեղ, երբ յուրաքանչյուրն անցնի մաքուր համակարգչի վրա տեղադրման ստուգումը։ Մինչ այդ ցուցադրում խնդրեք WhatsApp-ով։
+cta_whatsapp_soon	WhatsApp-ի ցուցադրման գիծը շուտով կբացվի։ Ձեր հաղորդագրությունը կլինի՝ «{message}»։
+acct_page_title	Հաշիվ — Moklanjo
+acct_lede	Մեկ հաշիվ կայքի և հավելվածների համար՝ նույն ձևը, լինեք նոր, թե վերադարձող։
+acct_email	Էլ. փոստ
+acct_name_optional	Անուն (ըստ ցանկության)
+acct_password	Գաղտնաբառ
+acct_continue	Շարունակել
+acct_forgot	Մոռացե՞լ եք գաղտնաբառը
+acct_reset_hint	Վերականգնման հղումը կուղարկենք էլ. փոստով։ Օգտագործեք նույն հասցեն, որով գրանցվել եք։
+acct_send_reset	Ուղարկել վերականգնման հղումը
+acct_cancel	Չեղարկել
+acct_or_continue	կամ շարունակել
+acct_phone	Հեռախոս
+acct_mobile	Բջջային համար
+acct_send_sms	Ուղարկել SMS կոդը
+acct_sms_code	SMS կոդ
+acct_sms_expired	SMS նստաշրջանը ավարտվել է — խնդրեք նոր կոդ։
+acct_auth_timeout	Չհաջողվեց կապ հաստատել մուտքի ծառայությունների հետ։ Ստուգեք ինտերնետային կապը և թարմացրեք էջը։
+acct_confirm_code	Հաստատել կոդը
+acct_signed_in	Մուտք եք գործել
+acct_signed_in_as	Մուտք եք գործել որպես
+acct_status	Կարգավիճակ
+acct_sign_in_methods	Մուտքի եղանակներ
+acct_cloud_username	Ամպի օգտանուն
+acct_plan	Պլան
+acct_resend_verify	Կրկին ուղարկել հաստատման նամակը
+acct_sign_out	Ելք
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Ընթացիկ գաղտնաբառ
+acct_email_for_password	Էլ. փոստ գաղտնաբառով մուտքի համար
+acct_new_password	Նոր գաղտնաբառ
+acct_confirm_new_password	Հաստատել նոր գաղտնաբառը
+acct_add_way	Ավելացնել մուտքի այլ եղանակ
+acct_link_hint	Կապեք եղանակները նույն հաշվին, որպեսզի կարողանաք վերականգնել մուտքը, եթե մեկը չաշխատի։
+acct_link_google	Կապել Google-ը
+acct_link_microsoft	Կապել Microsoft-ը
+acct_link_github	Կապել GitHub-ը
+acct_link_phone	Կապել հեռախոսը
+acct_send_sms_link	Ուղարկել SMS կապելու համար
+acct_confirm_link_phone	Հաստատել և կապել հեռախոսը
+shop_page_title	Խանութ — Moklanjo
+shop_lede	Տարեկան ամպային պլաններ՝ հարկն ավելանում է վճարման պահին։ Ամբողջական Moklanjo հավելվածը ձեր սարքերում մնում է ընդմիշտ անվճար, առանց գովազդի։
+shop_cart	Զամբյուղ
+shop_cart_empty_hint	Ձեր զամբյուղը դատարկ է։ Ավելացրեք Steady, Swift կամ Priority։
+shop_checkout	Վճարում
+shop_clear	Մաքրել
+shop_checkout_hint	Վճարման ժամանակ նախ մուտք եք գործում ձեր հաշվի էջում, ապա սկսվում է վճարումը։
+acct_billing_hint	Տարեկան պլաններ՝ հարկն ավելացնում է վճարային համակարգը վճարման պահին։ Տեղային օգտագործումը մնում է ընդմիշտ անվճար։ Անհատական պլանը գնային առաջարկ է (կարող է լինել Steady-ից ցածր կամ Priority-ից բարձր)։
+shop_cloud_plans	Ամպային պլաններ
+acct_federated	Մուտք այլ հաշվով
+acct_err_invalid_email	Մուտքագրեք վավեր էլ. փոստի հասցե։
+acct_err_weak_password	Օգտագործեք առնվազն 6 նիշից բաղկացած գաղտնաբառ։
+acct_err_wrong_password	Սխալ գաղտնաբառ։
+acct_err_invalid_credential	Էլ. փոստը կամ գաղտնաբառը սխալ է։
+acct_err_popup_closed	Մուտքի պատուհանը փակվեց։
+acct_err_popup_cancelled	Մուտքը չեղարկվեց։
+acct_err_unauthorized_domain	Այս տիրույթը թույլատրված չէ Firebase Auth-ի համար։
+acct_err_method_disabled	Մուտքի այդ եղանակը դեռ միացված չէ։
+acct_err_too_many	Չափազանց շատ փորձեր։ Փորձեք ավելի ուշ։
+acct_err_phone_format	Օգտագործեք հեռախոսի ամբողջական համարը՝ երկրի կոդով (օրինակ՝ +91…)։
+acct_err_sms_code	SMS կոդը սխալ է կամ ժամկետանց։
+acct_err_no_account	Այդ էլ. փոստով հաշիվ չկա։ Շարունակեք՝ նորը ստեղծելու համար, կամ օգտագործեք այլ եղանակ։
+acct_err_recent_login	Անվտանգության համար կրկին մուտք գործեք, ապա նորից փորձեք այս փոփոխությունը։
+acct_err_credential_in_use	Մուտքի այդ եղանակն արդեն օգտագործվում է այլ հաշվի կողմից։
+acct_err_email_in_use	Այդ էլ. փոստն արդեն օգտագործվում է այլ հաշվի կողմից։
+acct_err_already_linked	Այդ եղանակն արդեն կապված է այս հաշվին։
+acct_err_exists_other_method	Այս էլ. փոստով արդեն կա հաշիվ, որն օգտագործում է մուտքի այլ եղանակ։ Նախ մուտք գործեք այդ եղանակով, ապա կապեք սա ձեր հաշվի էջից։
+acct_err_generic	Ինչ-որ բան սխալ ընթացավ։
+acct_method_password	Էլ. փոստ և գաղտնաբառ
+acct_pw_hint_change	Փոխեք ձեր գաղտնաբառը։ Կհաստատեք ընթացիկով։
+acct_pw_hint_add	Ավելացրեք գաղտնաբառ, որպեսզի կարողանաք մուտք գործել նաև էլ. փոստով (օգտակար է, եթե մատակարարն անհասանելի է)։
+acct_pw_change	Փոխել գաղտնաբառը
+acct_pw_add	Ավելացնել գաղտնաբառ
+acct_billing_off	Ամպային API-ում վճարումները դեռ միացված չեն։
+price_quote	Գնային առաջարկ
+price_per_year	₹{amount}/տարի առանց հարկի
+acct_pay_received	Վճարումը ստացվեց՝ ձեր պլանը թարմացվում է…
+acct_pay_declined	Վճարումը մերժվեց կամ ձախողվեց
+acct_pay_failed_detail	{detail}։ Ձեր պլանը չի փոխվել։
+acct_checkout_closed	Վճարումը փակվեց՝ ոչ մի վճարում չի ավարտվել։ Ձեր պլանը չի փոխվել։
+acct_checkout_failed	Վճարումը ձախողվեց
+acct_pay_with	Վճարել {provider}-ով
+acct_plan_until	{plan} · մինչև {date}
+acct_unavailable	Անհասանելի է
+acct_continue_hint	Շարունակեք էլ. փոստով, մատակարարով կամ հեռախոսով։
+acct_signed_in_fallback	(մուտք եք գործել)
+acct_email_verified	Էլ. փոստը հաստատված է
+acct_email_unverified	Էլ. փոստը դեռ հաստատված չէ՝ ստուգեք մուտքային արկղը
+acct_signed_in_phone	Մուտք եք գործել հեռախոսով
+acct_none_listed	Դեռ ոչինչ չկա
+acct_signed_in_status	Դուք մուտք եք գործել։
+acct_created	Հաշիվը ստեղծված է։ Ստուգեք ձեր էլ. փոստը՝ հաստատելու համար, երբ հնարավորություն ունենաք։
+acct_reset_sent	Եթե այդ էլ. փոստով հաշիվ կա, վերականգնման հղումն արդեն ճանապարհին է։ Ստուգեք մուտքային արկղը։
+acct_another_method	այլ եղանակ
+acct_exists_via	{email}-ի հաշիվն արդեն կա {method}-ով։ Նախ մուտք գործեք այդ ճանապարհով, ապա կապեք այս մատակարարը ձեր հաշվի էջից։
+acct_enter_current_pw	Մուտքագրեք ընթացիկ գաղտնաբառը։
+acct_relogin_retry	Դուրս եկեք և կրկին մուտք գործեք, ապա նորից փորձեք։
+acct_pw_mismatch	Նոր գաղտնաբառը և հաստատումը չեն համընկնում։
+acct_pw_updated	Գաղտնաբառը թարմացվեց։
+acct_enter_email_pw	Մուտքագրեք էլ. փոստը գաղտնաբառով մուտքի համար։
+acct_pw_added	Գաղտնաբառն ավելացվեց։ Այժմ կարող եք մուտք գործել նաև էլ. փոստով։
+acct_method_linked	Մուտքի եղանակը կապվեց։
+acct_phone_linked	Հեռախոսը կապվեց այս հաշվին։
+acct_verify_sent	Հաստատման նամակն ուղարկվեց՝ ստուգեք մուտքային արկղը։
+shop_pricing_soon	Գները՝ շուտով
+shop_request_quote	Խնդրել գնային առաջարկ
+shop_add_to_cart	Ավելացնել զամբյուղ
+shop_notify_later	Տեղեկացնել ավելի ուշ
+shop_included	Ներառված է
+shop_in_cart	{plan}-ը ձեր զամբյուղում է։
+shop_remove	Հեռացնել
+shop_cart_is_empty	Զամբյուղը դատարկ է։
+shop_prices_unpublished	Այս ապրանքի ինքնասպասարկման գները դեռ հրապարակված չեն։ Խնդրեք անհատական առաջարկ կամ այցելեք ավելի ուշ։
+shop_cart_cleared	Զամբյուղը մաքրվեց։
+plan_free_title	Ընդմիշտ անվճար
+plan_free_blurb	Ամբողջական տեղային արտադրանք ձեր սարքերում։ Առանց ամպային վճարի։
+plan_steady_blurb	Կենդանի ամպ · 10 GB · ցածր թողունակություն
+plan_swift_blurb	Կենդանի ամպ · 25 GB · միջին թողունակություն
+plan_priority_blurb	Կենդանի ամպ · 50 GB · ամենաբարձր ստանդարտ թողունակություն
+plan_custom_title	Անհատական
+plan_custom_blurb	Համաձայնեցված քվոտա և թողունակություն։ Առաջարկը կարող է լինել Steady-ից ցածր կամ Priority-ից բարձր։
+boot_aria	Moklanjo-ն բեռնվում է
+boot_line_desk	Գրանցեք։ Պիտակավորեք։ Հանձնեք։ Հետևեք։ Հաշվարկվեք։
+boot_line_offline	Մեկ առաքման վաճառասեղան՝ ինտերնետով կամ առանց դրա
+boot_line_books	Գործընկերներ, հաշվառում, COD, պիտակներ և հետևում
+boot_loading	Բեռնվում է…
+boot_loading_percent	Բեռնվում է {percent}%
+boot_starting	Գործարկվում է…
+boot_slow	Դանդաղ կապի դեպքում կարող է մի փոքր ավելի երկար տևել։
+boot_failed_network	Այս էջը չհաջողվեց բեռնել։ Ստուգեք կապը։
+boot_failed_status	Այս էջը չհաջողվեց բեռնել ({status})։
+boot_failed_start	Այս էջը չհաջողվեց գործարկել։
+boot_no_webgl	Այս էջին անհրաժեշտ է WebGL, որն այս դիտարկիչում անջատված է։
+boot_reload	Վերաբեռնել
+lang_search_placeholder	Որոնել {n} լեզուների մեջ…
+lang_search_label	Լեզուների որոնում
+lang_no_match	Համապատասխանություն չկա

@@ -1,0 +1,271 @@
+# Persian — فارسی (fa). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	نمونه
+length	طول
+download_free	دانلود رایگان
+whatsapp_for_a_demo	برای دمو در WhatsApp پیام دهید
+free_on_android_windows_and	رایگان روی Android، Windows و Linux.
+courier_operating_system	سیستم عامل پیک
+parcel_journey	سفر مرسوله
+walk_in	مراجعه حضوری
+weigh	وزن
+price	قیمت
+label	برچسب
+hand_over	تحویل
+track	رهگیری
+offline	آفلاین
+start	شروع
+moklanjo_courier_operating_system	MOKLANJO · سیستم عامل پیک
+book_move_and_settle_every	هر مرسوله را ثبت کنید، جابه‌جا کنید و تسویه کنید — یک سیستم پیک روی دستگاه‌های خودتان.
+parties_books_cod_labels_awb	طرف‌ها، دفاتر، COD، برچسب‌ها، مخزن شماره‌های AWB، رهگیری، پیک‌ها و صورتحساب — چرخه کامل از پیشخوان تا تسویه، با اینترنت یا بدون آن. روی دستگاه‌های شما رایگان.
+the_walk_in_loop	چرخه مراجعه حضوری
+actual_and_volumetric_side_by	وزن واقعی و حجمی، کنار هم.
+charge	هزینه
+your_rate_card_cash_or	کارت نرخ شما، نقد یا حساب.
+next_booking	ثبت بعدی
+one_tap_clears_the_counter	یک لمس پیشخوان را برای مراجعه بعدی خالی می‌کند.
+scroll_the_parcel_journey_rail	اسکرول کنید — نوار سفر مرسوله در بالا نشان می‌دهد کجای داستان هستید.
+n_2_weigh_it_right	2 · درست وزن کنید
+actual_or_volumetric_whichever_is	واقعی یا حجمی — هر کدام بیشتر بود، به روش شما گرد می‌شود.
+try_a_box	یک جعبه امتحان کنید
+domestic	داخلی
+international	بین‌المللی
+breadth	عرض
+height	ارتفاع
+weight_on_the_scale	وزن روی ترازو
+chargeable_weight	وزن قابل محاسبه
+the_box_s_size_sets	اندازه جعبه هزینه را تعیین می‌کند.
+higher_of_the_two_rounded	بیشترینِ آن دو، رو به بالا تا 0.5 kg بعدی گرد می‌شود.
+in_the_app_the_divisor	در برنامه، مقسوم‌علیه، گام گردکردن و واحدهای شما (cm یا اینچ، kg یا پوند) را فروشگاه تعیین می‌کند. دکمه بین‌المللی بدون دست زدن به تنظیمات، برای یک ثبت به ÷6000 تغییر می‌کند.
+n_3_price_it	3 · قیمت بگذارید
+your_rate_cards_your_party	کارت‌های نرخ شما، نرخ‌های طرف‌های شما — و حاشیه سود شما روی هر بارنامه.
+rate_card	کارت نرخ
+zone_service	منطقه · خدمت
+first_0_5_kg	0.5 kg نخست
+each_0_5_kg	هر 0.5 kg
+local_surface	محلی · زمینی
+within_state_express	درون استان · سریع
+metro_air	کلان‌شهر · هوایی
+zone_service_weight_slab	منطقه × خدمت × پله وزنی
+first_slab_and_each_extra	پله نخست و هر پله اضافه، برای هر منطقه و خدمت.
+a_consignor_s_own_card	کارت اختصاصی فرستنده
+regular_senders_get_their_rates	فرستندگان همیشگی نرخ خودشان را می‌گیرند؛ کارت پیش‌فرض برای بقیه است.
+margin_at_the_desk	حاشیه سود پشت میز
+your_sell_price_against_the	قیمت فروش شما در برابر قیمت حامل، روی هر بارنامه.
+n_4_label_it	4 · برچسب بزنید
+awb_from_your_own_number	AWB از مخزن شماره‌های خودتان. برچسب، اسکن، یافتن.
+number_pools_per_carrier	مخزن شماره برای هر حامل
+enter_each_carrier_s_start	سری آغاز–پایان هر حامل را یک بار وارد کنید؛ هر ثبت شماره بعدی را برمی‌دارد.
+code_128_labels	برچسب‌های Code 128
+the_awb_goes_on_the	AWB به‌صورت بارکد و با رقم‌های ساده روی جعبه می‌رود.
+scan_to_find	اسکن برای یافتن
+scan_a_label_to_open	یک برچسب را اسکن کنید تا بارنامه‌اش باز شود و روی آن کار کنید.
+n_5_hand_over	5 · تحویل
+hand_it_to_a_carrier	آن را به یک حامل بسپارید، یا پیک خودتان را بفرستید. همان سیستم.
+into_a_carrier_bag	درون کیسه حامل
+the_manifest_holds_exactly_the	مانیفست دقیقاً همان مرسوله‌هایی را دارد که انتخاب کرده‌اید — همه یا هیچ. مرسوله‌ای که با حامل دیگری ثبت شده نمی‌تواند وارد این کیسه شود.
+onto_your_own_rider_s	روی مسیر پیک خودتان
+pick_the_parcels_print_the	مرسوله‌ها را انتخاب کنید، برگه مسیر را چاپ کنید، و پیک با همان برنامه در حالت پیک کار می‌کند — همراه با مدرک تحویل.
+n_6_track_and_prove	6 · رهگیری و اثبات
+every_move_recorded_and_only	هر جابه‌جایی ثبت می‌شود — و فقط جابه‌جایی‌هایی که معنا دارند.
+booked	ثبت شده
+with_carrier	نزد حامل
+out_for_delivery	در مسیر تحویل
+delivered	تحویل شد
+booked_with_carrier_out_for	ثبت شده ← نزد حامل ← در مسیر تحویل ← تحویل شد
+failed	ناموفق
+reason_out_again_or_return	← دلیل ← ارسال دوباره، یا بازگشت به فرستنده.
+impossible_moves_refused	جابه‌جایی‌های ناممکن پذیرفته نمی‌شوند
+delivered_returned_and_cancelled	تحویل‌شده، برگشتی و لغوشده نهایی‌اند.
+proof_of_delivery	مدرک تحویل
+a_photo_and_the_receiver	یک عکس و امضای گیرنده روی بارنامه.
+failed_deliveries	تحویل‌های ناموفق
+reasons_attempts_out_again_or	دلیل‌ها، تلاش‌ها، ارسال دوباره، یا بازگشت به فرستنده.
+n_7_money_comes_home	7 · پول به خانه برمی‌گردد
+cod_you_can_see_expected	COD قابل دیدن: مورد انتظار، تحویل‌داده‌شده، بدهی به هر فرستنده.
+rider_cash_end_of_run	نقد پیک، پایان مسیر
+rider	پیک
+expected	مورد انتظار
+handed_in	تحویل‌داده
+a_14_drops	A · 14 تحویل
+b_9_drops	B · 9 تحویل
+short_200_on_rider_b	کسری ₹ 200 برای پیک B — با نام مشخص، نه گم‌شده در یک جمع.
+cod_register	دفتر COD
+collected_against_paid_out_per	دریافتی در برابر پرداختی، برای هر فرستنده، همراه دسته‌های واریز.
+rider_settlement	تسویه پیک
+expected_against_handed_in_and	مورد انتظار در برابر تحویل‌داده، و برگه کمیسیون.
+books_that_close	دفاتری که بسته می‌شوند
+day_book_month_bill_per	دفتر روز، صورتحساب ماهانه برای هر حساب، و خلاصه GST به‌صورت CSV برای حسابدارتان.
+n_8_internet_down	8 · اینترنت قطع است؟
+keep_booking	به ثبت ادامه دهید.
+booking_labels_scanning_cod_and	ثبت، برچسب‌ها، اسکن، COD و دفاتر همه روی دستگاه‌های شما اجرا می‌شوند. وقتی اینترنت قطع می‌شود، هیچ چیز پشت پیشخوان منتظر آن نمی‌ماند.
+office_router_no_internet	روتر دفتر: بدون اینترنت
+desk_still_booking	میز: همچنان در حال ثبت
+second_counter_and_rider_phone	پیشخوان دوم و گوشی پیک: متصل از طریق Wi-Fi دفتر
+free_forever_on_your_devices	روی دستگاه‌های شما برای همیشه رایگان
+nothing_per_rider_user_or	هیچ هزینه‌ای برای هر پیک، کاربر یا مرسوله. Kumkaj Cloud اختیاری: Steady ₹6k · Swift ₹14k · Priority ₹28k/سال بدون مالیات — /shop.
+n_9_start	9 · شروع
+one_courier_os_your_parcels	یک سیستم پیک. مرسوله‌های شما. دفاتر شما.
+moklanjo_is_a_complete_courier	Moklanjo یک سیستم عامل کامل پیک زیر چتر Kumkaj است — Android، Windows و Linux. پیک‌ها همان برنامه را در حالت پیک به کار می‌برند.
+trademark	نشان تجاری
+memon_for_find_it_pronounced	به زبان Memon یعنی «پیدایش کن» · تلفظ go-tee-geen
+company	شرکت
+brand	برند
+concrete_business_operating_system	برنامه‌های عملی سیستم عامل کسب‌وکار
+product	محصول
+courier_operating_system_under	سیستم عامل پیک زیر چتر Kumkaj
+privacy	حریم خصوصی
+terms	شرایط
+cancellation	لغو
+cloud_shop	فروشگاه ابری
+account	حساب
+weigh_it_right	درست وزن کنید
+price_it	قیمت بگذارید
+label_it	برچسب بزنید
+track_and_prove	رهگیری و اثبات
+money_comes_home	پول به خانه برمی‌گردد
+internet_down	اینترنت قطع
+bead_hand	تحویل
+bead_offline_short	آفلاین
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	روی ترازو: {kg} kg
+weight_scale_wins	وزن روی ترازو هزینه را تعیین می‌کند.
+cta_installers_note	نصب‌کننده‌ها پس از اینکه هر کدام روی یک دستگاه تمیز با موفقیت نصب شد، اینجا قرار می‌گیرند. تا آن زمان در WhatsApp درخواست دمو کنید.
+cta_whatsapp_soon	خط دموی WhatsApp به‌زودی باز می‌شود. پیام شما چنین خواهد بود: «{message}».
+acct_page_title	حساب — Moklanjo
+acct_lede	یک حساب برای سایت و برنامه‌ها — همان فرم، چه تازه‌وارد باشید چه بازگشته.
+acct_email	ایمیل
+acct_name_optional	نام (اختیاری)
+acct_password	گذرواژه
+acct_continue	ادامه
+acct_forgot	گذرواژه را فراموش کرده‌اید؟
+acct_reset_hint	پیوند بازنشانی را ایمیل می‌کنیم. از همان نشانی‌ای که با آن ثبت‌نام کرده‌اید استفاده کنید.
+acct_send_reset	ارسال پیوند بازنشانی
+acct_cancel	لغو
+acct_or_continue	یا ادامه با
+acct_phone	تلفن
+acct_mobile	شماره موبایل
+acct_send_sms	ارسال کد پیامکی
+acct_sms_code	کد پیامکی
+acct_sms_expired	نشست پیامک منقضی شد — کد جدید درخواست کنید.
+acct_auth_timeout	دسترسی به خدمات ورود ممکن نشد. اتصال اینترنت خود را بررسی کنید و صفحه را بازخوانی کنید.
+acct_confirm_code	تأیید کد
+acct_signed_in	وارد شده
+acct_signed_in_as	وارد شده با نام
+acct_status	وضعیت
+acct_sign_in_methods	روش‌های ورود
+acct_cloud_username	نام کاربری ابری
+acct_plan	طرح
+acct_resend_verify	ارسال دوباره ایمیل تأیید
+acct_sign_out	خروج
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	گذرواژه فعلی
+acct_email_for_password	ایمیل برای ورود با گذرواژه
+acct_new_password	گذرواژه جدید
+acct_confirm_new_password	تأیید گذرواژه جدید
+acct_add_way	افزودن روش دیگری برای ورود
+acct_link_hint	روش‌ها را به همان حساب پیوند دهید تا اگر یکی از کار افتاد، بتوانید دوباره دسترسی بگیرید.
+acct_link_google	پیوند Google
+acct_link_microsoft	پیوند Microsoft
+acct_link_github	پیوند GitHub
+acct_link_phone	پیوند تلفن
+acct_send_sms_link	ارسال پیامک برای پیوند
+acct_confirm_link_phone	تأیید و پیوند تلفن
+shop_page_title	فروشگاه — Moklanjo
+shop_lede	طرح‌های ابری سالانه — مالیات هنگام پرداخت افزوده می‌شود. برنامه کامل Moklanjo روی دستگاه‌های خودتان برای همیشه رایگان و بدون تبلیغ می‌ماند.
+shop_cart	سبد خرید
+shop_cart_empty_hint	سبد خرید شما خالی است. Steady، Swift یا Priority را اضافه کنید.
+shop_checkout	پرداخت
+shop_clear	پاک کردن
+shop_checkout_hint	پرداخت ابتدا شما را در حساب وارد می‌کند، سپس پرداخت را آغاز می‌کند.
+acct_billing_hint	طرح‌های سالانه — مالیات هنگام پرداخت توسط درگاه افزوده می‌شود. استفاده محلی برای همیشه رایگان می‌ماند. سفارشی یعنی پیش‌فاکتور (ممکن است کمتر از Steady یا بیشتر از Priority باشد).
+shop_cloud_plans	طرح‌های ابری
+acct_federated	ورود فدرال
+acct_err_invalid_email	یک نشانی ایمیل معتبر وارد کنید.
+acct_err_weak_password	گذرواژه‌ای با دست‌کم 6 نویسه به کار ببرید.
+acct_err_wrong_password	گذرواژه نادرست است.
+acct_err_invalid_credential	ایمیل یا گذرواژه نادرست است.
+acct_err_popup_closed	پنجره ورود بسته شد.
+acct_err_popup_cancelled	ورود لغو شد.
+acct_err_unauthorized_domain	این دامنه برای Firebase Auth مجاز نیست.
+acct_err_method_disabled	این روش ورود هنوز فعال نشده است.
+acct_err_too_many	تلاش‌ها بیش از حد است. بعداً دوباره امتحان کنید.
+acct_err_phone_format	شماره تلفن کامل با کد کشور به کار ببرید (مثلاً +91…).
+acct_err_sms_code	این کد پیامکی نادرست یا منقضی است.
+acct_err_no_account	حسابی با این ایمیل نیست. برای ساختن یکی ادامه دهید، یا از روش دیگری استفاده کنید.
+acct_err_recent_login	برای امنیت، دوباره وارد شوید و سپس این تغییر را دوباره امتحان کنید.
+acct_err_credential_in_use	این روش ورود قبلاً توسط حساب دیگری استفاده شده است.
+acct_err_email_in_use	این ایمیل قبلاً توسط حساب دیگری استفاده شده است.
+acct_err_already_linked	این روش قبلاً به این حساب پیوند خورده است.
+acct_err_exists_other_method	حسابی با این ایمیل و روش ورود دیگری از قبل وجود دارد. ابتدا با همان روش وارد شوید، سپس این یکی را از صفحه حساب خود پیوند دهید.
+acct_err_generic	مشکلی پیش آمد.
+acct_method_password	ایمیل و گذرواژه
+acct_pw_hint_change	گذرواژه خود را تغییر دهید. با گذرواژه فعلی تأیید خواهید کرد.
+acct_pw_hint_add	یک گذرواژه اضافه کنید تا بتوانید با ایمیل هم وارد شوید (اگر ارائه‌دهنده‌ای در دسترس نباشد مفید است).
+acct_pw_change	تغییر گذرواژه
+acct_pw_add	افزودن گذرواژه
+acct_billing_off	صورتحساب‌دهی هنوز روی API ابری فعال نشده است.
+price_quote	پیش‌فاکتور
+price_per_year	₹{amount}/سال بدون مالیات
+acct_pay_received	پرداخت دریافت شد — در حال به‌روزرسانی طرح شما…
+acct_pay_declined	پرداخت رد شد یا ناموفق بود
+acct_pay_failed_detail	{detail}. طرح شما تغییر نکرد.
+acct_checkout_closed	صفحه پرداخت بسته شد — هیچ پرداختی انجام نشد. طرح شما بدون تغییر است.
+acct_checkout_failed	پرداخت ناموفق بود
+acct_pay_with	پرداخت با {provider}
+acct_plan_until	{plan} · تا {date}
+acct_unavailable	در دسترس نیست
+acct_continue_hint	با ایمیل، یک ارائه‌دهنده یا تلفن ادامه دهید.
+acct_signed_in_fallback	(وارد شده)
+acct_email_verified	ایمیل تأیید شد
+acct_email_unverified	ایمیل هنوز تأیید نشده — صندوق ورودی را بررسی کنید
+acct_signed_in_phone	با تلفن وارد شده
+acct_none_listed	هنوز چیزی فهرست نشده
+acct_signed_in_status	وارد شده‌اید.
+acct_created	حساب ساخته شد. هر وقت توانستید برای تأیید، ایمیل خود را بررسی کنید.
+acct_reset_sent	اگر حسابی با این ایمیل وجود داشته باشد، پیوند بازنشانی در راه است. صندوق ورودی را بررسی کنید.
+acct_another_method	روشی دیگر
+acct_exists_via	حسابی برای {email} از طریق {method} از قبل وجود دارد. ابتدا از همان راه وارد شوید، سپس این ارائه‌دهنده را از صفحه حساب خود پیوند دهید.
+acct_enter_current_pw	گذرواژه فعلی خود را وارد کنید.
+acct_relogin_retry	خارج شوید و دوباره وارد شوید، سپس دوباره امتحان کنید.
+acct_pw_mismatch	گذرواژه جدید و تکرار آن یکسان نیستند.
+acct_pw_updated	گذرواژه به‌روزرسانی شد.
+acct_enter_email_pw	ایمیلی برای ورود با گذرواژه وارد کنید.
+acct_pw_added	گذرواژه اضافه شد. اکنون می‌توانید با ایمیل هم وارد شوید.
+acct_method_linked	روش ورود پیوند خورد.
+acct_phone_linked	تلفن به این حساب پیوند خورد.
+acct_verify_sent	ایمیل تأیید فرستاده شد — صندوق ورودی را بررسی کنید.
+shop_pricing_soon	قیمت‌ها به‌زودی
+shop_request_quote	درخواست پیش‌فاکتور
+shop_add_to_cart	افزودن به سبد
+shop_notify_later	بعداً خبرم کنید
+shop_included	شامل
+shop_in_cart	{plan} در سبد خرید شماست.
+shop_remove	حذف
+shop_cart_is_empty	سبد خرید خالی است.
+shop_prices_unpublished	قیمت‌های خرید مستقیم این محصول هنوز منتشر نشده است. پیش‌فاکتور سفارشی درخواست کنید یا بعداً سر بزنید.
+shop_cart_cleared	سبد خرید پاک شد.
+plan_free_title	رایگان برای همیشه
+plan_free_blurb	محصول کامل محلی روی دستگاه‌های شما. بدون هزینه ابری.
+plan_steady_blurb	ابر زنده · 10 GB · پهنای باند کمتر
+plan_swift_blurb	ابر زنده · 25 GB · پهنای باند متوسط
+plan_priority_blurb	ابر زنده · 50 GB · بالاترین پهنای باند استاندارد
+plan_custom_title	سفارشی
+plan_custom_blurb	سهمیه و پهنای باند توافقی. پیش‌فاکتور ممکن است کمتر از Steady یا بیشتر از Priority باشد.
+boot_aria	در حال بارگذاری Moklanjo
+boot_line_desk	ثبت کنید. برچسب بزنید. تحویل دهید. رهگیری کنید. تسویه کنید.
+boot_line_offline	یک میز پیک، با اینترنت یا بدون آن
+boot_line_books	طرف‌ها، دفاتر، COD، برچسب‌ها و رهگیری
+boot_loading	در حال بارگذاری…
+boot_loading_percent	در حال بارگذاری {percent}%
+boot_starting	در حال راه‌اندازی…
+boot_slow	با اتصال کُند ممکن است کمی بیشتر طول بکشد.
+boot_failed_network	این صفحه بارگذاری نشد. اتصال اینترنت خود را بررسی کنید.
+boot_failed_status	این صفحه بارگذاری نشد ({status}).
+boot_failed_start	این صفحه راه‌اندازی نشد.
+boot_no_webgl	این صفحه به WebGL نیاز دارد که در این مرورگر غیرفعال شده است.
+boot_reload	بارگذاری مجدد
+lang_search_placeholder	جستجو در {n} زبان…
+lang_search_label	جستجوی زبان‌ها
+lang_no_match	هیچ زبانی پیدا نشد

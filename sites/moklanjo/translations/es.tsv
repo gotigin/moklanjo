@@ -1,0 +1,271 @@
+# Spanish — Español (es). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Ejemplo
+length	Largo
+download_free	Descarga gratis
+whatsapp_for_a_demo	Demo por WhatsApp
+free_on_android_windows_and	Gratis en Android, Windows y Linux.
+courier_operating_system	sistema operativo de mensajería
+parcel_journey	EL VIAJE DEL PAQUETE
+walk_in	Cliente en mostrador
+weigh	Pesar
+price	Precio
+label	Etiqueta
+hand_over	Entregar
+track	Rastrear
+offline	Sin conexión
+start	Inicio
+moklanjo_courier_operating_system	MOKLANJO · SISTEMA OPERATIVO DE MENSAJERÍA
+book_move_and_settle_every	Registra, mueve y liquida cada paquete — un sistema de mensajería en tus propios dispositivos.
+parties_books_cod_labels_awb	Contactos, libros, contra entrega, etiquetas, rangos de guías AWB, rastreo, repartidores y facturación — el ciclo completo del mostrador a la liquidación, con o sin internet. Gratis en tus dispositivos.
+the_walk_in_loop	EL CICLO DEL MOSTRADOR
+actual_and_volumetric_side_by	Peso real y volumétrico, lado a lado.
+charge	Cobro
+your_rate_card_cash_or	Tu tarifario, en efectivo o a cuenta.
+next_booking	Siguiente registro
+one_tap_clears_the_counter	Un toque deja el mostrador listo para el siguiente cliente.
+scroll_the_parcel_journey_rail	Desplázate — la barra del viaje del paquete, arriba, muestra en qué parte de la historia estás.
+n_2_weigh_it_right	2 · PÉSALO BIEN
+actual_or_volumetric_whichever_is	Real o volumétrico — el que sea mayor, redondeado a tu manera.
+try_a_box	Prueba una caja
+domestic	Nacional
+international	Internacional
+breadth	Ancho
+height	Alto
+weight_on_the_scale	Peso en la báscula
+chargeable_weight	PESO COBRABLE
+the_box_s_size_sets	El tamaño de la caja define el cobro.
+higher_of_the_two_rounded	El mayor de los dos, redondeado hacia arriba al siguiente 0.5 kg.
+in_the_app_the_divisor	En la app, el divisor, el paso de redondeo y tus unidades (cm o pulgadas, kg o lb) los define la tienda. El botón Internacional cambia a ÷6000 para un solo envío sin tocar Ajustes.
+n_3_price_it	3 · PONLE PRECIO
+your_rate_cards_your_party	Tus tarifarios, tus precios por cliente — y tu margen en cada guía.
+rate_card	Tarifario
+zone_service	Zona · servicio
+first_0_5_kg	Primeros 0.5 kg
+each_0_5_kg	Cada 0.5 kg
+local_surface	Local · Terrestre
+within_state_express	Dentro del estado · Exprés
+metro_air	Metro · Aéreo
+zone_service_weight_slab	Zona × servicio × rango de peso
+first_slab_and_each_extra	Primer rango y cada rango extra, por zona y servicio.
+a_consignor_s_own_card	La tarifa propia de un remitente
+regular_senders_get_their_rates	Los remitentes frecuentes tienen sus precios; la tarifa predeterminada cubre a todos los demás.
+margin_at_the_desk	Margen en el mostrador
+your_sell_price_against_the	Tu precio de venta contra el precio del transportista, en cada guía.
+n_4_label_it	4 · ETIQUÉTALO
+awb_from_your_own_number	AWB de tus propios rangos de números. Etiqueta, escanea, encuentra.
+number_pools_per_carrier	Rangos de números por transportista
+enter_each_carrier_s_start	Ingresa una vez la serie inicial–final de cada transportista; cada envío toma el siguiente número.
+code_128_labels	Etiquetas Code 128
+the_awb_goes_on_the	La guía AWB va en la caja como código de barras y en dígitos legibles.
+scan_to_find	Escanea para encontrar
+scan_a_label_to_open	Escanea una etiqueta para abrir su guía y actuar.
+n_5_hand_over	5 · ENTRÉGALO
+hand_it_to_a_carrier	Entrégalo a un transportista o manda a tu propio repartidor. El mismo sistema.
+into_a_carrier_bag	En la saca del transportista
+the_manifest_holds_exactly_the	El manifiesto lleva exactamente los paquetes que elegiste — todos o ninguno. Un paquete registrado con otro transportista no puede colarse en esta saca.
+onto_your_own_rider_s	En la ruta de tu propio repartidor
+pick_the_parcels_print_the	Elige los paquetes, imprime la hoja de ruta, y el repartidor trabaja desde la misma app en modo repartidor — con prueba de entrega incluida.
+n_6_track_and_prove	6 · RASTREA Y COMPRUEBA
+every_move_recorded_and_only	Cada movimiento queda registrado — y solo los que tienen sentido.
+booked	Registrado
+with_carrier	Con transportista
+out_for_delivery	En reparto
+delivered	Entregado
+booked_with_carrier_out_for	Registrado → Con transportista → En reparto → Entregado
+failed	Fallido
+reason_out_again_or_return	→ motivo → sale de nuevo, o se devuelve al remitente.
+impossible_moves_refused	Movimientos imposibles rechazados
+delivered_returned_and_cancelled	Entregado, devuelto y cancelado son definitivos.
+proof_of_delivery	Prueba de entrega
+a_photo_and_the_receiver	Una foto y la firma de quien recibe en la guía.
+failed_deliveries	Entregas fallidas
+reasons_attempts_out_again_or	Motivos, intentos, nueva salida o devolución al remitente.
+n_7_money_comes_home	7 · EL DINERO VUELVE A CASA
+cod_you_can_see_expected	Contra entrega a la vista: esperado, rendido, adeudado a cada remitente.
+rider_cash_end_of_run	Efectivo del repartidor, fin de ruta
+rider	Repartidor
+expected	Esperado
+handed_in	Rendido
+a_14_drops	A · 14 entregas
+b_9_drops	B · 9 entregas
+short_200_on_rider_b	Faltan ₹ 200 del repartidor B — con nombre, no perdidos en un total.
+cod_register	Registro de contra entrega
+collected_against_paid_out_per	Cobrado contra pagado, por remitente, con lotes de transferencia.
+rider_settlement	Liquidación de repartidores
+expected_against_handed_in_and	Esperado contra rendido, y el comprobante de comisión.
+books_that_close	Libros que cuadran
+day_book_month_bill_per	Libro del día, factura mensual por cuenta y un resumen de GST en CSV para tu contador.
+n_8_internet_down	8 · ¿SE CAYÓ EL INTERNET?
+keep_booking	Sigue registrando.
+booking_labels_scanning_cod_and	Registro, etiquetas, escaneo, contra entrega y libros funcionan en tus dispositivos. Cuando se cae el internet, nada en el mostrador lo espera.
+office_router_no_internet	Router de la oficina: sin internet
+desk_still_booking	Mostrador: sigue registrando
+second_counter_and_rider_phone	Segundo mostrador y teléfono del repartidor: conectados por el Wi-Fi de la oficina
+free_forever_on_your_devices	Gratis para siempre en tus dispositivos
+nothing_per_rider_user_or	Nada por repartidor, usuario o paquete. Kumkaj Cloud opcional: Steady ₹6k · Swift ₹14k · Priority ₹28k/año sin impuestos — /shop.
+n_9_start	9 · EMPIEZA
+one_courier_os_your_parcels	Un sistema de mensajería. Tus paquetes. Tus libros.
+moklanjo_is_a_complete_courier	Moklanjo es un sistema operativo de mensajería completo bajo Kumkaj — Android, Windows y Linux. Los repartidores usan la misma app en modo repartidor.
+trademark	MARCA REGISTRADA
+memon_for_find_it_pronounced	“Encuéntralo” en memon · se pronuncia go-tee-geen
+company	EMPRESA
+brand	MARCA
+concrete_business_operating_system	Apps concretas de sistema operativo para negocios
+product	PRODUCTO
+courier_operating_system_under	Sistema operativo de mensajería bajo Kumkaj
+privacy	Privacidad
+terms	Términos
+cancellation	Cancelación
+cloud_shop	Tienda en la nube
+account	Mi cuenta
+weigh_it_right	Pésalo bien
+price_it	Ponle precio
+label_it	Etiquétalo
+track_and_prove	Rastrea y comprueba
+money_comes_home	El dinero vuelve a casa
+internet_down	Sin internet
+bead_hand	Entregar
+bead_offline_short	Sin red
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	En la báscula: {kg} kg
+weight_scale_wins	El peso en la báscula define el cobro.
+cta_installers_note	Los instaladores se publicarán aquí cuando cada uno pase una instalación en un equipo limpio. Mientras tanto, pide una demo por WhatsApp.
+cta_whatsapp_soon	La línea de demo de WhatsApp abre pronto. Tu mensaje dirá: “{message}”.
+acct_page_title	Cuenta — Moklanjo
+acct_lede	Una cuenta para el sitio y las apps — el mismo formulario seas nuevo o vuelvas.
+acct_email	Correo electrónico
+acct_name_optional	Nombre (opcional)
+acct_password	Contraseña
+acct_continue	Continuar
+acct_forgot	¿Olvidaste tu contraseña?
+acct_reset_hint	Te enviaremos un enlace para restablecerla. Usa la misma dirección con la que te registraste.
+acct_send_reset	Enviar enlace de restablecimiento
+acct_cancel	Cancelar
+acct_or_continue	o continúa con
+acct_phone	Teléfono
+acct_mobile	Número de celular
+acct_send_sms	Enviar código SMS
+acct_sms_code	Código SMS
+acct_sms_expired	La sesión de SMS ha caducado: solicita un código nuevo.
+acct_auth_timeout	No se pudo contactar con los servicios de inicio de sesión. Comprueba tu conexión y recarga la página.
+acct_confirm_code	Confirmar código
+acct_signed_in	Sesión iniciada
+acct_signed_in_as	Sesión iniciada como
+acct_status	Estado
+acct_sign_in_methods	Métodos de inicio de sesión
+acct_cloud_username	Usuario en la nube
+acct_plan	Plan contratado
+acct_resend_verify	Reenviar correo de verificación
+acct_sign_out	Cerrar sesión
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Contraseña actual
+acct_email_for_password	Correo para iniciar sesión con contraseña
+acct_new_password	Contraseña nueva
+acct_confirm_new_password	Confirma la contraseña nueva
+acct_add_way	Agrega otra forma de iniciar sesión
+acct_link_hint	Vincula métodos a la misma cuenta para recuperar el acceso si uno falla.
+acct_link_google	Vincular Google
+acct_link_microsoft	Vincular Microsoft
+acct_link_github	Vincular GitHub
+acct_link_phone	Vincular teléfono
+acct_send_sms_link	Enviar SMS para vincular
+acct_confirm_link_phone	Confirmar y vincular teléfono
+shop_page_title	Tienda — Moklanjo
+shop_lede	Planes anuales en la nube — los impuestos se suman al pagar. La app completa de Moklanjo en tus propios dispositivos sigue gratis para siempre y sin anuncios.
+shop_cart	Carrito
+shop_cart_empty_hint	Tu carrito está vacío. Agrega Steady, Swift o Priority.
+shop_checkout	Pagar
+shop_clear	Vaciar
+shop_checkout_hint	Pagar primero inicia tu sesión en Cuenta y luego empieza el pago.
+acct_billing_hint	Planes anuales — la pasarela suma los impuestos al pagar. El uso local sigue gratis para siempre. Personalizado es una cotización (puede quedar por debajo de Steady o por encima de Priority).
+shop_cloud_plans	Planes en la nube
+acct_federated	Inicio de sesión federado
+acct_err_invalid_email	Ingresa un correo electrónico válido.
+acct_err_weak_password	Usa una contraseña de al menos 6 caracteres.
+acct_err_wrong_password	Contraseña incorrecta.
+acct_err_invalid_credential	El correo o la contraseña son incorrectos.
+acct_err_popup_closed	Se cerró la ventana de inicio de sesión.
+acct_err_popup_cancelled	Se canceló el inicio de sesión.
+acct_err_unauthorized_domain	Este dominio no está autorizado para Firebase Auth.
+acct_err_method_disabled	Ese método de inicio de sesión todavía no está habilitado.
+acct_err_too_many	Demasiados intentos. Vuelve a intentarlo más tarde.
+acct_err_phone_format	Usa el número completo con el código de país (p. ej. +91…).
+acct_err_sms_code	Ese código SMS es incorrecto o venció.
+acct_err_no_account	No hay ninguna cuenta con ese correo. Continúa para crear una o usa otro método.
+acct_err_recent_login	Por seguridad, vuelve a iniciar sesión y luego repite este cambio.
+acct_err_credential_in_use	Ese método de inicio de sesión ya lo usa otra cuenta.
+acct_err_email_in_use	Ese correo ya lo usa otra cuenta.
+acct_err_already_linked	Ese método ya está vinculado a esta cuenta.
+acct_err_exists_other_method	Ya existe una cuenta con este correo que usa otro método de inicio de sesión. Inicia sesión primero con ese método y luego vincula este desde la página de tu cuenta.
+acct_err_generic	Algo salió mal.
+acct_method_password	Correo y contraseña
+acct_pw_hint_change	Cambia tu contraseña. La confirmarás con la actual.
+acct_pw_hint_add	Agrega una contraseña para iniciar sesión también con correo (útil si un proveedor no está disponible).
+acct_pw_change	Cambiar contraseña
+acct_pw_add	Agregar contraseña
+acct_billing_off	La facturación todavía no está habilitada en la API de la nube.
+price_quote	Cotización
+price_per_year	₹{amount}/año sin impuestos
+acct_pay_received	Pago recibido — actualizando tu plan…
+acct_pay_declined	El pago fue rechazado o falló
+acct_pay_failed_detail	{detail}. Tu plan no cambió.
+acct_checkout_closed	Se cerró el pago — no se completó ningún pago. Tu plan sigue igual.
+acct_checkout_failed	Falló el pago
+acct_pay_with	Pagar con {provider}
+acct_plan_until	{plan} · hasta el {date}
+acct_unavailable	No disponible
+acct_continue_hint	Continúa con correo, un proveedor o teléfono.
+acct_signed_in_fallback	(sesión iniciada)
+acct_email_verified	Correo verificado
+acct_email_unverified	Correo aún sin verificar — revisa tu bandeja de entrada
+acct_signed_in_phone	Sesión iniciada con teléfono
+acct_none_listed	Nada por ahora
+acct_signed_in_status	Iniciaste sesión.
+acct_created	Cuenta creada. Revisa tu correo para verificarla cuando puedas.
+acct_reset_sent	Si existe una cuenta con ese correo, el enlace para restablecer va en camino. Revisa tu bandeja de entrada.
+acct_another_method	otro método
+acct_exists_via	Ya existe una cuenta para {email} mediante {method}. Inicia sesión primero de esa forma y luego vincula este proveedor desde la página de tu cuenta.
+acct_enter_current_pw	Ingresa tu contraseña actual.
+acct_relogin_retry	Cierra sesión y vuelve a iniciarla; luego inténtalo de nuevo.
+acct_pw_mismatch	La contraseña nueva y la confirmación no coinciden.
+acct_pw_updated	Contraseña actualizada.
+acct_enter_email_pw	Ingresa un correo para iniciar sesión con contraseña.
+acct_pw_added	Contraseña agregada. Ahora también puedes iniciar sesión con correo.
+acct_method_linked	Método de inicio de sesión vinculado.
+acct_phone_linked	Teléfono vinculado a esta cuenta.
+acct_verify_sent	Correo de verificación enviado — revisa tu bandeja de entrada.
+shop_pricing_soon	Precios próximamente
+shop_request_quote	Pedir cotización
+shop_add_to_cart	Agregar al carrito
+shop_notify_later	Avísame después
+shop_included	Incluido
+shop_in_cart	{plan} está en tu carrito.
+shop_remove	Quitar
+shop_cart_is_empty	El carrito está vacío.
+shop_prices_unpublished	Todavía no se publican precios de autoservicio para este producto. Pide una cotización personalizada o vuelve más tarde.
+shop_cart_cleared	Carrito vaciado.
+plan_free_title	Gratis para siempre
+plan_free_blurb	El producto local completo en tus dispositivos. Sin cargo por la nube.
+plan_steady_blurb	Nube activa · 10 GB · menor ancho de banda
+plan_swift_blurb	Nube activa · 25 GB · ancho de banda medio
+plan_priority_blurb	Nube activa · 50 GB · el mayor ancho de banda estándar
+plan_custom_title	Personalizado
+plan_custom_blurb	Cuota y ancho de banda acordados. La cotización puede quedar por debajo de Steady o por encima de Priority.
+boot_aria	Cargando Moklanjo
+boot_line_desk	Registra. Etiqueta. Entrega. Rastrea. Liquida.
+boot_line_offline	Un mostrador de mensajería, con o sin internet
+boot_line_books	Contactos, libros, contra entrega, etiquetas y rastreo
+boot_loading	Cargando…
+boot_loading_percent	Cargando {percent} %
+boot_starting	Iniciando…
+boot_slow	Con una conexión lenta puede tardar un poco más.
+boot_failed_network	No se pudo cargar esta página. Comprueba tu conexión.
+boot_failed_status	No se pudo cargar esta página ({status}).
+boot_failed_start	No se pudo iniciar esta página.
+boot_no_webgl	Esta página necesita WebGL, que está desactivado en este navegador.
+boot_reload	Recargar
+lang_search_placeholder	Busca entre {n} idiomas…
+lang_search_label	Buscar idiomas
+lang_no_match	Ningún idioma coincide

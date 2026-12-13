@@ -1,0 +1,271 @@
+# Sindhi — سنڌي (sd). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	مثال
+length	ڊيگهه
+download_free	مفت ڊائونلوڊ ڪريو
+whatsapp_for_a_demo	ڊيمو لاءِ WhatsApp ڪريو
+free_on_android_windows_and	Android، Windows ۽ Linux تي مفت.
+courier_operating_system	ڪوريئر آپريٽنگ سسٽم
+parcel_journey	پارسل جو سفر
+walk_in	واڪ ان
+weigh	وزن
+price	اگهه
+label	ليبل
+hand_over	حوالي
+track	ٽريڪ
+offline	آف لائن
+start	شروع ڪريو
+moklanjo_courier_operating_system	MOKLANJO · ڪوريئر آپريٽنگ سسٽم
+book_move_and_settle_every	هر پارسل بُڪ ڪريو، موڪليو ۽ حساب ڪريو — پنهنجي ڊوائيس تي هڪ ڪوريئر OS.
+parties_books_cod_labels_awb	ڌريون، ڪاتا، COD، ليبل، AWB پول، ٽريڪنگ، سوار ۽ بلنگ — ڪائونٽر کان حساب تائين پورو چڪر، انٽرنيٽ هجي يا نه هجي. توهان جي ڊوائيس تي مفت.
+the_walk_in_loop	واڪ ان جو چڪر
+actual_and_volumetric_side_by	اصل ۽ واليوميٽرڪ، گڏوگڏ.
+charge	چارج
+your_rate_card_cash_or	توهان جو ريٽ ڪارڊ، نقد يا کاتو.
+next_booking	ايندڙ بُڪنگ
+one_tap_clears_the_counter	هڪ ٽيپ سان ڪائونٽر ايندڙ واڪ ان لاءِ خالي ٿي وڃي ٿو.
+scroll_the_parcel_journey_rail	اسڪرول ڪريو — مٿيون پارسل سفر جي پٽي ڏيکاري ٿي ته ڪهاڻي ۾ توهان ڪٿي آهيو.
+n_2_weigh_it_right	2 · صحيح وزن ڪريو
+actual_or_volumetric_whichever_is	اصل يا واليوميٽرڪ — جيڪو وڌيڪ هجي، توهان جي طريقي سان راؤنڊ ٿيل.
+try_a_box	هڪ دٻو آزمايو
+domestic	ملڪي
+international	بين الاقوامي
+breadth	ويڪر
+height	اوچائي
+weight_on_the_scale	ڪنڊي تي وزن
+chargeable_weight	چارج لائق وزن
+the_box_s_size_sets	دٻي جو سائيز چارج طئي ڪري ٿو.
+higher_of_the_two_rounded	ٻنهي مان جيڪو وڌيڪ، ايندڙ 0.5 kg تائين وڌايل.
+in_the_app_the_divisor	ايپ ۾ ورهائيندڙ، راؤنڊ ڪرڻ جو قدم ۽ توهان جا يونٽ (cm يا انچ، kg يا lb) دڪان پاڻ طئي ڪري ٿو. بين الاقوامي چپ سيٽنگن کي ڇهڻ کان سواءِ هڪ بُڪنگ لاءِ ÷6000 ڪري ٿي.
+n_3_price_it	3 · اگهه طئي ڪريو
+your_rate_cards_your_party	توهان جا ريٽ ڪارڊ، توهان جي ڌرين جا ريٽ — ۽ هر ڊاڪيٽ تي توهان جو مارجن.
+rate_card	ريٽ ڪارڊ
+zone_service	زون · سروس
+first_0_5_kg	پهريون 0.5 kg
+each_0_5_kg	هر 0.5 kg
+local_surface	مقامي · زميني
+within_state_express	صوبي اندر · ايڪسپريس
+metro_air	ميٽرو · هوائي
+zone_service_weight_slab	زون × سروس × وزن سليب
+first_slab_and_each_extra	پهريون سليب ۽ هر اضافي سليب، زون ۽ سروس موجب.
+a_consignor_s_own_card	موڪليندڙ جو پنهنجو ڪارڊ
+regular_senders_get_their_rates	باقاعده موڪليندڙن کي پنهنجا ريٽ ملن ٿا؛ باقي سڀني لاءِ ڊيفالٽ ڪارڊ.
+margin_at_the_desk	ڊيسڪ تي ئي مارجن
+your_sell_price_against_the	ڪيريئر جي اگهه جي مقابلي ۾ توهان جو وڪري جو اگهه، هر ڊاڪيٽ تي.
+n_4_label_it	4 · ليبل لڳايو
+awb_from_your_own_number	پنهنجي نمبر پول مان AWB. ليبل، اسڪين، ڳولا.
+number_pools_per_carrier	هر ڪيريئر جو نمبر پول
+enter_each_carrier_s_start	هر ڪيريئر جي شروع–آخر سيريز هڪ ڀيرو لکو؛ هر بُڪنگ ايندڙ نمبر وٺي ٿي.
+code_128_labels	Code 128 ليبل
+the_awb_goes_on_the	AWB دٻي تي بارڪوڊ ۽ سادن انگن ٻنهي ۾ لڳي ٿو.
+scan_to_find	ڳولڻ لاءِ اسڪين ڪريو
+scan_a_label_to_open	ليبل اسڪين ڪري ان جو ڊاڪيٽ کوليو ۽ ڪارروائي ڪريو.
+n_5_hand_over	5 · حوالي
+hand_it_to_a_carrier	ڪيريئر جي حوالي ڪريو، يا پنهنجو سوار موڪليو. ساڳيو سسٽم.
+into_a_carrier_bag	ڪيريئر جي ٿيلهي ۾
+the_manifest_holds_exactly_the	مينيفيسٽ ۾ صرف اهي پارسل هوندا آهن جيڪي توهان چونڊيا — سڀ، يا هڪ به نه. ٻئي ڪيريئر سان بُڪ ٿيل پارسل هن ٿيلهي ۾ داخل نٿو ٿي سگهي.
+onto_your_own_rider_s	پنهنجي سوار جي چڪر تي
+pick_the_parcels_print_the	پارسل چونڊيو، رن شيٽ ڇاپيو، ۽ سوار ساڳي ايپ سوار موڊ ۾ استعمال ڪري ٿو — پهچائڻ جي ثبوت سميت.
+n_6_track_and_prove	6 · ٽريڪ ۽ ثبوت
+every_move_recorded_and_only	هر قدم درج — ۽ صرف اهي قدم جيڪي معقول آهن.
+booked	بُڪ ٿيل
+with_carrier	ڪيريئر وٽ
+out_for_delivery	پهچائڻ لاءِ ٻاهر
+delivered	پهچايو ويو
+booked_with_carrier_out_for	بُڪ ٿيل ← ڪيريئر وٽ ← پهچائڻ لاءِ ٻاهر ← پهچايو ويو
+failed	ناڪام
+reason_out_again_or_return	← سبب ← ٻيهر ٻاهر، يا موڪليندڙ ڏانهن واپس.
+impossible_moves_refused	ناممڪن قدم رد
+delivered_returned_and_cancelled	پهچايل، واپس ٿيل ۽ منسوخ — اهي آخري آهن.
+proof_of_delivery	پهچائڻ جو ثبوت
+a_photo_and_the_receiver	ڊاڪيٽ تي هڪ فوٽو ۽ وصول ڪندڙ جي صحيح.
+failed_deliveries	ناڪام پهچائڻ
+reasons_attempts_out_again_or	سبب، ڪوششون، ٻيهر ٻاهر، يا موڪليندڙ ڏانهن واپس.
+n_7_money_comes_home	7 · پئسا گهر اچن ٿا
+cod_you_can_see_expected	ڏسڻ ۾ ايندڙ COD: متوقع، جمع ٿيل، هر موڪليندڙ کي ڏيڻو.
+rider_cash_end_of_run	چڪر جي آخر ۾ سوار جي نقد
+rider	سوار
+expected	متوقع
+handed_in	جمع ٿيل
+a_14_drops	A · 14 پهچائڻ
+b_9_drops	B · 9 پهچائڻ
+short_200_on_rider_b	سوار B تي ₹ 200 گهٽ — نالي سان، ڪنهن جوڙ ۾ گم نه.
+cod_register	COD رجسٽر
+collected_against_paid_out_per	وصول بمقابله ادا، هر موڪليندڙ موجب، ريميٽنس بيچن سان.
+rider_settlement	سوار جو حساب
+expected_against_handed_in_and	متوقع بمقابله جمع ٿيل، ۽ ڪميشن سلپ.
+books_that_close	بند ٿيندڙ ڪاتا
+day_book_month_bill_per	روزنامچو، هر کاتي جو مهيني وار بل، ۽ توهان جي اڪائونٽنٽ لاءِ GST خلاصو CSV.
+n_8_internet_down	8 · انٽرنيٽ بند؟
+keep_booking	بُڪنگ جاري رکو.
+booking_labels_scanning_cod_and	بُڪنگ، ليبل، اسڪيننگ، COD ۽ ڪاتا — سڀ توهان جي ڊوائيس تي هلن ٿا. جڏهن انٽرنيٽ هليو وڃي، ڪائونٽر تي ڪجهه به ان جو انتظار نٿو ڪري.
+office_router_no_internet	آفيس روٽر: انٽرنيٽ ناهي
+desk_still_booking	ڊيسڪ: بُڪنگ جاري
+second_counter_and_rider_phone	ٻيو ڪائونٽر ۽ سوار جو فون: آفيس جي Wi-Fi تي ڳنڍيل
+free_forever_on_your_devices	توهان جي ڊوائيس تي هميشه مفت
+nothing_per_rider_user_or	سوار، يوزر يا پارسل تي ڪجهه به نه. اختياري Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/سال، ٽيڪس کان سواءِ — /shop.
+n_9_start	9 · شروع ڪريو
+one_courier_os_your_parcels	هڪ ڪوريئر OS. توهان جا پارسل. توهان جا ڪاتا.
+moklanjo_is_a_complete_courier	Moklanjo Kumkaj تحت هڪ مڪمل ڪوريئر آپريٽنگ سسٽم آهي — Android، Windows ۽ Linux. سوار ساڳي ايپ سوار موڊ ۾ استعمال ڪن ٿا.
+trademark	ٽريڊ مارڪ
+memon_for_find_it_pronounced	ميمڻ ٻولي ۾ “ڳوليو” · تلفظ گو-ٽي-گين
+company	ڪمپني
+brand	برانڊ
+concrete_business_operating_system	حقيقي ڪم جون بزنس آپريٽنگ سسٽم ايپون
+product	پراڊڪٽ
+courier_operating_system_under	Kumkaj تحت ڪوريئر آپريٽنگ سسٽم
+privacy	رازداري
+terms	شرطون
+cancellation	منسوخي
+cloud_shop	ڪلائوڊ دڪان
+account	کاتو
+weigh_it_right	صحيح وزن
+price_it	اگهه طئي ڪريو
+label_it	ليبل لڳايو
+track_and_prove	ٽريڪ ۽ ثبوت
+money_comes_home	پئسا گهر اچن ٿا
+internet_down	انٽرنيٽ بند
+bead_hand	حوالي
+bead_offline_short	آف لائن
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	ڪنڊي تي: {kg} kg
+weight_scale_wins	ڪنڊي تي وزن چارج طئي ڪري ٿو.
+cta_installers_note	هر انسٽالر صاف مشين تي انسٽال ٽيسٽ پاس ڪرڻ کان پوءِ هتي ايندو. تيستائين WhatsApp تي ڊيمو گهرو.
+cta_whatsapp_soon	WhatsApp ڊيمو لائن جلد کلندي. توهان جو پيغام هيئن هوندو: “{message}”.
+acct_page_title	کاتو — Moklanjo
+acct_lede	سائيٽ ۽ ايپن لاءِ هڪ ئي کاتو — نوان هجو يا واپس اچو، ساڳيو فارم.
+acct_email	اي ميل
+acct_name_optional	نالو (اختياري)
+acct_password	پاسورڊ
+acct_continue	جاري رکو
+acct_forgot	پاسورڊ وسري ويو؟
+acct_reset_hint	اسان ري سيٽ لنڪ اي ميل ڪنداسين. اهو ئي پتو استعمال ڪريو جنهن سان سائن اپ ڪيو هو.
+acct_send_reset	ري سيٽ لنڪ موڪليو
+acct_cancel	منسوخ
+acct_or_continue	يا هن سان جاري رکو
+acct_phone	فون
+acct_mobile	موبائل نمبر
+acct_send_sms	SMS ڪوڊ موڪليو
+acct_sms_code	SMS ڪوڊ
+acct_sms_expired	ايس ايم ايس سيشن ختم ٿي وئي — نئون ڪوڊ گهرايو.
+acct_auth_timeout	سائن ان جي خدمتن سان رابطو نه ٿي سگهيو. پنهنجو انٽرنيٽ جانچيو ۽ صفحو تازو ڪريو.
+acct_confirm_code	ڪوڊ جي تصديق ڪريو
+acct_signed_in	سائن ان ٿيل
+acct_signed_in_as	هن طور سائن ان
+acct_status	حالت
+acct_sign_in_methods	سائن ان جا طريقا
+acct_cloud_username	ڪلائوڊ يوزر نيم
+acct_plan	پلان
+acct_resend_verify	تصديقي اي ميل ٻيهر موڪليو
+acct_sign_out	سائن آئوٽ
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	موجوده پاسورڊ
+acct_email_for_password	پاسورڊ سائن ان لاءِ اي ميل
+acct_new_password	نئون پاسورڊ
+acct_confirm_new_password	نئين پاسورڊ جي تصديق ڪريو
+acct_add_way	سائن ان ڪرڻ جو ٻيو طريقو شامل ڪريو
+acct_link_hint	طريقن کي هڪ ئي کاتي سان ڳنڍيو، ته جيئن هڪ ناڪام ٿئي ته به رسائي واپس حاصل ڪري سگهو.
+acct_link_google	Google ڳنڍيو
+acct_link_microsoft	Microsoft ڳنڍيو
+acct_link_github	GitHub ڳنڍيو
+acct_link_phone	فون ڳنڍيو
+acct_send_sms_link	ڳنڍڻ لاءِ SMS موڪليو
+acct_confirm_link_phone	تصديق ڪري فون ڳنڍيو
+shop_page_title	دڪان — Moklanjo
+shop_lede	سالياني ڪلائوڊ پلان — ٽيڪس چيڪ آئوٽ تي شامل ٿئي ٿو. توهان جي پنهنجي ڊوائيس تي پوري Moklanjo ايپ هميشه مفت رهي ٿي، اشتهارن کان سواءِ.
+shop_cart	ڪارٽ
+shop_cart_empty_hint	توهان جو ڪارٽ خالي آهي. Steady، Swift يا Priority شامل ڪريو.
+shop_checkout	چيڪ آئوٽ
+shop_clear	صاف ڪريو
+shop_checkout_hint	چيڪ آئوٽ توهان کي کاتي ۾ سائن ان ڪرائي ٿو، پوءِ ادائگي شروع ڪري ٿو.
+acct_billing_hint	سالياني پلان — چيڪ آئوٽ تي گيٽ وي ٽيڪس شامل ڪري ٿو. مقامي استعمال هميشه مفت رهي ٿو. ڪسٽم هڪ ڪوٽيشن آهي (Steady کان گهٽ يا Priority کان وڌيڪ ٿي سگهي ٿي).
+shop_cloud_plans	ڪلائوڊ پلان
+acct_federated	فيڊريٽڊ سائن ان
+acct_err_invalid_email	صحيح اي ميل پتو لکو.
+acct_err_weak_password	گهٽ ۾ گهٽ 6 اکرن جو پاسورڊ استعمال ڪريو.
+acct_err_wrong_password	غلط پاسورڊ.
+acct_err_invalid_credential	اي ميل يا پاسورڊ غلط آهي.
+acct_err_popup_closed	سائن ان ونڊو بند ٿي وئي.
+acct_err_popup_cancelled	سائن ان منسوخ ٿي وئي.
+acct_err_unauthorized_domain	هي ڊومين Firebase Auth لاءِ بااختيار ناهي.
+acct_err_method_disabled	هي سائن ان طريقو اڃا فعال ناهي.
+acct_err_too_many	تمام گهڻيون ڪوششون. پوءِ ٻيهر ڪوشش ڪريو.
+acct_err_phone_format	ملڪ جي ڪوڊ سان پورو فون نمبر استعمال ڪريو (مثال طور +91…).
+acct_err_sms_code	اهو SMS ڪوڊ غلط آهي يا ان جي مدت ختم ٿي وئي.
+acct_err_no_account	هن اي ميل سان ڪو کاتو ناهي. نئون ٺاهڻ لاءِ جاري رکو، يا ٻيو طريقو استعمال ڪريو.
+acct_err_recent_login	حفاظت لاءِ ٻيهر سائن ان ڪريو، پوءِ هي تبديلي ٻيهر ڪريو.
+acct_err_credential_in_use	اهو سائن ان طريقو اڳ ئي ٻيو کاتو استعمال ڪري رهيو آهي.
+acct_err_email_in_use	اها اي ميل اڳ ئي ٻيو کاتو استعمال ڪري رهيو آهي.
+acct_err_already_linked	اهو طريقو اڳ ئي هن کاتي سان ڳنڍيل آهي.
+acct_err_exists_other_method	هن اي ميل سان ٻئي سائن ان طريقي وارو کاتو اڳ ئي موجود آهي. پهريان ان طريقي سان سائن ان ڪريو، پوءِ پنهنجي کاتي جي صفحي تان هي ڳنڍيو.
+acct_err_generic	ڪجهه غلط ٿي ويو.
+acct_method_password	اي ميل ۽ پاسورڊ
+acct_pw_hint_change	پنهنجو پاسورڊ بدلايو. موجوده پاسورڊ سان تصديق ڪرڻي پوندي.
+acct_pw_hint_add	پاسورڊ شامل ڪريو ته جيئن اي ميل سان به سائن ان ڪري سگهو (جيڪڏهن ڪو فراهم ڪندڙ دستياب نه هجي ته ڪارائتو).
+acct_pw_change	پاسورڊ بدلايو
+acct_pw_add	پاسورڊ شامل ڪريو
+acct_billing_off	ڪلائوڊ API تي بلنگ اڃا فعال ناهي.
+price_quote	ڪوٽيشن
+price_per_year	₹{amount}/سال، ٽيڪس کان سواءِ
+acct_pay_received	ادائگي ملي وئي — توهان جو پلان تازو ٿي رهيو آهي…
+acct_pay_declined	ادائگي رد يا ناڪام ٿي وئي
+acct_pay_failed_detail	{detail}. توهان جو پلان تبديل نه ٿيو.
+acct_checkout_closed	چيڪ آئوٽ بند ٿي ويو — ڪا ادائگي مڪمل نه ٿي. توهان جو پلان ساڳيو آهي.
+acct_checkout_failed	چيڪ آئوٽ ناڪام ٿيو
+acct_pay_with	{provider} سان ادا ڪريو
+acct_plan_until	{plan} · {date} تائين
+acct_unavailable	دستياب ناهي
+acct_continue_hint	اي ميل، فراهم ڪندڙ يا فون سان جاري رکو.
+acct_signed_in_fallback	(سائن ان ٿيل)
+acct_email_verified	اي ميل تصديق ٿيل
+acct_email_unverified	اي ميل اڃا تصديق ٿيل ناهي — پنهنجو ان باڪس ڏسو
+acct_signed_in_phone	فون سان سائن ان ٿيل
+acct_none_listed	اڃا ڪجهه به فهرست ۾ ناهي
+acct_signed_in_status	توهان سائن ان آهيو.
+acct_created	کاتو ٺهي ويو. جڏهن ٿي سگهي، تصديق لاءِ پنهنجي اي ميل ڏسو.
+acct_reset_sent	جيڪڏهن ان اي ميل جو کاتو موجود آهي، ته ري سيٽ لنڪ رستي ۾ آهي. پنهنجو ان باڪس ڏسو.
+acct_another_method	ٻيو طريقو
+acct_exists_via	{email} جو کاتو اڳ ئي {method} ذريعي موجود آهي. پهريان ان طريقي سان سائن ان ڪريو، پوءِ پنهنجي کاتي جي صفحي تان هي فراهم ڪندڙ ڳنڍيو.
+acct_enter_current_pw	پنهنجو موجوده پاسورڊ لکو.
+acct_relogin_retry	سائن آئوٽ ڪري ٻيهر سائن ان ڪريو، پوءِ ٻيهر ڪوشش ڪريو.
+acct_pw_mismatch	نئون پاسورڊ ۽ تصديق پاڻ ۾ نٿا ملن.
+acct_pw_updated	پاسورڊ اپڊيٽ ٿي ويو.
+acct_enter_email_pw	پاسورڊ سائن ان لاءِ هڪ اي ميل لکو.
+acct_pw_added	پاسورڊ شامل ٿي ويو. هاڻي اي ميل سان به سائن ان ڪري سگهو ٿا.
+acct_method_linked	سائن ان طريقو ڳنڍجي ويو.
+acct_phone_linked	فون هن کاتي سان ڳنڍجي ويو.
+acct_verify_sent	تصديقي اي ميل موڪلي وئي — پنهنجو ان باڪس ڏسو.
+shop_pricing_soon	اگهه جلد ايندا
+shop_request_quote	ڪوٽيشن گهرو
+shop_add_to_cart	ڪارٽ ۾ شامل ڪريو
+shop_notify_later	پوءِ مون کي ٻڌايو
+shop_included	شامل
+shop_in_cart	{plan} توهان جي ڪارٽ ۾ آهي.
+shop_remove	هٽايو
+shop_cart_is_empty	ڪارٽ خالي آهي.
+shop_prices_unpublished	هن پراڊڪٽ لاءِ پاڻ خريد ڪرڻ وارا اگهه اڃا شايع ناهن ٿيا. ڪسٽم ڪوٽيشن گهرو يا پوءِ ٻيهر ڏسو.
+shop_cart_cleared	ڪارٽ صاف ٿي وئي.
+plan_free_title	هميشه مفت
+plan_free_blurb	توهان جي ڊوائيس تي پوري مقامي پراڊڪٽ. ڪا ڪلائوڊ فيس ناهي.
+plan_steady_blurb	لائيو ڪلائوڊ · 10 GB · گهٽ بينڊوڊٿ
+plan_swift_blurb	لائيو ڪلائوڊ · 25 GB · وچولي بينڊوڊٿ
+plan_priority_blurb	لائيو ڪلائوڊ · 50 GB · سڀ کان وڌيڪ معياري بينڊوڊٿ
+plan_custom_title	ڪسٽم
+plan_custom_blurb	طئي ٿيل ڪوٽا ۽ بينڊوڊٿ. ڪوٽيشن Steady کان گهٽ يا Priority کان وڌيڪ ٿي سگهي ٿي.
+boot_aria	Moklanjo لوڊ ٿي رهيو آهي
+boot_line_desk	بُڪ ڪريو. ليبل لڳايو. حوالي ڪريو. ٽريڪ ڪريو. حساب ڪريو.
+boot_line_offline	هڪ ڪوريئر ڊيسڪ، انٽرنيٽ هجي يا نه هجي
+boot_line_books	ڌريون، کاتا، COD، ليبل ۽ ٽريڪنگ
+boot_loading	لوڊ ٿي رهيو آهي…
+boot_loading_percent	لوڊ ٿي رهيو آهي {percent}%
+boot_starting	شروع ٿي رهيو آهي…
+boot_slow	سست ڪنيڪشن تي ٿورو وڌيڪ وقت لڳي سگهي ٿو.
+boot_failed_network	هي صفحو لوڊ نه ٿي سگهيو. پنهنجو انٽرنيٽ ڪنيڪشن جانچيو.
+boot_failed_status	هي صفحو لوڊ نه ٿي سگهيو ({status}).
+boot_failed_start	هي صفحو شروع نه ٿي سگهيو.
+boot_no_webgl	هن صفحي کي WebGL گهرجي، جيڪو هن برائوزر ۾ بند ٿيل آهي.
+boot_reload	ٻيهر لوڊ ڪريو
+lang_search_placeholder	{n} ٻولين ۾ ڳوليو…
+lang_search_label	ٻوليون ڳوليو
+lang_no_match	ڪا ٻولي نه ملي

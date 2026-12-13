@@ -1,0 +1,271 @@
+# Haitian Creole — Kreyòl ayisyen (ht). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Egzanp
+length	Longè
+download_free	Telechaje gratis
+whatsapp_for_a_demo	Demonstrasyon sou WhatsApp
+free_on_android_windows_and	Gratis sou Android, Windows ak Linux.
+courier_operating_system	sistèm operasyon pou sèvis livrezon
+parcel_journey	VWAYAJ PASÈL LA
+walk_in	Kliyan devan kontwa
+weigh	Peze
+price	Pri
+label	Etikèt
+hand_over	Remèt
+track	Swiv
+offline	San entènèt
+start	Kòmanse
+moklanjo_courier_operating_system	MOKLANJO · SISTÈM OPERASYON POU SÈVIS LIVREZON
+book_move_and_settle_every	Anrejistre, voye epi regle chak pasèl — yon sèl sistèm livrezon sou pwòp aparèy ou.
+parties_books_cod_labels_awb	Patnè, liv, peye lè w resevwa, etikèt, seri AWB, swivi, livrè ak faktirasyon — tout sik la soti nan kontwa rive nan règleman, avèk oswa san entènèt. Gratis sou aparèy ou.
+the_walk_in_loop	SIK DEVAN KONTWA A
+actual_and_volumetric_side_by	Pwa reyèl ak pwa volim, youn bò lòt.
+charge	Frè
+your_rate_card_cash_or	Lis pri ou, kach oswa sou kont.
+next_booking	Pwochen anrejistreman
+one_tap_clears_the_counter	Yon sèl tap libere kontwa a pou pwochen kliyan an.
+scroll_the_parcel_journey_rail	Desann — ba vwayaj pasèl la anlè a montre ki kote ou ye nan istwa a.
+n_2_weigh_it_right	2 · PEZE L BYEN
+actual_or_volumetric_whichever_is	Reyèl oswa volim — sa ki pi wo a, awondi jan ou vle.
+try_a_box	Eseye yon bwat
+domestic	Nasyonal
+international	Entènasyonal
+breadth	Lajè
+height	Wotè
+weight_on_the_scale	Pwa sou balans lan
+chargeable_weight	PWA POU PEYE
+the_box_s_size_sets	Gwosè bwat la fikse frè a.
+higher_of_the_two_rounded	Pi wo nan de a, awondi monte rive nan pwochen 0,5 kg la.
+in_the_app_the_divisor	Nan aplikasyon an, se biznis la ki fikse divizè a, etap awondi a ak inite ou yo (cm oswa pous, kg oswa lb). Bouton Entènasyonal la mete ÷6000 pou yon sèl anrejistreman san manyen Paramèt yo.
+n_3_price_it	3 · METE PRI L
+your_rate_cards_your_party	Lis pri ou yo, pri patnè ou yo — ak maj ou sou chak fich ekspedisyon.
+rate_card	Lis pri
+zone_service	Zòn · sèvis
+first_0_5_kg	Premye 0,5 kg
+each_0_5_kg	Chak 0,5 kg
+local_surface	Lokal · Atè
+within_state_express	Nan eta a · Eksprès
+metro_air	Gwo vil · Avyon
+zone_service_weight_slab	Zòn × sèvis × tranch pwa
+first_slab_and_each_extra	Premye tranch lan ak chak tranch anplis, pa zòn ak sèvis.
+a_consignor_s_own_card	Pwòp lis pri yon ekspeditè
+regular_senders_get_their_rates	Ekspeditè regilye yo jwenn pri pa yo; lis pri debaz la kouvri tout lòt moun.
+margin_at_the_desk	Maj devan kontwa
+your_sell_price_against_the	Pri vant ou konpare ak pri transpòtè a, sou chak fich ekspedisyon.
+n_4_label_it	4 · METE ETIKÈT
+awb_from_your_own_number	AWB ki soti nan pwòp seri nimewo ou. Etikèt, eskane, jwenn.
+number_pools_per_carrier	Seri nimewo pou chak transpòtè
+enter_each_carrier_s_start	Antre seri kòmansman–fen chak transpòtè yon sèl fwa; chak anrejistreman pran pwochen nimewo a.
+code_128_labels	Etikèt Code 128
+the_awb_goes_on_the	AWB a ale sou bwat la tankou kòd ba ak an chif nòmal.
+scan_to_find	Eskane pou jwenn
+scan_a_label_to_open	Eskane yon etikèt pou louvri fich ekspedisyon li epi aji sou li.
+n_5_hand_over	5 · REMÈT
+hand_it_to_a_carrier	Remèt li bay yon transpòtè, oswa voye pwòp livrè ou. Menm sistèm lan.
+into_a_carrier_bag	Nan sak transpòtè a
+the_manifest_holds_exactly_the	Manifès la genyen egzakteman pasèl ou chwazi yo — yo tout oswa okenn. Yon pasèl ki anrejistre ak yon lòt transpòtè pa ka glise nan sak sa a.
+onto_your_own_rider_s	Sou wout pwòp livrè ou
+pick_the_parcels_print_the	Chwazi pasèl yo, enprime fèy wout la, epi livrè a travay nan menm aplikasyon an an mòd livrè — ak prèv livrezon ladan l.
+n_6_track_and_prove	6 · SWIV EPI PWOUVE
+every_move_recorded_and_only	Chak mouvman anrejistre — epi sèlman mouvman ki gen sans.
+booked	Anrejistre
+with_carrier	Lakay transpòtè a
+out_for_delivery	An wout pou livrezon
+delivered	Livre
+booked_with_carrier_out_for	Anrejistre → Lakay transpòtè a → An wout pou livrezon → Livre
+failed	Echwe
+reason_out_again_or_return	→ rezon → soti ankò, oswa retounen bay ekspeditè a.
+impossible_moves_refused	Mouvman enposib refize
+delivered_returned_and_cancelled	Livre, retounen ak anile se etap final.
+proof_of_delivery	Prèv livrezon
+a_photo_and_the_receiver	Yon foto ak siyati moun ki resevwa a sou fich ekspedisyon an.
+failed_deliveries	Livrezon ki echwe
+reasons_attempts_out_again_or	Rezon, esè, soti ankò, oswa retounen bay ekspeditè a.
+n_7_money_comes_home	7 · LAJAN AN RETOUNEN LAKAY
+cod_you_can_see_expected	Peye lè w resevwa, aklè devan je ou: sa yo tann, sa yo remèt, sa yo dwe chak ekspeditè.
+rider_cash_end_of_run	Kach livrè a, nan fen wout la
+rider	Livrè
+expected	Sa yo tann
+handed_in	Remèt
+a_14_drops	A · 14 livrezon
+b_9_drops	B · 9 livrezon
+short_200_on_rider_b	₹ 200 manke lakay livrè B — nonmen, pa pèdi nan yon total.
+cod_register	Rejis peye lè w resevwa
+collected_against_paid_out_per	Sa yo kolekte konpare ak sa yo peye, pa ekspeditè, ak lo transfè.
+rider_settlement	Règleman livrè yo
+expected_against_handed_in_and	Sa yo tann konpare ak sa yo remèt, ak fich komisyon an.
+books_that_close	Liv ki fèmen byen
+day_book_month_bill_per	Liv jounen, fakti mwa a pa kont, ak yon rezime GST an CSV pou kontab ou.
+n_8_internet_down	8 · ENTÈNÈT LA TONBE?
+keep_booking	Kontinye anrejistre.
+booking_labels_scanning_cod_and	Anrejistreman, etikèt, eskanaj, peye lè w resevwa ak liv yo tout mache sou aparèy ou. Lè entènèt la tonbe, anyen devan kontwa a pa tann li.
+office_router_no_internet	Routè biwo a: pa gen entènèt
+desk_still_booking	Kontwa: toujou ap anrejistre
+second_counter_and_rider_phone	Dezyèm kontwa ak telefòn livrè a: konekte sou Wi-Fi biwo a
+free_forever_on_your_devices	Gratis pou tout tan sou aparèy ou
+nothing_per_rider_user_or	Anyen pou chak livrè, itilizatè oswa pasèl. Kumkaj Cloud opsyonèl: Steady ₹6k · Swift ₹14k · Priority ₹28k/ane san taks — /shop.
+n_9_start	9 · KÒMANSE
+one_courier_os_your_parcels	Yon sèl sistèm livrezon. Pasèl ou yo. Liv ou yo.
+moklanjo_is_a_complete_courier	Moklanjo se yon sistèm operasyon konplè pou sèvis livrezon anba Kumkaj — Android, Windows ak Linux. Livrè yo sèvi ak menm aplikasyon an an mòd livrè.
+trademark	MAK DEPOZE
+memon_for_find_it_pronounced	An memon sa vle di «jwenn li» · yo pwononse l go-tee-geen
+company	KONPAYI
+brand	MAK
+concrete_business_operating_system	Aplikasyon konkrè sistèm operasyon pou biznis
+product	PWODWI
+courier_operating_system_under	Sistèm operasyon pou sèvis livrezon anba Kumkaj
+privacy	Konfidansyalite
+terms	Kondisyon
+cancellation	Anilasyon
+cloud_shop	Magazen nyaj
+account	Kont
+weigh_it_right	Peze l byen
+price_it	Mete pri l
+label_it	Mete etikèt
+track_and_prove	Swiv epi pwouve
+money_comes_home	Lajan an retounen lakay
+internet_down	Entènèt la tonbe
+bead_hand	Remèt
+bead_offline_short	San nèt
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Sou balans lan: {kg} kg
+weight_scale_wins	Pwa sou balans lan fikse frè a.
+cta_installers_note	Enstalatè yo ap parèt la a depi chak grenn pase enstalasyon sou yon machin pwòp. Annatandan, mande yon demonstrasyon sou WhatsApp.
+cta_whatsapp_soon	Liy demonstrasyon WhatsApp la ap louvri byento. Mesaj ou ap di: «{message}».
+acct_page_title	Kont — Moklanjo
+acct_lede	Yon sèl kont pou sit la ak aplikasyon yo — menm fòm lan kit ou nouvo kit w ap retounen.
+acct_email	Imèl
+acct_name_optional	Non (opsyonèl)
+acct_password	Modpas
+acct_continue	Kontinye
+acct_forgot	Ou bliye modpas ou?
+acct_reset_hint	N ap voye yon lyen pou reyinisyalize pa imèl. Sèvi ak menm adrès ou te enskri a.
+acct_send_reset	Voye lyen reyinisyalizasyon
+acct_cancel	Anile
+acct_or_continue	oswa kontinye ak
+acct_phone	Telefòn
+acct_mobile	Nimewo selilè
+acct_send_sms	Voye kòd SMS
+acct_sms_code	Kòd SMS
+acct_sms_expired	Sesyon SMS la fini — mande yon nouvo kòd.
+acct_auth_timeout	Nou pa t ka jwenn sèvis koneksyon yo. Verifye koneksyon entènèt ou epi rafrechi paj la.
+acct_confirm_code	Konfime kòd la
+acct_signed_in	Ou konekte
+acct_signed_in_as	Konekte kòm
+acct_status	Estati
+acct_sign_in_methods	Fason pou konekte
+acct_cloud_username	Non itilizatè nyaj
+acct_plan	Fòfè
+acct_resend_verify	Revoye imèl verifikasyon an
+acct_sign_out	Dekonekte
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Modpas aktyèl
+acct_email_for_password	Imèl pou konekte ak modpas
+acct_new_password	Nouvo modpas
+acct_confirm_new_password	Konfime nouvo modpas la
+acct_add_way	Ajoute yon lòt fason pou konekte
+acct_link_hint	Konekte plizyè fason ak menm kont lan pou w ka reprann aksè si youn pa mache.
+acct_link_google	Lye Google
+acct_link_microsoft	Lye Microsoft
+acct_link_github	Lye GitHub
+acct_link_phone	Lye telefòn
+acct_send_sms_link	Voye SMS pou lye
+acct_confirm_link_phone	Konfime epi lye telefòn nan
+shop_page_title	Magazen — Moklanjo
+shop_lede	Fòfè nyaj chak ane — taks ajoute lè w ap peye. Tout aplikasyon Moklanjo a sou pwòp aparèy ou rete gratis pou tout tan, san piblisite.
+shop_cart	Panye
+shop_cart_empty_hint	Panye ou vid. Ajoute Steady, Swift oswa Priority.
+shop_checkout	Peye
+shop_clear	Netwaye
+shop_checkout_hint	Peman an konekte w sou Kont anvan, apre sa li kòmanse peman an.
+acct_billing_hint	Fòfè chak ane — pasaj peman an ajoute taks la lè w ap peye. Itilizasyon lokal rete gratis pou tout tan. Fòfè pèsonalize a se sou devi (li ka pi ba pase Steady oswa pi wo pase Priority).
+shop_cloud_plans	Fòfè nyaj
+acct_federated	Koneksyon federe
+acct_err_invalid_email	Antre yon adrès imèl ki valab.
+acct_err_weak_password	Sèvi ak yon modpas ki gen omwen 6 karaktè.
+acct_err_wrong_password	Modpas la pa bon.
+acct_err_invalid_credential	Imèl la oswa modpas la pa bon.
+acct_err_popup_closed	Fenèt koneksyon an fèmen.
+acct_err_popup_cancelled	Koneksyon an anile.
+acct_err_unauthorized_domain	Domèn sa a pa otorize pou Firebase Auth.
+acct_err_method_disabled	Fason koneksyon sa a poko aktive.
+acct_err_too_many	Twòp esè. Eseye ankò pita.
+acct_err_phone_format	Sèvi ak yon nimewo telefòn konplè ak kòd peyi a (pa egzanp +91…).
+acct_err_sms_code	Kòd SMS sa a pa bon oswa li ekspire.
+acct_err_no_account	Pa gen kont ak imèl sa a. Kontinye pou kreye youn, oswa sèvi ak yon lòt fason.
+acct_err_recent_login	Pou sekirite, konekte ankò, apre sa eseye chanjman sa a ankò.
+acct_err_credential_in_use	Gen yon lòt kont ki deja sèvi ak fason koneksyon sa a.
+acct_err_email_in_use	Gen yon lòt kont ki deja sèvi ak imèl sa a.
+acct_err_already_linked	Fason sa a deja lye ak kont sa a.
+acct_err_exists_other_method	Gen yon kont ki deja egziste ak imèl sa a ak yon lòt fason koneksyon. Konekte ak fason sa a anvan, apre sa lye sa a nan paj kont ou.
+acct_err_generic	Gen yon bagay ki mal pase.
+acct_method_password	Imèl ak modpas
+acct_pw_hint_change	Chanje modpas ou. W ap konfime ak sa ou genyen kounye a.
+acct_pw_hint_add	Ajoute yon modpas pou w ka konekte ak imèl tou (itil si yon founisè pa disponib).
+acct_pw_change	Chanje modpas
+acct_pw_add	Ajoute modpas
+acct_billing_off	Faktirasyon poko aktive sou API nyaj la.
+price_quote	Devi
+price_per_year	₹{amount}/ane san taks
+acct_pay_received	Peman resevwa — n ap mete fòfè ou ajou…
+acct_pay_declined	Peman an refize oswa li echwe
+acct_pay_failed_detail	{detail}. Fòfè ou pa chanje.
+acct_checkout_closed	Peman an fèmen — pa gen peman ki fèt. Fòfè ou pa chanje.
+acct_checkout_failed	Peman an echwe
+acct_pay_with	Peye ak {provider}
+acct_plan_until	{plan} · jiska {date}
+acct_unavailable	Pa disponib
+acct_continue_hint	Kontinye ak imèl, yon founisè oswa telefòn.
+acct_signed_in_fallback	(konekte)
+acct_email_verified	Imèl verifye
+acct_email_unverified	Imèl la poko verifye — gade bwat resepsyon ou
+acct_signed_in_phone	Konekte ak telefòn
+acct_none_listed	Poko gen anyen
+acct_signed_in_status	Ou konekte.
+acct_created	Kont lan kreye. Gade imèl ou pou verifye l lè ou kapab.
+acct_reset_sent	Si gen yon kont pou imèl sa a, yon lyen reyinisyalizasyon an wout. Gade bwat resepsyon ou.
+acct_another_method	yon lòt fason
+acct_exists_via	Gen yon kont pou {email} ki deja egziste atravè {method}. Konekte konsa anvan, apre sa lye founisè sa a nan paj kont ou.
+acct_enter_current_pw	Antre modpas aktyèl ou.
+acct_relogin_retry	Dekonekte epi konekte ankò, apre sa eseye ankò.
+acct_pw_mismatch	Nouvo modpas la ak konfimasyon an pa menm.
+acct_pw_updated	Modpas mete ajou.
+acct_enter_email_pw	Antre yon imèl pou konekte ak modpas.
+acct_pw_added	Modpas ajoute. Kounye a ou ka konekte ak imèl tou.
+acct_method_linked	Fason koneksyon lye.
+acct_phone_linked	Telefòn lye ak kont sa a.
+acct_verify_sent	Imèl verifikasyon voye — gade bwat resepsyon ou.
+shop_pricing_soon	Pri yo ap vini byento
+shop_request_quote	Mande yon devi
+shop_add_to_cart	Mete nan panye
+shop_notify_later	Fè m konnen pita
+shop_included	Enkli
+shop_in_cart	{plan} nan panye ou.
+shop_remove	Retire
+shop_cart_is_empty	Panye a vid.
+shop_prices_unpublished	Pri sèvis pwòp tèt ou pou pwodwi sa a poko pibliye. Mande yon devi pèsonalize oswa tounen pita.
+shop_cart_cleared	Panye a netwaye.
+plan_free_title	Gratis pou tout tan
+plan_free_blurb	Tout pwodwi lokal la sou aparèy ou. Pa gen frè nyaj.
+plan_steady_blurb	Nyaj an dirèk · 10 GB · ti debi
+plan_swift_blurb	Nyaj an dirèk · 25 GB · debi mwayen
+plan_priority_blurb	Nyaj an dirèk · 50 GB · pi gwo debi estanda
+plan_custom_title	Pèsonalize
+plan_custom_blurb	Kota ak debi nou dakò sou yo. Devi a ka pi ba pase Steady oswa pi wo pase Priority.
+boot_aria	Moklanjo ap chaje
+boot_line_desk	Anrejistre. Mete etikèt. Remèt. Swiv. Regle.
+boot_line_offline	Yon sèl kontwa livrezon, avèk oswa san entènèt
+boot_line_books	Patnè, liv, peye lè w resevwa, etikèt ak swivi
+boot_loading	Ap chaje…
+boot_loading_percent	Ap chaje {percent}%
+boot_starting	Ap demare…
+boot_slow	Yon koneksyon ki lan ka pran yon ti tan anplis.
+boot_failed_network	Paj sa a pa t ka chaje. Verifye koneksyon entènèt ou.
+boot_failed_status	Paj sa a pa t ka chaje ({status}).
+boot_failed_start	Paj sa a pa t ka demare.
+boot_no_webgl	Paj sa a bezwen WebGL, men navigatè sa a dezaktive l.
+boot_reload	Rechaje
+lang_search_placeholder	Chèche nan {n} lang…
+lang_search_label	Chèche lang
+lang_no_match	Pa gen anyen ki koresponn

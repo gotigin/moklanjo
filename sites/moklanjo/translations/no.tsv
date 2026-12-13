@@ -1,0 +1,271 @@
+# Norwegian — Norsk (no). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Eksempel
+length	Lengde
+download_free	Last ned gratis
+whatsapp_for_a_demo	Demo via WhatsApp
+free_on_android_windows_and	Gratis på Android, Windows og Linux.
+courier_operating_system	operativsystem for budfirmaer
+parcel_journey	PAKKENS REISE
+walk_in	Kunde ved disken
+weigh	Vei
+price	Pris
+label	Etikett
+hand_over	Overlever
+track	Spor
+offline	Uten internett
+start	Begynn
+moklanjo_courier_operating_system	MOKLANJO · OPERATIVSYSTEM FOR BUDFIRMAER
+book_move_and_settle_every	Ta imot, flytt og gjør opp hver pakke — ett budsystem på dine egne enheter.
+parties_books_cod_labels_awb	Parter, bøker, postoppkrav, etiketter, AWB-nummerserier, sporing, bud og fakturering — hele kretsløpet fra disk til oppgjør, med eller uten internett. Gratis på enhetene dine.
+the_walk_in_loop	KRETSLØPET VED DISKEN
+actual_and_volumetric_side_by	Faktisk vekt og volumvekt, side om side.
+charge	Gebyr
+your_rate_card_cash_or	Prislisten din, kontant eller på konto.
+next_booking	Neste innlevering
+one_tap_clears_the_counter	Ett trykk gjør disken klar for neste kunde.
+scroll_the_parcel_journey_rail	Rull — pakkens reise i linjen øverst viser hvor du er i historien.
+n_2_weigh_it_right	2 · VEI RIKTIG
+actual_or_volumetric_whichever_is	Faktisk eller volum — den som er høyest, avrundet på din måte.
+try_a_box	Prøv en eske
+domestic	Innenlands
+international	Utenlands
+breadth	Bredde
+height	Høyde
+weight_on_the_scale	Vekt på vekta
+chargeable_weight	BELASTBAR VEKT
+the_box_s_size_sets	Eskens størrelse bestemmer gebyret.
+higher_of_the_two_rounded	Den høyeste av de to, rundet opp til neste 0,5 kg.
+in_the_app_the_divisor	I appen bestemmer butikken divisor, avrundingssteg og enheter (cm eller tommer, kg eller pund). Knappen Utenlands bytter ÷6000 for én innlevering uten å røre Innstillinger.
+n_3_price_it	3 · SETT PRIS
+your_rate_cards_your_party	Prislistene dine, partsprisene dine — og marginen din på hver fraktseddel.
+rate_card	Prisliste
+zone_service	Sone · tjeneste
+first_0_5_kg	Første 0,5 kg
+each_0_5_kg	Hver 0,5 kg
+local_surface	Lokal · Vei
+within_state_express	Innenfor delstaten · Ekspress
+metro_air	Storby · Fly
+zone_service_weight_slab	Sone × tjeneste × vekttrinn
+first_slab_and_each_extra	Første trinn og hvert ekstra trinn, per sone og tjeneste.
+a_consignor_s_own_card	En avsenders egen prisliste
+regular_senders_get_their_rates	Faste avsendere får sine priser; standardlisten dekker alle andre.
+margin_at_the_desk	Margin ved disken
+your_sell_price_against_the	Salgsprisen din mot transportørens pris, på hver fraktseddel.
+n_4_label_it	4 · MERK DEN
+awb_from_your_own_number	AWB fra dine egne nummerserier. Etikett, skanning, søk.
+number_pools_per_carrier	Nummerserier per transportør
+enter_each_carrier_s_start	Skriv inn hver transportørs start–sluttserie én gang; hver innlevering tar neste nummer.
+code_128_labels	Code 128-etiketter
+the_awb_goes_on_the	AWB-en kommer på esken som strekkode og med vanlige sifre.
+scan_to_find	Skann for å finne
+scan_a_label_to_open	Skann en etikett for å åpne fraktseddelen og handle.
+n_5_hand_over	5 · OVERLEVER
+hand_it_to_a_carrier	Gi den til en transportør, eller send ditt eget bud. Samme system.
+into_a_carrier_bag	I transportørens sekk
+the_manifest_holds_exactly_the	Manifestet inneholder nøyaktig pakkene du valgte — alle eller ingen. En pakke levert inn hos en annen transportør kan ikke smette ned i denne sekken.
+onto_your_own_rider_s	På ditt eget buds rute
+pick_the_parcels_print_the	Velg pakkene, skriv ut ruteark, og budet jobber i samme app i budmodus — med leveringsbevis.
+n_6_track_and_prove	6 · SPOR OG BEVIS
+every_move_recorded_and_only	Hver bevegelse registreres — og bare de som gir mening.
+booked	Levert inn
+with_carrier	Hos transportøren
+out_for_delivery	Ute for levering
+delivered	Levert
+booked_with_carrier_out_for	Levert inn → Hos transportøren → Ute for levering → Levert
+failed	Mislyktes
+reason_out_again_or_return	→ årsak → ut igjen, eller retur til avsender.
+impossible_moves_refused	Umulige bevegelser avvises
+delivered_returned_and_cancelled	Levert, returnert og kansellert er endelige.
+proof_of_delivery	Leveringsbevis
+a_photo_and_the_receiver	Et bilde og mottakerens signatur på fraktseddelen.
+failed_deliveries	Mislykkede leveringer
+reasons_attempts_out_again_or	Årsaker, forsøk, ut igjen eller retur til avsender.
+n_7_money_comes_home	7 · PENGENE KOMMER HJEM
+cod_you_can_see_expected	Postoppkrav du kan se: forventet, levert inn, skyldig til hver avsender.
+rider_cash_end_of_run	Budets kontanter, slutt på ruten
+rider	Bud
+expected	Forventet
+handed_in	Levert inn
+a_14_drops	A · 14 leveringer
+b_9_drops	B · 9 leveringer
+short_200_on_rider_b	Mangel på ₹ 200 hos bud B — navngitt, ikke borte i en sum.
+cod_register	Postoppkravsregister
+collected_against_paid_out_per	Innkrevd mot utbetalt, per avsender, med overføringsbunter.
+rider_settlement	Oppgjør med bud
+expected_against_handed_in_and	Forventet mot levert inn, og provisjonslappen.
+books_that_close	Bøker som går opp
+day_book_month_bill_per	Dagbok, månedsfaktura per konto og en GST-oversikt som CSV til regnskapsføreren din.
+n_8_internet_down	8 · ER NETTET NEDE?
+keep_booking	Fortsett å ta imot.
+booking_labels_scanning_cod_and	Innlevering, etiketter, skanning, postoppkrav og bøkene kjører alle på enhetene dine. Når internett faller ut, venter ingenting ved disken på det.
+office_router_no_internet	Kontorets ruter: ikke internett
+desk_still_booking	Disk: tar fortsatt imot
+second_counter_and_rider_phone	Andre disk og budets telefon: koblet til via kontorets wifi
+free_forever_on_your_devices	Gratis for alltid på enhetene dine
+nothing_per_rider_user_or	Ingenting per bud, bruker eller pakke. Valgfri Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/år eks. avgift — /shop.
+n_9_start	9 · BEGYNN
+one_courier_os_your_parcels	Ett budsystem. Dine pakker. Dine bøker.
+moklanjo_is_a_complete_courier	Moklanjo er et komplett operativsystem for budfirmaer under Kumkaj — Android, Windows og Linux. Bud bruker samme app i budmodus.
+trademark	VAREMERKE
+memon_for_find_it_pronounced	Memon for «finn det» · uttales go-tee-geen
+company	SELSKAP
+brand	MERKE
+concrete_business_operating_system	Konkrete operativsystem-apper for bedrifter
+product	PRODUKT
+courier_operating_system_under	Operativsystem for budfirmaer under Kumkaj
+privacy	Personvern
+terms	Vilkår
+cancellation	Oppsigelse
+cloud_shop	Skybutikk
+account	Konto
+weigh_it_right	Vei riktig
+price_it	Sett pris
+label_it	Merk den
+track_and_prove	Spor og bevis
+money_comes_home	Pengene kommer hjem
+internet_down	Nettet er nede
+bead_hand	Overlever
+bead_offline_short	Uten nett
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	På vekta: {kg} kg
+weight_scale_wins	Vekten på vekta bestemmer gebyret.
+cta_installers_note	Installasjonsprogrammene legges ut her når hvert av dem har bestått en installasjon på en ren maskin. Inntil da kan du be om en demo på WhatsApp.
+cta_whatsapp_soon	WhatsApp-demolinjen åpner snart. Meldingen din blir: «{message}».
+acct_page_title	Konto — Moklanjo
+acct_lede	Én konto for nettstedet og appene — samme skjema enten du er ny eller kommer tilbake.
+acct_email	E-post
+acct_name_optional	Navn (valgfritt)
+acct_password	Passord
+acct_continue	Fortsett
+acct_forgot	Glemt passordet?
+acct_reset_hint	Vi sender en lenke for tilbakestilling på e-post. Bruk samme adresse som du registrerte deg med.
+acct_send_reset	Send lenke for tilbakestilling
+acct_cancel	Avbryt
+acct_or_continue	eller fortsett med
+acct_phone	Telefon
+acct_mobile	Mobilnummer
+acct_send_sms	Send SMS-kode
+acct_sms_code	SMS-kode
+acct_sms_expired	SMS-økten har utløpt — be om en ny kode.
+acct_auth_timeout	Kunne ikke nå innloggingstjenestene. Sjekk tilkoblingen din og last inn siden på nytt.
+acct_confirm_code	Bekreft kode
+acct_signed_in	Logget inn
+acct_signed_in_as	Logget inn som
+acct_status	Kontostatus
+acct_sign_in_methods	Innloggingsmetoder
+acct_cloud_username	Brukernavn i skyen
+acct_plan	Abonnement
+acct_resend_verify	Send bekreftelses-e-posten på nytt
+acct_sign_out	Logg ut
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Nåværende passord
+acct_email_for_password	E-post for innlogging med passord
+acct_new_password	Nytt passord
+acct_confirm_new_password	Bekreft nytt passord
+acct_add_way	Legg til en annen måte å logge inn på
+acct_link_hint	Koble metoder til samme konto, så du kan få tilgang igjen hvis én svikter.
+acct_link_google	Koble til Google
+acct_link_microsoft	Koble til Microsoft
+acct_link_github	Koble til GitHub
+acct_link_phone	Koble til telefon
+acct_send_sms_link	Send SMS for å koble til
+acct_confirm_link_phone	Bekreft og koble til telefon
+shop_page_title	Butikk — Moklanjo
+shop_lede	Årlige skyabonnementer — avgift legges til i kassen. Hele Moklanjo-appen på dine egne enheter forblir gratis for alltid, uten reklame.
+shop_cart	Handlekurv
+shop_cart_empty_hint	Handlekurven er tom. Legg til Steady, Swift eller Priority.
+shop_checkout	Til kassen
+shop_clear	Tøm
+shop_checkout_hint	Kassen logger deg først inn på kontoen og starter så betalingen.
+acct_billing_hint	Årlige abonnementer — avgiften legges til av betalingstjenesten i kassen. Lokal bruk forblir gratis for alltid. Tilpasset er et tilbud (kan ligge under Steady eller over Priority).
+shop_cloud_plans	Skyabonnementer
+acct_federated	Føderert innlogging
+acct_err_invalid_email	Skriv inn en gyldig e-postadresse.
+acct_err_weak_password	Bruk et passord på minst 6 tegn.
+acct_err_wrong_password	Feil passord.
+acct_err_invalid_credential	Feil e-post eller passord.
+acct_err_popup_closed	Innloggingsvinduet ble lukket.
+acct_err_popup_cancelled	Innloggingen ble avbrutt.
+acct_err_unauthorized_domain	Dette domenet er ikke godkjent for Firebase Auth.
+acct_err_method_disabled	Den innloggingsmetoden er ikke slått på ennå.
+acct_err_too_many	For mange forsøk. Prøv igjen senere.
+acct_err_phone_format	Bruk et fullt telefonnummer med landskode (f.eks. +91…).
+acct_err_sms_code	Den SMS-koden er feil eller utløpt.
+acct_err_no_account	Ingen konto med den e-postadressen. Fortsett for å opprette en, eller bruk en annen metode.
+acct_err_recent_login	Av sikkerhetshensyn må du logge inn igjen og så gjenta endringen.
+acct_err_credential_in_use	Den innloggingsmetoden brukes allerede av en annen konto.
+acct_err_email_in_use	Den e-postadressen brukes allerede av en annen konto.
+acct_err_already_linked	Den metoden er allerede koblet til denne kontoen.
+acct_err_exists_other_method	Det finnes allerede en konto med denne e-postadressen som bruker en annen innloggingsmetode. Logg inn med den metoden først, og koble så til denne fra kontosiden din.
+acct_err_generic	Noe gikk galt.
+acct_method_password	E-post og passord
+acct_pw_hint_change	Bytt passord. Du bekrefter med det nåværende.
+acct_pw_hint_add	Legg til et passord så du også kan logge inn med e-post (nyttig hvis en leverandør ikke er tilgjengelig).
+acct_pw_change	Bytt passord
+acct_pw_add	Legg til passord
+acct_billing_off	Fakturering er ikke slått på i sky-API-et ennå.
+price_quote	Tilbud
+price_per_year	₹{amount}/år eks. avgift
+acct_pay_received	Betaling mottatt — abonnementet ditt oppdateres…
+acct_pay_declined	Betalingen ble avvist eller mislyktes
+acct_pay_failed_detail	{detail}. Abonnementet ditt ble ikke endret.
+acct_checkout_closed	Kassen ble lukket — ingen betaling fullført. Abonnementet ditt er uendret.
+acct_checkout_failed	Betalingen mislyktes
+acct_pay_with	Betal med {provider}
+acct_plan_until	{plan} · til {date}
+acct_unavailable	Ikke tilgjengelig
+acct_continue_hint	Fortsett med e-post, en leverandør eller telefon.
+acct_signed_in_fallback	(logget inn)
+acct_email_verified	E-post bekreftet
+acct_email_unverified	E-post ikke bekreftet ennå — sjekk innboksen
+acct_signed_in_phone	Logget inn med telefon
+acct_none_listed	Ingenting ennå
+acct_signed_in_status	Du er logget inn.
+acct_created	Kontoen er opprettet. Sjekk e-posten din for å bekrefte når du kan.
+acct_reset_sent	Hvis det finnes en konto for den e-postadressen, er en lenke for tilbakestilling på vei. Sjekk innboksen.
+acct_another_method	en annen metode
+acct_exists_via	Det finnes allerede en konto for {email} via {method}. Logg inn på den måten først, og koble så denne leverandøren til fra kontosiden din.
+acct_enter_current_pw	Skriv inn nåværende passord.
+acct_relogin_retry	Logg ut og inn igjen, og prøv så på nytt.
+acct_pw_mismatch	Nytt passord og bekreftelse stemmer ikke overens.
+acct_pw_updated	Passordet er oppdatert.
+acct_enter_email_pw	Skriv inn en e-postadresse for innlogging med passord.
+acct_pw_added	Passord lagt til. Nå kan du også logge inn med e-post.
+acct_method_linked	Innloggingsmetode koblet til.
+acct_phone_linked	Telefon koblet til denne kontoen.
+acct_verify_sent	Bekreftelses-e-post sendt — sjekk innboksen.
+shop_pricing_soon	Priser kommer snart
+shop_request_quote	Be om tilbud
+shop_add_to_cart	Legg i handlekurven
+shop_notify_later	Gi meg beskjed senere
+shop_included	Inkludert
+shop_in_cart	{plan} ligger i handlekurven.
+shop_remove	Fjern
+shop_cart_is_empty	Handlekurven er tom.
+shop_prices_unpublished	Selvbetjeningspriser for dette produktet er ikke publisert ennå. Be om et tilpasset tilbud, eller se innom senere.
+shop_cart_cleared	Handlekurven er tømt.
+plan_free_title	Gratis for alltid
+plan_free_blurb	Hele det lokale produktet på enhetene dine. Ingen skyavgift.
+plan_steady_blurb	Live-sky · 10 GB · lavere båndbredde
+plan_swift_blurb	Live-sky · 25 GB · middels båndbredde
+plan_priority_blurb	Live-sky · 50 GB · høyeste standardbåndbredde
+plan_custom_title	Tilpasset
+plan_custom_blurb	Avtalt kvote og båndbredde. Tilbudet kan ligge under Steady eller over Priority.
+boot_aria	Laster inn Moklanjo
+boot_line_desk	Ta imot. Merk. Overlever. Spor. Gjør opp.
+boot_line_offline	Én buddisk, med eller uten internett
+boot_line_books	Parter, bøker, postoppkrav, etiketter og sporing
+boot_loading	Laster inn…
+boot_loading_percent	Laster inn {percent} %
+boot_starting	Starter…
+boot_slow	Med en treg tilkobling kan det ta litt lengre tid.
+boot_failed_network	Kunne ikke laste inn denne siden. Sjekk tilkoblingen din.
+boot_failed_status	Kunne ikke laste inn denne siden ({status}).
+boot_failed_start	Kunne ikke starte denne siden.
+boot_no_webgl	Denne siden trenger WebGL, som er slått av i denne nettleseren.
+boot_reload	Last inn på nytt
+lang_search_placeholder	Søk blant {n} språk…
+lang_search_label	Søk etter språk
+lang_no_match	Ingen språk passer

@@ -1,0 +1,271 @@
+# Lithuanian — Lietuvių (lt). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Pavyzdys
+length	Ilgis
+download_free	Atsisiųsti nemokamai
+whatsapp_for_a_demo	Demonstracija per WhatsApp
+free_on_android_windows_and	Nemokamai Android, Windows ir Linux.
+courier_operating_system	kurjerių tarnybos operacinė sistema
+parcel_journey	SIUNTINIO KELIAS
+walk_in	Klientas prie langelio
+weigh	Svėrimas
+price	Kaina
+label	Etiketė
+hand_over	Perdavimas
+track	Sekimas
+offline	Be interneto
+start	Pradžia
+moklanjo_courier_operating_system	MOKLANJO · KURJERIŲ TARNYBOS OPERACINĖ SISTEMA
+book_move_and_settle_every	Priimkite, perduokite ir atsiskaitykite už kiekvieną siuntinį — viena kurjerių sistema jūsų pačių įrenginiuose.
+parties_books_cod_labels_awb	Šalys, apskaita, išperkamieji mokesčiai, etiketės, AWB numerių intervalai, sekimas, kurjeriai ir sąskaitos — visas ratas nuo langelio iki atsiskaitymo, su internetu ar be jo. Nemokamai jūsų įrenginiuose.
+the_walk_in_loop	RATAS PRIE LANGELIO
+actual_and_volumetric_side_by	Faktinis ir tūrinis svoris greta.
+charge	Mokestis
+your_rate_card_cash_or	Jūsų įkainiai, grynais arba į sąskaitą.
+next_booking	Kitas priėmimas
+one_tap_clears_the_counter	Vienas bakstelėjimas atlaisvina langelį kitam klientui.
+scroll_the_parcel_journey_rail	Slinkite — viršuje esanti juosta „Siuntinio kelias“ rodo, kurioje istorijos vietoje esate.
+n_2_weigh_it_right	2 · PASVERKITE TEISINGAI
+actual_or_volumetric_whichever_is	Faktinis ar tūrinis — kuris didesnis, suapvalintas jūsų būdu.
+try_a_box	Išbandykite dėžę
+domestic	Vietinis
+international	Tarptautinis
+breadth	Plotis
+height	Aukštis
+weight_on_the_scale	Svoris ant svarstyklių
+chargeable_weight	APMOKESTINAMAS SVORIS
+the_box_s_size_sets	Dėžės dydis nustato mokestį.
+higher_of_the_two_rounded	Didesnis iš dviejų, suapvalintas aukštyn iki kitų 0,5 kg.
+in_the_app_the_divisor	Programėlėje daliklį, apvalinimo žingsnį ir vienetus (cm ar coliai, kg ar lb) nustato pati įmonė. Mygtukas „Tarptautinis“ vienam priėmimui įjungia daliklį ÷6000, neliečiant nustatymų.
+n_3_price_it	3 · NUSTATYKITE KAINĄ
+your_rate_cards_your_party	Jūsų įkainiai, jūsų kainos šalims — ir jūsų marža kiekviename važtaraštyje.
+rate_card	Įkainiai
+zone_service	Zona · paslauga
+first_0_5_kg	Pirmieji 0,5 kg
+each_0_5_kg	Kiekvieni 0,5 kg
+local_surface	Vietinis · Antžeminis
+within_state_express	Valstijos viduje · Skubus
+metro_air	Didmiestis · Oro
+zone_service_weight_slab	Zona × paslauga × svorio intervalas
+first_slab_and_each_extra	Pirmasis intervalas ir kiekvienas papildomas, pagal zoną ir paslaugą.
+a_consignor_s_own_card	Siuntėjo individualūs įkainiai
+regular_senders_get_their_rates	Nuolatiniai siuntėjai gauna savo kainas; numatytieji įkainiai taikomi visiems kitiems.
+margin_at_the_desk	Marža prie langelio
+your_sell_price_against_the	Jūsų pardavimo kaina, palyginti su vežėjo kaina, kiekviename važtaraštyje.
+n_4_label_it	4 · PAŽENKLINKITE
+awb_from_your_own_number	AWB iš jūsų pačių numerių intervalų. Etiketė, nuskaitymas, paieška.
+number_pools_per_carrier	Numerių intervalai kiekvienam vežėjui
+enter_each_carrier_s_start	Kiekvieno vežėjo pradžios–pabaigos seriją įveskite vieną kartą; kiekvienas priėmimas paima kitą numerį.
+code_128_labels	Code 128 etiketės
+the_awb_goes_on_the	AWB ant dėžės dedamas kaip brūkšninis kodas ir paprastais skaitmenimis.
+scan_to_find	Nuskaitykite ir raskite
+scan_a_label_to_open	Nuskaitykite etiketę, kad atidarytumėte jos važtaraštį ir imtumėtės veiksmų.
+n_5_hand_over	5 · PERDUOKITE
+hand_it_to_a_carrier	Perduokite vežėjui arba siųskite savo kurjerį. Ta pati sistema.
+into_a_carrier_bag	Į vežėjo maišą
+the_manifest_holds_exactly_the	Manifeste yra lygiai tie siuntiniai, kuriuos pasirinkote — visi arba nė vieno. Kitam vežėjui priimtas siuntinys negali patekti į šį maišą.
+onto_your_own_rider_s	Į jūsų kurjerio maršrutą
+pick_the_parcels_print_the	Pasirinkite siuntinius, atspausdinkite maršruto lapą, ir kurjeris dirba toje pačioje programėlėje kurjerio režimu — su pristatymo įrodymu.
+n_6_track_and_prove	6 · SEKITE IR ĮRODYKITE
+every_move_recorded_and_only	Kiekvienas judėjimas užfiksuotas — ir tik prasmingi judėjimai.
+booked	Priimta
+with_carrier	Pas vežėją
+out_for_delivery	Pristatoma
+delivered	Pristatyta
+booked_with_carrier_out_for	Priimta → Pas vežėją → Pristatoma → Pristatyta
+failed	Nepavyko
+reason_out_again_or_return	→ priežastis → vėl pristatyti arba grąžinti siuntėjui.
+impossible_moves_refused	Neįmanomi judėjimai atmetami
+delivered_returned_and_cancelled	Pristatyta, grąžinta ir atšaukta — galutinės būsenos.
+proof_of_delivery	Pristatymo įrodymas
+a_photo_and_the_receiver	Nuotrauka ir gavėjo parašas važtaraštyje.
+failed_deliveries	Nepavykę pristatymai
+reasons_attempts_out_again_or	Priežastys, bandymai, vėl pristatyti arba atgal siuntėjui.
+n_7_money_comes_home	7 · PINIGAI GRĮŽTA NAMO
+cod_you_can_see_expected	Matomi išperkamieji mokesčiai: tikėtini, perduoti ir skolingi kiekvienam siuntėjui.
+rider_cash_end_of_run	Kurjerio grynieji maršruto pabaigoje
+rider	Kurjeris
+expected	Tikėtina
+handed_in	Perduota
+a_14_drops	A · 14 pristatymų
+b_9_drops	B · 9 pristatymai
+short_200_on_rider_b	Trūksta ₹ 200 pas kurjerį B — įvardyta, o ne pamesta bendroje sumoje.
+cod_register	Išperkamųjų mokesčių registras
+collected_against_paid_out_per	Surinkta, palyginti su išmokėta, pagal siuntėją, su pervedimų paketais.
+rider_settlement	Atsiskaitymas su kurjeriais
+expected_against_handed_in_and	Tikėtina, palyginti su perduota, ir komisinių kvitas.
+books_that_close	Apskaita, kuri sutampa
+day_book_month_bill_per	Dienos knyga, mėnesio sąskaita kiekvienam klientui ir GST suvestinė CSV formatu jūsų buhalteriui.
+n_8_internet_down	8 · DINGO INTERNETAS?
+keep_booking	Priimkite toliau.
+booking_labels_scanning_cod_and	Priėmimas, etiketės, nuskaitymas, išperkamieji mokesčiai ir apskaita — viskas veikia jūsų įrenginiuose. Kai dingsta internetas, prie langelio niekas jo nelaukia.
+office_router_no_internet	Biuro maršrutizatorius: nėra interneto
+desk_still_booking	Langelis: vis dar priima
+second_counter_and_rider_phone	Antras langelis ir kurjerio telefonas: prijungti per biuro Wi-Fi
+free_forever_on_your_devices	Nemokamai visam laikui jūsų įrenginiuose
+nothing_per_rider_user_or	Jokio mokesčio už kurjerį, naudotoją ar siuntinį. Pasirinktinis Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/metus be mokesčių — /shop.
+n_9_start	9 · PRADĖKITE
+one_courier_os_your_parcels	Viena kurjerių sistema. Jūsų siuntiniai. Jūsų apskaita.
+moklanjo_is_a_complete_courier	Moklanjo — visavertė kurjerių tarnybos operacinė sistema su Kumkaj prekės ženklu — Android, Windows ir Linux. Kurjeriai naudoja tą pačią programėlę kurjerio režimu.
+trademark	PREKĖS ŽENKLAS
+memon_for_find_it_pronounced	Memonų kalba „surask“ · tariama go-tee-geen
+company	ĮMONĖ
+brand	BRENDAS
+concrete_business_operating_system	Konkrečios verslo operacinių sistemų programėlės
+product	PRODUKTAS
+courier_operating_system_under	Kurjerių tarnybos operacinė sistema su Kumkaj prekės ženklu
+privacy	Privatumas
+terms	Sąlygos
+cancellation	Atšaukimas
+cloud_shop	Debesies parduotuvė
+account	Paskyra
+weigh_it_right	Pasverkite teisingai
+price_it	Nustatykite kainą
+label_it	Paženklinkite
+track_and_prove	Sekite ir įrodykite
+money_comes_home	Pinigai grįžta namo
+internet_down	Nėra interneto
+bead_hand	Perdavimas
+bead_offline_short	Be ryšio
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Ant svarstyklių: {kg} kg
+weight_scale_wins	Mokestį nustato svoris ant svarstyklių.
+cta_installers_note	Diegimo programos atsiras čia, kai kiekviena praeis diegimo švariame kompiuteryje patikrą. Iki tol prašykite demonstracijos per WhatsApp.
+cta_whatsapp_soon	WhatsApp demonstracijų linija netrukus atsidarys. Jūsų žinutė bus tokia: „{message}“.
+acct_page_title	Paskyra — Moklanjo
+acct_lede	Viena paskyra svetainei ir programėlėms — ta pati forma, ar esate naujas, ar grįžtate.
+acct_email	El. paštas
+acct_name_optional	Vardas (neprivaloma)
+acct_password	Slaptažodis
+acct_continue	Tęsti
+acct_forgot	Pamiršote slaptažodį?
+acct_reset_hint	Atsiųsime atkūrimo nuorodą el. paštu. Naudokite tą patį adresą, kuriuo registravotės.
+acct_send_reset	Siųsti atkūrimo nuorodą
+acct_cancel	Atšaukti
+acct_or_continue	arba tęskite su
+acct_phone	Telefonas
+acct_mobile	Mobiliojo telefono numeris
+acct_send_sms	Siųsti SMS kodą
+acct_sms_code	SMS kodas
+acct_sms_expired	SMS seansas baigėsi — paprašykite naujo kodo.
+acct_auth_timeout	Nepavyko susisiekti su prisijungimo paslaugomis. Patikrinkite interneto ryšį ir atnaujinkite puslapį.
+acct_confirm_code	Patvirtinti kodą
+acct_signed_in	Prisijungta
+acct_signed_in_as	Prisijungta kaip
+acct_status	Būsena
+acct_sign_in_methods	Prisijungimo būdai
+acct_cloud_username	Debesies naudotojo vardas
+acct_plan	Planas
+acct_resend_verify	Iš naujo siųsti patvirtinimo laišką
+acct_sign_out	Atsijungti
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Dabartinis slaptažodis
+acct_email_for_password	El. paštas prisijungimui slaptažodžiu
+acct_new_password	Naujas slaptažodis
+acct_confirm_new_password	Patvirtinkite naują slaptažodį
+acct_add_way	Pridėti kitą prisijungimo būdą
+acct_link_hint	Susiekite kelis būdus su ta pačia paskyra, kad galėtumėte atkurti prieigą, jei vienas nebeveiks.
+acct_link_google	Susieti Google
+acct_link_microsoft	Susieti Microsoft
+acct_link_github	Susieti GitHub
+acct_link_phone	Susieti telefoną
+acct_send_sms_link	Siųsti SMS susiejimui
+acct_confirm_link_phone	Patvirtinti ir susieti telefoną
+shop_page_title	Parduotuvė — Moklanjo
+shop_lede	Metiniai debesies planai — mokesčiai pridedami apmokant. Visa Moklanjo programėlė jūsų pačių įrenginiuose lieka nemokama visam laikui, be reklamų.
+shop_cart	Krepšelis
+shop_cart_empty_hint	Jūsų krepšelis tuščias. Pridėkite Steady, Swift arba Priority.
+shop_checkout	Apmokėti
+shop_clear	Išvalyti
+shop_checkout_hint	Apmokant pirmiausia prisijungiate skiltyje Paskyra, tada prasideda mokėjimas.
+acct_billing_hint	Metiniai planai — mokesčius prideda mokėjimų tarpininkas apmokant. Vietinis naudojimas lieka nemokamas visam laikui. Individualus planas — pagal pasiūlymą (gali būti mažiau nei Steady ar daugiau nei Priority).
+shop_cloud_plans	Debesies planai
+acct_federated	Federacinis prisijungimas
+acct_err_invalid_email	Įveskite galiojantį el. pašto adresą.
+acct_err_weak_password	Naudokite bent 6 simbolių slaptažodį.
+acct_err_wrong_password	Neteisingas slaptažodis.
+acct_err_invalid_credential	Neteisingas el. paštas arba slaptažodis.
+acct_err_popup_closed	Prisijungimo langas buvo uždarytas.
+acct_err_popup_cancelled	Prisijungimas atšauktas.
+acct_err_unauthorized_domain	Šis domenas neautorizuotas Firebase Auth.
+acct_err_method_disabled	Šis prisijungimo būdas dar neįjungtas.
+acct_err_too_many	Per daug bandymų. Bandykite vėliau.
+acct_err_phone_format	Naudokite visą telefono numerį su šalies kodu (pvz., +91…).
+acct_err_sms_code	Šis SMS kodas neteisingas arba nebegalioja.
+acct_err_no_account	Paskyros su šiuo el. paštu nėra. Tęskite, kad ją sukurtumėte, arba naudokite kitą būdą.
+acct_err_recent_login	Saugumo sumetimais prisijunkite iš naujo, tada pakartokite šį pakeitimą.
+acct_err_credential_in_use	Šis prisijungimo būdas jau naudojamas kitoje paskyroje.
+acct_err_email_in_use	Šis el. paštas jau naudojamas kitoje paskyroje.
+acct_err_already_linked	Šis būdas jau susietas su šia paskyra.
+acct_err_exists_other_method	Paskyra su šiuo el. paštu jau yra, bet su kitu prisijungimo būdu. Pirmiausia prisijunkite tuo būdu, tada susiekite šį paskyros puslapyje.
+acct_err_generic	Kažkas nepavyko.
+acct_method_password	El. paštas ir slaptažodis
+acct_pw_hint_change	Pakeiskite slaptažodį. Patvirtinsite dabartiniu.
+acct_pw_hint_add	Pridėkite slaptažodį, kad galėtumėte prisijungti ir el. paštu (naudinga, jei paslaugų teikėjas nepasiekiamas).
+acct_pw_change	Keisti slaptažodį
+acct_pw_add	Pridėti slaptažodį
+acct_billing_off	Atsiskaitymai debesies API dar neįjungti.
+price_quote	Pasiūlymas
+price_per_year	₹{amount}/metus be mokesčių
+acct_pay_received	Mokėjimas gautas — atnaujiname jūsų planą…
+acct_pay_declined	Mokėjimas atmestas arba nepavyko
+acct_pay_failed_detail	{detail}. Jūsų planas nepakeistas.
+acct_checkout_closed	Apmokėjimas uždarytas — mokėjimas neatliktas. Jūsų planas nepasikeitė.
+acct_checkout_failed	Apmokėti nepavyko
+acct_pay_with	Mokėti per {provider}
+acct_plan_until	{plan} · iki {date}
+acct_unavailable	Nepasiekiama
+acct_continue_hint	Tęskite el. paštu, per paslaugų teikėją arba telefonu.
+acct_signed_in_fallback	(prisijungta)
+acct_email_verified	El. paštas patvirtintas
+acct_email_unverified	El. paštas dar nepatvirtintas — patikrinkite pašto dėžutę
+acct_signed_in_phone	Prisijungta telefonu
+acct_none_listed	Kol kas nieko
+acct_signed_in_status	Esate prisijungę.
+acct_created	Paskyra sukurta. Kai galėsite, patikrinkite el. paštą ir patvirtinkite.
+acct_reset_sent	Jei šiuo el. paštu yra paskyra, atkūrimo nuoroda jau pakeliui. Patikrinkite pašto dėžutę.
+acct_another_method	kitas būdas
+acct_exists_via	Paskyra adresu {email} jau yra per {method}. Pirmiausia prisijunkite tuo būdu, tada susiekite šį paslaugų teikėją paskyros puslapyje.
+acct_enter_current_pw	Įveskite dabartinį slaptažodį.
+acct_relogin_retry	Atsijunkite ir vėl prisijunkite, tada bandykite dar kartą.
+acct_pw_mismatch	Naujas slaptažodis ir patvirtinimas nesutampa.
+acct_pw_updated	Slaptažodis atnaujintas.
+acct_enter_email_pw	Įveskite el. paštą prisijungimui slaptažodžiu.
+acct_pw_added	Slaptažodis pridėtas. Dabar galite prisijungti ir el. paštu.
+acct_method_linked	Prisijungimo būdas susietas.
+acct_phone_linked	Telefonas susietas su šia paskyra.
+acct_verify_sent	Patvirtinimo laiškas išsiųstas — patikrinkite pašto dėžutę.
+shop_pricing_soon	Kainos netrukus
+shop_request_quote	Prašyti pasiūlymo
+shop_add_to_cart	Į krepšelį
+shop_notify_later	Pranešti vėliau
+shop_included	Įskaičiuota
+shop_in_cart	{plan} yra jūsų krepšelyje.
+shop_remove	Pašalinti
+shop_cart_is_empty	Krepšelis tuščias.
+shop_prices_unpublished	Savitarnos kainos šiam produktui dar nepaskelbtos. Prašykite individualaus pasiūlymo arba užsukite vėliau.
+shop_cart_cleared	Krepšelis išvalytas.
+plan_free_title	Nemokamai visam laikui
+plan_free_blurb	Visas vietinis produktas jūsų įrenginiuose. Jokio mokesčio už debesį.
+plan_steady_blurb	Aktyvus debesis · 10 GB · mažesnis pralaidumas
+plan_swift_blurb	Aktyvus debesis · 25 GB · vidutinis pralaidumas
+plan_priority_blurb	Aktyvus debesis · 50 GB · didžiausias standartinis pralaidumas
+plan_custom_title	Individualus
+plan_custom_blurb	Sutarta kvota ir pralaidumas. Pasiūlymas gali būti mažesnis nei Steady ar didesnis nei Priority.
+boot_aria	Įkeliama Moklanjo
+boot_line_desk	Priimkite. Paženklinkite. Perduokite. Sekite. Atsiskaitykite.
+boot_line_offline	Vienas kurjerių langelis, su internetu ar be jo
+boot_line_books	Šalys, apskaita, išperkamieji mokesčiai, etiketės ir sekimas
+boot_loading	Įkeliama…
+boot_loading_percent	Įkeliama {percent} %
+boot_starting	Paleidžiama…
+boot_slow	Esant lėtam ryšiui, tai gali užtrukti šiek tiek ilgiau.
+boot_failed_network	Šio puslapio nepavyko įkelti. Patikrinkite ryšį.
+boot_failed_status	Šio puslapio nepavyko įkelti ({status}).
+boot_failed_start	Šio puslapio nepavyko paleisti.
+boot_no_webgl	Šiam puslapiui reikia WebGL, o šioje naršyklėje jis išjungtas.
+boot_reload	Įkelti iš naujo
+lang_search_placeholder	Ieškokite tarp {n} kalbų…
+lang_search_label	Kalbų paieška
+lang_no_match	Neatitinka jokia kalba

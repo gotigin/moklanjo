@@ -1,0 +1,271 @@
+# Hungarian — Magyar (hu). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Példa
+length	Hosszúság
+download_free	Ingyenes letöltés
+whatsapp_for_a_demo	Bemutató WhatsAppon
+free_on_android_windows_and	Ingyenes Androidra, Windowsra és Linuxra.
+courier_operating_system	futárszolgálati operációs rendszer
+parcel_journey	A CSOMAG ÚTJA
+walk_in	Betérő ügyfél
+weigh	Mérés
+price	Ár
+label	Címke
+hand_over	Átadás
+track	Követés
+offline	Internet nélkül
+start	Kezdés
+moklanjo_courier_operating_system	MOKLANJO · FUTÁRSZOLGÁLATI OPERÁCIÓS RENDSZER
+book_move_and_settle_every	Vegyen fel, továbbítson és számoljon el minden csomagot — egyetlen futárrendszer a saját eszközein.
+parties_books_cod_labels_awb	Felek, könyvek, utánvét, címkék, AWB-számkészletek, követés, futárok és számlázás — a teljes kör a pulttól az elszámolásig, internettel vagy anélkül. Ingyenes az Ön eszközein.
+the_walk_in_loop	A PULTI KÖR
+actual_and_volumetric_side_by	Tényleges és térfogatsúly, egymás mellett.
+charge	Díj
+your_rate_card_cash_or	Az Ön díjtáblázata, készpénzzel vagy számlára.
+next_booking	Következő felvétel
+one_tap_clears_the_counter	Egy koppintás felszabadítja a pultot a következő ügyfélnek.
+scroll_the_parcel_journey_rail	Görgessen — a fenti „A csomag útja” sáv mutatja, hol tart a történetben.
+n_2_weigh_it_right	2 · MÉRJEN PONTOSAN
+actual_or_volumetric_whichever_is	Tényleges vagy térfogatsúly — amelyik nagyobb, az Ön kerekítése szerint.
+try_a_box	Próbáljon ki egy dobozt
+domestic	Belföldi
+international	Nemzetközi
+breadth	Szélesség
+height	Magasság
+weight_on_the_scale	Súly a mérlegen
+chargeable_weight	SZÁMLÁZOTT SÚLY
+the_box_s_size_sets	A doboz mérete határozza meg a díjat.
+higher_of_the_two_rounded	A kettő közül a nagyobb, a következő 0,5 kg-ra felfelé kerekítve.
+in_the_app_the_divisor	Az alkalmazásban az osztót, a kerekítési lépést és a mértékegységeket (cm vagy hüvelyk, kg vagy lb) az üzlet állítja be. A Nemzetközi gomb egy felvételre átkapcsolja a ÷6000 osztót, a Beállítások érintése nélkül.
+n_3_price_it	3 · ÁRAZZA BE
+your_rate_cards_your_party	Az Ön díjtáblázatai, a partnerenkénti árak — és az Ön árrése minden fuvarlevélen.
+rate_card	Díjtáblázat
+zone_service	Zóna · szolgáltatás
+first_0_5_kg	Első 0,5 kg
+each_0_5_kg	Minden további 0,5 kg
+local_surface	Helyi · Közúti
+within_state_express	Államon belül · Expressz
+metro_air	Nagyváros · Légi
+zone_service_weight_slab	Zóna × szolgáltatás × súlysáv
+first_slab_and_each_extra	Az első sáv és minden további sáv, zónánként és szolgáltatásonként.
+a_consignor_s_own_card	A feladó saját díjtáblázata
+regular_senders_get_their_rates	A rendszeres feladók a saját áraikat kapják; az alapértelmezett táblázat mindenki másra érvényes.
+margin_at_the_desk	Árrés a pultnál
+your_sell_price_against_the	Az Ön eladási ára a fuvarozó árával szemben, minden fuvarlevélen.
+n_4_label_it	4 · CÍMKÉZZE FEL
+awb_from_your_own_number	AWB a saját számkészleteiből. Címkézés, beolvasás, keresés.
+number_pools_per_carrier	Számkészletek fuvarozónként
+enter_each_carrier_s_start	Adja meg egyszer minden fuvarozó kezdő–záró számsorát; minden felvétel a következő számot kapja.
+code_128_labels	Code 128 címkék
+the_awb_goes_on_the	Az AWB vonalkódként és számjegyekkel is rákerül a dobozra.
+scan_to_find	Beolvasás kereséshez
+scan_a_label_to_open	Olvasson be egy címkét, hogy megnyissa a fuvarlevelét, és intézkedjen.
+n_5_hand_over	5 · ADJA ÁT
+hand_it_to_a_carrier	Adja át egy fuvarozónak, vagy küldje a saját futárát. Ugyanaz a rendszer.
+into_a_carrier_bag	A fuvarozó zsákjába
+the_manifest_holds_exactly_the	A jegyzék pontosan azokat a csomagokat tartalmazza, amelyeket kiválasztott — mindet vagy egyiket sem. Másik fuvarozóhoz felvett csomag nem kerülhet ebbe a zsákba.
+onto_your_own_rider_s	A saját futár útjára
+pick_the_parcels_print_the	Válassza ki a csomagokat, nyomtassa ki a menetlevelet, a futár pedig ugyanabban az alkalmazásban, futár módban dolgozik — kézbesítési igazolással.
+n_6_track_and_prove	6 · KÖVESSE ÉS IGAZOLJA
+every_move_recorded_and_only	Minden lépés rögzítve — és csak az értelmes lépések.
+booked	Felvéve
+with_carrier	Fuvarozónál
+out_for_delivery	Kiszállítás alatt
+delivered	Kézbesítve
+booked_with_carrier_out_for	Felvéve → Fuvarozónál → Kiszállítás alatt → Kézbesítve
+failed	Sikertelen
+reason_out_again_or_return	→ ok → újra kiszállítás, vagy vissza a feladóhoz.
+impossible_moves_refused	A lehetetlen lépéseket elutasítja
+delivered_returned_and_cancelled	A kézbesített, visszaküldött és törölt állapot végleges.
+proof_of_delivery	Kézbesítési igazolás
+a_photo_and_the_receiver	Fotó és a címzett aláírása a fuvarlevélen.
+failed_deliveries	Sikertelen kézbesítések
+reasons_attempts_out_again_or	Okok, kísérletek, újra kiszállítás, vagy vissza a feladóhoz.
+n_7_money_comes_home	7 · A PÉNZ HAZAÉR
+cod_you_can_see_expected	Átlátható utánvét: várható, leadott, és amennyivel az egyes feladóknak tartozik.
+rider_cash_end_of_run	A futár készpénze az út végén
+rider	Futár
+expected	Várható
+handed_in	Leadott
+a_14_drops	A · 14 kézbesítés
+b_9_drops	B · 9 kézbesítés
+short_200_on_rider_b	₹ 200 hiány a B futárnál — névvel, nem elveszve egy végösszegben.
+cod_register	Utánvét-nyilvántartás
+collected_against_paid_out_per	Beszedett és kifizetett összegek feladónként, átutalási kötegekkel.
+rider_settlement	Futárelszámolás
+expected_against_handed_in_and	Várható kontra leadott, és a jutalékbizonylat.
+books_that_close	Könyvek, amelyek zárnak
+day_book_month_bill_per	Napi könyv, havi számla ügyfelenként és GST-összesítő CSV-ben a könyvelőjének.
+n_8_internet_down	8 · NINCS INTERNET?
+keep_booking	Vegyen fel tovább csomagokat.
+booking_labels_scanning_cod_and	A felvétel, a címkék, a beolvasás, az utánvét és a könyvek mind az Ön eszközein futnak. Ha elmegy az internet, a pultnál semmi sem vár rá.
+office_router_no_internet	Irodai router: nincs internet
+desk_still_booking	Pult: tovább vesz fel
+second_counter_and_rider_phone	Második pult és a futár telefonja: az irodai Wi-Fi-n csatlakozva
+free_forever_on_your_devices	Örökre ingyenes az Ön eszközein
+nothing_per_rider_user_or	Semmi futáronként, felhasználónként vagy csomagonként. Választható Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/év adó nélkül — /shop.
+n_9_start	9 · KEZDJEN
+one_courier_os_your_parcels	Egy futárrendszer. Az Ön csomagjai. Az Ön könyvei.
+moklanjo_is_a_complete_courier	A Moklanjo teljes futárszolgálati operációs rendszer a Kumkaj márka alatt — Androidra, Windowsra és Linuxra. A futárok ugyanazt az alkalmazást használják futár módban.
+trademark	VÉDJEGY
+memon_for_find_it_pronounced	Memon nyelven „találd meg” · kiejtése: go-tee-geen
+company	CÉG
+brand	MÁRKA
+concrete_business_operating_system	Konkrét üzleti operációsrendszer-alkalmazások
+product	TERMÉK
+courier_operating_system_under	Futárszolgálati operációs rendszer a Kumkaj márka alatt
+privacy	Adatvédelem
+terms	Feltételek
+cancellation	Lemondás
+cloud_shop	Felhőbolt
+account	Fiók
+weigh_it_right	Mérjen pontosan
+price_it	Árazza be
+label_it	Címkézze fel
+track_and_prove	Kövesse és igazolja
+money_comes_home	A pénz hazaér
+internet_down	Nincs internet
+bead_hand	Átadás
+bead_offline_short	Net nélkül
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	A mérlegen: {kg} kg
+weight_scale_wins	A mérlegen mért súly határozza meg a díjat.
+cta_installers_note	A telepítők akkor kerülnek ide, amikor mindegyik átment a tiszta gépes telepítési próbán. Addig kérjen bemutatót WhatsAppon.
+cta_whatsapp_soon	A WhatsAppos bemutatóvonal hamarosan indul. Az üzenete így fog szólni: „{message}”.
+acct_page_title	Fiók — Moklanjo
+acct_lede	Egy fiók a weboldalhoz és az alkalmazásokhoz — ugyanaz az űrlap, akár új, akár visszatérő felhasználó.
+acct_email	E-mail
+acct_name_optional	Név (nem kötelező)
+acct_password	Jelszó
+acct_continue	Folytatás
+acct_forgot	Elfelejtette a jelszót?
+acct_reset_hint	E-mailben küldünk egy visszaállító linket. Azt a címet adja meg, amellyel regisztrált.
+acct_send_reset	Visszaállító link küldése
+acct_cancel	Mégsem
+acct_or_continue	vagy folytassa ezzel:
+acct_phone	Telefon
+acct_mobile	Mobilszám
+acct_send_sms	SMS-kód küldése
+acct_sms_code	SMS-kód
+acct_sms_expired	Az SMS-munkamenet lejárt — kérjen új kódot.
+acct_auth_timeout	Nem sikerült elérni a bejelentkezési szolgáltatásokat. Ellenőrizze az internetkapcsolatot, és frissítse az oldalt.
+acct_confirm_code	Kód megerősítése
+acct_signed_in	Bejelentkezve
+acct_signed_in_as	Bejelentkezve mint
+acct_status	Állapot
+acct_sign_in_methods	Bejelentkezési módok
+acct_cloud_username	Felhős felhasználónév
+acct_plan	Előfizetés
+acct_resend_verify	Megerősítő e-mail újraküldése
+acct_sign_out	Kijelentkezés
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Jelenlegi jelszó
+acct_email_for_password	E-mail a jelszavas bejelentkezéshez
+acct_new_password	Új jelszó
+acct_confirm_new_password	Új jelszó megerősítése
+acct_add_way	Másik bejelentkezési mód hozzáadása
+acct_link_hint	Kapcsoljon több módot ugyanahhoz a fiókhoz, hogy visszanyerhesse a hozzáférést, ha az egyik nem működik.
+acct_link_google	Google összekapcsolása
+acct_link_microsoft	Microsoft összekapcsolása
+acct_link_github	GitHub összekapcsolása
+acct_link_phone	Telefon összekapcsolása
+acct_send_sms_link	SMS küldése az összekapcsoláshoz
+acct_confirm_link_phone	Megerősítés és telefon összekapcsolása
+shop_page_title	Bolt — Moklanjo
+shop_lede	Éves felhőcsomagok — az adót fizetéskor számítjuk fel. A teljes Moklanjo alkalmazás a saját eszközein örökre ingyenes marad, reklámok nélkül.
+shop_cart	Kosár
+shop_cart_empty_hint	A kosara üres. Tegye bele a Steady, Swift vagy Priority csomagot.
+shop_checkout	Fizetés
+shop_clear	Ürítés
+shop_checkout_hint	A fizetés előbb bejelentkezteti a Fiók oldalon, majd elindítja a fizetést.
+acct_billing_hint	Éves csomagok — az adót fizetéskor a fizetési szolgáltató számítja fel. A helyi használat örökre ingyenes marad. Az egyedi csomag árajánlat alapján (lehet a Steady alatt vagy a Priority felett).
+shop_cloud_plans	Felhőcsomagok
+acct_federated	Összevont bejelentkezés
+acct_err_invalid_email	Adjon meg érvényes e-mail-címet.
+acct_err_weak_password	Legalább 6 karakteres jelszót használjon.
+acct_err_wrong_password	Hibás jelszó.
+acct_err_invalid_credential	Hibás e-mail-cím vagy jelszó.
+acct_err_popup_closed	A bejelentkezési ablak bezárult.
+acct_err_popup_cancelled	A bejelentkezés megszakadt.
+acct_err_unauthorized_domain	Ez a domain nincs engedélyezve a Firebase Auth számára.
+acct_err_method_disabled	Ez a bejelentkezési mód még nincs bekapcsolva.
+acct_err_too_many	Túl sok próbálkozás. Próbálja újra később.
+acct_err_phone_format	Teljes telefonszámot adjon meg országkóddal (pl. +91…).
+acct_err_sms_code	Ez az SMS-kód hibás vagy lejárt.
+acct_err_no_account	Ezzel az e-mail-címmel nincs fiók. Folytassa, hogy létrehozzon egyet, vagy válasszon másik módot.
+acct_err_recent_login	Biztonsági okból jelentkezzen be újra, majd ismételje meg ezt a módosítást.
+acct_err_credential_in_use	Ezt a bejelentkezési módot már egy másik fiók használja.
+acct_err_email_in_use	Ezt az e-mail-címet már egy másik fiók használja.
+acct_err_already_linked	Ez a mód már össze van kapcsolva ezzel a fiókkal.
+acct_err_exists_other_method	Ezzel az e-mail-címmel már létezik fiók, de más bejelentkezési móddal. Előbb jelentkezzen be azzal a móddal, majd a fiókoldalon kapcsolja hozzá ezt is.
+acct_err_generic	Valami hiba történt.
+acct_method_password	E-mail és jelszó
+acct_pw_hint_change	Módosítsa a jelszavát. A jelenlegi jelszóval kell megerősítenie.
+acct_pw_hint_add	Adjon meg jelszót, hogy e-maillel is bejelentkezhessen (hasznos, ha egy szolgáltató nem érhető el).
+acct_pw_change	Jelszó módosítása
+acct_pw_add	Jelszó hozzáadása
+acct_billing_off	A számlázás még nincs bekapcsolva a felhő API-ban.
+price_quote	Árajánlat
+price_per_year	₹{amount}/év adó nélkül
+acct_pay_received	A fizetés beérkezett — frissítjük az előfizetését…
+acct_pay_declined	A fizetést elutasították, vagy sikertelen volt
+acct_pay_failed_detail	{detail}. Az előfizetése nem változott.
+acct_checkout_closed	A fizetés bezárult — nem történt fizetés. Az előfizetése változatlan.
+acct_checkout_failed	A fizetés nem sikerült
+acct_pay_with	Fizetés ezzel: {provider}
+acct_plan_until	{plan} · eddig: {date}
+acct_unavailable	Nem érhető el
+acct_continue_hint	Folytassa e-maillel, szolgáltatóval vagy telefonnal.
+acct_signed_in_fallback	(bejelentkezve)
+acct_email_verified	E-mail-cím megerősítve
+acct_email_unverified	Az e-mail-cím még nincs megerősítve — nézze meg a postafiókját
+acct_signed_in_phone	Bejelentkezve telefonnal
+acct_none_listed	Még nincs ilyen
+acct_signed_in_status	Bejelentkezett.
+acct_created	A fiók létrejött. Amikor teheti, nézze meg az e-mailjeit, és erősítse meg.
+acct_reset_sent	Ha ehhez az e-mail-címhez tartozik fiók, a visszaállító link úton van. Nézze meg a postafiókját.
+acct_another_method	egy másik mód
+acct_exists_via	Már létezik fiók ezzel a címmel: {email}, a következő móddal: {method}. Előbb jelentkezzen be így, majd a fiókoldalon kapcsolja hozzá ezt a szolgáltatót.
+acct_enter_current_pw	Adja meg a jelenlegi jelszavát.
+acct_relogin_retry	Jelentkezzen ki, majd be újra, és próbálja meg ismét.
+acct_pw_mismatch	Az új jelszó és a megerősítés nem egyezik.
+acct_pw_updated	A jelszó frissült.
+acct_enter_email_pw	Adjon meg egy e-mail-címet a jelszavas bejelentkezéshez.
+acct_pw_added	A jelszó hozzáadva. Mostantól e-maillel is bejelentkezhet.
+acct_method_linked	A bejelentkezési mód összekapcsolva.
+acct_phone_linked	A telefon összekapcsolva ezzel a fiókkal.
+acct_verify_sent	A megerősítő e-mailt elküldtük — nézze meg a postafiókját.
+shop_pricing_soon	Az árak hamarosan
+shop_request_quote	Árajánlatkérés
+shop_add_to_cart	Kosárba
+shop_notify_later	Értesítsenek később
+shop_included	Benne van
+shop_in_cart	A kosárban: {plan}.
+shop_remove	Eltávolítás
+shop_cart_is_empty	A kosár üres.
+shop_prices_unpublished	Ehhez a termékhez még nincsenek közzétéve az önkiszolgáló árak. Kérjen egyedi árajánlatot, vagy nézzen vissza később.
+shop_cart_cleared	A kosár kiürítve.
+plan_free_title	Örökre ingyenes
+plan_free_blurb	A teljes helyi termék az Ön eszközein. Felhődíj nélkül.
+plan_steady_blurb	Élő felhő · 10 GB · kisebb sávszélesség
+plan_swift_blurb	Élő felhő · 25 GB · közepes sávszélesség
+plan_priority_blurb	Élő felhő · 50 GB · a legnagyobb standard sávszélesség
+plan_custom_title	Egyedi
+plan_custom_blurb	Egyeztetett kvóta és sávszélesség. Az ajánlat lehet a Steady alatt vagy a Priority felett.
+boot_aria	A Moklanjo betöltése
+boot_line_desk	Vegye fel. Címkézze fel. Adja át. Kövesse. Számolja el.
+boot_line_offline	Egy futárpult, internettel vagy anélkül
+boot_line_books	Felek, könyvek, utánvét, címkék és követés
+boot_loading	Betöltés…
+boot_loading_percent	Betöltés: {percent}%
+boot_starting	Indítás…
+boot_slow	Lassú kapcsolat esetén ez kicsit tovább tarthat.
+boot_failed_network	Ezt az oldalt nem sikerült betölteni. Ellenőrizze a kapcsolatot.
+boot_failed_status	Ezt az oldalt nem sikerült betölteni ({status}).
+boot_failed_start	Ezt az oldalt nem sikerült elindítani.
+boot_no_webgl	Ehhez az oldalhoz WebGL szükséges, de ebben a böngészőben ki van kapcsolva.
+boot_reload	Újratöltés
+lang_search_placeholder	Keresés {n} nyelv között…
+lang_search_label	Nyelvek keresése
+lang_no_match	Egy nyelv sem illik a kereséshez

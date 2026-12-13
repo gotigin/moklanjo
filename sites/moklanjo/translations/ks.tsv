@@ -1,0 +1,271 @@
+# Kashmiri — كٲشُر (ks). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	مِثال
+length	لمبٲے
+download_free	مُفت ڈاؤن لوڈ کٔرِو
+whatsapp_for_a_demo	ڈیمو خٲطرٕ WhatsApp کٔرِو
+free_on_android_windows_and	Android، Windows تہٕ Linux پیٹھ مُفت۔
+courier_operating_system	کورئیر آپریٹنگ سِسٹم
+parcel_journey	پارسلُک سفر
+walk_in	کاؤنٹرس پیٹھ
+weigh	وزن
+price	قیمت
+label	لیبل
+hand_over	حوالہٕ
+track	ٹریک
+offline	آف لائن
+start	شروع کٔرِو
+moklanjo_courier_operating_system	MOKLANJO · کورئیر آپریٹنگ سِسٹم
+book_move_and_settle_every	پرٛتھ پارسل بُک کٔرِو، سوزِو تہٕ حساب کٔرِو — تُہٕندِس پنٕنِس ڈیوائسس پیٹھ اکھ کورئیر OS۔
+parties_books_cod_labels_awb	پارٹی، کھاتہٕ، COD، لیبل، AWB پول، ٹریکنگ، رائیڈر تہٕ بِلنگ — کاؤنٹرٕ پیٹھٕ حسابس تام پوٗرٕ چکر، انٹرنیٹ آسِ یا نہٕ۔ تُہٕندِس ڈیوائسس پیٹھ مُفت۔
+the_walk_in_loop	کاؤنٹرُک چکر
+actual_and_volumetric_side_by	اصلی تہٕ والیومیٹرک، سٟتۍ سٟتۍ۔
+charge	چارج
+your_rate_card_cash_or	تُہُند ریٹ کارڈ، نَقَد یا کھاتہ۔
+next_booking	اگلۍ بُکنگ
+one_tap_clears_the_counter	اَکہِ ٹیپہٕ سٟتۍ چھُ کاؤنٹر اگلِس گاہکَس خٲطرٕ خٲلی گژھان۔
+scroll_the_parcel_journey_rail	سکرول کٔرِو — پیٹھِم پارسل سفرٕچ پٹی چھےٚ ہاوان کہانی منٛز توٚہۍ کَتہِ چھِو۔
+n_2_weigh_it_right	2 · ٹھیک وزن کٔرِو
+actual_or_volumetric_whichever_is	اصلی یا والیومیٹرک — یُس زیادٕ آسِ، تُہٕندِس طریقس مطابق راؤنڈ۔
+try_a_box	اکھ ڈَبہٕ آزمٲوِو
+domestic	مُلکی
+international	بین الاقوامی
+breadth	چوڑٲے
+height	اونچٲے
+weight_on_the_scale	ترازِ پیٹھ وزن
+chargeable_weight	چارج لایق وزن
+the_box_s_size_sets	ڈَبُک سایز چھُ چارج طے کران۔
+higher_of_the_two_rounded	دۄن منٛزٕ یُس زیادٕ، اگلِس 0.5 kg تام ہُرٲوِتھ۔
+in_the_app_the_divisor	ایپس منٛز چھےٚ قٲسِم، راؤنڈ کرنُک قدم تہٕ تُہٕنٛدۍ یونِٹ (cm یا اِنچ، kg یا lb) دُکان پانے طے کران۔ بین الاقوامی چِپ چھُ سیٹنگ بدلاونہٕ ورٲے اَکہِ بُکنگہِ خٲطرٕ ÷6000 لاگو کران۔
+n_3_price_it	3 · قیمت طے کٔرِو
+your_rate_cards_your_party	تُہٕنٛدۍ ریٹ کارڈ، تُہٕنٛدۍ پارٹی ریٹ — تہٕ پرٛتھ ڈاکٹس پیٹھ تُہُند مارجن۔
+rate_card	ریٹ کارڈ
+zone_service	زون · سروس
+first_0_5_kg	گۄڈنیُک 0.5 kg
+each_0_5_kg	پرٛتھ 0.5 kg
+local_surface	مُقٲمی · سرفیس
+within_state_express	ریاستہِ اندر · ایکسپریس
+metro_air	میٹرو · ایئر
+zone_service_weight_slab	زون × سروس × وزن سلیب
+first_slab_and_each_extra	گۄڈنیُک سلیب تہٕ پرٛتھ اضافی سلیب، زون تہٕ سروسہِ مطابق۔
+a_consignor_s_own_card	سوزَن وٲلِس پنُن کارڈ
+regular_senders_get_their_rates	باقاعدٕ سوزَن وٲلِس چھِ پنٕنۍ ریٹ مِلان؛ باقین سارِنٕے خٲطرٕ ڈیفالٹ کارڈ۔
+margin_at_the_desk	ڈیسکس پیٹھٕے مارجن
+your_sell_price_against_the	کیرِیرٕ سٕنٛزِ قیمتہِ مقابلہٕ تُہٕنٛز فروخت قیمت، پرٛتھ ڈاکٹس پیٹھ۔
+n_4_label_it	4 · لیبل لٲگِو
+awb_from_your_own_number	تُہٕندِس پنٕنِس نمبر پولہٕ پیٹھٕ AWB۔ لیبل، سکین، ژھانڈ۔
+number_pools_per_carrier	پرٛتھ کیرِیرُک نمبر پول
+enter_each_carrier_s_start	پرٛتھ کیرِیرٕچ شروع–آخر سیریز اکہِ لٹہِ دِیِو؛ پرٛتھ بُکنگ چھےٚ اگلیُک نمبر ہیوان۔
+code_128_labels	Code 128 لیبل
+the_awb_goes_on_the	AWB چھُ ڈَبس پیٹھ بارکوڈ تہٕ سادٕ ہندسن منٛز لگان۔
+scan_to_find	ژھانڈنہٕ خٲطرٕ سکین کٔرِو
+scan_a_label_to_open	لیبل سکین کٔرِتھ کھولِو تٔمیُک ڈاکٹ تہٕ کٔرِو کارروٲیی۔
+n_5_hand_over	5 · حوالہٕ
+hand_it_to_a_carrier	کیرِیرَس حوالہٕ کٔرِو، یا پنُن رائیڈر سوزِو۔ سُے سِسٹم۔
+into_a_carrier_bag	کیرِیرٕکِس بیگس منٛز
+the_manifest_holds_exactly_the	مینی فیسٹس منٛز چھِ صِرف تِم پارسل یِم توٚہۍ ژٲرِو — سارٕے، یا کانٛہہ نہٕ۔ بیٚیِس کیرِیرَس سٟتۍ بُک گومُت پارسل ہیٚکہِ نہٕ یَتھ بیگس منٛز اَژِتھ۔
+onto_your_own_rider_s	پنٕنِس رائیڈرٕ سٕنٛدِس چکرس پیٹھ
+pick_the_parcels_print_the	پارسل ژٲرِو، رن شیٹ چھٲپِو، تہٕ رائیڈر چھُ سُے ایپ رائیڈر موڈس منٛز استعمال کران — ڈلیوری ثبوت سمیت۔
+n_6_track_and_prove	6 · ٹریک تہٕ ثبوت
+every_move_recorded_and_only	پرٛتھ قدم درج — تہٕ صِرف تِم قدم یِم معقول چھِ۔
+booked	بُک گۆو
+with_carrier	کیرِیرَس نِش
+out_for_delivery	ڈلیوری خٲطرٕ نیبر
+delivered	واتنۆو
+booked_with_carrier_out_for	بُک گۆو ← کیرِیرَس نِش ← ڈلیوری خٲطرٕ نیبر ← واتنۆو
+failed	ناکام
+reason_out_again_or_return	← وجہ ← دوبارٕ نیبر، یا سوزَن وٲلِس واپس کٔرِو۔
+impossible_moves_refused	ناممکن قدم نامنظوٗر
+delivered_returned_and_cancelled	واتنۆو، واپس تہٕ منسوخ — یِم چھِ آخری۔
+proof_of_delivery	ڈلیوری ثبوت
+a_photo_and_the_receiver	ڈاکٹس پیٹھ اکھ فوٹو تہٕ رَٹن وٲلِس دستخط۔
+failed_deliveries	ناکام ڈلیوری
+reasons_attempts_out_again_or	وجہ، کوشش، دوبارٕ نیبر، یا سوزَن وٲلِس واپس۔
+n_7_money_comes_home	7 · پٲنسہٕ چھِ گرٕ واپس یِوان
+cod_you_can_see_expected	COD یُس وُچھِتھ ہیٚکِو: متوقع، جمع، پرٛتھ سوزَن وٲلِس دِنہٕ لایق۔
+rider_cash_end_of_run	چکرٕ آخرس پیٹھ رائیڈرٕ سٕنٛز نَقدی
+rider	رائیڈر
+expected	متوقع
+handed_in	جمع
+a_14_drops	A · 14 ڈلیوری
+b_9_drops	B · 9 ڈلیوری
+short_200_on_rider_b	رائیڈر B پیٹھ ₹ 200 کم — ناو ہیٚتھ، کُنہِ ٹوٹلس منٛز گٲب نہٕ۔
+cod_register	COD رجسٹر
+collected_against_paid_out_per	وصول بمقابلہ ادا، پرٛتھ سوزَن وٲلِس مطابق، ریمیٹنس بیچن سٟتۍ۔
+rider_settlement	رائیڈرٕ سُند حساب
+expected_against_handed_in_and	متوقع بمقابلہ جمع، تہٕ کمیشن سلِپ۔
+books_that_close	کھاتہٕ یِم بند گژھان چھِ
+day_book_month_bill_per	دۄہُک کھاتہ، پرٛتھ اکاؤنٹُک ریتہٕ وار بِل، تہٕ تُہٕندِس اکاؤنٹنٹس خٲطرٕ GST خلاصہٕ CSV۔
+n_8_internet_down	8 · انٹرنیٹ بند؟
+keep_booking	بُکنگ جاری تھٲوِو۔
+booking_labels_scanning_cod_and	بُکنگ، لیبل، سکیننگ، COD تہٕ کھاتہٕ — سورُے چھُ تُہٕندِس ڈیوائسس پیٹھ چلان۔ ییلہِ انٹرنیٹ گژھِ، کاؤنٹرس پیٹھ چھُنہٕ کینٛہہ تہِ تٔمیُک انتظار کران۔
+office_router_no_internet	دفترُک راؤٹر: انٹرنیٹ چھُنہٕ
+desk_still_booking	ڈیسک: بُکنگ جاری
+second_counter_and_rider_phone	دوٚیُم کاؤنٹر تہٕ رائیڈرُن فون: دفترٕکِس Wi-Fi پیٹھ جُڑِتھ
+free_forever_on_your_devices	تُہٕندِس ڈیوائسس پیٹھ ہمیشہ مُفت
+nothing_per_rider_user_or	رائیڈر، یوزر یا پارسلس پیٹھ کینٛہہ نہٕ۔ اختیاری Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/سال، ٹیکس ورٲے — /shop۔
+n_9_start	9 · شروع کٔرِو
+one_courier_os_your_parcels	اکھ کورئیر OS۔ تُہٕنٛدۍ پارسل۔ تُہٕنٛدۍ کھاتہٕ۔
+moklanjo_is_a_complete_courier	Moklanjo چھُ Kumkaj تحت اکھ مکمل کورئیر آپریٹنگ سِسٹم — Android، Windows تہٕ Linux۔ رائیڈر چھِ سُے ایپ رائیڈر موڈس منٛز استعمال کران۔
+trademark	ٹریڈ مارک
+memon_for_find_it_pronounced	میمن زبانہِ منٛز “ژھانڈِو” · تلفظ گو-ٹی-گین
+company	کمپنی
+brand	برانڈ
+concrete_business_operating_system	اصلی کٲمہِ خٲطرٕ بزنس آپریٹنگ سِسٹم ایپ
+product	پراڈکٹ
+courier_operating_system_under	Kumkaj تحت کورئیر آپریٹنگ سِسٹم
+privacy	رازداری
+terms	شرٲیط
+cancellation	منسوخی
+cloud_shop	کلاؤڈ دُکان
+account	اکاؤنٹ
+weigh_it_right	ٹھیک وزن
+price_it	قیمت طے کٔرِو
+label_it	لیبل لٲگِو
+track_and_prove	ٹریک تہٕ ثبوت
+money_comes_home	پٲنسہٕ چھِ گرٕ یِوان
+internet_down	انٹرنیٹ بند
+bead_hand	حوالہٕ
+bead_offline_short	آف لائن
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	ترازِ پیٹھ: {kg} kg
+weight_scale_wins	ترازِ پیٹھ وزن چھُ چارج طے کران۔
+cta_installers_note	پرٛتھ انسٹالر یِیہِ یَتہِ ییلہِ سُہ صاف مشینہِ پیٹھ انسٹال ٹیسٹ پاس کَرِ۔ تیلہِ تام WhatsApp پیٹھ ڈیمو مَنٛگِو۔
+cta_whatsapp_soon	WhatsApp ڈیمو لائن کھُلہِ جلدٕے۔ تُہُند میسج آسہِ: “{message}”۔
+acct_page_title	اکاؤنٹ — Moklanjo
+acct_lede	سایٹ تہٕ ایپن خٲطرٕ اکھ اکاؤنٹ — نوٚو آسِو یا واپس یِوان، سُے فارم۔
+acct_email	ای میل
+acct_name_optional	ناو (اختیاری)
+acct_password	پاس ورڈ
+acct_continue	جاری تھٲوِو
+acct_forgot	پاس ورڈ مَشِتھ گوو؟
+acct_reset_hint	ٲسۍ سوزَو ای میلہِ پیٹھ ری سیٹ لِنک۔ سُے پتہٕ استعمال کٔرِو یَتھ سٟتۍ تۄہہِ سائن اپ کوٚر۔
+acct_send_reset	ری سیٹ لِنک سوزِو
+acct_cancel	منسوخ
+acct_or_continue	یا اَتھ سٟتۍ جاری تھٲوِو
+acct_phone	فون
+acct_mobile	موبائل نمبر
+acct_send_sms	SMS کوڈ سوزِو
+acct_sms_code	SMS کوڈ
+acct_sms_expired	ایس ایم ایس سیشن ٹھپ — نو کوڈ منگو۔
+acct_auth_timeout	سائن اِن خدمات سٟتؠ رابطہٕ ہیوٚک نہٕ سپدِتھ۔ پنُن انٹرنیٹ وُچھِو تہٕ صفحہٕ تازٕ کٔرِو۔
+acct_confirm_code	کوڈ تصدیق کٔرِو
+acct_signed_in	سائن اِن گوو
+acct_signed_in_as	سائن اِن بطور
+acct_status	حالت
+acct_sign_in_methods	سائن اِن طریقہٕ
+acct_cloud_username	کلاؤڈ یوزر نیم
+acct_plan	پلان
+acct_resend_verify	تصدیقی ای میل دوبارٕ سوزِو
+acct_sign_out	سائن آؤٹ
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	موجودٕ پاس ورڈ
+acct_email_for_password	پاس ورڈ سائن اِن خٲطرٕ ای میل
+acct_new_password	نوٚو پاس ورڈ
+acct_confirm_new_password	نوٚو پاس ورڈ تصدیق کٔرِو
+acct_add_way	سائن اِن کرنُک بیٚیہِ اکھ طریقہٕ شٲمِل کٔرِو
+acct_link_hint	طریقہٕ اَکِس اکاؤنٹس سٟتۍ جوڑِو، تاکہ اگر اکھ ناکام گژھِ تہٕ رسائی ہیٚکِو واپس حٲصِل کٔرِتھ۔
+acct_link_google	Google جوڑِو
+acct_link_microsoft	Microsoft جوڑِو
+acct_link_github	GitHub جوڑِو
+acct_link_phone	فون جوڑِو
+acct_send_sms_link	جوڑنہٕ خٲطرٕ SMS سوزِو
+acct_confirm_link_phone	تصدیق کٔرِتھ فون جوڑِو
+shop_page_title	دُکان — Moklanjo
+shop_lede	سالانہ کلاؤڈ پلان — ٹیکس چھُ چیک آؤٹس پیٹھ شٲمِل گژھان۔ تُہٕندِس پنٕنِس ڈیوائسس پیٹھ پوٗرٕ Moklanjo ایپ چھُ ہمیشہ مُفت روزان، اشتہارو ورٲے۔
+shop_cart	کارٹ
+shop_cart_empty_hint	تُہُند کارٹ چھُ خٲلی۔ Steady، Swift یا Priority شٲمِل کٔرِو۔
+shop_checkout	چیک آؤٹ
+shop_clear	صاف کٔرِو
+shop_checkout_hint	چیک آؤٹ چھُ تۄہہِ اکاؤنٹس منٛز سائن اِن کران، پتہٕ ادائیگی شروع کران۔
+acct_billing_hint	سالانہ پلان — چیک آؤٹس پیٹھ چھُ گیٹ وے ٹیکس شٲمِل کران۔ مُقٲمی استعمال چھُ ہمیشہ مُفت روزان۔ کسٹم چھُ اکھ کوٹیشن (Steady کھوتہٕ کم یا Priority کھوتہٕ زیادٕ ہیٚکہِ آسِتھ)۔
+shop_cloud_plans	کلاؤڈ پلان
+acct_federated	فیڈریٹڈ سائن اِن
+acct_err_invalid_email	صحیح ای میل پتہٕ دِیِو۔
+acct_err_weak_password	کم از کم 6 حرفن ہُند پاس ورڈ استعمال کٔرِو۔
+acct_err_wrong_password	غلط پاس ورڈ۔
+acct_err_invalid_credential	ای میل یا پاس ورڈ چھُ غلط۔
+acct_err_popup_closed	سائن اِن وِنڈو گیہِ بند۔
+acct_err_popup_cancelled	سائن اِن گوو منسوخ۔
+acct_err_unauthorized_domain	یہِ ڈومین چھُنہٕ Firebase Auth خٲطرٕ مجاز۔
+acct_err_method_disabled	یہِ سائن اِن طریقہٕ چھُنہٕ وۄنہِ تام فعال۔
+acct_err_too_many	واریاہ کوشش۔ پتہٕ دوبارٕ کوشش کٔرِو۔
+acct_err_phone_format	مُلکہٕ کوڈ سٟتۍ پوٗرٕ فون نمبر استعمال کٔرِو (مثلاً +91…)۔
+acct_err_sms_code	یہِ SMS کوڈ چھُ غلط یا میعاد ختم۔
+acct_err_no_account	یَتھ ای میلہِ سٟتۍ چھُنہٕ کانٛہہ اکاؤنٹ۔ نوٚو بناونہٕ خٲطرٕ جاری تھٲوِو، یا بیٚیہِ طریقہٕ استعمال کٔرِو۔
+acct_err_recent_login	حفاظتہٕ خٲطرٕ دوبارٕ سائن اِن کٔرِو، پتہٕ یہِ تبدیلی دوبارٕ کٔرِو۔
+acct_err_credential_in_use	یہِ سائن اِن طریقہٕ چھُ برونٹھٕے بیٚیِس اکاؤنٹس منٛز استعمال گژھان۔
+acct_err_email_in_use	یہِ ای میل چھےٚ برونٹھٕے بیٚیِس اکاؤنٹس منٛز استعمال گژھان۔
+acct_err_already_linked	یہِ طریقہٕ چھُ برونٹھٕے یَتھ اکاؤنٹس سٟتۍ جُڑِتھ۔
+acct_err_exists_other_method	یَتھ ای میلہِ سٟتۍ چھُ برونٹھٕے بیٚیِس سائن اِن طریقس سٟتۍ اکھ اکاؤنٹ۔ گۄڈٕ کٔرِو تَتھ طریقس سٟتۍ سائن اِن، پتہٕ جوڑِو یہِ پنٕنِس اکاؤنٹ صفحس پیٹھٕ۔
+acct_err_generic	کینٛہہ گوو غلط۔
+acct_method_password	ای میل تہٕ پاس ورڈ
+acct_pw_hint_change	پنُن پاس ورڈ بدلٲوِو۔ تصدیق گژھِ موجودٕ پاس ورڈٕ سٟتۍ۔
+acct_pw_hint_add	اکھ پاس ورڈ شٲمِل کٔرِو تاکہ ای میلہِ سٟتۍ تہِ ہیٚکِو سائن اِن کٔرِتھ (اگر کانٛہہ پرووائیڈر دستیاب نہٕ آسِ تہٕ کارآمد)۔
+acct_pw_change	پاس ورڈ بدلٲوِو
+acct_pw_add	پاس ورڈ شٲمِل کٔرِو
+acct_billing_off	کلاؤڈ API پیٹھ چھُنہٕ بِلنگ وۄنہِ تام فعال۔
+price_quote	کوٹیشن
+price_per_year	₹{amount}/سال، ٹیکس ورٲے
+acct_pay_received	ادائیگی مِلیہِ — تُہُند پلان چھُ تازٕ گژھان…
+acct_pay_declined	ادائیگی گیہِ نامنظوٗر یا ناکام
+acct_pay_failed_detail	{detail}۔ تُہُند پلان آو نہٕ بدلاونہٕ۔
+acct_checkout_closed	چیک آؤٹ گوو بند — کانٛہہ ادائیگی گیہِ نہٕ مکمل۔ تُہُند پلان چھُ سُے۔
+acct_checkout_failed	چیک آؤٹ گوو ناکام
+acct_pay_with	{provider} سٟتۍ ادا کٔرِو
+acct_plan_until	{plan} · {date} تام
+acct_unavailable	دستیاب نہٕ
+acct_continue_hint	ای میل، پرووائیڈر یا فونس سٟتۍ جاری تھٲوِو۔
+acct_signed_in_fallback	(سائن اِن)
+acct_email_verified	ای میل تصدیق شُدہ
+acct_email_unverified	ای میل چھےٚ نہٕ وۄنہِ تام تصدیق شُدہ — پنُن اِن باکس وُچھِو
+acct_signed_in_phone	فونس سٟتۍ سائن اِن
+acct_none_listed	وۄنہِ تام کینٛہہ نہٕ لِسٹس منٛز
+acct_signed_in_status	توٚہۍ چھِو سائن اِن۔
+acct_created	اکاؤنٹ بنیوو۔ ییلہِ ہیٚکِو، تصدیق خٲطرٕ پنٕنۍ ای میل وُچھِو۔
+acct_reset_sent	اگر یَتھ ای میلہِ ہُند اکاؤنٹ چھُ، تیلہِ چھُ ری سیٹ لِنک وَتہِ پیٹھ۔ پنُن اِن باکس وُچھِو۔
+acct_another_method	بیٚیہِ طریقہٕ
+acct_exists_via	{email} خٲطرٕ چھُ برونٹھٕے {method} ذریعہٕ اکھ اکاؤنٹ۔ گۄڈٕ کٔرِو تِتھہٕ پٲٹھۍ سائن اِن، پتہٕ جوڑِو یہِ پرووائیڈر پنٕنِس اکاؤنٹ صفحس پیٹھٕ۔
+acct_enter_current_pw	پنُن موجودٕ پاس ورڈ دِیِو۔
+acct_relogin_retry	سائن آؤٹ کٔرِتھ دوبارٕ سائن اِن کٔرِو، پتہٕ دوبارٕ کوشش کٔرِو۔
+acct_pw_mismatch	نوٚو پاس ورڈ تہٕ تصدیق چھِ نہٕ میلان۔
+acct_pw_updated	پاس ورڈ گوو اپ ڈیٹ۔
+acct_enter_email_pw	پاس ورڈ سائن اِن خٲطرٕ اکھ ای میل دِیِو۔
+acct_pw_added	پاس ورڈ گوو شٲمِل۔ وۄنہٕ ہیٚکِو ای میلہِ سٟتۍ تہِ سائن اِن کٔرِتھ۔
+acct_method_linked	سائن اِن طریقہٕ گوو جُڑِتھ۔
+acct_phone_linked	فون گوو یَتھ اکاؤنٹس سٟتۍ جُڑِتھ۔
+acct_verify_sent	تصدیقی ای میل آیہِ سوزنہٕ — پنُن اِن باکس وُچھِو۔
+shop_pricing_soon	قیمت یِیہِ جلدٕے
+shop_request_quote	کوٹیشن مَنٛگِو
+shop_add_to_cart	کارٹس منٛز شٲمِل کٔرِو
+shop_notify_later	مےٚ دِیِو پتہٕ خبر
+shop_included	شٲمِل
+shop_in_cart	{plan} چھُ تُہٕندِس کارٹس منٛز۔
+shop_remove	ہٹٲوِو
+shop_cart_is_empty	کارٹ چھُ خٲلی۔
+shop_prices_unpublished	یَتھ پراڈکٹس خٲطرٕ چھےٚ نہٕ وۄنہِ تام سیلف سَرو قیمت شایع۔ کسٹم کوٹیشن مَنٛگِو یا پتہٕ دوبارٕ وُچھِو۔
+shop_cart_cleared	کارٹ گوو صاف۔
+plan_free_title	ہمیشہ مُفت
+plan_free_blurb	تُہٕندِس ڈیوائسس پیٹھ پوٗرٕ مُقٲمی پراڈکٹ۔ کلاؤڈ فیس چھےٚ نہٕ۔
+plan_steady_blurb	لائیو کلاؤڈ · 10 GB · کم بینڈ وِڈتھ
+plan_swift_blurb	لائیو کلاؤڈ · 25 GB · درمیانہٕ بینڈ وِڈتھ
+plan_priority_blurb	لائیو کلاؤڈ · 50 GB · سارِوٕے کھوتہٕ زیادٕ معیاری بینڈ وِڈتھ
+plan_custom_title	کسٹم
+plan_custom_blurb	طے شُدہ کوٹا تہٕ بینڈ وِڈتھ۔ کوٹیشن ہیٚکہِ Steady کھوتہٕ کم یا Priority کھوتہٕ زیادٕ آسِتھ۔
+boot_aria	Moklanjo چھُ لوڈ گژھان
+boot_line_desk	بُک کٔرِو۔ لیبل لٲگِو۔ حوالہٕ کٔرِو۔ ٹریک کٔرِو۔ حساب کٔرِو۔
+boot_line_offline	اکھ کورئیر ڈیسک، انٹرنیٹ آسِ یا نہٕ
+boot_line_books	پارٹی، کھاتہٕ، COD، لیبل تہٕ ٹریکنگ
+boot_loading	لوڈ گژھان…
+boot_loading_percent	لوڈ گژھان {percent}%
+boot_starting	شروع گژھان…
+boot_slow	سُست کنکشنس سٟتؠ ہیٚکہِ کینٛہہ زیادٕ وقت لٔگِتھ۔
+boot_failed_network	یہِ صفحہٕ ہیوٚک نہٕ لوڈ سپدِتھ۔ پنُن انٹرنیٹ کنکشن وُچھِو۔
+boot_failed_status	یہِ صفحہٕ ہیوٚک نہٕ لوڈ سپدِتھ ({status})۔
+boot_failed_start	یہِ صفحہٕ ہیوٚک نہٕ شروع سپدِتھ۔
+boot_no_webgl	یَتھ صفحس چھُ WebGL ضروری، یُس یَتھ براوزرس منٛز بند کرنہٕ آمُت چھُ۔
+boot_reload	دوبارٕ لوڈ کٔرِو
+lang_search_placeholder	{n} زبانن منٛز ژھارِو…
+lang_search_label	زبانہٕ ژھارِو
+lang_no_match	کانٛہہ زبان چھےنہٕ میلان

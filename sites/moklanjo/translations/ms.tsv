@@ -1,0 +1,271 @@
+# Malay — Bahasa Melayu (ms). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Contoh
+length	Panjang
+download_free	Muat turun percuma
+whatsapp_for_a_demo	WhatsApp untuk demo
+free_on_android_windows_and	Percuma pada Android, Windows dan Linux.
+courier_operating_system	sistem pengendalian kurier
+parcel_journey	PERJALANAN BUNGKUSAN
+walk_in	Datang sendiri
+weigh	Timbang
+price	Harga
+label	Lekat label
+hand_over	Serah
+track	Jejak
+offline	Luar talian
+start	Mula
+moklanjo_courier_operating_system	MOKLANJO · SISTEM PENGENDALIAN KURIER
+book_move_and_settle_every	Tempah, hantar dan selesaikan setiap bungkusan — satu OS kurier pada peranti anda sendiri.
+parties_books_cod_labels_awb	Pihak, rekod akaun, COD, label, kumpulan nombor AWB, penjejakan, penunggang dan pengebilan — kitaran penuh dari kaunter hingga selesai, dengan atau tanpa Internet. Percuma pada peranti anda.
+the_walk_in_loop	KITARAN PELANGGAN DATANG SENDIRI
+actual_and_volumetric_side_by	Berat sebenar dan berat volumetrik, bersebelahan.
+charge	Caj
+your_rate_card_cash_or	Kad kadar anda, tunai atau akaun.
+next_booking	Tempahan seterusnya
+one_tap_clears_the_counter	Satu ketikan mengosongkan kaunter untuk pelanggan seterusnya.
+scroll_the_parcel_journey_rail	Tatal — landasan perjalanan bungkusan di atas menunjukkan di mana anda berada dalam cerita.
+n_2_weigh_it_right	2 · TIMBANG DENGAN BETUL
+actual_or_volumetric_whichever_is	Sebenar atau volumetrik — mana yang lebih tinggi, dibundarkan mengikut cara anda.
+try_a_box	Cuba sebuah kotak
+domestic	Domestik
+international	Antarabangsa
+breadth	Lebar
+height	Tinggi
+weight_on_the_scale	Berat pada penimbang
+chargeable_weight	BERAT YANG DICAJ
+the_box_s_size_sets	Saiz kotak menentukan caj.
+higher_of_the_two_rounded	Yang lebih tinggi antara keduanya, dibundarkan ke atas kepada 0.5 kg seterusnya.
+in_the_app_the_divisor	Dalam aplikasi, pembahagi, langkah pembundaran dan unit anda (cm atau inci, kg atau paun) ditetapkan oleh kedai. Cip Antarabangsa menukar ÷6000 untuk satu tempahan tanpa menyentuh Tetapan.
+n_3_price_it	3 · TETAPKAN HARGA
+your_rate_cards_your_party	Kad kadar anda, kadar pihak anda — dan margin anda pada setiap dokumen.
+rate_card	Kad kadar
+zone_service	Zon · perkhidmatan
+first_0_5_kg	0.5 kg pertama
+each_0_5_kg	Setiap 0.5 kg
+local_surface	Tempatan · Darat
+within_state_express	Dalam negeri · Ekspres
+metro_air	Metro · Udara
+zone_service_weight_slab	Zon × perkhidmatan × kepingan berat
+first_slab_and_each_extra	Kepingan pertama dan setiap kepingan tambahan, mengikut zon dan perkhidmatan.
+a_consignor_s_own_card	Kad pengirim sendiri
+regular_senders_get_their_rates	Pengirim tetap mendapat kadar mereka; kad lalai merangkumi semua orang lain.
+margin_at_the_desk	Margin di kaunter
+your_sell_price_against_the	Harga jualan anda berbanding harga syarikat kurier, pada setiap dokumen.
+n_4_label_it	4 · LEKAT LABEL
+awb_from_your_own_number	AWB daripada kumpulan nombor anda sendiri. Label, imbas, cari.
+number_pools_per_carrier	Kumpulan nombor bagi setiap syarikat kurier
+enter_each_carrier_s_start	Masukkan siri mula–akhir setiap syarikat kurier sekali; setiap tempahan mengambil nombor seterusnya.
+code_128_labels	Label Code 128
+the_awb_goes_on_the	AWB diletakkan pada kotak sebagai kod bar dan dalam digit biasa.
+scan_to_find	Imbas untuk mencari
+scan_a_label_to_open	Imbas label untuk membuka dokumennya dan bertindak ke atasnya.
+n_5_hand_over	5 · SERAH
+hand_it_to_a_carrier	Serahkan kepada syarikat kurier, atau hantar penunggang anda sendiri. Sistem yang sama.
+into_a_carrier_bag	Ke dalam beg syarikat kurier
+the_manifest_holds_exactly_the	Manifes memuatkan tepat bungkusan yang anda pilih — semuanya atau tiada langsung. Bungkusan yang ditempah dengan syarikat kurier lain tidak boleh terselit ke dalam beg ini.
+onto_your_own_rider_s	Ke laluan penunggang anda sendiri
+pick_the_parcels_print_the	Pilih bungkusan, cetak helaian laluan, dan penunggang bekerja dari aplikasi yang sama dalam mod penunggang — termasuk bukti penghantaran.
+n_6_track_and_prove	6 · JEJAK DAN BUKTIKAN
+every_move_recorded_and_only	Setiap pergerakan direkodkan — dan hanya pergerakan yang munasabah.
+booked	Ditempah
+with_carrier	Dengan syarikat kurier
+out_for_delivery	Keluar untuk penghantaran
+delivered	Dihantar
+booked_with_carrier_out_for	Ditempah → Dengan syarikat kurier → Keluar untuk penghantaran → Dihantar
+failed	Gagal
+reason_out_again_or_return	→ sebab → keluar semula, atau pulangkan kepada pengirim.
+impossible_moves_refused	Pergerakan mustahil ditolak
+delivered_returned_and_cancelled	Dihantar, dipulangkan dan dibatalkan adalah muktamad.
+proof_of_delivery	Bukti penghantaran
+a_photo_and_the_receiver	Foto dan tandatangan penerima pada dokumen.
+failed_deliveries	Penghantaran gagal
+reasons_attempts_out_again_or	Sebab, percubaan, keluar semula, atau kembali kepada pengirim.
+n_7_money_comes_home	7 · WANG PULANG KE RUMAH
+cod_you_can_see_expected	COD yang boleh anda lihat: dijangka, diserahkan, terhutang kepada setiap pengirim.
+rider_cash_end_of_run	Tunai penunggang, akhir laluan
+rider	Penunggang
+expected	Dijangka
+handed_in	Diserahkan
+a_14_drops	A · 14 penghantaran
+b_9_drops	B · 9 penghantaran
+short_200_on_rider_b	Kurang ₹ 200 pada Penunggang B — dinamakan, tidak hilang dalam jumlah.
+cod_register	Daftar COD
+collected_against_paid_out_per	Dikutip berbanding dibayar keluar, mengikut pengirim, dengan kelompok kiriman wang.
+rider_settlement	Penyelesaian penunggang
+expected_against_handed_in_and	Dijangka berbanding diserahkan, dan slip komisen.
+books_that_close	Rekod akaun yang boleh ditutup
+day_book_month_bill_per	Lejar hari, bil bulanan bagi setiap akaun, dan CSV ringkasan GST untuk akauntan anda.
+n_8_internet_down	8 · INTERNET TERPUTUS?
+keep_booking	Terus menempah.
+booking_labels_scanning_cod_and	Tempahan, label, pengimbasan, COD dan rekod akaun semuanya berjalan pada peranti anda. Apabila Internet terputus, tiada apa di kaunter yang menunggu.
+office_router_no_internet	Penghala pejabat: tiada Internet
+desk_still_booking	Meja: masih menempah
+second_counter_and_rider_phone	Kaunter kedua dan telefon penunggang: disambungkan melalui Wi-Fi pejabat
+free_forever_on_your_devices	Percuma selamanya pada peranti anda
+nothing_per_rider_user_or	Tiada apa-apa bagi setiap penunggang, pengguna atau bungkusan. Kumkaj Cloud pilihan: Steady ₹6k · Swift ₹14k · Priority ₹28k/thn tidak termasuk cukai — /shop.
+n_9_start	9 · MULA
+one_courier_os_your_parcels	Satu OS kurier. Bungkusan anda. Rekod akaun anda.
+moklanjo_is_a_complete_courier	Moklanjo ialah sistem pengendalian kurier lengkap di bawah Kumkaj — Android, Windows dan Linux. Penunggang menggunakan aplikasi yang sama dalam mod penunggang.
+trademark	TANDA DAGANGAN
+memon_for_find_it_pronounced	Bahasa Memon bagi “carilah” · disebut go-tee-geen
+company	SYARIKAT
+brand	JENAMA
+concrete_business_operating_system	Aplikasi sistem pengendalian perniagaan yang konkrit
+product	PRODUK
+courier_operating_system_under	Sistem pengendalian kurier di bawah Kumkaj
+privacy	Privasi
+terms	Terma
+cancellation	Pembatalan
+cloud_shop	Kedai awan
+account	Akaun
+weigh_it_right	Timbang dengan betul
+price_it	Tetapkan harga
+label_it	Lekat label
+track_and_prove	Jejak dan buktikan
+money_comes_home	Wang pulang ke rumah
+internet_down	Internet terputus
+bead_hand	Serah
+bead_offline_short	Luar talian
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Pada penimbang: {kg} kg
+weight_scale_wins	Berat pada penimbang menentukan caj.
+cta_installers_note	Pemasang akan diletakkan di sini sebaik sahaja setiap satu lulus pemasangan pada mesin bersih. Sehingga itu, minta demo di WhatsApp.
+cta_whatsapp_soon	Talian demo WhatsApp akan dibuka tidak lama lagi. Mesej anda akan berbunyi: “{message}”.
+acct_page_title	Akaun — Moklanjo
+acct_lede	Satu akaun untuk laman web dan aplikasi — borang yang sama sama ada anda baharu atau kembali.
+acct_email	E-mel
+acct_name_optional	Nama (pilihan)
+acct_password	Kata laluan
+acct_continue	Teruskan
+acct_forgot	Lupa kata laluan?
+acct_reset_hint	Kami akan menghantar pautan set semula melalui e-mel. Gunakan alamat yang sama seperti semasa anda mendaftar.
+acct_send_reset	Hantar pautan set semula
+acct_cancel	Batal
+acct_or_continue	atau teruskan dengan
+acct_phone	Telefon
+acct_mobile	Nombor telefon bimbit
+acct_send_sms	Hantar kod SMS
+acct_sms_code	Kod SMS
+acct_sms_expired	Sesi SMS telah tamat — minta kod baharu.
+acct_auth_timeout	Tidak dapat menghubungi perkhidmatan log masuk. Semak sambungan Internet anda dan muat semula halaman.
+acct_confirm_code	Sahkan kod
+acct_signed_in	Telah log masuk
+acct_signed_in_as	Log masuk sebagai
+acct_status	Status akaun
+acct_sign_in_methods	Cara log masuk
+acct_cloud_username	Nama pengguna awan
+acct_plan	Pelan
+acct_resend_verify	Hantar semula e-mel pengesahan
+acct_sign_out	Log keluar
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Kata laluan semasa
+acct_email_for_password	E-mel untuk log masuk dengan kata laluan
+acct_new_password	Kata laluan baharu
+acct_confirm_new_password	Sahkan kata laluan baharu
+acct_add_way	Tambah cara lain untuk log masuk
+acct_link_hint	Pautkan beberapa cara ke akaun yang sama supaya anda boleh memulihkan akses jika satu gagal.
+acct_link_google	Pautkan Google
+acct_link_microsoft	Pautkan Microsoft
+acct_link_github	Pautkan GitHub
+acct_link_phone	Pautkan telefon
+acct_send_sms_link	Hantar SMS untuk memautkan
+acct_confirm_link_phone	Sahkan & pautkan telefon
+shop_page_title	Kedai — Moklanjo
+shop_lede	Pelan awan tahunan — cukai ditambah semasa pembayaran. Aplikasi Moklanjo penuh pada peranti anda sendiri kekal percuma selamanya, tanpa iklan.
+shop_cart	Troli
+shop_cart_empty_hint	Troli anda kosong. Tambah Steady, Swift atau Priority.
+shop_checkout	Pembayaran
+shop_clear	Kosongkan
+shop_checkout_hint	Pembayaran akan melog masuk anda di Akaun, kemudian memulakan bayaran.
+acct_billing_hint	Pelan tahunan — cukai ditambah semasa pembayaran oleh get laluan. Penggunaan setempat kekal percuma selamanya. Tersuai ialah sebut harga (mungkin lebih rendah daripada Steady atau lebih tinggi daripada Priority).
+shop_cloud_plans	Pelan awan
+acct_federated	Log masuk bersekutu
+acct_err_invalid_email	Masukkan alamat e-mel yang sah.
+acct_err_weak_password	Gunakan kata laluan sekurang-kurangnya 6 aksara.
+acct_err_wrong_password	Kata laluan salah.
+acct_err_invalid_credential	E-mel atau kata laluan salah.
+acct_err_popup_closed	Tetingkap log masuk telah ditutup.
+acct_err_popup_cancelled	Log masuk telah dibatalkan.
+acct_err_unauthorized_domain	Domain ini tidak dibenarkan untuk Firebase Auth.
+acct_err_method_disabled	Cara log masuk itu belum didayakan.
+acct_err_too_many	Terlalu banyak percubaan. Cuba lagi kemudian.
+acct_err_phone_format	Gunakan nombor telefon penuh dengan kod negara (cth. +91…).
+acct_err_sms_code	Kod SMS itu salah atau telah tamat tempoh.
+acct_err_no_account	Tiada akaun dengan e-mel itu. Teruskan untuk mencipta satu, atau gunakan cara lain.
+acct_err_recent_login	Demi keselamatan, log masuk semula, kemudian cuba perubahan ini sekali lagi.
+acct_err_credential_in_use	Cara log masuk itu sudah digunakan oleh akaun lain.
+acct_err_email_in_use	E-mel itu sudah digunakan oleh akaun lain.
+acct_err_already_linked	Cara itu sudah dipautkan ke akaun ini.
+acct_err_exists_other_method	Akaun dengan e-mel ini sudah wujud menggunakan cara log masuk yang berbeza. Log masuk dengan cara itu dahulu, kemudian pautkan cara ini dari halaman akaun anda.
+acct_err_generic	Sesuatu tidak kena.
+acct_method_password	E-mel & kata laluan
+acct_pw_hint_change	Tukar kata laluan anda. Anda akan mengesahkannya dengan kata laluan semasa.
+acct_pw_hint_add	Tambah kata laluan supaya anda juga boleh log masuk dengan e-mel (berguna jika penyedia tidak tersedia).
+acct_pw_change	Tukar kata laluan
+acct_pw_add	Tambah kata laluan
+acct_billing_off	Pengebilan belum didayakan pada API awan.
+price_quote	Sebut harga
+price_per_year	₹{amount}/thn tidak termasuk cukai
+acct_pay_received	Bayaran diterima — menyegarkan pelan anda…
+acct_pay_declined	Bayaran ditolak atau gagal
+acct_pay_failed_detail	{detail}. Pelan anda tidak berubah.
+acct_checkout_closed	Pembayaran ditutup — tiada bayaran selesai. Pelan anda tidak berubah.
+acct_checkout_failed	Pembayaran gagal
+acct_pay_with	Bayar dengan {provider}
+acct_plan_until	{plan} · hingga {date}
+acct_unavailable	Tidak tersedia
+acct_continue_hint	Teruskan dengan e-mel, penyedia atau telefon.
+acct_signed_in_fallback	(telah log masuk)
+acct_email_verified	E-mel disahkan
+acct_email_unverified	E-mel belum disahkan — semak peti masuk anda
+acct_signed_in_phone	Log masuk dengan telefon
+acct_none_listed	Belum ada lagi
+acct_signed_in_status	Anda telah log masuk.
+acct_created	Akaun dicipta. Semak e-mel anda untuk pengesahan apabila sempat.
+acct_reset_sent	Jika akaun wujud untuk e-mel itu, pautan set semula sedang dihantar. Semak peti masuk anda.
+acct_another_method	cara lain
+acct_exists_via	Akaun untuk {email} sudah wujud melalui {method}. Log masuk dengan cara itu dahulu, kemudian pautkan penyedia ini dari halaman akaun anda.
+acct_enter_current_pw	Masukkan kata laluan semasa anda.
+acct_relogin_retry	Log keluar dan log masuk semula, kemudian cuba lagi.
+acct_pw_mismatch	Kata laluan baharu dan pengesahan tidak sepadan.
+acct_pw_updated	Kata laluan dikemas kini.
+acct_enter_email_pw	Masukkan e-mel untuk digunakan dengan log masuk kata laluan.
+acct_pw_added	Kata laluan ditambah. Anda kini juga boleh log masuk dengan e-mel.
+acct_method_linked	Cara log masuk dipautkan.
+acct_phone_linked	Telefon dipautkan ke akaun ini.
+acct_verify_sent	E-mel pengesahan dihantar — semak peti masuk anda.
+shop_pricing_soon	Harga akan datang
+shop_request_quote	Minta sebut harga
+shop_add_to_cart	Tambah ke troli
+shop_notify_later	Maklumkan saya kemudian
+shop_included	Termasuk
+shop_in_cart	{plan} ada dalam troli anda.
+shop_remove	Buang
+shop_cart_is_empty	Troli kosong.
+shop_prices_unpublished	Harga layan diri belum diterbitkan untuk produk ini. Minta sebut harga Tersuai atau semak semula kemudian.
+shop_cart_cleared	Troli dikosongkan.
+plan_free_title	Percuma selamanya
+plan_free_blurb	Produk setempat penuh pada peranti anda. Tiada yuran awan.
+plan_steady_blurb	Awan langsung · 10 GB · lebar jalur lebih rendah
+plan_swift_blurb	Awan langsung · 25 GB · lebar jalur sederhana
+plan_priority_blurb	Awan langsung · 50 GB · lebar jalur standard tertinggi
+plan_custom_title	Tersuai
+plan_custom_blurb	Kuota & lebar jalur yang dipersetujui. Sebut harga mungkin lebih rendah daripada Steady atau lebih tinggi daripada Priority.
+boot_aria	Memuatkan Moklanjo
+boot_line_desk	Tempah. Lekat label. Serah. Jejak. Selesaikan.
+boot_line_offline	Satu kaunter kurier, dengan atau tanpa Internet
+boot_line_books	Pihak, rekod akaun, COD, label dan penjejakan
+boot_loading	Memuatkan…
+boot_loading_percent	Memuatkan {percent}%
+boot_starting	Memulakan…
+boot_slow	Sambungan yang perlahan mungkin mengambil masa lebih lama sedikit.
+boot_failed_network	Halaman ini tidak dapat dimuatkan. Semak sambungan anda.
+boot_failed_status	Halaman ini tidak dapat dimuatkan ({status}).
+boot_failed_start	Halaman ini tidak dapat dimulakan.
+boot_no_webgl	Halaman ini memerlukan WebGL, yang telah dimatikan dalam pelayar ini.
+boot_reload	Muat semula
+lang_search_placeholder	Cari {n} bahasa…
+lang_search_label	Cari bahasa
+lang_no_match	Tiada yang sepadan

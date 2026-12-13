@@ -1,0 +1,271 @@
+# Turkish — Türkçe (tr). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Örnek
+length	Uzunluk
+download_free	Ücretsiz indir
+whatsapp_for_a_demo	Demo için WhatsApp'tan yazın
+free_on_android_windows_and	Android, Windows ve Linux'ta ücretsiz.
+courier_operating_system	kargo işletim sistemi
+parcel_journey	KOLİNİN YOLCULUĞU
+walk_in	Gişeye gelen
+weigh	Tart
+price	Fiyatla
+label	Etiketle
+hand_over	Teslim et
+track	Takip et
+offline	Çevrimdışı
+start	Başla
+moklanjo_courier_operating_system	MOKLANJO · KARGO İŞLETİM SİSTEMİ
+book_move_and_settle_every	Her koliyi kabul edin, taşıyın ve hesabını kapatın — kendi cihazlarınızda tek bir kargo sistemi.
+parties_books_cod_labels_awb	Taraflar, defterler, kapıda ödeme, etiketler, AWB numara havuzları, takip, kuryeler ve faturalandırma — gişeden kapanışa tam döngü, internetli ya da internetsiz. Cihazlarınızda ücretsiz.
+the_walk_in_loop	GİŞEYE GELEN MÜŞTERİ DÖNGÜSÜ
+actual_and_volumetric_side_by	Gerçek ve hacimsel ağırlık, yan yana.
+charge	Ücret
+your_rate_card_cash_or	Tarife kartınız, nakit ya da cari hesap.
+next_booking	Sonraki gönderi
+one_tap_clears_the_counter	Tek dokunuş, gişeyi bir sonraki müşteri için boşaltır.
+scroll_the_parcel_journey_rail	Kaydırın — yukarıdaki kolinin yolculuk çubuğu hikâyenin neresinde olduğunuzu izler.
+n_2_weigh_it_right	2 · DOĞRU TARTIN
+actual_or_volumetric_whichever_is	Gerçek ya da hacimsel — hangisi yüksekse, sizin yönteminizle yuvarlanır.
+try_a_box	Bir kutu deneyin
+domestic	Yurt içi
+international	Uluslararası
+breadth	Genişlik
+height	Yükseklik
+weight_on_the_scale	Terazideki ağırlık
+chargeable_weight	ÜCRETLENDİRİLEN AĞIRLIK
+the_box_s_size_sets	Kutunun boyutu ücreti belirler.
+higher_of_the_two_rounded	İkisinden yüksek olanı, bir sonraki 0,5 kg'a yukarı yuvarlanır.
+in_the_app_the_divisor	Uygulamada bölen, yuvarlama adımı ve birimleriniz (cm ya da inç, kg ya da lb) dükkâna aittir. Uluslararası düğmesi, Ayarlar'a dokunmadan tek bir gönderi için ÷6000'e geçer.
+n_3_price_it	3 · FİYATLANDIRIN
+your_rate_cards_your_party	Tarife kartlarınız, taraf fiyatlarınız — ve her gönderi belgesindeki kârınız.
+rate_card	Tarife kartı
+zone_service	Bölge · hizmet
+first_0_5_kg	İlk 0,5 kg
+each_0_5_kg	Her 0,5 kg
+local_surface	Yerel · Kara
+within_state_express	Eyalet içi · Ekspres
+metro_air	Metropol · Hava
+zone_service_weight_slab	Bölge × hizmet × ağırlık dilimi
+first_slab_and_each_extra	Bölge ve hizmete göre ilk dilim ve her ek dilim.
+a_consignor_s_own_card	Göndericiye özel kart
+regular_senders_get_their_rates	Düzenli göndericiler kendi fiyatlarını alır; varsayılan kart diğer herkesi kapsar.
+margin_at_the_desk	Gişede kâr marjı
+your_sell_price_against_the	Her gönderi belgesinde satış fiyatınız taşıyıcının fiyatıyla karşılaştırılır.
+n_4_label_it	4 · ETİKETLEYİN
+awb_from_your_own_number	Kendi numara havuzlarınızdan AWB. Etiketle, tara, bul.
+number_pools_per_carrier	Taşıyıcı başına numara havuzu
+enter_each_carrier_s_start	Her taşıyıcının başlangıç–bitiş serisini bir kez girin; her gönderi sıradaki numarayı alır.
+code_128_labels	Code 128 etiketleri
+the_awb_goes_on_the	AWB kutunun üzerine barkod ve düz rakamlarla basılır.
+scan_to_find	Bulmak için tara
+scan_a_label_to_open	Bir etiketi tarayıp gönderi belgesini açın ve işlem yapın.
+n_5_hand_over	5 · TESLİM EDİN
+hand_it_to_a_carrier	Bir taşıyıcıya teslim edin ya da kendi kuryenizi gönderin. Aynı sistem.
+into_a_carrier_bag	Taşıyıcı çuvalına
+the_manifest_holds_exactly_the	Manifesto tam olarak seçtiğiniz kolileri içerir — ya hepsi ya hiçbiri. Başka bir taşıyıcıyla kabul edilmiş bir koli bu çuvala karışamaz.
+onto_your_own_rider_s	Kendi kuryenizin turuna
+pick_the_parcels_print_the	Kolileri seçin, tur listesini yazdırın; kurye aynı uygulamayla kurye modunda çalışır — teslim kanıtı dahil.
+n_6_track_and_prove	6 · TAKİP EDİN VE KANITLAYIN
+every_move_recorded_and_only	Her hareket kaydedilir — yalnızca mantıklı hareketler.
+booked	Kabul edildi
+with_carrier	Taşıyıcıda
+out_for_delivery	Teslimata çıktı
+delivered	Teslim edildi
+booked_with_carrier_out_for	Kabul edildi → Taşıyıcıda → Teslimata çıktı → Teslim edildi
+failed	Başarısız
+reason_out_again_or_return	→ gerekçe → yeniden çıkış ya da göndericiye iade.
+impossible_moves_refused	İmkânsız hareketler reddedilir
+delivered_returned_and_cancelled	Teslim edildi, iade edildi ve iptal edildi kesindir.
+proof_of_delivery	Teslim kanıtı
+a_photo_and_the_receiver	Gönderi belgesinde bir fotoğraf ve alıcının imzası.
+failed_deliveries	Başarısız teslimatlar
+reasons_attempts_out_again_or	Gerekçeler, denemeler, yeniden çıkış ya da göndericiye geri.
+n_7_money_comes_home	7 · PARA EVE GELİR
+cod_you_can_see_expected	Görebildiğiniz kapıda ödeme: beklenen, teslim edilen, her göndericiye borç.
+rider_cash_end_of_run	Kurye nakdi, tur sonu
+rider	Kurye
+expected	Beklenen
+handed_in	Teslim edilen
+a_14_drops	A · 14 teslimat
+b_9_drops	B · 9 teslimat
+short_200_on_rider_b	Kurye B'de ₹ 200 eksik — adıyla gösterilir, bir toplamın içinde kaybolmaz.
+cod_register	Kapıda ödeme defteri
+collected_against_paid_out_per	Göndericiye göre tahsil edilen ve ödenen, havale partileriyle.
+rider_settlement	Kurye mutabakatı
+expected_against_handed_in_and	Beklenen ile teslim edilen karşılaştırması ve komisyon fişi.
+books_that_close	Kapanan defterler
+day_book_month_bill_per	Gün defteri, cari hesap başına aylık fatura ve muhasebeciniz için GST özet CSV'si.
+n_8_internet_down	8 · İNTERNET GİTTİ Mİ?
+keep_booking	Gönderi almaya devam edin.
+booking_labels_scanning_cod_and	Gönderi kabulü, etiketler, tarama, kapıda ödeme ve defterler hep cihazlarınızda çalışır. İnternet kesildiğinde gişede hiçbir şey onu beklemez.
+office_router_no_internet	Ofis modemi: internet yok
+desk_still_booking	Gişe: gönderi almaya devam ediyor
+second_counter_and_rider_phone	İkinci gişe ve kurye telefonu: ofis Wi-Fi'si üzerinden bağlı
+free_forever_on_your_devices	Cihazlarınızda sonsuza dek ücretsiz
+nothing_per_rider_user_or	Kurye, kullanıcı ya da koli başına hiçbir şey yok. İsteğe bağlı Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/yıl, vergi hariç — /shop.
+n_9_start	9 · BAŞLAYIN
+one_courier_os_your_parcels	Tek kargo sistemi. Kolileriniz. Defterleriniz.
+moklanjo_is_a_complete_courier	Moklanjo, Kumkaj çatısı altında eksiksiz bir kargo işletim sistemidir — Android, Windows ve Linux. Kuryeler aynı uygulamayı kurye modunda kullanır.
+trademark	TİCARİ MARKA
+memon_for_find_it_pronounced	Memon dilinde “bul onu” · okunuşu go-tee-geen
+company	ŞİRKET
+brand	MARKA
+concrete_business_operating_system	Somut iş işletim sistemi uygulamaları
+product	ÜRÜN
+courier_operating_system_under	Kumkaj çatısı altında kargo işletim sistemi
+privacy	Gizlilik
+terms	Koşullar
+cancellation	İptal
+cloud_shop	Bulut mağazası
+account	Hesap
+weigh_it_right	Doğru tartın
+price_it	Fiyatlandırın
+label_it	Etiketleyin
+track_and_prove	Takip edin ve kanıtlayın
+money_comes_home	Para eve gelir
+internet_down	İnternet yok
+bead_hand	Teslim
+bead_offline_short	Çevrimdışı
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Terazide: {kg} kg
+weight_scale_wins	Terazideki ağırlık ücreti belirler.
+cta_installers_note	Kurulum dosyaları, her biri temiz bir makinede kurulum testini geçince buraya konacak. O zamana kadar WhatsApp'tan demo isteyin.
+cta_whatsapp_soon	WhatsApp demo hattı yakında açılıyor. Mesajınız şöyle olacak: “{message}”.
+acct_page_title	Hesap — Moklanjo
+acct_lede	Site ve uygulamalar için tek hesap — yeni de olsanız geri dönen de, aynı form.
+acct_email	E-posta
+acct_name_optional	Ad (isteğe bağlı)
+acct_password	Parola
+acct_continue	Devam
+acct_forgot	Parolanızı mı unuttunuz?
+acct_reset_hint	Sıfırlama bağlantısını e-postayla göndereceğiz. Kaydolduğunuz adresi kullanın.
+acct_send_reset	Sıfırlama bağlantısı gönder
+acct_cancel	İptal
+acct_or_continue	ya da şununla devam edin
+acct_phone	Telefon
+acct_mobile	Cep telefonu numarası
+acct_send_sms	SMS kodu gönder
+acct_sms_code	SMS kodu
+acct_sms_expired	SMS oturumunun süresi doldu — yeni kod isteyin.
+acct_auth_timeout	Giriş hizmetlerine ulaşılamadı. İnternet bağlantınızı kontrol edip sayfayı yenileyin.
+acct_confirm_code	Kodu onayla
+acct_signed_in	Giriş yapıldı
+acct_signed_in_as	Giriş yapan
+acct_status	Durum
+acct_sign_in_methods	Giriş yöntemleri
+acct_cloud_username	Bulut kullanıcı adı
+acct_plan	Paket
+acct_resend_verify	Doğrulama e-postasını yeniden gönder
+acct_sign_out	Çıkış yap
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Mevcut parola
+acct_email_for_password	Parolayla giriş için e-posta
+acct_new_password	Yeni parola
+acct_confirm_new_password	Yeni parolayı onaylayın
+acct_add_way	Başka bir giriş yolu ekleyin
+acct_link_hint	Biri çalışmazsa erişimi geri alabilmek için yöntemleri aynı hesaba bağlayın.
+acct_link_google	Google'ı bağla
+acct_link_microsoft	Microsoft'u bağla
+acct_link_github	GitHub'ı bağla
+acct_link_phone	Telefonu bağla
+acct_send_sms_link	Bağlamak için SMS gönder
+acct_confirm_link_phone	Onayla ve telefonu bağla
+shop_page_title	Mağaza — Moklanjo
+shop_lede	Yıllık bulut paketleri — vergi ödemede eklenir. Kendi cihazlarınızdaki tam Moklanjo uygulaması sonsuza dek ücretsiz ve reklamsızdır.
+shop_cart	Sepet
+shop_cart_empty_hint	Sepetiniz boş. Steady, Swift ya da Priority ekleyin.
+shop_checkout	Ödeme
+shop_clear	Temizle
+shop_checkout_hint	Ödeme önce sizi Hesap'ta oturum açtırır, sonra ödemeyi başlatır.
+acct_billing_hint	Yıllık paketler — vergi ödemede ödeme altyapısı tarafından eklenir. Yerel kullanım sonsuza dek ücretsizdir. Özel paket bir fiyat teklifidir (Steady'nin altında ya da Priority'nin üstünde olabilir).
+shop_cloud_plans	Bulut paketleri
+acct_federated	Birleşik giriş
+acct_err_invalid_email	Geçerli bir e-posta adresi girin.
+acct_err_weak_password	En az 6 karakterli bir parola kullanın.
+acct_err_wrong_password	Parola yanlış.
+acct_err_invalid_credential	E-posta ya da parola yanlış.
+acct_err_popup_closed	Giriş penceresi kapatıldı.
+acct_err_popup_cancelled	Giriş iptal edildi.
+acct_err_unauthorized_domain	Bu alan adı Firebase Auth için yetkili değil.
+acct_err_method_disabled	Bu giriş yöntemi henüz etkin değil.
+acct_err_too_many	Çok fazla deneme. Daha sonra yeniden deneyin.
+acct_err_phone_format	Ülke koduyla birlikte tam telefon numarası kullanın (ör. +91…).
+acct_err_sms_code	Bu SMS kodu yanlış ya da süresi dolmuş.
+acct_err_no_account	Bu e-postayla bir hesap yok. Oluşturmak için devam edin ya da başka bir yöntem kullanın.
+acct_err_recent_login	Güvenliğiniz için yeniden giriş yapın, sonra bu değişikliği tekrar deneyin.
+acct_err_credential_in_use	Bu giriş yöntemi zaten başka bir hesapta kullanılıyor.
+acct_err_email_in_use	Bu e-posta zaten başka bir hesapta kullanılıyor.
+acct_err_already_linked	Bu yöntem zaten bu hesaba bağlı.
+acct_err_exists_other_method	Bu e-postayla farklı bir giriş yöntemi kullanan bir hesap zaten var. Önce o yöntemle giriş yapın, sonra bunu hesap sayfanızdan bağlayın.
+acct_err_generic	Bir şeyler ters gitti.
+acct_method_password	E-posta ve parola
+acct_pw_hint_change	Parolanızı değiştirin. Mevcut parolanızla onaylayacaksınız.
+acct_pw_hint_add	E-postayla da giriş yapabilmek için bir parola ekleyin (bir sağlayıcı kullanılamadığında işe yarar).
+acct_pw_change	Parolayı değiştir
+acct_pw_add	Parola ekle
+acct_billing_off	Bulut API'sinde faturalandırma henüz etkin değil.
+price_quote	Teklif
+price_per_year	₹{amount}/yıl, vergi hariç
+acct_pay_received	Ödeme alındı — paketiniz yenileniyor…
+acct_pay_declined	Ödeme reddedildi ya da başarısız oldu
+acct_pay_failed_detail	{detail}. Paketiniz değişmedi.
+acct_checkout_closed	Ödeme kapatıldı — tamamlanan ödeme yok. Paketiniz değişmedi.
+acct_checkout_failed	Ödeme başarısız
+acct_pay_with	{provider} ile öde
+acct_plan_until	{plan} · {date} tarihine kadar
+acct_unavailable	Kullanılamıyor
+acct_continue_hint	E-posta, bir sağlayıcı ya da telefonla devam edin.
+acct_signed_in_fallback	(giriş yapıldı)
+acct_email_verified	E-posta doğrulandı
+acct_email_unverified	E-posta henüz doğrulanmadı — gelen kutunuza bakın
+acct_signed_in_phone	Telefonla giriş yapıldı
+acct_none_listed	Henüz listelenen yok
+acct_signed_in_status	Giriş yaptınız.
+acct_created	Hesap oluşturuldu. Fırsat bulduğunuzda doğrulamak için e-postanıza bakın.
+acct_reset_sent	Bu e-posta için bir hesap varsa sıfırlama bağlantısı yolda. Gelen kutunuza bakın.
+acct_another_method	başka bir yöntem
+acct_exists_via	{email} için {method} üzerinden bir hesap zaten var. Önce o yolla giriş yapın, sonra bu sağlayıcıyı hesap sayfanızdan bağlayın.
+acct_enter_current_pw	Mevcut parolanızı girin.
+acct_relogin_retry	Çıkış yapıp yeniden giriş yapın, sonra tekrar deneyin.
+acct_pw_mismatch	Yeni parola ile onayı eşleşmiyor.
+acct_pw_updated	Parola güncellendi.
+acct_enter_email_pw	Parolayla girişte kullanılacak bir e-posta girin.
+acct_pw_added	Parola eklendi. Artık e-postayla da giriş yapabilirsiniz.
+acct_method_linked	Giriş yöntemi bağlandı.
+acct_phone_linked	Telefon bu hesaba bağlandı.
+acct_verify_sent	Doğrulama e-postası gönderildi — gelen kutunuza bakın.
+shop_pricing_soon	Fiyatlar yakında
+shop_request_quote	Teklif iste
+shop_add_to_cart	Sepete ekle
+shop_notify_later	Bana sonra haber ver
+shop_included	Dahil
+shop_in_cart	{plan} sepetinizde.
+shop_remove	Kaldır
+shop_cart_is_empty	Sepet boş.
+shop_prices_unpublished	Bu ürün için self servis fiyatları henüz yayınlanmadı. Özel teklif isteyin ya da daha sonra tekrar bakın.
+shop_cart_cleared	Sepet temizlendi.
+plan_free_title	Sonsuza dek ücretsiz
+plan_free_blurb	Cihazlarınızda tam yerel ürün. Bulut ücreti yok.
+plan_steady_blurb	Canlı bulut · 10 GB · düşük bant genişliği
+plan_swift_blurb	Canlı bulut · 25 GB · orta bant genişliği
+plan_priority_blurb	Canlı bulut · 50 GB · en yüksek standart bant genişliği
+plan_custom_title	Özel
+plan_custom_blurb	Üzerinde anlaşılan kota ve bant genişliği. Teklif Steady'nin altında ya da Priority'nin üstünde olabilir.
+boot_aria	Moklanjo yükleniyor
+boot_line_desk	Kabul et. Etiketle. Teslim et. Takip et. Hesabı kapat.
+boot_line_offline	Tek kargo gişesi, internetli ya da internetsiz
+boot_line_books	Taraflar, defterler, kapıda ödeme, etiketler ve takip
+boot_loading	Yükleniyor…
+boot_loading_percent	Yükleniyor %{percent}
+boot_starting	Başlatılıyor…
+boot_slow	Yavaş bir bağlantıda bu biraz daha uzun sürebilir.
+boot_failed_network	Bu sayfa yüklenemedi. İnternet bağlantınızı kontrol edin.
+boot_failed_status	Bu sayfa yüklenemedi ({status}).
+boot_failed_start	Bu sayfa başlatılamadı.
+boot_no_webgl	Bu sayfa için WebGL gerekli, ancak bu tarayıcıda kapalı.
+boot_reload	Yeniden yükle
+lang_search_placeholder	{n} dilde arayın…
+lang_search_label	Dil arayın
+lang_no_match	Eşleşme yok

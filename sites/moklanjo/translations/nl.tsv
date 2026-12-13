@@ -1,0 +1,271 @@
+# Dutch — Nederlands (nl). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Voorbeeld
+length	Lengte
+download_free	Gratis downloaden
+whatsapp_for_a_demo	Demo via WhatsApp
+free_on_android_windows_and	Gratis op Android, Windows en Linux.
+courier_operating_system	besturingssysteem voor koeriers
+parcel_journey	DE REIS VAN HET PAKKET
+walk_in	Balieklant
+weigh	Wegen
+price	Prijs
+label	Etiket
+hand_over	Overdragen
+track	Volgen
+offline	Zonder internet
+start	Beginnen
+moklanjo_courier_operating_system	MOKLANJO · BESTURINGSSYSTEEM VOOR KOERIERS
+book_move_and_settle_every	Neem elk pakket aan, verplaats het en reken het af — één koerierssysteem op je eigen apparaten.
+parties_books_cod_labels_awb	Relaties, boeken, rembours, etiketten, AWB-nummerreeksen, track & trace, bezorgers en facturatie — de volledige cirkel van balie tot afrekening, met of zonder internet. Gratis op je apparaten.
+the_walk_in_loop	DE BALIECIRKEL
+actual_and_volumetric_side_by	Werkelijk en volumegewicht, naast elkaar.
+charge	Kosten
+your_rate_card_cash_or	Je tarievenkaart, contant of op rekening.
+next_booking	Volgende aanname
+one_tap_clears_the_counter	Eén tik maakt de balie vrij voor de volgende klant.
+scroll_the_parcel_journey_rail	Scroll — de pakketbalk bovenaan laat zien waar je in het verhaal bent.
+n_2_weigh_it_right	2 · WEEG HET GOED
+actual_or_volumetric_whichever_is	Werkelijk of volume — wat het hoogst is, afgerond op jouw manier.
+try_a_box	Probeer een doos
+domestic	Binnenland
+international	Buitenland
+breadth	Breedte
+height	Hoogte
+weight_on_the_scale	Gewicht op de weegschaal
+chargeable_weight	TE BETALEN GEWICHT
+the_box_s_size_sets	De maat van de doos bepaalt de kosten.
+higher_of_the_two_rounded	De hoogste van de twee, naar boven afgerond op de volgende 0,5 kg.
+in_the_app_the_divisor	In de app stelt de winkel de deler, de afrondingsstap en de eenheden in (cm of inch, kg of lb). De knop Buitenland schakelt ÷6000 voor één zending zonder aan de Instellingen te komen.
+n_3_price_it	3 · PRIJS HET
+your_rate_cards_your_party	Je tarievenkaarten, je prijzen per relatie — en je marge op elke vrachtbrief.
+rate_card	Tarievenkaart
+zone_service	Zone · dienst
+first_0_5_kg	Eerste 0,5 kg
+each_0_5_kg	Elke 0,5 kg
+local_surface	Lokaal · Over de weg
+within_state_express	Binnen de staat · Express
+metro_air	Metropool · Lucht
+zone_service_weight_slab	Zone × dienst × gewichtsklasse
+first_slab_and_each_extra	Eerste klasse en elke extra klasse, per zone en dienst.
+a_consignor_s_own_card	Een eigen kaart per afzender
+regular_senders_get_their_rates	Vaste afzenders krijgen hun eigen tarieven; de standaardkaart dekt alle anderen.
+margin_at_the_desk	Marge aan de balie
+your_sell_price_against_the	Je verkoopprijs tegenover de prijs van de vervoerder, op elke vrachtbrief.
+n_4_label_it	4 · ETIKETTEER HET
+awb_from_your_own_number	AWB uit je eigen nummerreeksen. Etiketteren, scannen, vinden.
+number_pools_per_carrier	Nummerreeksen per vervoerder
+enter_each_carrier_s_start	Voer de begin–eindreeks van elke vervoerder één keer in; elke zending neemt het volgende nummer.
+code_128_labels	Code 128-etiketten
+the_awb_goes_on_the	De AWB komt op de doos als streepjescode en in gewone cijfers.
+scan_to_find	Scannen om te vinden
+scan_a_label_to_open	Scan een etiket om de vrachtbrief te openen en actie te ondernemen.
+n_5_hand_over	5 · DRAAG HET OVER
+hand_it_to_a_carrier	Geef het aan een vervoerder of stuur je eigen bezorger. Hetzelfde systeem.
+into_a_carrier_bag	In een zak van de vervoerder
+the_manifest_holds_exactly_the	Het manifest bevat precies de pakketten die je koos — allemaal of geen. Een pakket dat bij een andere vervoerder is aangenomen, kan niet in deze zak glippen.
+onto_your_own_rider_s	In de rit van je eigen bezorger
+pick_the_parcels_print_the	Kies de pakketten, print de rittenlijst, en de bezorger werkt vanuit dezelfde app in bezorgersmodus — inclusief bewijs van aflevering.
+n_6_track_and_prove	6 · VOLG EN BEWIJS
+every_move_recorded_and_only	Elke beweging vastgelegd — en alleen bewegingen die kloppen.
+booked	Aangenomen
+with_carrier	Bij de vervoerder
+out_for_delivery	Onderweg voor bezorging
+delivered	Bezorgd
+booked_with_carrier_out_for	Aangenomen → Bij de vervoerder → Onderweg voor bezorging → Bezorgd
+failed	Mislukt
+reason_out_again_or_return	→ reden → opnieuw op pad, of terug naar afzender.
+impossible_moves_refused	Onmogelijke bewegingen geweigerd
+delivered_returned_and_cancelled	Bezorgd, geretourneerd en geannuleerd zijn definitief.
+proof_of_delivery	Bewijs van aflevering
+a_photo_and_the_receiver	Een foto en de handtekening van de ontvanger op de vrachtbrief.
+failed_deliveries	Mislukte bezorgingen
+reasons_attempts_out_again_or	Redenen, pogingen, opnieuw op pad of terug naar de afzender.
+n_7_money_comes_home	7 · HET GELD KOMT THUIS
+cod_you_can_see_expected	Rembours in beeld: verwacht, afgedragen, verschuldigd aan elke afzender.
+rider_cash_end_of_run	Contant geld van de bezorger, einde van de rit
+rider	Bezorger
+expected	Verwacht
+handed_in	Afgedragen
+a_14_drops	A · 14 afleveringen
+b_9_drops	B · 9 afleveringen
+short_200_on_rider_b	₹ 200 tekort bij bezorger B — benoemd, niet verloren in een totaal.
+cod_register	Remboursregister
+collected_against_paid_out_per	Geïnd tegenover uitbetaald, per afzender, met overboekingsbatches.
+rider_settlement	Afrekening met bezorgers
+expected_against_handed_in_and	Verwacht tegenover afgedragen, en het commissiebonnetje.
+books_that_close	Boeken die sluiten
+day_book_month_bill_per	Dagboek, maandfactuur per rekening en een GST-overzicht als CSV voor je boekhouder.
+n_8_internet_down	8 · INTERNET PLAT?
+keep_booking	Blijf aannemen.
+booking_labels_scanning_cod_and	Aannemen, etiketten, scannen, rembours en de boeken draaien allemaal op je apparaten. Valt het internet weg, dan wacht er aan de balie niets op.
+office_router_no_internet	Kantoorrouter: geen internet
+desk_still_booking	Balie: neemt nog steeds aan
+second_counter_and_rider_phone	Tweede balie en telefoon van de bezorger: verbonden via de kantoorwifi
+free_forever_on_your_devices	Voor altijd gratis op je apparaten
+nothing_per_rider_user_or	Niets per bezorger, gebruiker of pakket. Optionele Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/jaar excl. belasting — /shop.
+n_9_start	9 · BEGIN
+one_courier_os_your_parcels	Eén koerierssysteem. Jouw pakketten. Jouw boeken.
+moklanjo_is_a_complete_courier	Moklanjo is een volledig besturingssysteem voor koeriers onder Kumkaj — Android, Windows en Linux. Bezorgers gebruiken dezelfde app in bezorgersmodus.
+trademark	HANDELSMERK
+memon_for_find_it_pronounced	Memon voor ‘vind het’ · uitgesproken go-tee-geen
+company	BEDRIJF
+brand	MERK
+concrete_business_operating_system	Concrete bedrijfsbesturingssysteem-apps
+product	HET PRODUCT
+courier_operating_system_under	Besturingssysteem voor koeriers onder Kumkaj
+privacy	Privacybeleid
+terms	Voorwaarden
+cancellation	Opzegging
+cloud_shop	Cloudwinkel
+account	Mijn account
+weigh_it_right	Weeg het goed
+price_it	Prijs het
+label_it	Etiketteer het
+track_and_prove	Volg en bewijs
+money_comes_home	Het geld komt thuis
+internet_down	Internet plat
+bead_hand	Overdragen
+bead_offline_short	Geen net
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Op de weegschaal: {kg} kg
+weight_scale_wins	Het gewicht op de weegschaal bepaalt de kosten.
+cta_installers_note	Installatieprogramma's komen hier zodra elk een installatie op een schone machine heeft doorstaan. Vraag tot die tijd een demo aan via WhatsApp.
+cta_whatsapp_soon	De WhatsApp-demolijn gaat binnenkort open. Je bericht luidt: ‘{message}’.
+acct_page_title	Mijn account — Moklanjo
+acct_lede	Eén account voor de site en de apps — hetzelfde formulier, of je nu nieuw bent of terugkomt.
+acct_email	E-mail
+acct_name_optional	Naam (optioneel)
+acct_password	Wachtwoord
+acct_continue	Doorgaan
+acct_forgot	Wachtwoord vergeten?
+acct_reset_hint	We mailen je een resetlink. Gebruik hetzelfde adres waarmee je je hebt aangemeld.
+acct_send_reset	Resetlink versturen
+acct_cancel	Annuleren
+acct_or_continue	of ga verder met
+acct_phone	Telefoon
+acct_mobile	Mobiel nummer
+acct_send_sms	Sms-code versturen
+acct_sms_code	Sms-code
+acct_sms_expired	De sms-sessie is verlopen — vraag een nieuwe code aan.
+acct_auth_timeout	De inlogdiensten zijn niet bereikbaar. Controleer je verbinding en vernieuw de pagina.
+acct_confirm_code	Code bevestigen
+acct_signed_in	Ingelogd
+acct_signed_in_as	Ingelogd als
+acct_status	Accountstatus
+acct_sign_in_methods	Inlogmethoden
+acct_cloud_username	Cloudgebruikersnaam
+acct_plan	Abonnement
+acct_resend_verify	Verificatiemail opnieuw versturen
+acct_sign_out	Uitloggen
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Huidig wachtwoord
+acct_email_for_password	E-mail voor inloggen met wachtwoord
+acct_new_password	Nieuw wachtwoord
+acct_confirm_new_password	Bevestig nieuw wachtwoord
+acct_add_way	Nog een manier om in te loggen toevoegen
+acct_link_hint	Koppel methoden aan hetzelfde account, zodat je weer toegang krijgt als er één faalt.
+acct_link_google	Google koppelen
+acct_link_microsoft	Microsoft koppelen
+acct_link_github	GitHub koppelen
+acct_link_phone	Telefoon koppelen
+acct_send_sms_link	Sms versturen om te koppelen
+acct_confirm_link_phone	Bevestigen en telefoon koppelen
+shop_page_title	Winkel — Moklanjo
+shop_lede	Jaarlijkse cloudabonnementen — belasting komt erbij bij het afrekenen. De volledige Moklanjo-app op je eigen apparaten blijft voor altijd gratis, zonder advertenties.
+shop_cart	Winkelwagen
+shop_cart_empty_hint	Je winkelwagen is leeg. Voeg Steady, Swift of Priority toe.
+shop_checkout	Afrekenen
+shop_clear	Leegmaken
+shop_checkout_hint	Afrekenen logt je eerst in bij je account en start dan de betaling.
+acct_billing_hint	Jaarlijkse abonnementen — de betaalprovider voegt de belasting toe bij het afrekenen. Lokaal gebruik blijft voor altijd gratis. Op maat is een offerte (kan onder Steady of boven Priority liggen).
+shop_cloud_plans	Cloudabonnementen
+acct_federated	Gefedereerd inloggen
+acct_err_invalid_email	Voer een geldig e-mailadres in.
+acct_err_weak_password	Gebruik een wachtwoord van minstens 6 tekens.
+acct_err_wrong_password	Verkeerd wachtwoord.
+acct_err_invalid_credential	E-mail of wachtwoord is onjuist.
+acct_err_popup_closed	Het inlogvenster is gesloten.
+acct_err_popup_cancelled	Inloggen is geannuleerd.
+acct_err_unauthorized_domain	Dit domein is niet geautoriseerd voor Firebase Auth.
+acct_err_method_disabled	Deze inlogmethode is nog niet ingeschakeld.
+acct_err_too_many	Te veel pogingen. Probeer het later opnieuw.
+acct_err_phone_format	Gebruik een volledig telefoonnummer met landcode (bv. +91…).
+acct_err_sms_code	Die sms-code is onjuist of verlopen.
+acct_err_no_account	Geen account met dat e-mailadres. Ga verder om er een aan te maken, of gebruik een andere methode.
+acct_err_recent_login	Log voor de veiligheid opnieuw in en probeer deze wijziging dan nog eens.
+acct_err_credential_in_use	Die inlogmethode wordt al door een ander account gebruikt.
+acct_err_email_in_use	Dat e-mailadres wordt al door een ander account gebruikt.
+acct_err_already_linked	Die methode is al aan dit account gekoppeld.
+acct_err_exists_other_method	Er bestaat al een account met dit e-mailadres met een andere inlogmethode. Log eerst in met die methode en koppel deze dan via je accountpagina.
+acct_err_generic	Er ging iets mis.
+acct_method_password	E-mail en wachtwoord
+acct_pw_hint_change	Wijzig je wachtwoord. Je bevestigt met het huidige.
+acct_pw_hint_add	Voeg een wachtwoord toe zodat je ook met e-mail kunt inloggen (handig als een provider niet beschikbaar is).
+acct_pw_change	Wachtwoord wijzigen
+acct_pw_add	Wachtwoord toevoegen
+acct_billing_off	Facturatie is nog niet ingeschakeld op de cloud-API.
+price_quote	Offerte
+price_per_year	₹{amount}/jaar excl. belasting
+acct_pay_received	Betaling ontvangen — je abonnement wordt bijgewerkt…
+acct_pay_declined	De betaling is geweigerd of mislukt
+acct_pay_failed_detail	{detail}. Je abonnement is niet gewijzigd.
+acct_checkout_closed	Afrekenen gesloten — er is niet betaald. Je abonnement is ongewijzigd.
+acct_checkout_failed	Afrekenen mislukt
+acct_pay_with	Betalen met {provider}
+acct_plan_until	{plan} · tot {date}
+acct_unavailable	Niet beschikbaar
+acct_continue_hint	Ga verder met e-mail, een provider of je telefoon.
+acct_signed_in_fallback	(ingelogd)
+acct_email_verified	E-mail geverifieerd
+acct_email_unverified	E-mail nog niet geverifieerd — kijk in je inbox
+acct_signed_in_phone	Ingelogd met telefoon
+acct_none_listed	Nog niets
+acct_signed_in_status	Je bent ingelogd.
+acct_created	Account aangemaakt. Kijk in je mail om het te verifiëren wanneer het je uitkomt.
+acct_reset_sent	Als er een account voor dat e-mailadres bestaat, is er een resetlink onderweg. Kijk in je inbox.
+acct_another_method	een andere methode
+acct_exists_via	Er bestaat al een account voor {email} via {method}. Log eerst op die manier in en koppel deze provider dan via je accountpagina.
+acct_enter_current_pw	Voer je huidige wachtwoord in.
+acct_relogin_retry	Log uit en weer in, en probeer het dan opnieuw.
+acct_pw_mismatch	Nieuw wachtwoord en bevestiging komen niet overeen.
+acct_pw_updated	Wachtwoord bijgewerkt.
+acct_enter_email_pw	Voer een e-mailadres in voor inloggen met wachtwoord.
+acct_pw_added	Wachtwoord toegevoegd. Je kunt nu ook met e-mail inloggen.
+acct_method_linked	Inlogmethode gekoppeld.
+acct_phone_linked	Telefoon aan dit account gekoppeld.
+acct_verify_sent	Verificatiemail verstuurd — kijk in je inbox.
+shop_pricing_soon	Prijzen volgen binnenkort
+shop_request_quote	Offerte aanvragen
+shop_add_to_cart	In winkelwagen
+shop_notify_later	Laat het me later weten
+shop_included	Inbegrepen
+shop_in_cart	{plan} zit in je winkelwagen.
+shop_remove	Verwijderen
+shop_cart_is_empty	Winkelwagen is leeg.
+shop_prices_unpublished	Er zijn nog geen selfserviceprijzen voor dit product gepubliceerd. Vraag een offerte op maat aan of kom later terug.
+shop_cart_cleared	Winkelwagen geleegd.
+plan_free_title	Voor altijd gratis
+plan_free_blurb	Het volledige lokale product op je apparaten. Geen cloudkosten.
+plan_steady_blurb	Live cloud · 10 GB · lagere bandbreedte
+plan_swift_blurb	Live cloud · 25 GB · gemiddelde bandbreedte
+plan_priority_blurb	Live cloud · 50 GB · hoogste standaardbandbreedte
+plan_custom_title	Op maat
+plan_custom_blurb	Afgesproken quotum en bandbreedte. De offerte kan onder Steady of boven Priority liggen.
+boot_aria	Moklanjo wordt geladen
+boot_line_desk	Aannemen. Etiketteren. Overdragen. Volgen. Afrekenen.
+boot_line_offline	Eén koeriersbalie, met of zonder internet
+boot_line_books	Relaties, boeken, rembours, etiketten en track & trace
+boot_loading	Laden…
+boot_loading_percent	Laden {percent}%
+boot_starting	Starten…
+boot_slow	Met een trage verbinding kan het iets langer duren.
+boot_failed_network	Deze pagina kon niet worden geladen. Controleer je verbinding.
+boot_failed_status	Deze pagina kon niet worden geladen ({status}).
+boot_failed_start	Deze pagina kon niet worden gestart.
+boot_no_webgl	Deze pagina heeft WebGL nodig, maar dat is in deze browser uitgeschakeld.
+boot_reload	Opnieuw laden
+lang_search_placeholder	Zoek in {n} talen…
+lang_search_label	Talen zoeken
+lang_no_match	Geen passende taal

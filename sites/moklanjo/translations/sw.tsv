@@ -1,0 +1,271 @@
+# Swahili — Kiswahili (sw). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Mfano
+length	Urefu
+download_free	Pakua bure
+whatsapp_for_a_demo	Onyesho kupitia WhatsApp
+free_on_android_windows_and	Bure kwenye Android, Windows na Linux.
+courier_operating_system	mfumo wa uendeshaji wa usafirishaji wa vifurushi
+parcel_journey	SAFARI YA KIFURUSHI
+walk_in	Mteja wa kaunta
+weigh	Pima uzito
+price	Bei
+label	Lebo
+hand_over	Kabidhi
+track	Fuatilia
+offline	Nje ya mtandao
+start	Anza
+moklanjo_courier_operating_system	MOKLANJO · MFUMO WA UENDESHAJI WA USAFIRISHAJI WA VIFURUSHI
+book_move_and_settle_every	Sajili, safirisha na kamilisha malipo ya kila kifurushi — mfumo mmoja wa usafirishaji kwenye vifaa vyako mwenyewe.
+parties_books_cod_labels_awb	Wahusika, vitabu, malipo wakati wa kupokea, lebo, mfululizo wa AWB, ufuatiliaji, wapelekaji na utozaji — mzunguko kamili kutoka kaunta hadi malipo, ukiwa na intaneti au bila. Bure kwenye vifaa vyako.
+the_walk_in_loop	MZUNGUKO WA KAUNTA
+actual_and_volumetric_side_by	Uzito halisi na wa ujazo, kando kwa kando.
+charge	Ada
+your_rate_card_cash_or	Orodha yako ya viwango, taslimu au kwa akaunti.
+next_booking	Usajili unaofuata
+one_tap_clears_the_counter	Mguso mmoja unasafisha kaunta kwa mteja anayefuata.
+scroll_the_parcel_journey_rail	Sogeza — upau wa safari ya kifurushi juu unaonyesha uko wapi katika hadithi.
+n_2_weigh_it_right	2 · PIMA SAWASAWA
+actual_or_volumetric_whichever_is	Halisi au wa ujazo — upi ulio juu zaidi, umezungushwa kwa njia yako.
+try_a_box	Jaribu sanduku
+domestic	Ndani ya nchi
+international	Kimataifa
+breadth	Upana
+height	Kimo
+weight_on_the_scale	Uzito kwenye mizani
+chargeable_weight	UZITO WA KUTOZWA
+the_box_s_size_sets	Ukubwa wa sanduku unaamua ada.
+higher_of_the_two_rounded	Kikubwa kati ya viwili, kimezungushwa juu hadi 0.5 kg inayofuata.
+in_the_app_the_divisor	Kwenye programu, kigawanyo, hatua ya kuzungusha na vipimo vyako (cm au inchi, kg au lb) vinawekwa na duka. Kitufe cha Kimataifa kinaweka ÷6000 kwa usajili mmoja bila kugusa Mipangilio.
+n_3_price_it	3 · WEKA BEI
+your_rate_cards_your_party	Orodha zako za viwango, viwango vya wahusika wako — na faida yako kwenye kila hati ya usafirishaji.
+rate_card	Orodha ya viwango
+zone_service	Eneo · huduma
+first_0_5_kg	0.5 kg za kwanza
+each_0_5_kg	Kila 0.5 kg
+local_surface	Ndani · Barabara
+within_state_express	Ndani ya jimbo · Haraka
+metro_air	Jiji kuu · Anga
+zone_service_weight_slab	Eneo × huduma × daraja la uzito
+first_slab_and_each_extra	Daraja la kwanza na kila daraja la ziada, kwa eneo na huduma.
+a_consignor_s_own_card	Orodha ya mtumaji mwenyewe
+regular_senders_get_their_rates	Watumaji wa kawaida wanapata viwango vyao; orodha ya msingi inawahusu wengine wote.
+margin_at_the_desk	Faida kwenye dawati
+your_sell_price_against_the	Bei yako ya kuuza dhidi ya bei ya msafirishaji, kwenye kila hati ya usafirishaji.
+n_4_label_it	4 · WEKA LEBO
+awb_from_your_own_number	AWB kutoka mfululizo wako wa nambari. Lebo, changanua, tafuta.
+number_pools_per_carrier	Mfululizo wa nambari kwa kila msafirishaji
+enter_each_carrier_s_start	Weka mfululizo wa mwanzo–mwisho wa kila msafirishaji mara moja; kila usajili unachukua nambari inayofuata.
+code_128_labels	Lebo za Code 128
+the_awb_goes_on_the	AWB inawekwa kwenye sanduku kama msimbopau na kwa tarakimu za kawaida.
+scan_to_find	Changanua ili kupata
+scan_a_label_to_open	Changanua lebo ili kufungua hati yake ya usafirishaji na kuishughulikia.
+n_5_hand_over	5 · KABIDHI
+hand_it_to_a_carrier	Mkabidhi msafirishaji, au tuma mpelekaji wako mwenyewe. Mfumo ule ule.
+into_a_carrier_bag	Ndani ya mfuko wa msafirishaji
+the_manifest_holds_exactly_the	Orodha ya mzigo ina vifurushi ulivyochagua tu — vyote au hakuna. Kifurushi kilichosajiliwa kwa msafirishaji mwingine hakiwezi kuingia kwenye mfuko huu.
+onto_your_own_rider_s	Kwenye safari ya mpelekaji wako
+pick_the_parcels_print_the	Chagua vifurushi, chapisha karatasi ya safari, na mpelekaji anafanya kazi kwenye programu ile ile katika hali ya mpelekaji — pamoja na uthibitisho wa kufikishwa.
+n_6_track_and_prove	6 · FUATILIA NA THIBITISHA
+every_move_recorded_and_only	Kila hatua imerekodiwa — na hatua zenye maana tu.
+booked	Imesajiliwa
+with_carrier	Kwa msafirishaji
+out_for_delivery	Njiani kupelekwa
+delivered	Imefikishwa
+booked_with_carrier_out_for	Imesajiliwa → Kwa msafirishaji → Njiani kupelekwa → Imefikishwa
+failed	Imeshindwa
+reason_out_again_or_return	→ sababu → njiani tena, au rudisha kwa mtumaji.
+impossible_moves_refused	Hatua zisizowezekana zinakataliwa
+delivered_returned_and_cancelled	Imefikishwa, imerudishwa na imeghairiwa ni za mwisho.
+proof_of_delivery	Uthibitisho wa kufikishwa
+a_photo_and_the_receiver	Picha na sahihi ya mpokeaji kwenye hati ya usafirishaji.
+failed_deliveries	Ufikishaji ulioshindwa
+reasons_attempts_out_again_or	Sababu, majaribio, njiani tena, au kurudi kwa mtumaji.
+n_7_money_comes_home	7 · PESA ZINARUDI NYUMBANI
+cod_you_can_see_expected	Malipo wakati wa kupokea unayoweza kuyaona: yanayotarajiwa, yaliyowasilishwa, yanayodaiwa na kila mtumaji.
+rider_cash_end_of_run	Taslimu ya mpelekaji, mwisho wa safari
+rider	Mpelekaji
+expected	Inatarajiwa
+handed_in	Imewasilishwa
+a_14_drops	A · vifikisho 14
+b_9_drops	B · vifikisho 9
+short_200_on_rider_b	Upungufu wa ₹ 200 kwa mpelekaji B — umetajwa, haujapotea kwenye jumla.
+cod_register	Daftari la malipo wakati wa kupokea
+collected_against_paid_out_per	Kilichokusanywa dhidi ya kilicholipwa, kwa kila mtumaji, pamoja na makundi ya uhamisho.
+rider_settlement	Malipo ya wapelekaji
+expected_against_handed_in_and	Kinachotarajiwa dhidi ya kilichowasilishwa, na risiti ya kamisheni.
+books_that_close	Vitabu vinavyofungika
+day_book_month_bill_per	Kitabu cha siku, bili ya mwezi kwa kila akaunti, na muhtasari wa GST katika CSV kwa mhasibu wako.
+n_8_internet_down	8 · INTANETI IMEKATIKA?
+keep_booking	Endelea kusajili.
+booking_labels_scanning_cod_and	Usajili, lebo, kuchanganua, malipo wakati wa kupokea na vitabu vyote vinaendeshwa kwenye vifaa vyako. Intaneti inapokatika, hakuna kitu kwenye kaunta kinachoisubiri.
+office_router_no_internet	Ruta ya ofisi: hakuna intaneti
+desk_still_booking	Dawati: bado linasajili
+second_counter_and_rider_phone	Kaunta ya pili na simu ya mpelekaji: zimeunganishwa kupitia Wi-Fi ya ofisi
+free_forever_on_your_devices	Bure milele kwenye vifaa vyako
+nothing_per_rider_user_or	Hakuna ada kwa kila mpelekaji, mtumiaji au kifurushi. Kumkaj Cloud ya hiari: Steady ₹6k · Swift ₹14k · Priority ₹28k/mwaka bila kodi — /shop.
+n_9_start	9 · ANZA
+one_courier_os_your_parcels	Mfumo mmoja wa usafirishaji. Vifurushi vyako. Vitabu vyako.
+moklanjo_is_a_complete_courier	Moklanjo ni mfumo kamili wa uendeshaji wa usafirishaji wa vifurushi chini ya Kumkaj — Android, Windows na Linux. Wapelekaji wanatumia programu ile ile katika hali ya mpelekaji.
+trademark	ALAMA YA BIASHARA
+memon_for_find_it_pronounced	Kwa Kimemon “litafute” · hutamkwa go-tee-geen
+company	KAMPUNI
+brand	CHAPA
+concrete_business_operating_system	Programu halisi za mifumo ya uendeshaji wa biashara
+product	BIDHAA
+courier_operating_system_under	Mfumo wa uendeshaji wa usafirishaji wa vifurushi chini ya Kumkaj
+privacy	Faragha
+terms	Masharti
+cancellation	Ughairi
+cloud_shop	Duka la wingu
+account	Akaunti
+weigh_it_right	Pima sawasawa
+price_it	Weka bei
+label_it	Weka lebo
+track_and_prove	Fuatilia na thibitisha
+money_comes_home	Pesa zinarudi nyumbani
+internet_down	Intaneti imekatika
+bead_hand	Kabidhi
+bead_offline_short	Nje
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Kwenye mizani: {kg} kg
+weight_scale_wins	Uzito kwenye mizani unaamua ada.
+cta_installers_note	Visakinishi vitawekwa hapa kila kimoja kikipita usakinishaji kwenye mashine safi. Hadi wakati huo, omba onyesho kwenye WhatsApp.
+cta_whatsapp_soon	Laini ya onyesho ya WhatsApp itafunguliwa hivi karibuni. Ujumbe wako utasomeka: “{message}”.
+acct_page_title	Akaunti — Moklanjo
+acct_lede	Akaunti moja kwa tovuti na programu — fomu ile ile iwe wewe ni mgeni au unarudi.
+acct_email	Barua pepe
+acct_name_optional	Jina (hiari)
+acct_password	Nenosiri
+acct_continue	Endelea
+acct_forgot	Umesahau nenosiri?
+acct_reset_hint	Tutakutumia kiungo cha kuweka upya kwa barua pepe. Tumia anwani ile ile uliyojisajili nayo.
+acct_send_reset	Tuma kiungo cha kuweka upya
+acct_cancel	Ghairi
+acct_or_continue	au endelea na
+acct_phone	Simu
+acct_mobile	Nambari ya simu ya mkononi
+acct_send_sms	Tuma msimbo wa SMS
+acct_sms_code	Msimbo wa SMS
+acct_sms_expired	Kipindi cha SMS kimeisha — omba msimbo mpya.
+acct_auth_timeout	Imeshindwa kufikia huduma za kuingia. Angalia muunganisho wako wa intaneti kisha upakie upya ukurasa.
+acct_confirm_code	Thibitisha msimbo
+acct_signed_in	Umeingia
+acct_signed_in_as	Umeingia kama
+acct_status	Hali
+acct_sign_in_methods	Njia za kuingia
+acct_cloud_username	Jina la mtumiaji la wingu
+acct_plan	Mpango
+acct_resend_verify	Tuma tena barua pepe ya uthibitisho
+acct_sign_out	Toka
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Nenosiri la sasa
+acct_email_for_password	Barua pepe ya kuingia kwa nenosiri
+acct_new_password	Nenosiri jipya
+acct_confirm_new_password	Thibitisha nenosiri jipya
+acct_add_way	Ongeza njia nyingine ya kuingia
+acct_link_hint	Unganisha njia kadhaa kwenye akaunti moja ili uweze kurejesha ufikiaji ikiwa moja itashindwa.
+acct_link_google	Unganisha Google
+acct_link_microsoft	Unganisha Microsoft
+acct_link_github	Unganisha GitHub
+acct_link_phone	Unganisha simu
+acct_send_sms_link	Tuma SMS ya kuunganisha
+acct_confirm_link_phone	Thibitisha na uunganishe simu
+shop_page_title	Duka — Moklanjo
+shop_lede	Mipango ya wingu ya kila mwaka — kodi huongezwa wakati wa malipo. Programu kamili ya Moklanjo kwenye vifaa vyako mwenyewe inabaki bure milele, bila matangazo.
+shop_cart	Kikapu
+shop_cart_empty_hint	Kikapu chako ni tupu. Ongeza Steady, Swift au Priority.
+shop_checkout	Lipa
+shop_clear	Futa
+shop_checkout_hint	Kubofya “Lipa” kunakuingiza kwenye Akaunti kwanza, kisha kunaanzisha malipo.
+acct_billing_hint	Mipango ya kila mwaka — kodi huongezwa na lango la malipo wakati wa kulipa. Matumizi ya ndani yanabaki bure milele. Mpango maalum ni kwa nukuu (unaweza kuwa chini ya Steady au juu ya Priority).
+shop_cloud_plans	Mipango ya wingu
+acct_federated	Kuingia kwa shirikisho
+acct_err_invalid_email	Weka anwani sahihi ya barua pepe.
+acct_err_weak_password	Tumia nenosiri lenye herufi angalau 6.
+acct_err_wrong_password	Nenosiri si sahihi.
+acct_err_invalid_credential	Barua pepe au nenosiri si sahihi.
+acct_err_popup_closed	Dirisha la kuingia lilifungwa.
+acct_err_popup_cancelled	Kuingia kulighairiwa.
+acct_err_unauthorized_domain	Kikoa hiki hakijaidhinishwa kwa Firebase Auth.
+acct_err_method_disabled	Njia hiyo ya kuingia bado haijawashwa.
+acct_err_too_many	Majaribio mengi mno. Jaribu tena baadaye.
+acct_err_phone_format	Tumia nambari kamili ya simu yenye msimbo wa nchi (mf. +91…).
+acct_err_sms_code	Msimbo huo wa SMS si sahihi au umeisha muda.
+acct_err_no_account	Hakuna akaunti yenye barua pepe hiyo. Endelea ili uunde moja, au tumia njia nyingine.
+acct_err_recent_login	Kwa usalama, ingia tena, kisha jaribu mabadiliko haya tena.
+acct_err_credential_in_use	Njia hiyo ya kuingia tayari inatumiwa na akaunti nyingine.
+acct_err_email_in_use	Barua pepe hiyo tayari inatumiwa na akaunti nyingine.
+acct_err_already_linked	Njia hiyo tayari imeunganishwa na akaunti hii.
+acct_err_exists_other_method	Akaunti yenye barua pepe hii tayari ipo kwa njia nyingine ya kuingia. Ingia kwanza kwa njia hiyo, kisha uunganishe hii kutoka ukurasa wa akaunti yako.
+acct_err_generic	Hitilafu imetokea.
+acct_method_password	Barua pepe na nenosiri
+acct_pw_hint_change	Badilisha nenosiri lako. Utathibitisha kwa lile la sasa.
+acct_pw_hint_add	Ongeza nenosiri ili uweze pia kuingia kwa barua pepe (inafaa ikiwa mtoa huduma hapatikani).
+acct_pw_change	Badilisha nenosiri
+acct_pw_add	Ongeza nenosiri
+acct_billing_off	Utozaji bado haujawashwa kwenye API ya wingu.
+price_quote	Nukuu ya bei
+price_per_year	₹{amount}/mwaka bila kodi
+acct_pay_received	Malipo yamepokelewa — tunasasisha mpango wako…
+acct_pay_declined	Malipo yamekataliwa au yameshindwa
+acct_pay_failed_detail	{detail}. Mpango wako haukubadilishwa.
+acct_checkout_closed	Dirisha la malipo limefungwa — hakuna malipo yaliyokamilika. Mpango wako haujabadilika.
+acct_checkout_failed	Malipo yameshindwa
+acct_pay_with	Lipa kwa {provider}
+acct_plan_until	{plan} · hadi {date}
+acct_unavailable	Haipatikani
+acct_continue_hint	Endelea kwa barua pepe, mtoa huduma au simu.
+acct_signed_in_fallback	(umeingia)
+acct_email_verified	Barua pepe imethibitishwa
+acct_email_unverified	Barua pepe bado haijathibitishwa — angalia kikasha chako
+acct_signed_in_phone	Umeingia kwa simu
+acct_none_listed	Bado hakuna kilichoorodheshwa
+acct_signed_in_status	Umeingia.
+acct_created	Akaunti imeundwa. Angalia barua pepe yako ili kuithibitisha unapoweza.
+acct_reset_sent	Ikiwa kuna akaunti ya barua pepe hiyo, kiungo cha kuweka upya kiko njiani. Angalia kikasha chako.
+acct_another_method	njia nyingine
+acct_exists_via	Akaunti ya {email} tayari ipo kupitia {method}. Ingia kwa njia hiyo kwanza, kisha uunganishe mtoa huduma huyu kutoka ukurasa wa akaunti yako.
+acct_enter_current_pw	Weka nenosiri lako la sasa.
+acct_relogin_retry	Toka na uingie tena, kisha jaribu tena.
+acct_pw_mismatch	Nenosiri jipya na uthibitisho havilingani.
+acct_pw_updated	Nenosiri limesasishwa.
+acct_enter_email_pw	Weka barua pepe ya kutumia kuingia kwa nenosiri.
+acct_pw_added	Nenosiri limeongezwa. Sasa unaweza pia kuingia kwa barua pepe.
+acct_method_linked	Njia ya kuingia imeunganishwa.
+acct_phone_linked	Simu imeunganishwa na akaunti hii.
+acct_verify_sent	Barua pepe ya uthibitisho imetumwa — angalia kikasha chako.
+shop_pricing_soon	Bei zinakuja hivi karibuni
+shop_request_quote	Omba nukuu ya bei
+shop_add_to_cart	Ongeza kwenye kikapu
+shop_notify_later	Nijulishe baadaye
+shop_included	Imejumuishwa
+shop_in_cart	{plan} iko kwenye kikapu chako.
+shop_remove	Ondoa
+shop_cart_is_empty	Kikapu ni tupu.
+shop_prices_unpublished	Bei za kujihudumia za bidhaa hii bado hazijachapishwa. Omba nukuu maalum au angalia tena baadaye.
+shop_cart_cleared	Kikapu kimesafishwa.
+plan_free_title	Bure milele
+plan_free_blurb	Bidhaa kamili ya ndani kwenye vifaa vyako. Hakuna ada ya wingu.
+plan_steady_blurb	Wingu hai · 10 GB · kipimo data cha chini
+plan_swift_blurb	Wingu hai · 25 GB · kipimo data cha kati
+plan_priority_blurb	Wingu hai · 50 GB · kipimo data cha juu kabisa cha kawaida
+plan_custom_title	Maalum
+plan_custom_blurb	Kiwango na kipimo data vilivyokubaliwa. Nukuu inaweza kuwa chini ya Steady au juu ya Priority.
+boot_aria	Inapakia Moklanjo
+boot_line_desk	Sajili. Weka lebo. Kabidhi. Fuatilia. Kamilisha malipo.
+boot_line_offline	Dawati moja la usafirishaji, ukiwa na intaneti au bila
+boot_line_books	Wahusika, vitabu, malipo wakati wa kupokea, lebo na ufuatiliaji
+boot_loading	Inapakia…
+boot_loading_percent	Inapakia {percent}%
+boot_starting	Inaanza…
+boot_slow	Muunganisho wa polepole unaweza kuchukua muda kidogo zaidi.
+boot_failed_network	Ukurasa huu haukuweza kupakiwa. Angalia muunganisho.
+boot_failed_status	Ukurasa huu haukuweza kupakiwa ({status}).
+boot_failed_start	Ukurasa huu haukuweza kuanza.
+boot_no_webgl	Ukurasa huu unahitaji WebGL, ambayo imezimwa kwenye kivinjari hiki.
+boot_reload	Pakia upya
+lang_search_placeholder	Tafuta kati ya lugha {n}…
+lang_search_label	Tafuta lugha
+lang_no_match	Hakuna kinacholingana

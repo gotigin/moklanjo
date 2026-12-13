@@ -1,0 +1,271 @@
+# Hebrew — עברית (he). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	דוגמה
+length	אורך
+download_free	הורדה חינם
+whatsapp_for_a_demo	WhatsApp להדגמה
+free_on_android_windows_and	חינם ב-Android, ב-Windows וב-Linux.
+courier_operating_system	מערכת הפעלה לשליחויות
+parcel_journey	המסע של החבילה
+walk_in	הגעה לדלפק
+weigh	שקילה
+price	תמחור
+label	תווית
+hand_over	מסירה
+track	מעקב
+offline	לא מקוון
+start	התחלה
+moklanjo_courier_operating_system	MOKLANJO · מערכת הפעלה לשליחויות
+book_move_and_settle_every	קליטה, העברה וסגירה של כל חבילה — מערכת שליחויות אחת על המכשירים שלכם.
+parties_books_cod_labels_awb	צדדים, ספרים, תשלום במסירה, תוויות, מאגרי מספרי שטר מטען, מעקב, שליחים וחיוב — כל המעגל מהדלפק ועד הסגירה, עם אינטרנט או בלעדיו. חינם על המכשירים שלכם.
+the_walk_in_loop	מעגל ההגעה לדלפק
+actual_and_volumetric_side_by	משקל בפועל ומשקל נפחי, זה לצד זה.
+charge	מחיר
+your_rate_card_cash_or	מחירון משלכם, מזומן או חשבון.
+next_booking	המשלוח הבא
+one_tap_clears_the_counter	הקשה אחת מפנה את הדלפק ללקוח הבא.
+scroll_the_parcel_journey_rail	גללו — פס המסע של החבילה למעלה עוקב איפה אתם בסיפור.
+n_2_weigh_it_right	2 · לשקול נכון
+actual_or_volumetric_whichever_is	בפועל או נפחי — הגבוה מביניהם, מעוגל בדרך שלכם.
+try_a_box	נסו קרטון
+domestic	מקומי
+international	בינלאומי
+breadth	רוחב
+height	גובה
+weight_on_the_scale	משקל על המשקל
+chargeable_weight	משקל לחיוב
+the_box_s_size_sets	גודל הקרטון קובע את המחיר.
+higher_of_the_two_rounded	הגבוה מבין השניים, מעוגל כלפי מעלה ל-0.5 kg הבאים.
+in_the_app_the_divisor	באפליקציה החנות קובעת את המחלק, צעד העיגול והיחידות (cm או אינץ׳, kg או פאונד). כפתור “בינלאומי” מחליף ל-÷6000 למשלוח אחד בלי לגעת בהגדרות.
+n_3_price_it	3 · לתמחר
+your_rate_cards_your_party	המחירונים שלכם, מחירי הצדדים שלכם — והרווח שלכם בכל תעודת משלוח.
+rate_card	מחירון
+zone_service	אזור · שירות
+first_0_5_kg	0.5 kg ראשונים
+each_0_5_kg	כל 0.5 kg
+local_surface	מקומי · יבשתי
+within_state_express	בתוך המדינה · אקספרס
+metro_air	כרך · אווירי
+zone_service_weight_slab	אזור × שירות × מדרגת משקל
+first_slab_and_each_extra	מדרגה ראשונה וכל מדרגה נוספת, לפי אזור ושירות.
+a_consignor_s_own_card	מחירון משל השולח
+regular_senders_get_their_rates	שולחים קבועים מקבלים את המחירים שלהם; המחירון הרגיל חל על כל השאר.
+margin_at_the_desk	הרווח ליד הדלפק
+your_sell_price_against_the	מחיר המכירה שלכם מול מחיר המוביל, בכל תעודת משלוח.
+n_4_label_it	4 · לתייג
+awb_from_your_own_number	שטר מטען ממאגרי המספרים שלכם. תווית, סריקה, איתור.
+number_pools_per_carrier	מאגרי מספרים לכל מוביל
+enter_each_carrier_s_start	הזינו פעם אחת את טווח המספרים מתחילה ועד סוף לכל מוביל; כל משלוח לוקח את המספר הבא.
+code_128_labels	תוויות Code 128
+the_awb_goes_on_the	שטר המטען מודבק על הקרטון כברקוד וכספרות רגילות.
+scan_to_find	סריקה לאיתור
+scan_a_label_to_open	סרקו תווית כדי לפתוח את תעודת המשלוח שלה ולטפל בה.
+n_5_hand_over	5 · מסירה
+hand_it_to_a_carrier	מסרו למוביל, או שלחו את השליח שלכם. אותה מערכת.
+into_a_carrier_bag	לתוך שק המוביל
+the_manifest_holds_exactly_the	המצהר מכיל בדיוק את החבילות שבחרתם — כולן או אף אחת. חבילה שנקלטה אצל מוביל אחר לא יכולה להשתחל לשק הזה.
+onto_your_own_rider_s	למסלול של השליח שלכם
+pick_the_parcels_print_the	בחרו חבילות, הדפיסו את דף המסלול, והשליח עובד מאותה אפליקציה במצב שליח — כולל אישור מסירה.
+n_6_track_and_prove	6 · מעקב והוכחה
+every_move_recorded_and_only	כל תנועה מתועדת — ורק תנועות הגיוניות.
+booked	נקלט
+with_carrier	אצל המוביל
+out_for_delivery	יצא למסירה
+delivered	נמסר
+booked_with_carrier_out_for	נקלט ← אצל המוביל ← יצא למסירה ← נמסר
+failed	נכשל
+reason_out_again_or_return	← סיבה ← יציאה נוספת, או החזרה לשולח.
+impossible_moves_refused	תנועות בלתי אפשריות נדחות
+delivered_returned_and_cancelled	נמסר, הוחזר ובוטל הם סופיים.
+proof_of_delivery	אישור מסירה
+a_photo_and_the_receiver	תמונה וחתימת המקבל על תעודת המשלוח.
+failed_deliveries	מסירות שנכשלו
+reasons_attempts_out_again_or	סיבות, ניסיונות, יציאה נוספת, או חזרה לשולח.
+n_7_money_comes_home	7 · הכסף חוזר הביתה
+cod_you_can_see_expected	תשלום במסירה שרואים: צפוי, נמסר לקופה, חוב לכל שולח.
+rider_cash_end_of_run	מזומן השליח, בסוף המסלול
+rider	שליח
+expected	צפוי
+handed_in	נמסר לקופה
+a_14_drops	A · 14 מסירות
+b_9_drops	B · 9 מסירות
+short_200_on_rider_b	חוסר של ₹ 200 אצל שליח B — בשם, לא אבוד בתוך סכום כולל.
+cod_register	פנקס תשלום במסירה
+collected_against_paid_out_per	נגבה מול שולם, לפי שולח, עם אצוות העברה.
+rider_settlement	התחשבנות עם השליח
+expected_against_handed_in_and	צפוי מול נמסר לקופה, ודף העמלה.
+books_that_close	ספרים שנסגרים
+day_book_month_bill_per	ספר היום, חשבון חודשי לכל חשבון לקוח, וקובץ CSV מסכם של GST לרואה החשבון שלכם.
+n_8_internet_down	8 · האינטרנט נפל?
+keep_booking	ממשיכים לקלוט משלוחים.
+booking_labels_scanning_cod_and	קליטה, תוויות, סריקה, תשלום במסירה והספרים — הכול רץ על המכשירים שלכם. כשהאינטרנט נופל, שום דבר בדלפק לא מחכה לו.
+office_router_no_internet	הנתב במשרד: אין אינטרנט
+desk_still_booking	הדלפק: עדיין קולט משלוחים
+second_counter_and_rider_phone	דלפק שני וטלפון השליח: מחוברים דרך ה-Wi-Fi של המשרד
+free_forever_on_your_devices	חינם לתמיד על המכשירים שלכם
+nothing_per_rider_user_or	שום תשלום לפי שליח, משתמש או חבילה. Kumkaj Cloud אופציונלי: Steady ₹6k · Swift ₹14k · Priority ₹28k/שנה לפני מס — /shop.
+n_9_start	9 · התחלה
+one_courier_os_your_parcels	מערכת שליחויות אחת. החבילות שלכם. הספרים שלכם.
+moklanjo_is_a_complete_courier	Moklanjo היא מערכת הפעלה מלאה לשליחויות תחת Kumkaj — ל-Android, ל-Windows ול-Linux. השליחים משתמשים באותה אפליקציה במצב שליח.
+trademark	סימן מסחרי
+memon_for_find_it_pronounced	במֶמון: “מצא את זה” · נהגה go-tee-geen
+company	חברה
+brand	מותג
+concrete_business_operating_system	אפליקציות מעשיות של מערכות הפעלה לעסקים
+product	מוצר
+courier_operating_system_under	מערכת הפעלה לשליחויות תחת Kumkaj
+privacy	פרטיות
+terms	תנאים
+cancellation	ביטול
+cloud_shop	חנות הענן
+account	חשבון
+weigh_it_right	לשקול נכון
+price_it	לתמחר
+label_it	לתייג
+track_and_prove	מעקב והוכחה
+money_comes_home	הכסף חוזר הביתה
+internet_down	האינטרנט נפל
+bead_hand	מסירה
+bead_offline_short	לא מקוון
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	על המשקל: {kg} kg
+weight_scale_wins	המשקל על המשקל קובע את המחיר.
+cta_installers_note	קובצי ההתקנה יעלו לכאן ברגע שכל אחד מהם יעבור התקנה על מחשב נקי. עד אז, בקשו הדגמה ב-WhatsApp.
+cta_whatsapp_soon	קו ההדגמה ב-WhatsApp ייפתח בקרוב. ההודעה שלכם תהיה: “{message}”.
+acct_page_title	חשבון — Moklanjo
+acct_lede	חשבון אחד לאתר ולאפליקציות — אותו טופס, בין שאתם חדשים ובין שחוזרים.
+acct_email	אימייל
+acct_name_optional	שם (לא חובה)
+acct_password	סיסמה
+acct_continue	המשך
+acct_forgot	שכחתם סיסמה?
+acct_reset_hint	נשלח קישור לאיפוס באימייל. השתמשו באותה כתובת שאיתה נרשמתם.
+acct_send_reset	שליחת קישור לאיפוס
+acct_cancel	ביטול
+acct_or_continue	או המשיכו עם
+acct_phone	טלפון
+acct_mobile	מספר נייד
+acct_send_sms	שליחת קוד SMS
+acct_sms_code	קוד SMS
+acct_sms_expired	פג תוקף ההפעלה של ה-SMS — בקשו קוד חדש.
+acct_auth_timeout	לא ניתן להתחבר לשירותי הכניסה. בדקו את החיבור לאינטרנט ורעננו את הדף.
+acct_confirm_code	אישור הקוד
+acct_signed_in	מחובר
+acct_signed_in_as	מחובר בתור
+acct_status	מצב
+acct_sign_in_methods	שיטות כניסה
+acct_cloud_username	שם משתמש בענן
+acct_plan	מסלול
+acct_resend_verify	שליחה חוזרת של אימייל אימות
+acct_sign_out	יציאה
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	סיסמה נוכחית
+acct_email_for_password	אימייל לכניסה עם סיסמה
+acct_new_password	סיסמה חדשה
+acct_confirm_new_password	אישור הסיסמה החדשה
+acct_add_way	הוספת דרך נוספת להיכנס
+acct_link_hint	קשרו כמה שיטות לאותו חשבון כדי שתוכלו לשחזר גישה אם אחת נכשלת.
+acct_link_google	קישור Google
+acct_link_microsoft	קישור Microsoft
+acct_link_github	קישור GitHub
+acct_link_phone	קישור טלפון
+acct_send_sms_link	שליחת SMS לקישור
+acct_confirm_link_phone	אישור וקישור הטלפון
+shop_page_title	חנות — Moklanjo
+shop_lede	מסלולי ענן שנתיים — המס מתווסף בקופה. אפליקציית Moklanjo המלאה על המכשירים שלכם נשארת חינם לתמיד, בלי פרסומות.
+shop_cart	עגלה
+shop_cart_empty_hint	העגלה שלכם ריקה. הוסיפו Steady, Swift או Priority.
+shop_checkout	לקופה
+shop_clear	ניקוי
+shop_checkout_hint	המעבר לקופה מכניס אתכם לחשבון ואז מתחיל את התשלום.
+acct_billing_hint	מסלולים שנתיים — שער התשלום מוסיף את המס בקופה. שימוש מקומי נשאר חינם לתמיד. מותאם אישית הוא הצעת מחיר (ייתכן שמתחת ל-Steady או מעל Priority).
+shop_cloud_plans	מסלולי ענן
+acct_federated	כניסה מאוחדת
+acct_err_invalid_email	הזינו כתובת אימייל תקינה.
+acct_err_weak_password	השתמשו בסיסמה של 6 תווים לפחות.
+acct_err_wrong_password	סיסמה שגויה.
+acct_err_invalid_credential	האימייל או הסיסמה שגויים.
+acct_err_popup_closed	חלון הכניסה נסגר.
+acct_err_popup_cancelled	הכניסה בוטלה.
+acct_err_unauthorized_domain	הדומיין הזה אינו מורשה ל-Firebase Auth.
+acct_err_method_disabled	שיטת הכניסה הזו עדיין לא הופעלה.
+acct_err_too_many	יותר מדי ניסיונות. נסו שוב מאוחר יותר.
+acct_err_phone_format	השתמשו במספר טלפון מלא עם קידומת מדינה (למשל +91…).
+acct_err_sms_code	קוד ה-SMS שגוי או שפג תוקפו.
+acct_err_no_account	אין חשבון עם האימייל הזה. המשיכו כדי ליצור חשבון, או השתמשו בשיטה אחרת.
+acct_err_recent_login	מטעמי אבטחה, היכנסו שוב ואז נסו את השינוי הזה מחדש.
+acct_err_credential_in_use	שיטת הכניסה הזו כבר בשימוש בחשבון אחר.
+acct_err_email_in_use	האימייל הזה כבר בשימוש בחשבון אחר.
+acct_err_already_linked	השיטה הזו כבר מקושרת לחשבון הזה.
+acct_err_exists_other_method	כבר קיים חשבון עם האימייל הזה שמשתמש בשיטת כניסה אחרת. היכנסו קודם בשיטה ההיא, ואז קשרו את זו מדף החשבון שלכם.
+acct_err_generic	משהו השתבש.
+acct_method_password	אימייל וסיסמה
+acct_pw_hint_change	שנו את הסיסמה. תאשרו עם הסיסמה הנוכחית.
+acct_pw_hint_add	הוסיפו סיסמה כדי שתוכלו להיכנס גם עם אימייל (שימושי אם ספק כניסה אינו זמין).
+acct_pw_change	שינוי סיסמה
+acct_pw_add	הוספת סיסמה
+acct_billing_off	החיוב עדיין לא הופעל ב-API של הענן.
+price_quote	הצעת מחיר
+price_per_year	₹{amount}/שנה לפני מס
+acct_pay_received	התשלום התקבל — המסלול שלכם מתעדכן…
+acct_pay_declined	התשלום נדחה או נכשל
+acct_pay_failed_detail	{detail}. המסלול שלכם לא השתנה.
+acct_checkout_closed	הקופה נסגרה — לא הושלם תשלום. המסלול שלכם ללא שינוי.
+acct_checkout_failed	התשלום נכשל
+acct_pay_with	תשלום באמצעות {provider}
+acct_plan_until	{plan} · עד {date}
+acct_unavailable	לא זמין
+acct_continue_hint	המשיכו עם אימייל, ספק כניסה או טלפון.
+acct_signed_in_fallback	(מחובר)
+acct_email_verified	האימייל אומת
+acct_email_unverified	האימייל עדיין לא אומת — בדקו את תיבת הדואר
+acct_signed_in_phone	מחובר באמצעות טלפון
+acct_none_listed	עדיין אין
+acct_signed_in_status	אתם מחוברים.
+acct_created	החשבון נוצר. בדקו את האימייל כדי לאמת כשתוכלו.
+acct_reset_sent	אם קיים חשבון לאימייל הזה, קישור לאיפוס בדרך. בדקו את תיבת הדואר.
+acct_another_method	שיטה אחרת
+acct_exists_via	כבר קיים חשבון ל-{email} דרך {method}. היכנסו קודם בדרך ההיא, ואז קשרו את הספק הזה מדף החשבון שלכם.
+acct_enter_current_pw	הזינו את הסיסמה הנוכחית.
+acct_relogin_retry	צאו והיכנסו שוב, ואז נסו שוב.
+acct_pw_mismatch	הסיסמה החדשה והאישור אינם תואמים.
+acct_pw_updated	הסיסמה עודכנה.
+acct_enter_email_pw	הזינו אימייל לשימוש בכניסה עם סיסמה.
+acct_pw_added	הסיסמה נוספה. עכשיו אפשר להיכנס גם עם אימייל.
+acct_method_linked	שיטת הכניסה קושרה.
+acct_phone_linked	הטלפון קושר לחשבון הזה.
+acct_verify_sent	אימייל אימות נשלח — בדקו את תיבת הדואר.
+shop_pricing_soon	מחירים בקרוב
+shop_request_quote	בקשת הצעת מחיר
+shop_add_to_cart	הוספה לעגלה
+shop_notify_later	עדכנו אותי מאוחר יותר
+shop_included	כלול
+shop_in_cart	{plan} נמצא בעגלה שלכם.
+shop_remove	הסרה
+shop_cart_is_empty	העגלה ריקה.
+shop_prices_unpublished	מחירי השירות העצמי למוצר הזה עדיין לא פורסמו. בקשו הצעת מחיר מותאמת או חזרו מאוחר יותר.
+shop_cart_cleared	העגלה רוקנה.
+plan_free_title	חינם לתמיד
+plan_free_blurb	המוצר המקומי המלא על המכשירים שלכם. בלי דמי ענן.
+plan_steady_blurb	ענן חי · 10 GB · רוחב פס נמוך יותר
+plan_swift_blurb	ענן חי · 25 GB · רוחב פס בינוני
+plan_priority_blurb	ענן חי · 50 GB · רוחב הפס הסטנדרטי הגבוה ביותר
+plan_custom_title	מותאם אישית
+plan_custom_blurb	מכסה ורוחב פס מוסכמים. הצעת המחיר עשויה להיות מתחת ל-Steady או מעל Priority.
+boot_aria	טוען את Moklanjo
+boot_line_desk	קולטים. מתייגים. מוסרים. עוקבים. סוגרים חשבון.
+boot_line_offline	דלפק שליחויות אחד, עם אינטרנט או בלעדיו
+boot_line_books	צדדים, ספרים, תשלום במסירה, תוויות ומעקב
+boot_loading	טוען…
+boot_loading_percent	טוען {percent}%
+boot_starting	מתחיל…
+boot_slow	בחיבור איטי זה עשוי לקחת קצת יותר זמן.
+boot_failed_network	לא ניתן לטעון את הדף הזה. בדקו את החיבור לאינטרנט.
+boot_failed_status	לא ניתן לטעון את הדף הזה ({status}).
+boot_failed_start	לא ניתן להפעיל את הדף הזה.
+boot_no_webgl	הדף הזה דורש WebGL, שמושבת בדפדפן הזה.
+boot_reload	טעינה מחדש
+lang_search_placeholder	חפשו בין {n} שפות…
+lang_search_label	חיפוש שפות
+lang_no_match	אין התאמה

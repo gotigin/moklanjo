@@ -1,0 +1,271 @@
+# Slovenian — Slovenščina (sl). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Primer
+length	Dolžina
+download_free	Prenesite brezplačno
+whatsapp_for_a_demo	Predstavitev prek WhatsAppa
+free_on_android_windows_and	Brezplačno za Android, Windows in Linux.
+courier_operating_system	operacijski sistem za kurirsko službo
+parcel_journey	POT POŠILJKE
+walk_in	Stranka pri okencu
+weigh	Tehtanje
+price	Cena
+label	Nalepka
+hand_over	Predaja
+track	Sledenje
+offline	Brez interneta
+start	Začetek
+moklanjo_courier_operating_system	MOKLANJO · OPERACIJSKI SISTEM ZA KURIRSKO SLUŽBO
+book_move_and_settle_every	Sprejmite, pošljite in obračunajte vsako pošiljko — en kurirski sistem na vaših lastnih napravah.
+parties_books_cod_labels_awb	Partnerji, knjige, odkupnina, nalepke, nizi številk AWB, sledenje, dostavljavci in obračun — celoten krog od okenca do obračuna, z internetom ali brez. Brezplačno na vaših napravah.
+the_walk_in_loop	KROG PRI OKENCU
+actual_and_volumetric_side_by	Dejanska in volumska teža, druga ob drugi.
+charge	Pristojbina
+your_rate_card_cash_or	Vaš cenik, gotovina ali na račun.
+next_booking	Naslednji sprejem
+one_tap_clears_the_counter	En dotik sprosti okence za naslednjo stranko.
+scroll_the_parcel_journey_rail	Pomikajte se — trak poti pošiljke zgoraj kaže, kje v zgodbi ste.
+n_2_weigh_it_right	2 · STEHTAJTE PRAVILNO
+actual_or_volumetric_whichever_is	Dejanska ali volumska — višja od obeh, zaokrožena po vaše.
+try_a_box	Preizkusite škatlo
+domestic	Domače
+international	Mednarodno
+breadth	Širina
+height	Višina
+weight_on_the_scale	Teža na tehtnici
+chargeable_weight	OBRAČUNSKA TEŽA
+the_box_s_size_sets	Velikost škatle določa pristojbino.
+higher_of_the_two_rounded	Višja od obeh, zaokrožena navzgor na naslednjih 0,5 kg.
+in_the_app_the_divisor	V aplikaciji delitelj, korak zaokroževanja in enote (cm ali palci, kg ali funti) nastavi trgovina. Gumb Mednarodno preklopi ÷6000 za en sprejem, ne da bi se dotaknili Nastavitev.
+n_3_price_it	3 · DOLOČITE CENO
+your_rate_cards_your_party	Vaši ceniki, cene za vaše partnerje — in vaša marža na vsakem tovornem listu.
+rate_card	Cenik
+zone_service	Območje · storitev
+first_0_5_kg	Prvih 0,5 kg
+each_0_5_kg	Vsakih 0,5 kg
+local_surface	Lokalno · Po kopnem
+within_state_express	Znotraj zvezne države · Ekspres
+metro_air	Metropola · Letalsko
+zone_service_weight_slab	Območje × storitev × razred teže
+first_slab_and_each_extra	Prvi razred in vsak dodatni, po območju in storitvi.
+a_consignor_s_own_card	Lastni cenik pošiljatelja
+regular_senders_get_their_rates	Stalni pošiljatelji dobijo svoje cene; privzeti cenik velja za vse druge.
+margin_at_the_desk	Marža pri okencu
+your_sell_price_against_the	Vaša prodajna cena v primerjavi s ceno prevoznika, na vsakem tovornem listu.
+n_4_label_it	4 · OZNAČITE
+awb_from_your_own_number	AWB iz vaših lastnih nizov številk. Nalepka, skeniranje, iskanje.
+number_pools_per_carrier	Nizi številk po prevozniku
+enter_each_carrier_s_start	Enkrat vnesite niz od–do za vsakega prevoznika; vsak sprejem vzame naslednjo številko.
+code_128_labels	Nalepke Code 128
+the_awb_goes_on_the	AWB gre na škatlo kot črtna koda in z navadnimi števkami.
+scan_to_find	Skenirajte za iskanje
+scan_a_label_to_open	Skenirajte nalepko, da odprete njen tovorni list in ukrepate.
+n_5_hand_over	5 · PREDAJTE
+hand_it_to_a_carrier	Predajte jo prevozniku ali pošljite svojega dostavljavca. Isti sistem.
+into_a_carrier_bag	V vrečo prevoznika
+the_manifest_holds_exactly_the	Manifest vsebuje natanko pošiljke, ki ste jih izbrali — vse ali nobene. Pošiljka, sprejeta pri drugem prevozniku, ne more zdrsniti v to vrečo.
+onto_your_own_rider_s	Na pot svojega dostavljavca
+pick_the_parcels_print_the	Izberite pošiljke, natisnite potni list in dostavljavec dela v isti aplikaciji v načinu dostavljavca — z dokazilom o dostavi.
+n_6_track_and_prove	6 · SLEDITE IN DOKAŽITE
+every_move_recorded_and_only	Vsak premik zabeležen — in le tisti, ki imajo smisel.
+booked	Sprejeto
+with_carrier	Pri prevozniku
+out_for_delivery	V dostavi
+delivered	Dostavljeno
+booked_with_carrier_out_for	Sprejeto → Pri prevozniku → V dostavi → Dostavljeno
+failed	Neuspešno
+reason_out_again_or_return	→ razlog → ponovno na pot ali vrnitev pošiljatelju.
+impossible_moves_refused	Nemogoči premiki zavrnjeni
+delivered_returned_and_cancelled	Dostavljeno, vrnjeno in preklicano so končna stanja.
+proof_of_delivery	Dokazilo o dostavi
+a_photo_and_the_receiver	Fotografija in podpis prejemnika na tovornem listu.
+failed_deliveries	Neuspešne dostave
+reasons_attempts_out_again_or	Razlogi, poskusi, ponovno na pot ali nazaj k pošiljatelju.
+n_7_money_comes_home	7 · DENAR SE VRAČA DOMOV
+cod_you_can_see_expected	Odkupnina na očeh: pričakovano, oddano, dolgovano vsakemu pošiljatelju.
+rider_cash_end_of_run	Gotovina dostavljavca, konec poti
+rider	Dostavljavec
+expected	Pričakovano
+handed_in	Oddano
+a_14_drops	A · 14 dostav
+b_9_drops	B · 9 dostav
+short_200_on_rider_b	Primanjkljaj ₹ 200 pri dostavljavcu B — poimensko, ne izgubljeno v vsoti.
+cod_register	Evidenca odkupnin
+collected_against_paid_out_per	Pobrano v primerjavi z izplačanim, po pošiljatelju, s skupnimi nakazili.
+rider_settlement	Obračun z dostavljavci
+expected_against_handed_in_and	Pričakovano v primerjavi z oddanim in potrdilo o proviziji.
+books_that_close	Knjige, ki se ujemajo
+day_book_month_bill_per	Dnevnik, mesečni račun po partnerju in povzetek GST v CSV za vašega računovodjo.
+n_8_internet_down	8 · NI INTERNETA?
+keep_booking	Sprejemajte naprej.
+booking_labels_scanning_cod_and	Sprejem, nalepke, skeniranje, odkupnine in knjige — vse teče na vaših napravah. Ko internet izpade, pri okencu nič ne čaka nanj.
+office_router_no_internet	Pisarniški usmerjevalnik: ni interneta
+desk_still_booking	Okence: še vedno sprejema
+second_counter_and_rider_phone	Drugo okence in telefon dostavljavca: povezana prek pisarniškega Wi-Fi
+free_forever_on_your_devices	Za vedno brezplačno na vaših napravah
+nothing_per_rider_user_or	Nič po dostavljavcu, uporabniku ali pošiljki. Neobvezni Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/leto brez davka — /shop.
+n_9_start	9 · ZAČNITE
+one_courier_os_your_parcels	En kurirski sistem. Vaše pošiljke. Vaše knjige.
+moklanjo_is_a_complete_courier	Moklanjo je celovit operacijski sistem za kurirsko službo pod znamko Kumkaj — Android, Windows in Linux. Dostavljavci uporabljajo isto aplikacijo v načinu dostavljavca.
+trademark	BLAGOVNA ZNAMKA
+memon_for_find_it_pronounced	V jeziku memon »najdi to« · izgovarja se go-tee-geen
+company	PODJETJE
+brand	ZNAMKA
+concrete_business_operating_system	Konkretne aplikacije — operacijski sistemi za poslovanje
+product	IZDELEK
+courier_operating_system_under	Operacijski sistem za kurirsko službo pod znamko Kumkaj
+privacy	Zasebnost
+terms	Pogoji
+cancellation	Odpoved
+cloud_shop	Trgovina v oblaku
+account	Moj račun
+weigh_it_right	Stehtajte pravilno
+price_it	Določite ceno
+label_it	Označite
+track_and_prove	Sledite in dokažite
+money_comes_home	Denar se vrača domov
+internet_down	Ni interneta
+bead_hand	Predaja
+bead_offline_short	Brez omrežja
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Na tehtnici: {kg} kg
+weight_scale_wins	Teža na tehtnici določa pristojbino.
+cta_installers_note	Namestitveni paketi bodo tukaj, ko vsak opravi namestitev na čistem računalniku. Do takrat prosite za predstavitev na WhatsAppu.
+cta_whatsapp_soon	Linija za predstavitve na WhatsAppu se kmalu odpre. Vaše sporočilo se bo glasilo: »{message}«.
+acct_page_title	Račun — Moklanjo
+acct_lede	En račun za spletno mesto in aplikacije — isti obrazec za nove in tiste, ki se vračajo.
+acct_email	E-pošta
+acct_name_optional	Ime (neobvezno)
+acct_password	Geslo
+acct_continue	Nadaljuj
+acct_forgot	Ste pozabili geslo?
+acct_reset_hint	Po e-pošti vam bomo poslali povezavo za ponastavitev. Uporabite naslov, s katerim ste se registrirali.
+acct_send_reset	Pošlji povezavo za ponastavitev
+acct_cancel	Prekliči
+acct_or_continue	ali nadaljujte prek
+acct_phone	Telefon
+acct_mobile	Mobilna številka
+acct_send_sms	Pošlji kodo SMS
+acct_sms_code	Koda SMS
+acct_sms_expired	Seja SMS je potekla — zahtevajte novo kodo.
+acct_auth_timeout	Storitve za prijavo niso dosegljive. Preverite povezavo in osvežite stran.
+acct_confirm_code	Potrdi kodo
+acct_signed_in	Prijavljeni ste
+acct_signed_in_as	Prijavljeni račun
+acct_status	Stanje
+acct_sign_in_methods	Načini prijave
+acct_cloud_username	Uporabniško ime v oblaku
+acct_plan	Paket
+acct_resend_verify	Znova pošlji potrditveno e-pošto
+acct_sign_out	Odjava
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Trenutno geslo
+acct_email_for_password	E-pošta za prijavo z geslom
+acct_new_password	Novo geslo
+acct_confirm_new_password	Potrdite novo geslo
+acct_add_way	Dodajte drug način prijave
+acct_link_hint	Povežite načine z istim računom, da lahko obnovite dostop, če eden odpove.
+acct_link_google	Poveži Google
+acct_link_microsoft	Poveži Microsoft
+acct_link_github	Poveži GitHub
+acct_link_phone	Poveži telefon
+acct_send_sms_link	Pošlji SMS za povezavo
+acct_confirm_link_phone	Potrdi in poveži telefon
+shop_page_title	Trgovina — Moklanjo
+shop_lede	Letni paketi v oblaku — davek se doda ob plačilu. Celotna aplikacija Moklanjo na vaših lastnih napravah ostane za vedno brezplačna in brez oglasov.
+shop_cart	Košarica
+shop_cart_empty_hint	Košarica je prazna. Dodajte Steady, Swift ali Priority.
+shop_checkout	Na blagajno
+shop_clear	Izprazni
+shop_checkout_hint	Blagajna vas najprej prijavi v račun, nato začne plačilo.
+acct_billing_hint	Letni paketi — davek doda plačilni prehod ob plačilu. Lokalna uporaba ostane za vedno brezplačna. Po meri je ponudba (lahko je pod Steady ali nad Priority).
+shop_cloud_plans	Paketi v oblaku
+acct_federated	Federirana prijava
+acct_err_invalid_email	Vnesite veljaven e-poštni naslov.
+acct_err_weak_password	Uporabite geslo z vsaj 6 znaki.
+acct_err_wrong_password	Napačno geslo.
+acct_err_invalid_credential	Napačna e-pošta ali geslo.
+acct_err_popup_closed	Okno za prijavo je bilo zaprto.
+acct_err_popup_cancelled	Prijava je bila preklicana.
+acct_err_unauthorized_domain	Ta domena ni pooblaščena za Firebase Auth.
+acct_err_method_disabled	Ta način prijave še ni vklopljen.
+acct_err_too_many	Preveč poskusov. Poskusite pozneje.
+acct_err_phone_format	Uporabite celotno telefonsko številko s kodo države (npr. +91…).
+acct_err_sms_code	Ta koda SMS je napačna ali je potekla.
+acct_err_no_account	Računa s to e-pošto ni. Nadaljujte, da ga ustvarite, ali uporabite drug način.
+acct_err_recent_login	Zaradi varnosti se znova prijavite, nato ponovite to spremembo.
+acct_err_credential_in_use	Ta način prijave že uporablja drug račun.
+acct_err_email_in_use	To e-pošto že uporablja drug račun.
+acct_err_already_linked	Ta način je že povezan s tem računom.
+acct_err_exists_other_method	S to e-pošto že obstaja račun z drugim načinom prijave. Najprej se prijavite s tem načinom, nato povežite tega na strani računa.
+acct_err_generic	Nekaj je šlo narobe.
+acct_method_password	E-pošta in geslo
+acct_pw_hint_change	Spremenite geslo. Potrdili ga boste s trenutnim.
+acct_pw_hint_add	Dodajte geslo, da se boste lahko prijavili tudi z e-pošto (koristno, če ponudnik ni na voljo).
+acct_pw_change	Spremeni geslo
+acct_pw_add	Dodaj geslo
+acct_billing_off	Obračun v API-ju oblaka še ni vklopljen.
+price_quote	Ponudba
+price_per_year	₹{amount}/leto brez davka
+acct_pay_received	Plačilo prejeto — osvežujemo vaš paket…
+acct_pay_declined	Plačilo je bilo zavrnjeno ali ni uspelo
+acct_pay_failed_detail	{detail}. Vaš paket se ni spremenil.
+acct_checkout_closed	Blagajna zaprta — plačilo ni bilo dokončano. Paket je nespremenjen.
+acct_checkout_failed	Plačilo ni uspelo
+acct_pay_with	Plačaj prek {provider}
+acct_plan_until	{plan} · do {date}
+acct_unavailable	Ni na voljo
+acct_continue_hint	Nadaljujte z e-pošto, prek ponudnika ali s telefonom.
+acct_signed_in_fallback	(prijavljeni)
+acct_email_verified	E-pošta potrjena
+acct_email_unverified	E-pošta še ni potrjena — preverite prejeto pošto
+acct_signed_in_phone	Prijavljeni s telefonom
+acct_none_listed	Zaenkrat nič
+acct_signed_in_status	Prijavljeni ste.
+acct_created	Račun je ustvarjen. Ko utegnete, ga potrdite prek e-pošte.
+acct_reset_sent	Če za to e-pošto obstaja račun, je povezava za ponastavitev na poti. Preverite prejeto pošto.
+acct_another_method	drug način
+acct_exists_via	Račun za {email} že obstaja prek {method}. Najprej se prijavite na ta način, nato povežite tega ponudnika na strani računa.
+acct_enter_current_pw	Vnesite trenutno geslo.
+acct_relogin_retry	Odjavite se in znova prijavite, nato poskusite ponovno.
+acct_pw_mismatch	Novo geslo in potrditev se ne ujemata.
+acct_pw_updated	Geslo je posodobljeno.
+acct_enter_email_pw	Vnesite e-pošto za prijavo z geslom.
+acct_pw_added	Geslo je dodano. Zdaj se lahko prijavite tudi z e-pošto.
+acct_method_linked	Način prijave je povezan.
+acct_phone_linked	Telefon je povezan s tem računom.
+acct_verify_sent	Potrditvena e-pošta poslana — preverite prejeto pošto.
+shop_pricing_soon	Cene kmalu
+shop_request_quote	Zahtevaj ponudbo
+shop_add_to_cart	Dodaj v košarico
+shop_notify_later	Obvesti me pozneje
+shop_included	Vključeno
+shop_in_cart	{plan} je v vaši košarici.
+shop_remove	Odstrani
+shop_cart_is_empty	Košarica je prazna.
+shop_prices_unpublished	Cene za samostojni nakup tega izdelka še niso objavljene. Zahtevajte ponudbo po meri ali se vrnite pozneje.
+shop_cart_cleared	Košarica je izpraznjena.
+plan_free_title	Za vedno brezplačno
+plan_free_blurb	Celoten lokalni izdelek na vaših napravah. Brez plačila za oblak.
+plan_steady_blurb	Živi oblak · 10 GB · nižja pasovna širina
+plan_swift_blurb	Živi oblak · 25 GB · srednja pasovna širina
+plan_priority_blurb	Živi oblak · 50 GB · najvišja standardna pasovna širina
+plan_custom_title	Po meri
+plan_custom_blurb	Dogovorjena kvota in pasovna širina. Ponudba je lahko pod Steady ali nad Priority.
+boot_aria	Moklanjo se nalaga
+boot_line_desk	Sprejmite. Označite. Predajte. Sledite. Obračunajte.
+boot_line_offline	Eno kurirsko okence, z internetom ali brez
+boot_line_books	Partnerji, knjige, odkupnina, nalepke in sledenje
+boot_loading	Nalaganje…
+boot_loading_percent	Nalaganje {percent} %
+boot_starting	Zaganjanje…
+boot_slow	Pri počasni povezavi lahko nalaganje traja nekoliko dlje.
+boot_failed_network	Strani ni bilo mogoče naložiti. Preverite povezavo.
+boot_failed_status	Strani ni bilo mogoče naložiti ({status}).
+boot_failed_start	Strani ni bilo mogoče zagnati.
+boot_no_webgl	Ta stran potrebuje WebGL, ki je v tem brskalniku onemogočen.
+boot_reload	Znova naloži
+lang_search_placeholder	Preiščite {n} jezikov…
+lang_search_label	Iskanje jezikov
+lang_no_match	Noben jezik ne ustreza

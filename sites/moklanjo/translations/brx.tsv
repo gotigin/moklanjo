@@ -1,0 +1,271 @@
+# Bodo — बर' (brx). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	बिदिन्थि
+length	गोलाव
+download_free	बेसेन गैयै डाउनल'ड खालाम
+whatsapp_for_a_demo	डेमोनि थाखाय WhatsApp खालाम
+free_on_android_windows_and	Android, Windows आरो Linux आव बेसेन गैयै।
+courier_operating_system	कुरियार अपारेटिं सिस्टेम
+parcel_journey	पार्सेलनि लामा
+walk_in	वाक-इन
+weigh	ओजन
+price	बेसेन
+label	लेबेल
+hand_over	होनाय
+track	ट्रेक
+offline	अफलाइन
+start	जागाय
+moklanjo_courier_operating_system	MOKLANJO · कुरियार अपारेटिं सिस्टेम
+book_move_and_settle_every	गासै पार्सेल बुक खालाम, दैथाय हो आरो हिसाब खालाम — नोंनि गावनि डिभाइसआव मोनसे कुरियार OS।
+parties_books_cod_labels_awb	पार्टी, बही, COD, लेबेल, AWB पुल, ट्रेकिं, राइडार आरो बिलिं — काउन्टारनिफ्राय हिसाब सिम आबुं चक्र, इन्टारनेट दंब्लाबो गैयाब्लाबो। नोंनि डिभाइसआव बेसेन गैयै।
+the_walk_in_loop	वाक-इननि चक्र
+actual_and_volumetric_side_by	थार आरो भलियुमेट्रिक, लोगोसे।
+charge	चार्ज
+your_rate_card_cash_or	नोंनि रेट कार्ड, नगद एबा खाता।
+next_booking	उननि बुकिं
+one_tap_clears_the_counter	मोनसे सुदुंनायाव काउन्टारआ उननि वाक-इननि थाखाय उदां जायो।
+scroll_the_parcel_journey_rail	स्क्रल खालाम — सायावनि पार्सेल लामा फारियाव नों सल'नि बबेयाव दं बेखौ दिन्थियो।
+n_2_weigh_it_right	2 · थार ओजन खालाम
+actual_or_volumetric_whichever_is	थार एबा भलियुमेट्रिक — जेबा बांसिन, नोंनि राहायाव राउन्ड खालामनाय।
+try_a_box	मोनसे बाकस नाजा
+domestic	हादरनि सिङाव
+international	इन्टारनेसनाल
+breadth	गुवार
+height	गोजौ
+weight_on_the_scale	तुलाआव ओजन
+chargeable_weight	चार्ज जानाय ओजन
+the_box_s_size_sets	बाकसनि साइजआ चार्ज थि खालामो।
+higher_of_the_two_rounded	मोननैनि गेजेराव बांसिनआ, उननि 0.5 kg सिम बांसिन खालामनाय।
+in_the_app_the_divisor	एप्पआव राननाय नम्बर, राउन्ड खालामनाय खांखो आरो नोंनि युनिट (cm एबा इन्च, kg एबा lb) दोकानआ गावनो थि खालामो। इन्टारनेसनाल चिपआ सेटिं सोलायैयै मोनसे बुकिंनि थाखाय ÷6000 खालामो।
+n_3_price_it	3 · बेसेन थि खालाम
+your_rate_cards_your_party	नोंनि रेट कार्डफोर, नोंनि पार्टीनि रेटफोर — आरो गासै डकेटआव नोंनि मुनाफा।
+rate_card	रेट कार्ड
+zone_service	जोन · सार्भिस
+first_0_5_kg	गिबि 0.5 kg
+each_0_5_kg	गासै 0.5 kg
+local_surface	लोकाल · सारफेस
+within_state_express	राज्यनि सिङाव · एक्सप्रेस
+metro_air	मेट्र' · एयार
+zone_service_weight_slab	जोन × सार्भिस × ओजन स्लेब
+first_slab_and_each_extra	गिबि स्लेब आरो गासै बांसिन स्लेब, जोन आरो सार्भिस बादियै।
+a_consignor_s_own_card	दैथाय हरग्रानि गावनि कार्ड
+regular_senders_get_their_rates	सानफ्रोम दैथाय हरग्राफोरा बिसोरनि रेट मोनो; गुबुन गासैनि थाखाय डिफल्ट कार्ड।
+margin_at_the_desk	डेस्कआवनो मुनाफा
+your_sell_price_against_the	केरियारनि बेसेननि सिगाङाव नोंनि फाननाय बेसेन, गासै डकेटआव।
+n_4_label_it	4 · लेबेल लाग
+awb_from_your_own_number	नोंनि गावनि नम्बर पुलनिफ्राय AWB। लेबेल, स्केन, नागिर।
+number_pools_per_carrier	गासै केरियारनि नम्बर पुल
+enter_each_carrier_s_start	गासै केरियारनि जागायनाय–जोबनाय सिरिज खेबसे लिर; गासै बुकिंआ उननि नम्बर लायो।
+code_128_labels	Code 128 लेबेल
+the_awb_goes_on_the	AWB आ बाकसआव बारकड आरो साधारण नम्बर मोननैयावबो लागो।
+scan_to_find	नागिरनो स्केन खालाम
+scan_a_label_to_open	मोनसे लेबेल स्केन खालामनानै बिनि डकेट खेव आरो खामानि माव।
+n_5_hand_over	5 · होनाय
+hand_it_to_a_carrier	केरियारनो हो, एबा नोंनि गावनि राइडार दैथाय हो। मोनफानो सिस्टेम।
+into_a_carrier_bag	केरियारनि बेगआव
+the_manifest_holds_exactly_the	मेनिफेस्टआव नों सायखनाय पार्सेलफोरल' थायो — गासैबो, नङाब्ला मोनसेबो नङा। गुबुन केरियारजों बुक जानाय पार्सेलआ बे बेगआव हाबनो हाया।
+onto_your_own_rider_s	नोंनि गावनि राइडारनि लामायाव
+pick_the_parcels_print_the	पार्सेल सायख, रान सिट प्रिन्ट खालाम, आरो राइडारआ मोनफानो एप्पखौ राइडार म'डआव बाहायो — डिलिभारिनि प्रमान लोगोसे।
+n_6_track_and_prove	6 · ट्रेक आरो प्रमान
+every_move_recorded_and_only	गासै सोलायनाय लिरथानो दोनो — आरो थार सोलायनायल'।
+booked	बुक जाबाय
+with_carrier	केरियारनि खाथियाव
+out_for_delivery	डिलिभारिनि थाखाय ओंखारबाय
+delivered	डिलिभारि जाबाय
+booked_with_carrier_out_for	बुक जाबाय → केरियारनि खाथियाव → डिलिभारिनि थाखाय ओंखारबाय → डिलिभारि जाबाय
+failed	फेल जाबाय
+reason_out_again_or_return	→ जाहोन → फिन ओंखार, एबा दैथाय हरग्रानो थांफिन्नाय।
+impossible_moves_refused	जायनो हायै सोलायनाय नेवसियो
+delivered_returned_and_cancelled	डिलिभारि जाबाय, फिननाय आरो केन्सेल — बेफोर जोबथा।
+proof_of_delivery	डिलिभारिनि प्रमान
+a_photo_and_the_receiver	डकेटआव मोनसे फट' आरो लाग्रानि सोही।
+failed_deliveries	फेल जानाय डिलिभारिफोर
+reasons_attempts_out_again_or	जाहोन, नाजानाय, फिन ओंखार, एबा दैथाय हरग्रानो फिननाय।
+n_7_money_comes_home	7 · रां न'आव फैयो
+cod_you_can_see_expected	नुनो हानाय COD: आसा खालामनाय, जमा होनाय, गासै दैथाय हरग्रानो होनांगौ।
+rider_cash_end_of_run	लामा जोबनायआव राइडारनि नगद
+rider	राइडार
+expected	आसा खालामनाय
+handed_in	जमा होनाय
+a_14_drops	A · 14 डिलिभारि
+b_9_drops	B · 9 डिलिभारि
+short_200_on_rider_b	राइडार B आव ₹ 200 खम — मुं लोगोसे, गासैआव गोमानाय नङा।
+cod_register	COD रेजिस्टार
+collected_against_paid_out_per	मोननाय आरो होनाय, गासै दैथाय हरग्रा बादियै, रेमिटेन्स बेच लोगोसे।
+rider_settlement	राइडारनि हिसाब
+expected_against_handed_in_and	आसा खालामनाय आरो जमा होनाय, आरो कमिसन स्लिप।
+books_that_close	जोबनाय बहीफोर
+day_book_month_bill_per	साननि बही, गासै खातानि दाननि बिल, आरो नोंनि एकाउन्टेन्टनि थाखाय GST सारांश CSV।
+n_8_internet_down	8 · इन्टारनेट गैया?
+keep_booking	बुकिं सालाय लां।
+booking_labels_scanning_cod_and	बुकिं, लेबेल, स्केनिं, COD आरो बहीफोर — गासैबो नोंनि डिभाइसआव सलायो। इन्टारनेट थांब्लाबो काउन्टारआव जेबो बिनि थाखाय नेथ'आ।
+office_router_no_internet	अफिसनि राउटार: इन्टारनेट गैया
+desk_still_booking	डेस्क: बुकिं सालाय लांगासिनो
+second_counter_and_rider_phone	नैथि काउन्टार आरो राइडारनि फोन: अफिसनि Wi-Fi आव फोनांजाबनाय
+free_forever_on_your_devices	नोंनि डिभाइसआव गासै समाव बेसेन गैयै
+nothing_per_rider_user_or	राइडार, युजार एबा पार्सेल फ्रोमबो जेबो गैया। गोसो जायोब्ला Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/बोसोर, ट्याक्स गैयै — /shop।
+n_9_start	9 · जागाय
+one_courier_os_your_parcels	मोनसे कुरियार OS। नोंनि पार्सेलफोर। नोंनि बहीफोर।
+moklanjo_is_a_complete_courier	Moklanjo आ Kumkaj नि सिङाव मोनसे आबुं कुरियार अपारेटिं सिस्टेम — Android, Windows आरो Linux। राइडारफोरा मोनफानो एप्पखौ राइडार म'डआव बाहायो।
+trademark	ट्रेडमार्क
+memon_for_find_it_pronounced	मेमन रावआव “नागिर” · बुंनाय गो-टी-गिन
+company	कम्पानि
+brand	ब्रेन्ड
+concrete_business_operating_system	थार खामानिनि बिजनेस अपारेटिं सिस्टेम एप्पफोर
+product	प्रडाक्ट
+courier_operating_system_under	Kumkaj नि सिङाव कुरियार अपारेटिं सिस्टेम
+privacy	प्राइभेसि
+terms	सर्तफोर
+cancellation	केन्सेल नियम
+cloud_shop	क्लाउड दोकान
+account	एकाउन्ट
+weigh_it_right	थार ओजन
+price_it	बेसेन थि खालामनाय
+label_it	लेबेल लागनाय
+track_and_prove	ट्रेक आरो प्रमान
+money_comes_home	रां न'आव फैयो
+internet_down	इन्टारनेट गैया
+bead_hand	होनाय
+bead_offline_short	अफलाइन
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	तुलाआव: {kg} kg
+weight_scale_wins	तुलानि ओजनआ चार्ज थि खालामो।
+cta_installers_note	गासै इन्स्टलारआ साफ मेसिनआव इन्स्टल आनजाद पास जानाय उनाव बेयाव फैगोन। बे सिम WhatsApp आव डेमो बिनाय हो।
+cta_whatsapp_soon	WhatsApp डेमो लाइन गोख्रोङै खेवगोन। नोंनि खिन्थाया बेबादि जागोन: “{message}”।
+acct_page_title	एकाउन्ट — Moklanjo
+acct_lede	साइट आरो एप्पनि थाखाय मोनसेल' एकाउन्ट — गोदान एबा फिनफैनाय, मोनफानो फर्म।
+acct_email	ईमेल
+acct_name_optional	मुं (गोसो जायोब्ला)
+acct_password	पासवार्ड
+acct_continue	सालाय लां
+acct_forgot	पासवार्ड बावगारबाय?
+acct_reset_hint	जों रिसेट लिंक ईमेल खालामगोन। साइन आप खालामनाय ठिकानाखौनो बाहाय।
+acct_send_reset	रिसेट लिंक दैथाय हो
+acct_cancel	केन्सेल
+acct_or_continue	एबा बेजों सालाय लां
+acct_phone	फोन
+acct_mobile	मबाइल नम्बर
+acct_send_sms	SMS कड दैथाय हो
+acct_sms_code	SMS कड
+acct_sms_expired	एसएमएस सेसन खुंनाय जादों — गोदान कोड बिनाय।
+acct_auth_timeout	साइन इन सेवाफोरजों सोमोन्दो दाजाबनो हायाखै। नोंनि इन्टारनेट सोमोन्दोखौ नायफिन आरो बिलाइखौ गोदान खालाम।
+acct_confirm_code	कड थार खालाम
+acct_signed_in	साइन इन जाबाय
+acct_signed_in_as	बे बादियै साइन इन
+acct_status	अवस्था
+acct_sign_in_methods	साइन इननि राहाफोर
+acct_cloud_username	क्लाउड युजारनेम
+acct_plan	प्लान
+acct_resend_verify	थार खालामनाय ईमेल फिन दैथाय हो
+acct_sign_out	साइन आउट
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	दानि पासवार्ड
+acct_email_for_password	पासवार्ड साइन इननि थाखाय ईमेल
+acct_new_password	गोदान पासवार्ड
+acct_confirm_new_password	गोदान पासवार्ड थार खालाम
+acct_add_way	साइन इन खालामनो गुबुन राहा मोनसे दाजाब
+acct_link_hint	राहाफोरखौ मोनसेल' एकाउन्टजों फोनांजाब, जाय मोनसे फेल जायोब्लाबो हाबनाय फिन मोननो हायो।
+acct_link_google	Google फोनांजाब
+acct_link_microsoft	Microsoft फोनांजाब
+acct_link_github	GitHub फोनांजाब
+acct_link_phone	फोन फोनांजाब
+acct_send_sms_link	फोनांजाबनो SMS दैथाय हो
+acct_confirm_link_phone	थार खालामनानै फोन फोनांजाब
+shop_page_title	दोकान — Moklanjo
+shop_lede	बोसोर फ्रोमनि क्लाउड प्लान — ट्याक्स चेकआउटआव दाजाबजायो। नोंनि गावनि डिभाइसआव आबुं Moklanjo एप्पआ गासै समाव बेसेन गैयै थायो, बिग्यापन गैयै।
+shop_cart	कार्ट
+shop_cart_empty_hint	नोंनि कार्टआ लांदां। Steady, Swift एबा Priority दाजाब।
+shop_checkout	चेकआउट
+shop_clear	बोखार
+shop_checkout_hint	चेकआउटआ नोंखौ एकाउन्टआव साइन इन खालामहोयो, अब्ला रां होनाय जागायो।
+acct_billing_hint	बोसोर फ्रोमनि प्लान — चेकआउटआव गेटवेआ ट्याक्स दाजाबो। लोकाल बाहायनाया गासै समाव बेसेन गैयै थायो। कास्टमआ मोनसे कोटेसन (Steady निख्राय खम एबा Priority निख्राय बांसिन जानो हायो)।
+shop_cloud_plans	क्लाउड प्लानफोर
+acct_federated	फेडारेटेड साइन इन
+acct_err_invalid_email	थार ईमेल ठिकाना लिर।
+acct_err_weak_password	खमसेयावबो 6 हांखो गोनां पासवार्ड बाहाय।
+acct_err_wrong_password	भुल पासवार्ड।
+acct_err_invalid_credential	ईमेल एबा पासवार्डआ भुल।
+acct_err_popup_closed	साइन इन उइन्ड' बन्द जाबाय।
+acct_err_popup_cancelled	साइन इन केन्सेल जाबाय।
+acct_err_unauthorized_domain	बे ड'मेनआ Firebase Auth नि थाखाय गनायथि मोनाखै।
+acct_err_method_disabled	बे साइन इन राहाया दासिम जागायाखै।
+acct_err_too_many	जोबोद बांसिन नाजानाय। उनाव फिन नाजा।
+acct_err_phone_format	हादरनि कड लोगोसे आबुं फोन नम्बर बाहाय (बिदिन्थि +91…)।
+acct_err_sms_code	बे SMS कडआ भुल एबा सम जोबबाय।
+acct_err_no_account	बे ईमेलजों जेबो एकाउन्ट गैया। गोदान बानायनो सालाय लां, एबा गुबुन राहा बाहाय।
+acct_err_recent_login	रैखानायनि थाखाय फिन साइन इन खालाम, अब्ला बे सोलायनायखौ फिन नाजा।
+acct_err_credential_in_use	बे साइन इन राहाया सिगांनिफ्रायनो गुबुन एकाउन्टआव बाहायजासिनो।
+acct_err_email_in_use	बे ईमेलआ सिगांनिफ्रायनो गुबुन एकाउन्टआव बाहायजासिनो।
+acct_err_already_linked	बै राहाया सिगांनिफ्रायनो बे एकाउन्टजों फोनांजाबनाय दं।
+acct_err_exists_other_method	बे ईमेलजों गुबुन साइन इन राहाजों मोनसे एकाउन्ट सिगांनिफ्रायनो दं। सिगां बै राहाजों साइन इन खालाम, अब्ला नोंनि एकाउन्ट बिलाइनिफ्राय बेखौ फोनांजाब।
+acct_err_generic	माबा भुल जाबाय।
+acct_method_password	ईमेल आरो पासवार्ड
+acct_pw_hint_change	नोंनि पासवार्ड सोलाय। दानि पासवार्डजों थार खालामनांगौ।
+acct_pw_hint_add	ईमेलजोंबो साइन इन खालामनो हानो थाखाय मोनसे पासवार्ड दाजाब (प्रभाइडार मोनाब्ला मावफुंनो हायो)।
+acct_pw_change	पासवार्ड सोलाय
+acct_pw_add	पासवार्ड दाजाब
+acct_billing_off	क्लाउड API आव बिलिं दासिम जागायाखै।
+price_quote	कोटेसन
+price_per_year	₹{amount}/बोसोर, ट्याक्स गैयै
+acct_pay_received	रां मोनबाय — नोंनि प्लानखौ गोदान खालामगासिनो…
+acct_pay_declined	रां होनायखौ नेवसिबाय एबा फेल जाबाय
+acct_pay_failed_detail	{detail}। नोंनि प्लान सोलायाखै।
+acct_checkout_closed	चेकआउट बन्द जाबाय — जेबो रां होनाय जोबाखै। नोंनि प्लान मोनफानो दं।
+acct_checkout_failed	चेकआउट फेल जाबाय
+acct_pay_with	{provider} जों रां हो
+acct_plan_until	{plan} · {date} सिम
+acct_unavailable	मोननो हाया
+acct_continue_hint	ईमेल, प्रभाइडार एबा फोनजों सालाय लां।
+acct_signed_in_fallback	(साइन इन जाबाय)
+acct_email_verified	ईमेल थार जाबाय
+acct_email_unverified	ईमेल दासिम थार जायाखै — नोंनि इनबक्स नाय
+acct_signed_in_phone	फोनजों साइन इन जाबाय
+acct_none_listed	दासिम जेबो लिस्टआव गैया
+acct_signed_in_status	नों साइन इन जाबाय।
+acct_created	एकाउन्ट बानायबाय। हाब्ला थार खालामनो नोंनि ईमेल नाय।
+acct_reset_sent	जुदि बे ईमेलनि एकाउन्ट दं, रिसेट लिंकआ फैगासिनो। नोंनि इनबक्स नाय।
+acct_another_method	गुबुन राहा
+acct_exists_via	{email} नि एकाउन्ट {method} जों सिगांनिफ्रायनो दं। सिगां बै राहाजों साइन इन खालाम, अब्ला नोंनि एकाउन्ट बिलाइनिफ्राय बे प्रभाइडारखौ फोनांजाब।
+acct_enter_current_pw	नोंनि दानि पासवार्ड लिर।
+acct_relogin_retry	साइन आउट खालामनानै फिन साइन इन खालाम, अब्ला फिन नाजा।
+acct_pw_mismatch	गोदान पासवार्ड आरो थार खालामनाया मिलाया।
+acct_pw_updated	पासवार्ड आपडेट जाबाय।
+acct_enter_email_pw	पासवार्ड साइन इननि थाखाय मोनसे ईमेल लिर।
+acct_pw_added	पासवार्ड दाजाबबाय। दा नों ईमेलजोंबो साइन इन खालामनो हायो।
+acct_method_linked	साइन इन राहा फोनांजाबबाय।
+acct_phone_linked	फोनआ बे एकाउन्टजों फोनांजाबबाय।
+acct_verify_sent	थार खालामनाय ईमेल दैथाय होबाय — नोंनि इनबक्स नाय।
+shop_pricing_soon	बेसेन गोख्रोङै फैगोन
+shop_request_quote	कोटेसन बिनाय हो
+shop_add_to_cart	कार्टआव दाजाब
+shop_notify_later	उनाव आंनो फोरमाय
+shop_included	दाजाबनाय दं
+shop_in_cart	{plan} आ नोंनि कार्टआव दं।
+shop_remove	बोखार
+shop_cart_is_empty	कार्टआ लांदां।
+shop_prices_unpublished	बे प्रडाक्टनि गावनो बायनाय बेसेन दासिम फोसावाखै। कास्टम कोटेसन बिनाय हो एबा उनाव फिन नाय।
+shop_cart_cleared	कार्टखौ बोखारबाय।
+plan_free_title	गासै समाव बेसेन गैयै
+plan_free_blurb	नोंनि डिभाइसआव आबुं लोकाल प्रडाक्ट। क्लाउड चार्ज गैया।
+plan_steady_blurb	लाइभ क्लाउड · 10 GB · खम ब्यान्डविड्थ
+plan_swift_blurb	लाइभ क्लाउड · 25 GB · गेजेरनि ब्यान्डविड्थ
+plan_priority_blurb	लाइभ क्लाउड · 50 GB · गासैनिख्राय गोजौ स्टेन्डार्ड ब्यान्डविड्थ
+plan_custom_title	कास्टम
+plan_custom_blurb	राजि जानाय कोटा आरो ब्यान्डविड्थ। कोटेसनआ Steady निख्राय खम एबा Priority निख्राय बांसिन जानो हायो।
+boot_aria	Moklanjo लोड जागासिनो
+boot_line_desk	बुक खालाम। लेबेल दोन। आखायाव हो। ट्रेक खालाम। हिसाब खालाम।
+boot_line_offline	मोनसे कुरियार डेस्क, इन्टारनेट दंब्लाबो गैयाब्लाबो
+boot_line_books	पार्टी, बही, COD, लेबेल आरो ट्रेकिं
+boot_loading	लोड जागासिनो…
+boot_loading_percent	लोड जागासिनो {percent}%
+boot_starting	जागायगासिनो…
+boot_slow	सोमोन्दो लासै जायोब्ला इसे बांसिन सम नांगोन।
+boot_failed_network	बे बिलाइखौ लोड खालामनो हायाखै। सोमोन्दोखौ नायफिन।
+boot_failed_status	बे बिलाइखौ लोड खालामनो हायाखै ({status})।
+boot_failed_start	बे बिलाइआ जागायनो हायाखै।
+boot_no_webgl	बे बिलाइनो WebGL नांगौ, नाथाय बे ब्राउजारआव बेखौ बन्द खालामनाय दं।
+boot_reload	फिन लोड खालाम
+lang_search_placeholder	{n} रावआव नागिर…
+lang_search_label	राव नागिर
+lang_no_match	जेबो मिलायाखै

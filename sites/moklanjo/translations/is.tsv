@@ -1,0 +1,271 @@
+# Icelandic — Íslenska (is). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Dæmi
+length	Lengd
+download_free	Sækja ókeypis
+whatsapp_for_a_demo	Kynning á WhatsApp
+free_on_android_windows_and	Ókeypis fyrir Android, Windows og Linux.
+courier_operating_system	stýrikerfi fyrir sendlaþjónustu
+parcel_journey	FERÐ PAKKANS
+walk_in	Viðskiptavinur við afgreiðslu
+weigh	Vigtun
+price	Verð
+label	Merkimiði
+hand_over	Afhending
+track	Rakning
+offline	Án tengingar
+start	Byrjun
+moklanjo_courier_operating_system	MOKLANJO · STÝRIKERFI FYRIR SENDLAÞJÓNUSTU
+book_move_and_settle_every	Skráðu, sendu og gerðu upp hvern pakka — eitt sendlakerfi á þínum eigin tækjum.
+parties_books_cod_labels_awb	Aðilar, bókhald, póstkröfur, merkimiðar, AWB-númeraraðir, rakning, sendlar og reikningagerð — öll hringrásin frá afgreiðslu til uppgjörs, með eða án nets. Ókeypis á tækjunum þínum.
+the_walk_in_loop	HRINGRÁSIN VIÐ AFGREIÐSLUNA
+actual_and_volumetric_side_by	Raunþyngd og rúmmálsþyngd hlið við hlið.
+charge	Gjald
+your_rate_card_cash_or	Verðskráin þín, reiðufé eða í reikning.
+next_booking	Næsta skráning
+one_tap_clears_the_counter	Ein snerting losar afgreiðsluna fyrir næsta viðskiptavin.
+scroll_the_parcel_journey_rail	Skrunaðu — „Ferð pakkans“-stikan efst sýnir hvar þú ert í sögunni.
+n_2_weigh_it_right	2 · VIGTAÐU RÉTT
+actual_or_volumetric_whichever_is	Raunþyngd eða rúmmálsþyngd — hvor sem er hærri, námunduð að þínum hætti.
+try_a_box	Prófaðu kassa
+domestic	Innanlands
+international	Til útlanda
+breadth	Breidd
+height	Hæð
+weight_on_the_scale	Þyngd á vigtinni
+chargeable_weight	GJALDSKYLD ÞYNGD
+the_box_s_size_sets	Stærð kassans ræður gjaldinu.
+higher_of_the_two_rounded	Hærri talan af tveimur, námunduð upp í næstu 0,5 kg.
+in_the_app_the_divisor	Í appinu stillir verslunin deilinn, námundunarskrefið og einingarnar (cm eða tommur, kg eða lb). Hnappurinn „Til útlanda“ skiptir yfir í ÷6000 fyrir eina skráningu án þess að snerta Stillingar.
+n_3_price_it	3 · VERÐLEGGÐU
+your_rate_cards_your_party	Verðskrárnar þínar, verð fyrir hvern aðila — og álagningin þín á hverju fylgibréfi.
+rate_card	Verðskrá
+zone_service	Svæði · þjónusta
+first_0_5_kg	Fyrstu 0,5 kg
+each_0_5_kg	Hver 0,5 kg
+local_surface	Staðbundið · Landleið
+within_state_express	Innan fylkis · Hraðsending
+metro_air	Stórborg · Flug
+zone_service_weight_slab	Svæði × þjónusta × þyngdarflokkur
+first_slab_and_each_extra	Fyrsti flokkur og hver viðbótarflokkur, eftir svæði og þjónustu.
+a_consignor_s_own_card	Eigin verðskrá sendanda
+regular_senders_get_their_rates	Fastir sendendur fá sín verð; sjálfgefna verðskráin nær yfir alla aðra.
+margin_at_the_desk	Álagning við afgreiðslu
+your_sell_price_against_the	Söluverðið þitt á móti verði flutningsaðilans, á hverju fylgibréfi.
+n_4_label_it	4 · MERKTU
+awb_from_your_own_number	AWB úr þínum eigin númeraröðum. Merktu, skannaðu, finndu.
+number_pools_per_carrier	Númeraraðir fyrir hvern flutningsaðila
+enter_each_carrier_s_start	Sláðu inn upphafs–lokaröð hvers flutningsaðila einu sinni; hver skráning tekur næsta númer.
+code_128_labels	Code 128-merkimiðar
+the_awb_goes_on_the	AWB-númerið fer á kassann sem strikamerki og í venjulegum tölustöfum.
+scan_to_find	Skannaðu til að finna
+scan_a_label_to_open	Skannaðu merkimiða til að opna fylgibréfið og vinna með það.
+n_5_hand_over	5 · AFHENTU
+hand_it_to_a_carrier	Afhentu flutningsaðila eða sendu þinn eigin sendil. Sama kerfið.
+into_a_carrier_bag	Í poka flutningsaðila
+the_manifest_holds_exactly_the	Farmskráin inniheldur nákvæmlega pakkana sem þú valdir — alla eða enga. Pakki sem skráður er hjá öðrum flutningsaðila getur ekki laumast í þennan poka.
+onto_your_own_rider_s	Á leið þíns eigin sendils
+pick_the_parcels_print_the	Veldu pakkana, prentaðu leiðarblaðið, og sendillinn vinnur í sama appinu í sendlaham — með afhendingarsönnun.
+n_6_track_and_prove	6 · RAKTU OG SANNAÐU
+every_move_recorded_and_only	Hver hreyfing skráð — og aðeins hreyfingar sem ganga upp.
+booked	Skráð
+with_carrier	Hjá flutningsaðila
+out_for_delivery	Í útkeyrslu
+delivered	Afhent
+booked_with_carrier_out_for	Skráð → Hjá flutningsaðila → Í útkeyrslu → Afhent
+failed	Mistókst
+reason_out_again_or_return	→ ástæða → aftur í útkeyrslu eða endursent til sendanda.
+impossible_moves_refused	Ómögulegum hreyfingum hafnað
+delivered_returned_and_cancelled	Afhent, endursent og afturkallað eru lokastöður.
+proof_of_delivery	Afhendingarsönnun
+a_photo_and_the_receiver	Mynd og undirskrift viðtakanda á fylgibréfinu.
+failed_deliveries	Misheppnaðar afhendingar
+reasons_attempts_out_again_or	Ástæður, tilraunir, aftur í útkeyrslu eða aftur til sendanda.
+n_7_money_comes_home	7 · PENINGARNIR SKILA SÉR HEIM
+cod_you_can_see_expected	Póstkröfur sem þú sérð: væntanlegt, skilað inn og skuldað hverjum sendanda.
+rider_cash_end_of_run	Reiðufé sendils í lok leiðar
+rider	Sendill
+expected	Væntanlegt
+handed_in	Skilað inn
+a_14_drops	A · 14 afhendingar
+b_9_drops	B · 9 afhendingar
+short_200_on_rider_b	Vantar ₹ 200 hjá sendli B — nefnt, ekki týnt í heildartölu.
+cod_register	Póstkröfuskrá
+collected_against_paid_out_per	Innheimt á móti útgreiddu, eftir sendanda, með millifærslubunkum.
+rider_settlement	Uppgjör sendla
+expected_against_handed_in_and	Væntanlegt á móti innskiluðu, og þóknunarkvittunin.
+books_that_close	Bókhald sem stemmir
+day_book_month_bill_per	Dagbók, mánaðarreikningur eftir viðskiptavini og GST-samantekt á CSV-sniði fyrir bókarann þinn.
+n_8_internet_down	8 · NETIÐ DOTTIÐ ÚT?
+keep_booking	Haltu áfram að skrá.
+booking_labels_scanning_cod_and	Skráning, merkimiðar, skönnun, póstkröfur og bókhald keyra öll á tækjunum þínum. Þegar netið dettur út bíður ekkert við afgreiðsluna eftir því.
+office_router_no_internet	Beinir á skrifstofunni: ekkert net
+desk_still_booking	Afgreiðsla: skráir áfram
+second_counter_and_rider_phone	Önnur afgreiðsla og sími sendils: tengd um Wi-Fi skrifstofunnar
+free_forever_on_your_devices	Ókeypis að eilífu á tækjunum þínum
+nothing_per_rider_user_or	Ekkert gjald á sendil, notanda eða pakka. Valfrjálst Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/ár án skatta — /shop.
+n_9_start	9 · BYRJAÐU
+one_courier_os_your_parcels	Eitt sendlakerfi. Pakkarnir þínir. Bókhaldið þitt.
+moklanjo_is_a_complete_courier	Moklanjo er heildstætt stýrikerfi fyrir sendlaþjónustu undir merkjum Kumkaj — Android, Windows og Linux. Sendlar nota sama appið í sendlaham.
+trademark	SKRÁSETT VÖRUMERKI
+memon_for_find_it_pronounced	Á memon þýðir það „finndu það“ · borið fram go-tee-geen
+company	FYRIRTÆKI
+brand	VÖRUMERKI
+concrete_business_operating_system	Áþreifanleg rekstrarkerfi í appformi
+product	VARA
+courier_operating_system_under	Stýrikerfi fyrir sendlaþjónustu undir merkjum Kumkaj
+privacy	Persónuvernd
+terms	Skilmálar
+cancellation	Afpöntun
+cloud_shop	Skýjaverslun
+account	Aðgangur
+weigh_it_right	Vigtaðu rétt
+price_it	Verðleggðu
+label_it	Merktu
+track_and_prove	Raktu og sannaðu
+money_comes_home	Peningarnir skila sér heim
+internet_down	Ekkert net
+bead_hand	Afhending
+bead_offline_short	Ótengt
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Á vigtinni: {kg} kg
+weight_scale_wins	Þyngdin á vigtinni ræður gjaldinu.
+cta_installers_note	Uppsetningarforrit birtast hér þegar hvert þeirra stenst uppsetningu á hreinni vél. Þangað til skaltu biðja um kynningu á WhatsApp.
+cta_whatsapp_soon	Kynningarlínan á WhatsApp opnar fljótlega. Skilaboðin þín verða: „{message}“.
+acct_page_title	Aðgangur — Moklanjo
+acct_lede	Einn aðgangur fyrir vefinn og öppin — sama eyðublað hvort sem þú ert nýr notandi eða kemur aftur.
+acct_email	Netfang
+acct_name_optional	Nafn (valfrjálst)
+acct_password	Lykilorð
+acct_continue	Halda áfram
+acct_forgot	Gleymt lykilorð?
+acct_reset_hint	Við sendum þér endurstillingartengil í tölvupósti. Notaðu sama netfang og þú skráðir þig með.
+acct_send_reset	Senda endurstillingartengil
+acct_cancel	Hætta við
+acct_or_continue	eða halda áfram með
+acct_phone	Sími
+acct_mobile	Farsímanúmer
+acct_send_sms	Senda SMS-kóða
+acct_sms_code	SMS-kóði
+acct_sms_expired	SMS-lotan rann út — biddu um nýjan kóða.
+acct_auth_timeout	Ekki náðist samband við innskráningarþjónustuna. Athugaðu nettenginguna og endurhladdu síðuna.
+acct_confirm_code	Staðfesta kóða
+acct_signed_in	Innskráð
+acct_signed_in_as	Innskráð sem
+acct_status	Staða
+acct_sign_in_methods	Innskráningarleiðir
+acct_cloud_username	Notandanafn í skýinu
+acct_plan	Áskrift
+acct_resend_verify	Senda staðfestingarpóst aftur
+acct_sign_out	Skrá út
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Núverandi lykilorð
+acct_email_for_password	Netfang fyrir innskráningu með lykilorði
+acct_new_password	Nýtt lykilorð
+acct_confirm_new_password	Staðfestu nýja lykilorðið
+acct_add_way	Bæta við annarri innskráningarleið
+acct_link_hint	Tengdu fleiri leiðir við sama aðgang svo þú getir endurheimt aðganginn ef ein bregst.
+acct_link_google	Tengja Google
+acct_link_microsoft	Tengja Microsoft
+acct_link_github	Tengja GitHub
+acct_link_phone	Tengja síma
+acct_send_sms_link	Senda SMS til að tengja
+acct_confirm_link_phone	Staðfesta og tengja síma
+shop_page_title	Verslun — Moklanjo
+shop_lede	Árlegar skýjaáskriftir — skattur bætist við við greiðslu. Allt Moklanjo-appið á þínum eigin tækjum er ókeypis að eilífu, án auglýsinga.
+shop_cart	Karfa
+shop_cart_empty_hint	Karfan þín er tóm. Bættu við Steady, Swift eða Priority.
+shop_checkout	Ganga frá kaupum
+shop_clear	Hreinsa
+shop_checkout_hint	Við frágang kaupa skráirðu þig fyrst inn á aðgangssíðunni þinni og svo hefst greiðslan.
+acct_billing_hint	Árlegar áskriftir — greiðslugáttin bætir skattinum við við greiðslu. Staðbundin notkun er ókeypis að eilífu. Sérsniðin áskrift er eftir tilboði (getur verið undir Steady eða yfir Priority).
+shop_cloud_plans	Skýjaáskriftir
+acct_federated	Sambandsinnskráning
+acct_err_invalid_email	Sláðu inn gilt netfang.
+acct_err_weak_password	Notaðu lykilorð með minnst 6 stöfum.
+acct_err_wrong_password	Rangt lykilorð.
+acct_err_invalid_credential	Netfang eða lykilorð er rangt.
+acct_err_popup_closed	Innskráningarglugganum var lokað.
+acct_err_popup_cancelled	Hætt var við innskráningu.
+acct_err_unauthorized_domain	Þetta lén hefur ekki heimild fyrir Firebase Auth.
+acct_err_method_disabled	Þessi innskráningarleið er ekki virk enn.
+acct_err_too_many	Of margar tilraunir. Reyndu aftur síðar.
+acct_err_phone_format	Notaðu fullt símanúmer með landsnúmeri (t.d. +91…).
+acct_err_sms_code	Þessi SMS-kóði er rangur eða útrunninn.
+acct_err_no_account	Enginn aðgangur er með þessu netfangi. Haltu áfram til að stofna hann, eða notaðu aðra leið.
+acct_err_recent_login	Af öryggisástæðum skaltu skrá þig inn aftur og reyna svo þessa breytingu aftur.
+acct_err_credential_in_use	Þessi innskráningarleið er þegar notuð af öðrum aðgangi.
+acct_err_email_in_use	Þetta netfang er þegar notað af öðrum aðgangi.
+acct_err_already_linked	Þessi leið er þegar tengd þessum aðgangi.
+acct_err_exists_other_method	Aðgangur með þessu netfangi er þegar til, en með annarri innskráningarleið. Skráðu þig fyrst inn með þeirri leið og tengdu svo þessa á aðgangssíðunni þinni.
+acct_err_generic	Eitthvað fór úrskeiðis.
+acct_method_password	Netfang og lykilorð
+acct_pw_hint_change	Breyttu lykilorðinu þínu. Þú staðfestir með núverandi lykilorði.
+acct_pw_hint_add	Bættu við lykilorði svo þú getir líka skráð þig inn með netfangi (gagnlegt ef þjónustuaðili er ekki tiltækur).
+acct_pw_change	Breyta lykilorði
+acct_pw_add	Bæta við lykilorði
+acct_billing_off	Greiðslur eru ekki enn virkar í skýja-API-inu.
+price_quote	Tilboð
+price_per_year	₹{amount}/ár án skatta
+acct_pay_received	Greiðsla móttekin — uppfærum áskriftina þína…
+acct_pay_declined	Greiðslu var hafnað eða hún mistókst
+acct_pay_failed_detail	{detail}. Áskriftinni þinni var ekki breytt.
+acct_checkout_closed	Greiðslusíðu lokað — engin greiðsla kláruð. Áskriftin þín er óbreytt.
+acct_checkout_failed	Greiðsla mistókst
+acct_pay_with	Greiða með {provider}
+acct_plan_until	{plan} · til {date}
+acct_unavailable	Ekki tiltækt
+acct_continue_hint	Haltu áfram með netfangi, þjónustuaðila eða síma.
+acct_signed_in_fallback	(innskráð)
+acct_email_verified	Netfang staðfest
+acct_email_unverified	Netfang ekki staðfest enn — athugaðu pósthólfið
+acct_signed_in_phone	Innskráð með síma
+acct_none_listed	Ekkert skráð enn
+acct_signed_in_status	Innskráning tókst.
+acct_created	Aðgangur stofnaður. Athugaðu tölvupóstinn til að staðfesta þegar þú getur.
+acct_reset_sent	Ef aðgangur er til fyrir þetta netfang er endurstillingartengill á leiðinni. Athugaðu pósthólfið.
+acct_another_method	önnur leið
+acct_exists_via	Aðgangur fyrir {email} er þegar til með {method}. Skráðu þig fyrst inn á þann hátt og tengdu svo þennan þjónustuaðila á aðgangssíðunni þinni.
+acct_enter_current_pw	Sláðu inn núverandi lykilorð.
+acct_relogin_retry	Skráðu þig út og inn aftur og reyndu svo aftur.
+acct_pw_mismatch	Nýja lykilorðið og staðfestingin passa ekki saman.
+acct_pw_updated	Lykilorð uppfært.
+acct_enter_email_pw	Sláðu inn netfang fyrir innskráningu með lykilorði.
+acct_pw_added	Lykilorði bætt við. Nú geturðu líka skráð þig inn með netfangi.
+acct_method_linked	Innskráningarleið tengd.
+acct_phone_linked	Sími tengdur þessum aðgangi.
+acct_verify_sent	Staðfestingarpóstur sendur — athugaðu pósthólfið.
+shop_pricing_soon	Verð væntanlegt
+shop_request_quote	Biðja um tilboð
+shop_add_to_cart	Setja í körfu
+shop_notify_later	Láta mig vita síðar
+shop_included	Innifalið
+shop_in_cart	{plan} er í körfunni þinni.
+shop_remove	Fjarlægja
+shop_cart_is_empty	Karfan er tóm.
+shop_prices_unpublished	Sjálfsafgreiðsluverð hafa ekki verið birt fyrir þessa vöru enn. Biddu um sérsniðið tilboð eða kíktu aftur síðar.
+shop_cart_cleared	Karfan tæmd.
+plan_free_title	Ókeypis að eilífu
+plan_free_blurb	Öll staðbundna varan á tækjunum þínum. Ekkert skýjagjald.
+plan_steady_blurb	Virkt ský · 10 GB · minni bandbreidd
+plan_swift_blurb	Virkt ský · 25 GB · miðlungs bandbreidd
+plan_priority_blurb	Virkt ský · 50 GB · mesta staðlaða bandbreidd
+plan_custom_title	Sérsniðið
+plan_custom_blurb	Umsaminn kvóti og bandbreidd. Tilboðið getur verið undir Steady eða yfir Priority.
+boot_aria	Hleð inn Moklanjo
+boot_line_desk	Skráðu. Merktu. Afhentu. Raktu. Gerðu upp.
+boot_line_offline	Ein sendlaafgreiðsla, með eða án nets
+boot_line_books	Aðilar, bókhald, póstkröfur, merkimiðar og rakning
+boot_loading	Hleð inn…
+boot_loading_percent	Hleð inn {percent}%
+boot_starting	Ræsi…
+boot_slow	Ef tengingin er hæg getur þetta tekið aðeins lengri tíma.
+boot_failed_network	Ekki tókst að hlaða þessari síðu. Athugaðu nettenginguna.
+boot_failed_status	Ekki tókst að hlaða þessari síðu ({status}).
+boot_failed_start	Ekki tókst að ræsa þessa síðu.
+boot_no_webgl	Þessi síða þarf WebGL, sem er óvirkt í þessum vafra.
+boot_reload	Endurhlaða
+lang_search_placeholder	Leita í {n} tungumálum…
+lang_search_label	Leita að tungumáli
+lang_no_match	Ekkert passar

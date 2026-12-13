@@ -1,0 +1,271 @@
+# Xhosa — isiXhosa (xh). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Isimzekelo
+length	Ubude
+download_free	Khuphela simahla
+whatsapp_for_a_demo	Umboniso nge-WhatsApp
+free_on_android_windows_and	Simahla kwi-Android, Windows ne-Linux.
+courier_operating_system	inkqubo yolawulo lweepasile
+parcel_journey	UHAMBO LWEPASILE
+walk_in	Ukufika
+weigh	Ukulinganisa
+price	Ixabiso
+label	Ilebheli
+hand_over	Ukunikezela
+track	Ukulandelela
+offline	Ngaphandle kwe-intanethi
+start	Qalisa
+moklanjo_courier_operating_system	MOKLANJO · INKQUBO YOLAWULO LWEEPASILE
+book_move_and_settle_every	Bhukisha, hambisa uze ugqibezele imali yepasile nganye — inkqubo enye yeepasile kwizixhobo zakho.
+parties_books_cod_labels_awb	Abathengi nababoneleli, iincwadi, i-COD, iilebheli, amaqoqo eenombolo ze-AWB, ukulandelela, abahambisi neebhili — wonke umjikelo ukusuka kwikhawuntara ukuya ekugqityweni kwemali, nokuba ikhona i-intanethi okanye akukho. Simahla kwizixhobo zakho.
+the_walk_in_loop	UMJIKELO WOFIKAYO
+actual_and_volumetric_side_by	Ubunzima bokwenyani nobunzima bevolumu, ecaleni kobunye nobunye.
+charge	Hlawulisa
+your_rate_card_cash_or	Ikhadi lakho lamaxabiso, imali ephathekayo okanye i-akhawunti.
+next_booking	Ukubhukisha okulandelayo
+one_tap_clears_the_counter	Ukucofa kanye kucoca ikhawuntara ukuze kungene ofikayo olandelayo.
+scroll_the_parcel_journey_rail	Skrola — umzila wohambo lwepasile ngentla ubonisa apho ukhoyo ebalini.
+n_2_weigh_it_right	2 · YILINGANISE KAKUHLE
+actual_or_volumetric_whichever_is	Ubunzima bokwenyani okanye bevolumu — obukhulu kunobunye, bujikelezwe ngendlela yakho.
+try_a_box	Zama ibhokisi
+domestic	Ngaphakathi elizweni
+international	Kumazwe angaphandle
+breadth	Ububanzi
+height	Ukuphakama
+weight_on_the_scale	Ubunzima kwisikali
+chargeable_weight	UBUNZIMA OBUHLAWULELWAYO
+the_box_s_size_sets	Ubukhulu bebhokisi bumisela imali.
+higher_of_the_two_rounded	Obukhulu kwezi zimbini, bujikelezwe bunyukele ku-0,5 kg olandelayo.
+in_the_app_the_divisor	Kwi-app, ivenkile iseta isahluli, inyathelo lokujikeleza neeyunithi zakho (cm okanye ii-intshi, kg okanye i-lb). Iqhosha elithi Kumazwe angaphandle lisebenzisa ÷6000 kubhukisho olunye ngaphandle kokuchukumisa uSeto.
+n_3_price_it	3 · YIBEKELE IXABISO
+your_rate_cards_your_party	Amakhadi akho amaxabiso, amaxabiso abathengi bakho abaqhelekileyo — nenzuzo yakho kwidokethi nganye.
+rate_card	Ikhadi lamaxabiso
+zone_service	Izowuni · inkonzo
+first_0_5_kg	0,5 kg yokuqala
+each_0_5_kg	0,5 kg nganye
+local_surface	Ekuhlaleni · Ngomhlaba
+within_state_express	Ngaphakathi kwephondo · Ngokukhawuleza
+metro_air	Isixeko esikhulu · Ngenqwelomoya
+zone_service_weight_slab	Izowuni × inkonzo × inqanaba lobunzima
+first_slab_and_each_extra	Inqanaba lokuqala nenqanaba ngalinye elongezelelweyo, ngezowuni nangenkonzo.
+a_consignor_s_own_card	Ikhadi lomthumeli uqobo
+regular_senders_get_their_rates	Abathumeli abaqhelekileyo bafumana amaxabiso abo; ikhadi elisisiseko ligubungela bonke abanye.
+margin_at_the_desk	Inzuzo kwikhawuntara
+your_sell_price_against_the	Ixabiso lakho lokuthengisa xa lithelekiswa nexabiso lenkampani yekhuriya, kwidokethi nganye.
+n_4_label_it	4 · YIFAKELE ILEBHELI
+awb_from_your_own_number	I-AWB evela kumaqoqo akho eenombolo. Faka ilebheli, skena, fumana.
+number_pools_per_carrier	Amaqoqo eenombolo ngenkampani yekhuriya nganye
+enter_each_carrier_s_start	Faka uthotho lokuqala–lokugqibela lwenkampani yekhuriya nganye kanye; ukubhukisha ngakunye kuthatha inombolo elandelayo.
+code_128_labels	Iilebheli ze-Code 128
+the_awb_goes_on_the	I-AWB ibekwa ebhokisini njengebhakhowudi nangamanani acacileyo.
+scan_to_find	Skena ukuze ufumane
+scan_a_label_to_open	Skena ilebheli ukuze uvule idokethi yayo kwaye wenze okufanelekileyo.
+n_5_hand_over	5 · NIKEZELA
+hand_it_to_a_carrier	Yinikezele kwinkampani yekhuriya, okanye uthumele umhambisi wakho. Inkqubo efanayo.
+into_a_carrier_bag	Engxoweni yenkampani yekhuriya
+the_manifest_holds_exactly_the	Uluhlu lweepasile luqulethe kanye ezo pasile uzikhethileyo — zonke okanye akukho nanye. Ipasile ebhukishwe kwenye inkampani yekhuriya ayinakungena kule ngxowa.
+onto_your_own_rider_s	Kuhambo lomhambisi wakho
+pick_the_parcels_print_the	Khetha iipasile, shicilela iphepha lohambo, kwaye umhambisi usebenza kwi-app efanayo kwimowudi yomhambisi — kunye nobungqina bokunikezelwa.
+n_6_track_and_prove	6 · LANDELELA UZE UNGQINE
+every_move_recorded_and_only	Konke ukuhamba kuyabhalwa — kwaye ukuhamba okunengqiqo kuphela.
+booked	Ibhukishiwe
+with_carrier	Ikwinkampani yekhuriya
+out_for_delivery	Isendleleni iyahanjiswa
+delivered	Inikezelwe
+booked_with_carrier_out_for	Ibhukishiwe → Ikwinkampani yekhuriya → Isendleleni iyahanjiswa → Inikezelwe
+failed	Ayiphumelelanga
+reason_out_again_or_return	→ isizathu → iphinda iphume, okanye ibuyiselwe kumthumeli.
+impossible_moves_refused	Ukuhamba okungenakwenzeka kuyaliwa
+delivered_returned_and_cancelled	Inikezelwe, ibuyisiwe kwaye irhoxisiwe zizimo zokugqibela.
+proof_of_delivery	Ubungqina bokunikezelwa
+a_photo_and_the_receiver	Umfanekiso nomsayino womamkeli kwidokethi.
+failed_deliveries	Ukunikezelwa okungaphumelelanga
+reasons_attempts_out_again_or	Izizathu, iinzame, ukuphinda kuphume, okanye ukubuyela kumthumeli.
+n_7_money_comes_home	7 · IMALI IBUYELA EKHAYA
+cod_you_can_see_expected	I-COD onokuyibona: elindelekileyo, enikezelweyo, nefanele ihlawulwe kumthumeli ngamnye.
+rider_cash_end_of_run	Imali ephathekayo yomhambisi, ekupheleni kohambo
+rider	Umhambisi
+expected	Okulindelekileyo
+handed_in	Kunikezelwe
+a_14_drops	A · ukuhambisa oku-14
+b_9_drops	B · ukuhambisa oku-9
+short_200_on_rider_b	Kusilele ₹ 200 kuMhambisi B — kuchaziwe, akulahlekanga kwisixa.
+cod_register	Irejista ye-COD
+collected_against_paid_out_per	Okuqokelelweyo kuthelekiswa nokuhlawulweyo, ngomthumeli ngamnye, namaqoqo okuthunyelwa kwemali.
+rider_settlement	Ukugqibezela imali yomhambisi
+expected_against_handed_in_and	Okulindelekileyo kuthelekiswa nokunikezelweyo, nesiliphu sekhomishini.
+books_that_close	Iincwadi ezivalekayo
+day_book_month_bill_per	Incwadi yosuku, ibhili yenyanga nge-akhawunti nganye, kunye nesishwankathelo se-GST nge-CSV esiya kumgcini-zincwadi wakho.
+n_8_internet_down	8 · I-INTANETHI INQAMUKILE?
+keep_booking	Qhubeka ubhukisha.
+booking_labels_scanning_cod_and	Ukubhukisha, iilebheli, ukuskena, i-COD neencwadi konke kusebenza kwizixhobo zakho. Xa i-intanethi inqamuka, akukho nto kwikhawuntara eyilindileyo.
+office_router_no_internet	I-router yeofisi: akukho intanethi
+desk_still_booking	Idesika: isabhukisha
+second_counter_and_rider_phone	Ikhawuntara yesibini nefowuni yomhambisi: ziqhagamshelwe nge-Wi-Fi yeofisi
+free_forever_on_your_devices	Simahla ngonaphakade kwizixhobo zakho
+nothing_per_rider_user_or	Akukho ntlawulo ngomhambisi, umsebenzisi okanye ipasile. I-Kumkaj Cloud ozikhethelayo: Steady ₹6k · Swift ₹14k · Priority ₹28k/ngonyaka ngaphandle kwerhafu — /shop.
+n_9_start	9 · QALISA
+one_courier_os_your_parcels	Inkqubo enye yeepasile. Iipasile zakho. Iincwadi zakho.
+moklanjo_is_a_complete_courier	I-Moklanjo yinkqubo epheleleyo yolawulo lweepasile phantsi kwe-Kumkaj — Android, Windows ne-Linux. Abahambisi basebenzisa i-app efanayo kwimowudi yomhambisi.
+trademark	UPHAWU LORHWEBO
+memon_for_find_it_pronounced	Igama lesiMemon elithetha “yifumane” · lithiwa go-tee-geen
+company	INKAMPANI
+brand	UPHAWU
+concrete_business_operating_system	Ii-app zeenkqubo zokusebenza zeshishini ezibambekayo
+product	IMVELISO
+courier_operating_system_under	Inkqubo yolawulo lweepasile phantsi kwe-Kumkaj
+privacy	Ubumfihlo
+terms	Imiqathango
+cancellation	Ukurhoxisa
+cloud_shop	Ivenkile yelifu
+account	I-akhawunti
+weigh_it_right	Yilinganise kakuhle
+price_it	Yibekele ixabiso
+label_it	Yifakele ilebheli
+track_and_prove	Landelela uze ungqine
+money_comes_home	Imali ibuyela ekhaya
+internet_down	I-intanethi inqamukile
+bead_hand	Nikezela
+bead_offline_short	Akukho net
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Kwisikali: {kg} kg
+weight_scale_wins	Ubunzima kwisikali bumisela imali.
+cta_installers_note	Izifaki ziya kubekwa apha xa nganye iphumelele ukufakwa kumatshini omtsha. Okwangoku, cela umboniso kwi-WhatsApp.
+cta_whatsapp_soon	Umgca womboniso we-WhatsApp uza kuvuleka kungekudala. Umyalezo wakho uza kufundeka ngolu hlobo: “{message}”.
+acct_page_title	I-akhawunti — Moklanjo
+acct_lede	I-akhawunti enye yesayithi nee-app — ifomu efanayo nokuba umtsha okanye uyabuya.
+acct_email	I-imeyile
+acct_name_optional	Igama (ngokuzikhethela)
+acct_password	Igama lokugqitha
+acct_continue	Qhubeka
+acct_forgot	Ulilibele igama lokugqitha?
+acct_reset_hint	Siza kukuthumelela ikhonkco lokuseta kwakhona nge-imeyile. Sebenzisa idilesi efanayo obhalise ngayo.
+acct_send_reset	Thumela ikhonkco lokuseta kwakhona
+acct_cancel	Rhoxisa
+acct_or_continue	okanye qhubeka usebenzisa
+acct_phone	Ifowuni
+acct_mobile	Inombolo yeselula
+acct_send_sms	Thumela ikhowudi ye-SMS
+acct_sms_code	Ikhowudi ye-SMS
+acct_sms_expired	Iseshoni ye-SMS iphelile — cela ikhowudi entsha.
+acct_auth_timeout	Akukwazekanga ukufikelela kwiinkonzo zokungena. Khangela uqhagamshelo lwakho lwe-intanethi uze uhlaziye iphepha.
+acct_confirm_code	Qinisekisa ikhowudi
+acct_signed_in	Ungenile
+acct_signed_in_as	Ungene njengo
+acct_status	Isimo
+acct_sign_in_methods	Iindlela zokungena
+acct_cloud_username	Igama lomsebenzisi lelifu
+acct_plan	Isicwangciso
+acct_resend_verify	Phinda uthumele i-imeyile yokuqinisekisa
+acct_sign_out	Phuma
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Igama lokugqitha langoku
+acct_email_for_password	I-imeyile yokungena ngegama lokugqitha
+acct_new_password	Igama lokugqitha elitsha
+acct_confirm_new_password	Qinisekisa igama lokugqitha elitsha
+acct_add_way	Yongeza enye indlela yokungena
+acct_link_hint	Qhagamshela iindlela kwi-akhawunti enye ukuze ukwazi ukubuyisela ukufikelela ukuba enye iyasilela.
+acct_link_google	Qhagamshela i-Google
+acct_link_microsoft	Qhagamshela i-Microsoft
+acct_link_github	Qhagamshela i-GitHub
+acct_link_phone	Qhagamshela ifowuni
+acct_send_sms_link	Thumela i-SMS ukuze uqhagamshele
+acct_confirm_link_phone	Qinisekisa uze uqhagamshele ifowuni
+shop_page_title	Ivenkile — Moklanjo
+shop_lede	Izicwangciso zelifu zonyaka — irhafu yongezwa xa uhlawula. I-app epheleleyo ye-Moklanjo kwizixhobo zakho ihlala isimahla ngonaphakade, ngaphandle kwezibhengezo.
+shop_cart	Inqwelo
+shop_cart_empty_hint	Inqwelo yakho ayinanto. Yongeza i-Steady, i-Swift okanye i-Priority.
+shop_checkout	Hlawula
+shop_clear	Cima
+shop_checkout_hint	Ukuhlawula kukungenisa kwiphepha le-akhawunti, emva koko kuqalise intlawulo.
+acct_billing_hint	Izicwangciso zonyaka — isango lokuhlawula longeza irhafu xa uhlawula. Ukusebenzisa kwisixhobo sakho kuhlala kusimahla ngonaphakade. Okwenziwe ngokwezifiso luqikelelo lwexabiso (lunokuba ngaphantsi kwe-Steady okanye ngaphezu kwe-Priority).
+shop_cloud_plans	Izicwangciso zelifu
+acct_federated	Ukungena ngenye i-akhawunti
+acct_err_invalid_email	Faka idilesi ye-imeyile esebenzayo.
+acct_err_weak_password	Sebenzisa igama lokugqitha elinoonobumba aba-6 ubuncinane.
+acct_err_wrong_password	Igama lokugqitha elingachanekanga.
+acct_err_invalid_credential	I-imeyile okanye igama lokugqitha alichanekanga.
+acct_err_popup_closed	Ifestile yokungena ivaliwe.
+acct_err_popup_cancelled	Ukungena kurhoxisiwe.
+acct_err_unauthorized_domain	Le domeyini ayigunyaziswanga kwi-Firebase Auth.
+acct_err_method_disabled	Loo ndlela yokungena ayikavulwa okwangoku.
+acct_err_too_many	Iinzame ezininzi kakhulu. Zama kwakhona kamva.
+acct_err_phone_format	Sebenzisa inombolo yefowuni epheleleyo enekhowudi yelizwe (umz. +91…).
+acct_err_sms_code	Loo khowudi ye-SMS ayichanekanga okanye iphelelwe lixesha.
+acct_err_no_account	Akukho akhawunti ine-imeyile leyo. Qhubeka ukuze uyenze, okanye usebenzise enye indlela.
+acct_err_recent_login	Ngenxa yokhuseleko, ngena kwakhona, emva koko uzame olu tshintsho kwakhona.
+acct_err_credential_in_use	Loo ndlela yokungena sele isetyenziswa yenye i-akhawunti.
+acct_err_email_in_use	Loo imeyile sele isetyenziswa yenye i-akhawunti.
+acct_err_already_linked	Loo ndlela sele iqhagamshelwe kule akhawunti.
+acct_err_exists_other_method	Sele ikho i-akhawunti ene-imeyile le esebenzisa enye indlela yokungena. Ngena ngaloo ndlela kuqala, uze uqhagamshele le kwiphepha le-akhawunti yakho.
+acct_err_generic	Kukho into engahambanga kakuhle.
+acct_method_password	I-imeyile negama lokugqitha
+acct_pw_hint_change	Tshintsha igama lakho lokugqitha. Uza kuqinisekisa ngelangoku.
+acct_pw_hint_add	Yongeza igama lokugqitha ukuze ukwazi ukungena nange-imeyile (kuluncedo ukuba umboneleli akafumaneki).
+acct_pw_change	Tshintsha igama lokugqitha
+acct_pw_add	Yongeza igama lokugqitha
+acct_billing_off	Ukuhlawula akukavulwa kwi-API yelifu okwangoku.
+price_quote	Uqikelelo lwexabiso
+price_per_year	₹{amount}/ngonyaka ngaphandle kwerhafu
+acct_pay_received	Intlawulo ifunyenwe — kuhlaziywa isicwangciso sakho…
+acct_pay_declined	Intlawulo yaliwe okanye ayiphumelelanga
+acct_pay_failed_detail	{detail}. Isicwangciso sakho asitshintshwanga.
+acct_checkout_closed	Ukuhlawula kuvaliwe — akukho ntlawulo igqityiweyo. Isicwangciso sakho asitshintshanga.
+acct_checkout_failed	Ukuhlawula akuphumelelanga
+acct_pay_with	Hlawula nge-{provider}
+acct_plan_until	{plan} · kude kube ngu-{date}
+acct_unavailable	Akufumaneki
+acct_continue_hint	Qhubeka nge-imeyile, umboneleli, okanye ifowuni.
+acct_signed_in_fallback	(ungenile)
+acct_email_verified	I-imeyile iqinisekisiwe
+acct_email_unverified	I-imeyile ayikaqinisekiswa — jonga ibhokisi lakho lemiyalezo
+acct_signed_in_phone	Ungene ngefowuni
+acct_none_listed	Akukho nto idwelisiweyo okwangoku
+acct_signed_in_status	Ungenile.
+acct_created	I-akhawunti yenziwe. Jonga i-imeyile yakho ukuze uqinisekise xa ufumana ithuba.
+acct_reset_sent	Ukuba ikho i-akhawunti yaloo imeyile, ikhonkco lokuseta kwakhona lisendleleni. Jonga ibhokisi lakho lemiyalezo.
+acct_another_method	enye indlela
+acct_exists_via	I-akhawunti ka-{email} sele ikho nge-{method}. Ngena ngaloo ndlela kuqala, uze uqhagamshele lo mboneleli kwiphepha le-akhawunti yakho.
+acct_enter_current_pw	Faka igama lakho lokugqitha langoku.
+acct_relogin_retry	Phuma uze ungene kwakhona, emva koko uzame kwakhona.
+acct_pw_mismatch	Igama lokugqitha elitsha nesiqinisekiso azihambelani.
+acct_pw_updated	Igama lokugqitha lihlaziyiwe.
+acct_enter_email_pw	Faka i-imeyile oza kuyisebenzisa ukungena ngegama lokugqitha.
+acct_pw_added	Igama lokugqitha longeziwe. Ngoku unokungena nange-imeyile.
+acct_method_linked	Indlela yokungena iqhagamshelwe.
+acct_phone_linked	Ifowuni iqhagamshelwe kule akhawunti.
+acct_verify_sent	I-imeyile yokuqinisekisa ithunyelwe — jonga ibhokisi lakho lemiyalezo.
+shop_pricing_soon	Amaxabiso aza kufika kungekudala
+shop_request_quote	Cela uqikelelo lwexabiso
+shop_add_to_cart	Faka enqwelweni
+shop_notify_later	Ndazise kamva
+shop_included	Kuqukiwe
+shop_in_cart	I-{plan} isenqwelweni yakho.
+shop_remove	Susa
+shop_cart_is_empty	Inqwelo ayinanto.
+shop_prices_unpublished	Amaxabiso okuzithengela akakapapashwa kule mveliso. Cela uqikelelo lwexabiso olwenziwe ngokwezifiso okanye ubuye kamva.
+shop_cart_cleared	Inqwelo icinyiwe.
+plan_free_title	Simahla ngonaphakade
+plan_free_blurb	Imveliso epheleleyo kwizixhobo zakho. Akukho mali yelifu.
+plan_steady_blurb	Ilifu eliphilayo · 10 GB · isantya sokudlulisa esiphantsi
+plan_swift_blurb	Ilifu eliphilayo · 25 GB · isantya sokudlulisa esiphakathi
+plan_priority_blurb	Ilifu eliphilayo · 50 GB · isantya sokudlulisa esiphezulu kakhulu
+plan_custom_title	Okwenziwe ngokwezifiso
+plan_custom_blurb	Isabelo nesantya sokudlulisa ekuvunyelwene ngaso. Uqikelelo lwexabiso lunokuba ngaphantsi kwe-Steady okanye ngaphezu kwe-Priority.
+boot_aria	Kulayishwa i-Moklanjo
+boot_line_desk	Bhukisha. Faka ilebheli. Nikezela. Landelela. Gqibezela imali.
+boot_line_offline	Idesika enye yeepasile, nokuba ikhona i-intanethi okanye akukho
+boot_line_books	Abathengi nababoneleli, iincwadi, i-COD, iilebheli nokulandelela
+boot_loading	Kulayishwa…
+boot_loading_percent	Kulayishwa {percent}%
+boot_starting	Kuyaqaliswa…
+boot_slow	Uqhagamshelo olucothayo lungathatha ixesha elide kancinci.
+boot_failed_network	Eli phepha alikwazanga ukulayishwa. Khangela uqhagamshelo lwakho lwe-intanethi.
+boot_failed_status	Eli phepha alikwazanga ukulayishwa ({status}).
+boot_failed_start	Eli phepha alikwazanga ukuqalisa.
+boot_no_webgl	Eli phepha lifuna i-WebGL, evaliweyo kwesi sikhangeli.
+boot_reload	Layisha kwakhona
+lang_search_placeholder	Khangela iilwimi ezili-{n}…
+lang_search_label	Khangela iilwimi
+lang_no_match	Akukho nto ihambelanayo

@@ -1,0 +1,271 @@
+# Macedonian — Македонски (mk). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Пример
+length	Должина
+download_free	Преземете бесплатно
+whatsapp_for_a_demo	Демо преку WhatsApp
+free_on_android_windows_and	Бесплатно за Android, Windows и Linux.
+courier_operating_system	оперативен систем за курирска служба
+parcel_journey	ПАТОТ НА ПРАТКАТА
+walk_in	Клиент на шалтер
+weigh	Мерење
+price	Цена
+label	Налепница
+hand_over	Предавање
+track	Следење
+offline	Офлајн
+start	Почеток
+moklanjo_courier_operating_system	MOKLANJO · ОПЕРАТИВЕН СИСТЕМ ЗА КУРИРСКА СЛУЖБА
+book_move_and_settle_every	Примајте, испраќајте и пресметувајте ја секоја пратка — еден курирски систем на вашите сопствени уреди.
+parties_books_cod_labels_awb	Страни, книги, плаќање при достава, налепници, низи AWB-броеви, следење, курири и наплата — целиот круг од шалтерот до пресметката, со интернет или без него. Бесплатно на вашите уреди.
+the_walk_in_loop	КРУГОТ НА ШАЛТЕРОТ
+actual_and_volumetric_side_by	Вистинска и волуменска тежина, една до друга.
+charge	Надомест
+your_rate_card_cash_or	Вашиот ценовник, во готовина или на сметка.
+next_booking	Следен прием
+one_tap_clears_the_counter	Еден допир го ослободува шалтерот за следниот клиент.
+scroll_the_parcel_journey_rail	Лизгајте — лентата на патот на пратката горе покажува каде сте во приказната.
+n_2_weigh_it_right	2 · ИЗМЕРЕТЕ ТОЧНО
+actual_or_volumetric_whichever_is	Вистинска или волуменска — поголемата од двете, заокружена по ваше.
+try_a_box	Пробајте кутија
+domestic	Домашна
+international	Меѓународна
+breadth	Ширина
+height	Висина
+weight_on_the_scale	Тежина на вагата
+chargeable_weight	НАПЛАТЛИВА ТЕЖИНА
+the_box_s_size_sets	Големината на кутијата го одредува надоместот.
+higher_of_the_two_rounded	Поголемата од двете, заокружена нагоре на следните 0,5 kg.
+in_the_app_the_divisor	Во апликацијата делителот, чекорот на заокружување и единиците (cm или инчи, kg или фунти) ги поставува продавницата. Копчето Меѓународна го менува ÷6000 за еден прием без допирање на Поставки.
+n_3_price_it	3 · ОДРЕДЕТЕ ЦЕНА
+your_rate_cards_your_party	Вашите ценовници, цените за вашите страни — и вашата маржа на секој товарен лист.
+rate_card	Ценовник
+zone_service	Зона · услуга
+first_0_5_kg	Првите 0,5 kg
+each_0_5_kg	Секои 0,5 kg
+local_surface	Локално · Копнено
+within_state_express	Во рамките на државата · Експрес
+metro_air	Метропола · Авионски
+zone_service_weight_slab	Зона × услуга × класа на тежина
+first_slab_and_each_extra	Првата класа и секоја дополнителна, по зона и услуга.
+a_consignor_s_own_card	Сопствен ценовник на испраќачот
+regular_senders_get_their_rates	Постојаните испраќачи ги добиваат своите цени; основниот ценовник ги покрива сите други.
+margin_at_the_desk	Маржа на шалтерот
+your_sell_price_against_the	Вашата продажна цена наспроти цената на превозникот, на секој товарен лист.
+n_4_label_it	4 · ОЗНАЧЕТЕ
+awb_from_your_own_number	AWB од вашите сопствени низи броеви. Налепница, скенирање, наоѓање.
+number_pools_per_carrier	Низи броеви по превозник
+enter_each_carrier_s_start	Внесете еднаш низа од–до за секој превозник; секој прием го зема следниот број.
+code_128_labels	Налепници Code 128
+the_awb_goes_on_the	AWB оди на кутијата како баркод и со обични цифри.
+scan_to_find	Скенирајте за да најдете
+scan_a_label_to_open	Скенирајте налепница за да го отворите нејзиниот товарен лист и да постапите.
+n_5_hand_over	5 · ПРЕДАДЕТЕ
+hand_it_to_a_carrier	Предајте ја на превозник или испратете свој курир. Истиот систем.
+into_a_carrier_bag	Во вреќата на превозникот
+the_manifest_holds_exactly_the	Манифестот ги содржи точно пратките што ги избравте — сите или ниедна. Пратка примена кај друг превозник не може да влезе во оваа вреќа.
+onto_your_own_rider_s	На маршрутата на вашиот курир
+pick_the_parcels_print_the	Изберете пратки, испечатете маршрутен лист, а курирот работи во истата апликација во режим на курир — со доказ за достава.
+n_6_track_and_prove	6 · СЛЕДЕТЕ И ДОКАЖЕТЕ
+every_move_recorded_and_only	Секое движење е забележано — и само оние што имаат смисла.
+booked	Примена
+with_carrier	Кај превозникот
+out_for_delivery	Во достава
+delivered	Доставена
+booked_with_carrier_out_for	Примена → Кај превозникот → Во достава → Доставена
+failed	Неуспешна
+reason_out_again_or_return	→ причина → повторно на пат или враќање кај испраќачот.
+impossible_moves_refused	Невозможни движења се одбиваат
+delivered_returned_and_cancelled	Доставена, вратена и откажана се конечни состојби.
+proof_of_delivery	Доказ за достава
+a_photo_and_the_receiver	Фотографија и потпис на примачот на товарниот лист.
+failed_deliveries	Неуспешни достави
+reasons_attempts_out_again_or	Причини, обиди, повторно на пат или назад кај испраќачот.
+n_7_money_comes_home	7 · ПАРИТЕ СЕ ВРАЌААТ ДОМА
+cod_you_can_see_expected	Плаќање при достава пред вашите очи: очекувано, предадено, должено на секој испраќач.
+rider_cash_end_of_run	Готовина на курирот, крај на маршрутата
+rider	Курир
+expected	Очекувано
+handed_in	Предадено
+a_14_drops	A · 14 достави
+b_9_drops	B · 9 достави
+short_200_on_rider_b	Недостиг ₹ 200 кај курирот B — именувано, не изгубено во збирот.
+cod_register	Регистар на плаќања при достава
+collected_against_paid_out_per	Наплатено наспроти исплатено, по испраќач, со збирни дознаки.
+rider_settlement	Пресметка со куририте
+expected_against_handed_in_and	Очекувано наспроти предадено и потврда за провизија.
+books_that_close	Книги што се затвораат
+day_book_month_bill_per	Дневна книга, месечна сметка по клиент и GST-резиме во CSV за вашиот сметководител.
+n_8_internet_down	8 · НЕМА ИНТЕРНЕТ?
+keep_booking	Продолжете со приемот.
+booking_labels_scanning_cod_and	Приемот, налепниците, скенирањето, плаќањето при достава и книгите — сето тоа работи на вашите уреди. Кога интернетот ќе падне, ништо на шалтерот не го чека.
+office_router_no_internet	Рутер во канцеларијата: нема интернет
+desk_still_booking	Шалтер: и понатаму прима
+second_counter_and_rider_phone	Втор шалтер и телефон на курирот: поврзани преку Wi-Fi во канцеларијата
+free_forever_on_your_devices	Бесплатно засекогаш на вашите уреди
+nothing_per_rider_user_or	Ништо по курир, корисник или пратка. Незадолжителен Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/год. без данок — /shop.
+n_9_start	9 · ЗАПОЧНЕТЕ
+one_courier_os_your_parcels	Еден курирски систем. Вашите пратки. Вашите книги.
+moklanjo_is_a_complete_courier	Moklanjo е целосен оперативен систем за курирска служба под брендот Kumkaj — Android, Windows и Linux. Куририте ја користат истата апликација во режим на курир.
+trademark	ЗАШТИТЕН ЗНАК
+memon_for_find_it_pronounced	На мемонски „најди го“ · се изговара go-tee-geen
+company	КОМПАНИЈА
+brand	БРЕНД
+concrete_business_operating_system	Конкретни апликации — оперативни системи за бизнис
+product	ПРОИЗВОД
+courier_operating_system_under	Оперативен систем за курирска служба под брендот Kumkaj
+privacy	Приватност
+terms	Услови
+cancellation	Откажување
+cloud_shop	Продавница во облак
+account	Профил
+weigh_it_right	Измерете точно
+price_it	Одредете цена
+label_it	Означете
+track_and_prove	Следете и докажете
+money_comes_home	Парите се враќаат дома
+internet_down	Нема интернет
+bead_hand	Предавање
+bead_offline_short	Офлајн
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	На вагата: {kg} kg
+weight_scale_wins	Тежината на вагата го одредува надоместот.
+cta_installers_note	Инсталаторите ќе бидат тука штом секој помине инсталација на чист компјутер. Дотогаш побарајте демо на WhatsApp.
+cta_whatsapp_soon	Демо линијата на WhatsApp наскоро се отвора. Вашата порака ќе гласи: „{message}“.
+acct_page_title	Профил — Moklanjo
+acct_lede	Еден профил за сајтот и апликациите — истиот формулар за нови и за оние што се враќаат.
+acct_email	Е-пошта
+acct_name_optional	Име (незадолжително)
+acct_password	Лозинка
+acct_continue	Продолжи
+acct_forgot	Ја заборавивте лозинката?
+acct_reset_hint	Ќе ви испратиме врска за ресетирање по е-пошта. Користете ја адресата со која се регистриравте.
+acct_send_reset	Испрати врска за ресетирање
+acct_cancel	Откажи
+acct_or_continue	или продолжете преку
+acct_phone	Телефон
+acct_mobile	Мобилен број
+acct_send_sms	Испрати SMS-код
+acct_sms_code	SMS-код
+acct_sms_expired	Сесијата за SMS истече — побарајте нов код.
+acct_auth_timeout	Не успеавме да се поврземе со услугите за најава. Проверете ја врската и освежете ја страницата.
+acct_confirm_code	Потврди код
+acct_signed_in	Најавени сте
+acct_signed_in_as	Најавени како
+acct_status	Статус
+acct_sign_in_methods	Начини на најава
+acct_cloud_username	Корисничко име во облакот
+acct_plan	Пакет
+acct_resend_verify	Повторно испрати е-порака за потврда
+acct_sign_out	Одјава
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Тековна лозинка
+acct_email_for_password	Е-пошта за најава со лозинка
+acct_new_password	Нова лозинка
+acct_confirm_new_password	Потврдете ја новата лозинка
+acct_add_way	Додајте друг начин на најава
+acct_link_hint	Поврзете ги начините со ист профил за да го вратите пристапот ако некој откаже.
+acct_link_google	Поврзи Google
+acct_link_microsoft	Поврзи Microsoft
+acct_link_github	Поврзи GitHub
+acct_link_phone	Поврзи телефон
+acct_send_sms_link	Испрати SMS за поврзување
+acct_confirm_link_phone	Потврди и поврзи телефон
+shop_page_title	Продавница — Moklanjo
+shop_lede	Годишни пакети во облак — данокот се додава при плаќање. Целата апликација Moklanjo на вашите сопствени уреди останува бесплатна засекогаш и без реклами.
+shop_cart	Кошничка
+shop_cart_empty_hint	Кошничката е празна. Додајте Steady, Swift или Priority.
+shop_checkout	Плаќање
+shop_clear	Испразни
+shop_checkout_hint	Плаќањето прво ве најавува во Профил, а потоа го започнува плаќањето.
+acct_billing_hint	Годишни пакети — данокот го додава платниот портал при плаќање. Локалната употреба останува бесплатна засекогаш. Прилагодениот пакет е понуда (може да биде под Steady или над Priority).
+shop_cloud_plans	Пакети во облак
+acct_federated	Федерирана најава
+acct_err_invalid_email	Внесете важечка адреса на е-пошта.
+acct_err_weak_password	Користете лозинка со најмалку 6 знаци.
+acct_err_wrong_password	Погрешна лозинка.
+acct_err_invalid_credential	Погрешна е-пошта или лозинка.
+acct_err_popup_closed	Прозорецот за најава е затворен.
+acct_err_popup_cancelled	Најавата е откажана.
+acct_err_unauthorized_domain	Овој домен не е овластен за Firebase Auth.
+acct_err_method_disabled	Тој начин на најава уште не е вклучен.
+acct_err_too_many	Премногу обиди. Обидете се подоцна.
+acct_err_phone_format	Користете целосен телефонски број со код на земјата (на пр. +91…).
+acct_err_sms_code	Тој SMS-код е погрешен или е истечен.
+acct_err_no_account	Нема профил со таа е-пошта. Продолжете за да создадете, или користете друг начин.
+acct_err_recent_login	Од безбедносни причини најавете се повторно, а потоа повторете ја промената.
+acct_err_credential_in_use	Тој начин на најава веќе го користи друг профил.
+acct_err_email_in_use	Таа е-пошта веќе ја користи друг профил.
+acct_err_already_linked	Тој начин веќе е поврзан со овој профил.
+acct_err_exists_other_method	Со оваа е-пошта веќе постои профил со друг начин на најава. Прво најавете се со тој начин, а потоа поврзете го овој на страницата на профилот.
+acct_err_generic	Нешто тргна наопаку.
+acct_method_password	Е-пошта и лозинка
+acct_pw_hint_change	Сменете ја лозинката. Ќе потврдите со тековната.
+acct_pw_hint_add	Додајте лозинка за да можете да се најавувате и со е-пошта (корисно ако давателот не е достапен).
+acct_pw_change	Смени лозинка
+acct_pw_add	Додај лозинка
+acct_billing_off	Наплатата уште не е вклучена во облачниот API.
+price_quote	Понуда
+price_per_year	₹{amount}/год. без данок
+acct_pay_received	Плаќањето е примено — го освежуваме вашиот пакет…
+acct_pay_declined	Плаќањето е одбиено или не успеа
+acct_pay_failed_detail	{detail}. Вашиот пакет не е променет.
+acct_checkout_closed	Плаќањето е затворено — нема завршено плаќање. Вашиот пакет е непроменет.
+acct_checkout_failed	Плаќањето не успеа
+acct_pay_with	Платете со {provider}
+acct_plan_until	{plan} · до {date}
+acct_unavailable	Недостапно
+acct_continue_hint	Продолжете со е-пошта, давател или телефон.
+acct_signed_in_fallback	(најавени)
+acct_email_verified	Е-поштата е потврдена
+acct_email_unverified	Е-поштата уште не е потврдена — проверете го приемното сандаче
+acct_signed_in_phone	Најавени со телефон
+acct_none_listed	Засега ништо
+acct_signed_in_status	Се најавивте.
+acct_created	Профилот е создаден. Проверете ја е-поштата за да го потврдите кога ќе можете.
+acct_reset_sent	Ако постои профил за таа е-пошта, врската за ресетирање е на пат. Проверете го приемното сандаче.
+acct_another_method	друг начин
+acct_exists_via	Профил за {email} веќе постои преку {method}. Прво најавете се на тој начин, а потоа поврзете го овој давател на страницата на профилот.
+acct_enter_current_pw	Внесете ја тековната лозинка.
+acct_relogin_retry	Одјавете се и најавете се повторно, а потоа обидете се пак.
+acct_pw_mismatch	Новата лозинка и потврдата не се совпаѓаат.
+acct_pw_updated	Лозинката е ажурирана.
+acct_enter_email_pw	Внесете е-пошта за најава со лозинка.
+acct_pw_added	Лозинката е додадена. Сега можете да се најавувате и со е-пошта.
+acct_method_linked	Начинот на најава е поврзан.
+acct_phone_linked	Телефонот е поврзан со овој профил.
+acct_verify_sent	Е-пораката за потврда е испратена — проверете го приемното сандаче.
+shop_pricing_soon	Цените наскоро
+shop_request_quote	Побарај понуда
+shop_add_to_cart	Додај во кошничка
+shop_notify_later	Извести ме подоцна
+shop_included	Вклучено
+shop_in_cart	{plan} е во вашата кошничка.
+shop_remove	Отстрани
+shop_cart_is_empty	Кошничката е празна.
+shop_prices_unpublished	Цените за самостојно купување на овој производ уште не се објавени. Побарајте прилагодена понуда или проверете подоцна.
+shop_cart_cleared	Кошничката е испразнета.
+plan_free_title	Бесплатно засекогаш
+plan_free_blurb	Целиот локален производ на вашите уреди. Без надомест за облак.
+plan_steady_blurb	Активен облак · 10 GB · помала пропусност
+plan_swift_blurb	Активен облак · 25 GB · средна пропусност
+plan_priority_blurb	Активен облак · 50 GB · највисока стандардна пропусност
+plan_custom_title	Прилагоден
+plan_custom_blurb	Договорена квота и пропусност. Понудата може да биде под Steady или над Priority.
+boot_aria	Вчитување на Moklanjo
+boot_line_desk	Примете. Означете. Предајте. Следете. Пресметајте.
+boot_line_offline	Еден курирски шалтер, со интернет или без него
+boot_line_books	Страни, книги, плаќање при достава, налепници и следење
+boot_loading	Вчитување…
+boot_loading_percent	Вчитување {percent} %
+boot_starting	Стартување…
+boot_slow	При бавна врска вчитувањето може да трае малку подолго.
+boot_failed_network	Страницата не можеше да се вчита. Проверете ја врската.
+boot_failed_status	Страницата не можеше да се вчита ({status}).
+boot_failed_start	Страницата не можеше да се стартува.
+boot_no_webgl	Оваа страница бара WebGL, кој е исклучен во овој прелистувач.
+boot_reload	Вчитај повторно
+lang_search_placeholder	Пребарувајте меѓу {n} јазици…
+lang_search_label	Пребарување на јазици
+lang_no_match	Нема совпаѓања

@@ -1,0 +1,271 @@
+# Punjabi — ਪੰਜਾਬੀ (pa). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	ਮਿਸਾਲ
+length	ਲੰਬਾਈ
+download_free	ਮੁਫ਼ਤ ਡਾਊਨਲੋਡ ਕਰੋ
+whatsapp_for_a_demo	ਡੈਮੋ ਲਈ WhatsApp ਕਰੋ
+free_on_android_windows_and	Android, Windows ਅਤੇ Linux ਉੱਤੇ ਮੁਫ਼ਤ।
+courier_operating_system	ਕੋਰੀਅਰ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ
+parcel_journey	ਪਾਰਸਲ ਦਾ ਸਫ਼ਰ
+walk_in	ਵਾਕ-ਇਨ
+weigh	ਤੋਲ
+price	ਦਰ
+label	ਲੇਬਲ
+hand_over	ਸੌਂਪੋ
+track	ਟਰੈਕ
+offline	ਆਫ਼ਲਾਈਨ
+start	ਸ਼ੁਰੂ ਕਰੋ
+moklanjo_courier_operating_system	MOKLANJO · ਕੋਰੀਅਰ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ
+book_move_and_settle_every	ਹਰ ਪਾਰਸਲ ਬੁੱਕ ਕਰੋ, ਭੇਜੋ ਅਤੇ ਹਿਸਾਬ ਨਿਬੇੜੋ — ਤੁਹਾਡੇ ਆਪਣੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਇੱਕ ਕੋਰੀਅਰ OS।
+parties_books_cod_labels_awb	ਪਾਰਟੀਆਂ, ਵਹੀ-ਖਾਤੇ, COD, ਲੇਬਲ, AWB ਪੂਲ, ਟਰੈਕਿੰਗ, ਰਾਈਡਰ ਅਤੇ ਬਿਲਿੰਗ — ਕਾਊਂਟਰ ਤੋਂ ਹਿਸਾਬ ਨਿਬੜਨ ਤੱਕ ਪੂਰਾ ਚੱਕਰ, ਇੰਟਰਨੈੱਟ ਹੋਵੇ ਜਾਂ ਨਾ ਹੋਵੇ। ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਮੁਫ਼ਤ।
+the_walk_in_loop	ਵਾਕ-ਇਨ ਦਾ ਚੱਕਰ
+actual_and_volumetric_side_by	ਅਸਲ ਅਤੇ ਵੌਲਿਊਮੈਟ੍ਰਿਕ, ਨਾਲ-ਨਾਲ।
+charge	ਖਰਚਾ
+your_rate_card_cash_or	ਤੁਹਾਡਾ ਰੇਟ ਕਾਰਡ, ਨਕਦ ਜਾਂ ਖਾਤਾ।
+next_booking	ਅਗਲੀ ਬੁਕਿੰਗ
+one_tap_clears_the_counter	ਇੱਕ ਟੈਪ ਨਾਲ ਕਾਊਂਟਰ ਅਗਲੇ ਵਾਕ-ਇਨ ਲਈ ਖਾਲੀ।
+scroll_the_parcel_journey_rail	ਸਕ੍ਰੋਲ ਕਰੋ — ਉੱਪਰ ਪਾਰਸਲ ਦੇ ਸਫ਼ਰ ਦੀ ਪੱਟੀ ਦੱਸਦੀ ਹੈ ਕਿ ਤੁਸੀਂ ਕਹਾਣੀ ਵਿੱਚ ਕਿੱਥੇ ਹੋ।
+n_2_weigh_it_right	2 · ਸਹੀ ਤੋਲੋ
+actual_or_volumetric_whichever_is	ਅਸਲ ਜਾਂ ਵੌਲਿਊਮੈਟ੍ਰਿਕ — ਜੋ ਵੱਧ ਹੋਵੇ, ਤੁਹਾਡੇ ਤਰੀਕੇ ਨਾਲ ਰਾਊਂਡ ਕੀਤਾ।
+try_a_box	ਇੱਕ ਡੱਬਾ ਅਜ਼ਮਾਓ
+domestic	ਘਰੇਲੂ
+international	ਅੰਤਰਰਾਸ਼ਟਰੀ
+breadth	ਚੌੜਾਈ
+height	ਉਚਾਈ
+weight_on_the_scale	ਤੱਕੜੀ ਉੱਤੇ ਵਜ਼ਨ
+chargeable_weight	ਖਰਚੇ ਯੋਗ ਵਜ਼ਨ
+the_box_s_size_sets	ਡੱਬੇ ਦਾ ਆਕਾਰ ਖਰਚਾ ਤੈਅ ਕਰਦਾ ਹੈ।
+higher_of_the_two_rounded	ਦੋਵਾਂ ਵਿੱਚੋਂ ਵੱਧ, ਅਗਲੇ 0.5 kg ਤੱਕ ਉੱਪਰ ਰਾਊਂਡ ਕੀਤਾ।
+in_the_app_the_divisor	ਐਪ ਵਿੱਚ ਭਾਜਕ, ਰਾਊਂਡਿੰਗ ਦਾ ਕਦਮ ਅਤੇ ਤੁਹਾਡੀਆਂ ਇਕਾਈਆਂ (cm ਜਾਂ ਇੰਚ, kg ਜਾਂ lb) ਦੁਕਾਨ ਆਪ ਤੈਅ ਕਰਦੀ ਹੈ। “ਅੰਤਰਰਾਸ਼ਟਰੀ” ਚਿੱਪ ਸੈਟਿੰਗਾਂ ਨੂੰ ਛੂਹੇ ਬਿਨਾਂ ਇੱਕ ਬੁਕਿੰਗ ਲਈ ÷6000 ਕਰ ਦਿੰਦੀ ਹੈ।
+n_3_price_it	3 · ਦਰ ਤੈਅ ਕਰੋ
+your_rate_cards_your_party	ਤੁਹਾਡੇ ਰੇਟ ਕਾਰਡ, ਤੁਹਾਡੀਆਂ ਪਾਰਟੀ ਦਰਾਂ — ਅਤੇ ਹਰ ਡਾਕੇਟ ਉੱਤੇ ਤੁਹਾਡਾ ਮਾਰਜਿਨ।
+rate_card	ਰੇਟ ਕਾਰਡ
+zone_service	ਜ਼ੋਨ · ਸੇਵਾ
+first_0_5_kg	ਪਹਿਲੇ 0.5 kg
+each_0_5_kg	ਹਰ 0.5 kg
+local_surface	ਲੋਕਲ · ਸਰਫ਼ੇਸ
+within_state_express	ਰਾਜ ਦੇ ਅੰਦਰ · ਐਕਸਪ੍ਰੈੱਸ
+metro_air	ਮੈਟਰੋ · ਏਅਰ
+zone_service_weight_slab	ਜ਼ੋਨ × ਸੇਵਾ × ਵਜ਼ਨ ਸਲੈਬ
+first_slab_and_each_extra	ਪਹਿਲੀ ਸਲੈਬ ਅਤੇ ਹਰ ਵਾਧੂ ਸਲੈਬ, ਹਰ ਜ਼ੋਨ ਅਤੇ ਸੇਵਾ ਅਨੁਸਾਰ।
+a_consignor_s_own_card	ਭੇਜਣ ਵਾਲੇ ਦਾ ਆਪਣਾ ਕਾਰਡ
+regular_senders_get_their_rates	ਨਿਯਮਤ ਭੇਜਣ ਵਾਲਿਆਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੀਆਂ ਦਰਾਂ ਮਿਲਦੀਆਂ ਹਨ; ਬਾਕੀ ਸਭ ਲਈ ਡਿਫ਼ਾਲਟ ਕਾਰਡ।
+margin_at_the_desk	ਡੈਸਕ ਉੱਤੇ ਹੀ ਮਾਰਜਿਨ
+your_sell_price_against_the	ਹਰ ਡਾਕੇਟ ਉੱਤੇ ਤੁਹਾਡੀ ਵਿਕਰੀ ਦਰ ਬਨਾਮ ਕੈਰੀਅਰ ਦੀ ਦਰ।
+n_4_label_it	4 · ਲੇਬਲ ਲਾਓ
+awb_from_your_own_number	ਤੁਹਾਡੇ ਆਪਣੇ ਨੰਬਰ ਪੂਲਾਂ ਤੋਂ AWB। ਲੇਬਲ, ਸਕੈਨ, ਲੱਭੋ।
+number_pools_per_carrier	ਹਰ ਕੈਰੀਅਰ ਦੇ ਨੰਬਰ ਪੂਲ
+enter_each_carrier_s_start	ਹਰ ਕੈਰੀਅਰ ਦੀ ਸ਼ੁਰੂ–ਅੰਤ ਲੜੀ ਇੱਕ ਵਾਰ ਪਾਓ; ਹਰ ਬੁਕਿੰਗ ਅਗਲਾ ਨੰਬਰ ਲੈਂਦੀ ਹੈ।
+code_128_labels	Code 128 ਲੇਬਲ
+the_awb_goes_on_the	AWB ਡੱਬੇ ਉੱਤੇ ਬਾਰਕੋਡ ਅਤੇ ਸਾਦੇ ਅੰਕਾਂ ਵਿੱਚ ਲੱਗਦਾ ਹੈ।
+scan_to_find	ਸਕੈਨ ਕਰਕੇ ਲੱਭੋ
+scan_a_label_to_open	ਲੇਬਲ ਸਕੈਨ ਕਰੋ — ਉਸ ਦਾ ਡਾਕੇਟ ਖੁੱਲ੍ਹਦਾ ਹੈ ਅਤੇ ਉੱਥੋਂ ਹੀ ਕਾਰਵਾਈ ਕਰੋ।
+n_5_hand_over	5 · ਸੌਂਪੋ
+hand_it_to_a_carrier	ਕੈਰੀਅਰ ਨੂੰ ਸੌਂਪੋ, ਜਾਂ ਆਪਣਾ ਰਾਈਡਰ ਭੇਜੋ। ਇੱਕੋ ਸਿਸਟਮ।
+into_a_carrier_bag	ਕੈਰੀਅਰ ਬੈਗ ਵਿੱਚ
+the_manifest_holds_exactly_the	ਮੈਨੀਫ਼ੈਸਟ ਵਿੱਚ ਠੀਕ ਉਹੀ ਪਾਰਸਲ ਹੁੰਦੇ ਹਨ ਜੋ ਤੁਸੀਂ ਚੁਣੇ — ਸਾਰੇ ਜਾਂ ਕੋਈ ਨਹੀਂ। ਕਿਸੇ ਹੋਰ ਕੈਰੀਅਰ ਨਾਲ ਬੁੱਕ ਹੋਇਆ ਪਾਰਸਲ ਇਸ ਬੈਗ ਵਿੱਚ ਨਹੀਂ ਜਾ ਸਕਦਾ।
+onto_your_own_rider_s	ਆਪਣੇ ਰਾਈਡਰ ਦੇ ਗੇੜੇ ਉੱਤੇ
+pick_the_parcels_print_the	ਪਾਰਸਲ ਚੁਣੋ, ਰਨ ਸ਼ੀਟ ਛਾਪੋ, ਅਤੇ ਰਾਈਡਰ ਉਸੇ ਐਪ ਵਿੱਚ ਰਾਈਡਰ ਮੋਡ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਹੈ — ਡਿਲਿਵਰੀ ਦੇ ਸਬੂਤ ਸਮੇਤ।
+n_6_track_and_prove	6 · ਟਰੈਕ ਕਰੋ ਅਤੇ ਸਾਬਤ ਕਰੋ
+every_move_recorded_and_only	ਹਰ ਕਦਮ ਦਰਜ — ਅਤੇ ਸਿਰਫ਼ ਉਹੀ ਕਦਮ ਜੋ ਸਮਝ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।
+booked	ਬੁੱਕ ਹੋਇਆ
+with_carrier	ਕੈਰੀਅਰ ਕੋਲ
+out_for_delivery	ਡਿਲਿਵਰੀ ਲਈ ਬਾਹਰ
+delivered	ਪਹੁੰਚਾ ਦਿੱਤਾ
+booked_with_carrier_out_for	ਬੁੱਕ ਹੋਇਆ → ਕੈਰੀਅਰ ਕੋਲ → ਡਿਲਿਵਰੀ ਲਈ ਬਾਹਰ → ਪਹੁੰਚਾ ਦਿੱਤਾ
+failed	ਅਸਫਲ
+reason_out_again_or_return	→ ਕਾਰਨ → ਫਿਰ ਬਾਹਰ, ਜਾਂ ਭੇਜਣ ਵਾਲੇ ਨੂੰ ਵਾਪਸ।
+impossible_moves_refused	ਅਸੰਭਵ ਕਦਮ ਰੋਕੇ ਜਾਂਦੇ ਹਨ
+delivered_returned_and_cancelled	ਪਹੁੰਚਾ ਦਿੱਤਾ, ਵਾਪਸ ਹੋਇਆ ਅਤੇ ਰੱਦ — ਇਹ ਅੰਤਿਮ ਹਨ।
+proof_of_delivery	ਡਿਲਿਵਰੀ ਦਾ ਸਬੂਤ
+a_photo_and_the_receiver	ਡਾਕੇਟ ਉੱਤੇ ਇੱਕ ਫ਼ੋਟੋ ਅਤੇ ਲੈਣ ਵਾਲੇ ਦੇ ਦਸਤਖ਼ਤ।
+failed_deliveries	ਅਸਫਲ ਡਿਲਿਵਰੀਆਂ
+reasons_attempts_out_again_or	ਕਾਰਨ, ਕੋਸ਼ਿਸ਼ਾਂ, ਫਿਰ ਬਾਹਰ, ਜਾਂ ਭੇਜਣ ਵਾਲੇ ਨੂੰ ਵਾਪਸ।
+n_7_money_comes_home	7 · ਪੈਸਾ ਘਰ ਆਉਂਦਾ ਹੈ
+cod_you_can_see_expected	ਦਿਸਣ ਵਾਲਾ COD: ਉਮੀਦ, ਜਮ੍ਹਾਂ, ਹਰ ਭੇਜਣ ਵਾਲੇ ਦਾ ਬਕਾਇਆ।
+rider_cash_end_of_run	ਗੇੜੇ ਦੇ ਅਖੀਰ ਵਿੱਚ ਰਾਈਡਰ ਦੀ ਨਕਦੀ
+rider	ਰਾਈਡਰ
+expected	ਉਮੀਦ
+handed_in	ਜਮ੍ਹਾਂ ਕੀਤਾ
+a_14_drops	A · 14 ਡਿਲਿਵਰੀਆਂ
+b_9_drops	B · 9 ਡਿਲਿਵਰੀਆਂ
+short_200_on_rider_b	ਰਾਈਡਰ B ਉੱਤੇ ₹ 200 ਘੱਟ — ਨਾਂ ਨਾਲ ਦਰਜ, ਕਿਸੇ ਜੋੜ ਵਿੱਚ ਗੁਆਚਿਆ ਨਹੀਂ।
+cod_register	COD ਰਜਿਸਟਰ
+collected_against_paid_out_per	ਵਸੂਲੀ ਬਨਾਮ ਭੁਗਤਾਨ, ਹਰ ਭੇਜਣ ਵਾਲੇ ਅਨੁਸਾਰ, ਰਕਮ-ਭੇਜ ਬੈਚਾਂ ਸਮੇਤ।
+rider_settlement	ਰਾਈਡਰ ਦਾ ਹਿਸਾਬ
+expected_against_handed_in_and	ਉਮੀਦ ਬਨਾਮ ਜਮ੍ਹਾਂ, ਅਤੇ ਕਮਿਸ਼ਨ ਦੀ ਪਰਚੀ।
+books_that_close	ਪੂਰੇ ਮਿਲਣ ਵਾਲੇ ਵਹੀ-ਖਾਤੇ
+day_book_month_bill_per	ਰੋਜ਼ ਬਹੀ, ਹਰ ਖਾਤੇ ਦਾ ਮਹੀਨਾਵਾਰ ਬਿੱਲ, ਅਤੇ ਤੁਹਾਡੇ ਅਕਾਊਂਟੈਂਟ ਲਈ GST ਸਾਰ CSV।
+n_8_internet_down	8 · ਇੰਟਰਨੈੱਟ ਬੰਦ?
+keep_booking	ਬੁਕਿੰਗ ਜਾਰੀ ਰੱਖੋ।
+booking_labels_scanning_cod_and	ਬੁਕਿੰਗ, ਲੇਬਲ, ਸਕੈਨਿੰਗ, COD ਅਤੇ ਵਹੀ-ਖਾਤੇ ਸਭ ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਚੱਲਦੇ ਹਨ। ਇੰਟਰਨੈੱਟ ਚਲਾ ਜਾਵੇ ਤਾਂ ਕਾਊਂਟਰ ਉੱਤੇ ਕੁਝ ਵੀ ਉਸ ਦੀ ਉਡੀਕ ਨਹੀਂ ਕਰਦਾ।
+office_router_no_internet	ਦਫ਼ਤਰ ਦਾ ਰਾਊਟਰ: ਇੰਟਰਨੈੱਟ ਨਹੀਂ
+desk_still_booking	ਡੈਸਕ: ਬੁਕਿੰਗ ਜਾਰੀ
+second_counter_and_rider_phone	ਦੂਜਾ ਕਾਊਂਟਰ ਅਤੇ ਰਾਈਡਰ ਦਾ ਫ਼ੋਨ: ਦਫ਼ਤਰ ਦੇ Wi-Fi ਨਾਲ ਜੁੜੇ
+free_forever_on_your_devices	ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਸਦਾ ਲਈ ਮੁਫ਼ਤ
+nothing_per_rider_user_or	ਰਾਈਡਰ, ਯੂਜ਼ਰ ਜਾਂ ਪਾਰਸਲ ਉੱਤੇ ਕੁਝ ਨਹੀਂ। ਵਿਕਲਪਿਕ Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/ਸਾਲ, ਟੈਕਸ ਤੋਂ ਬਿਨਾਂ — /shop।
+n_9_start	9 · ਸ਼ੁਰੂ ਕਰੋ
+one_courier_os_your_parcels	ਇੱਕ ਕੋਰੀਅਰ OS। ਤੁਹਾਡੇ ਪਾਰਸਲ। ਤੁਹਾਡੇ ਵਹੀ-ਖਾਤੇ।
+moklanjo_is_a_complete_courier	Moklanjo, Kumkaj ਅਧੀਨ ਇੱਕ ਪੂਰਾ ਕੋਰੀਅਰ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਹੈ — Android, Windows ਅਤੇ Linux ਉੱਤੇ। ਰਾਈਡਰ ਉਹੀ ਐਪ ਰਾਈਡਰ ਮੋਡ ਵਿੱਚ ਵਰਤਦੇ ਹਨ।
+trademark	ਟ੍ਰੇਡਮਾਰਕ
+memon_for_find_it_pronounced	ਮੇਮਨ ਬੋਲੀ ਵਿੱਚ “ਲੱਭੋ” · ਉਚਾਰਨ ਗੋ-ਟੀ-ਗੀਨ
+company	ਕੰਪਨੀ
+brand	ਬ੍ਰਾਂਡ
+concrete_business_operating_system	ਠੋਸ ਕਾਰੋਬਾਰੀ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਐਪਾਂ
+product	ਉਤਪਾਦ
+courier_operating_system_under	Kumkaj ਅਧੀਨ ਕੋਰੀਅਰ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ
+privacy	ਪਰਦੇਦਾਰੀ
+terms	ਸ਼ਰਤਾਂ
+cancellation	ਰੱਦ ਕਰਨ ਦੀ ਨੀਤੀ
+cloud_shop	ਕਲਾਊਡ ਸ਼ਾਪ
+account	ਖਾਤਾ
+weigh_it_right	ਸਹੀ ਤੋਲੋ
+price_it	ਦਰ ਤੈਅ ਕਰੋ
+label_it	ਲੇਬਲ ਲਾਓ
+track_and_prove	ਟਰੈਕ ਕਰੋ ਅਤੇ ਸਾਬਤ ਕਰੋ
+money_comes_home	ਪੈਸਾ ਘਰ ਆਉਂਦਾ ਹੈ
+internet_down	ਇੰਟਰਨੈੱਟ ਬੰਦ
+bead_hand	ਸੌਂਪੋ
+bead_offline_short	ਆਫ਼ਲਾਈਨ
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	ਤੱਕੜੀ ਉੱਤੇ: {kg} kg
+weight_scale_wins	ਤੱਕੜੀ ਦਾ ਵਜ਼ਨ ਖਰਚਾ ਤੈਅ ਕਰਦਾ ਹੈ।
+cta_installers_note	ਹਰ ਇੰਸਟਾਲਰ ਸਾਫ਼ ਮਸ਼ੀਨ ਉੱਤੇ ਇੰਸਟਾਲ ਦੀ ਜਾਂਚ ਪਾਸ ਕਰਦੇ ਹੀ ਇੱਥੇ ਆਵੇਗਾ। ਉਦੋਂ ਤੱਕ WhatsApp ਉੱਤੇ ਡੈਮੋ ਮੰਗੋ।
+cta_whatsapp_soon	WhatsApp ਡੈਮੋ ਲਾਈਨ ਜਲਦੀ ਖੁੱਲ੍ਹੇਗੀ। ਤੁਹਾਡਾ ਸੁਨੇਹਾ ਇਹ ਹੋਵੇਗਾ: “{message}”।
+acct_page_title	ਖਾਤਾ — Moklanjo
+acct_lede	ਸਾਈਟ ਅਤੇ ਐਪਾਂ ਲਈ ਇੱਕੋ ਖਾਤਾ — ਨਵੇਂ ਹੋਵੋ ਜਾਂ ਵਾਪਸ ਆਏ, ਫ਼ਾਰਮ ਉਹੀ।
+acct_email	ਈਮੇਲ
+acct_name_optional	ਨਾਂ (ਵਿਕਲਪਿਕ)
+acct_password	ਪਾਸਵਰਡ
+acct_continue	ਅੱਗੇ ਵਧੋ
+acct_forgot	ਪਾਸਵਰਡ ਭੁੱਲ ਗਏ?
+acct_reset_hint	ਅਸੀਂ ਰੀਸੈੱਟ ਲਿੰਕ ਈਮੇਲ ਕਰਾਂਗੇ। ਉਹੀ ਪਤਾ ਵਰਤੋ ਜਿਸ ਨਾਲ ਤੁਸੀਂ ਸਾਈਨ ਅੱਪ ਕੀਤਾ ਸੀ।
+acct_send_reset	ਰੀਸੈੱਟ ਲਿੰਕ ਭੇਜੋ
+acct_cancel	ਰੱਦ
+acct_or_continue	ਜਾਂ ਇਸ ਨਾਲ ਅੱਗੇ ਵਧੋ
+acct_phone	ਫ਼ੋਨ
+acct_mobile	ਮੋਬਾਈਲ ਨੰਬਰ
+acct_send_sms	SMS ਕੋਡ ਭੇਜੋ
+acct_sms_code	SMS ਕੋਡ
+acct_sms_expired	SMS ਸੈਸ਼ਨ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ — ਨਵਾਂ ਕੋਡ ਮੰਗੋ।
+acct_auth_timeout	ਸਾਈਨ-ਇਨ ਸੇਵਾਵਾਂ ਨਾਲ ਸੰਪਰਕ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਆਪਣਾ ਇੰਟਰਨੈੱਟ ਜਾਂਚੋ ਅਤੇ ਪੰਨਾ ਤਾਜ਼ਾ ਕਰੋ।
+acct_confirm_code	ਕੋਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ
+acct_signed_in	ਸਾਈਨ ਇਨ ਹੈ
+acct_signed_in_as	ਸਾਈਨ ਇਨ ਕੀਤਾ ਖਾਤਾ
+acct_status	ਸਥਿਤੀ
+acct_sign_in_methods	ਸਾਈਨ-ਇਨ ਦੇ ਤਰੀਕੇ
+acct_cloud_username	ਕਲਾਊਡ ਯੂਜ਼ਰਨੇਮ
+acct_plan	ਪਲਾਨ
+acct_resend_verify	ਪੁਸ਼ਟੀ ਈਮੇਲ ਦੁਬਾਰਾ ਭੇਜੋ
+acct_sign_out	ਸਾਈਨ ਆਊਟ
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	ਮੌਜੂਦਾ ਪਾਸਵਰਡ
+acct_email_for_password	ਪਾਸਵਰਡ ਸਾਈਨ-ਇਨ ਲਈ ਈਮੇਲ
+acct_new_password	ਨਵਾਂ ਪਾਸਵਰਡ
+acct_confirm_new_password	ਨਵੇਂ ਪਾਸਵਰਡ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ
+acct_add_way	ਸਾਈਨ ਇਨ ਦਾ ਇੱਕ ਹੋਰ ਤਰੀਕਾ ਜੋੜੋ
+acct_link_hint	ਤਰੀਕਿਆਂ ਨੂੰ ਇੱਕੋ ਖਾਤੇ ਨਾਲ ਜੋੜੋ, ਤਾਂ ਜੋ ਇੱਕ ਨਾ ਚੱਲੇ ਤਾਂ ਵੀ ਪਹੁੰਚ ਵਾਪਸ ਮਿਲ ਸਕੇ।
+acct_link_google	Google ਜੋੜੋ
+acct_link_microsoft	Microsoft ਜੋੜੋ
+acct_link_github	GitHub ਜੋੜੋ
+acct_link_phone	ਫ਼ੋਨ ਜੋੜੋ
+acct_send_sms_link	ਜੋੜਨ ਲਈ SMS ਭੇਜੋ
+acct_confirm_link_phone	ਪੁਸ਼ਟੀ ਕਰਕੇ ਫ਼ੋਨ ਜੋੜੋ
+shop_page_title	ਸ਼ਾਪ — Moklanjo
+shop_lede	ਸਾਲਾਨਾ ਕਲਾਊਡ ਪਲਾਨ — ਟੈਕਸ ਚੈੱਕਆਊਟ ਵੇਲੇ ਜੁੜਦਾ ਹੈ। ਤੁਹਾਡੇ ਆਪਣੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਪੂਰੀ Moklanjo ਐਪ ਸਦਾ ਲਈ ਮੁਫ਼ਤ, ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰਾਂ ਦੇ।
+shop_cart	ਕਾਰਟ
+shop_cart_empty_hint	ਤੁਹਾਡਾ ਕਾਰਟ ਖਾਲੀ ਹੈ। Steady, Swift ਜਾਂ Priority ਜੋੜੋ।
+shop_checkout	ਚੈੱਕਆਊਟ
+shop_clear	ਸਾਫ਼ ਕਰੋ
+shop_checkout_hint	ਚੈੱਕਆਊਟ ਤੁਹਾਨੂੰ ਖਾਤੇ ਉੱਤੇ ਸਾਈਨ ਇਨ ਕਰਾਉਂਦਾ ਹੈ, ਫਿਰ ਭੁਗਤਾਨ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ।
+acct_billing_hint	ਸਾਲਾਨਾ ਪਲਾਨ — ਚੈੱਕਆਊਟ ਵੇਲੇ ਗੇਟਵੇ ਟੈਕਸ ਜੋੜਦਾ ਹੈ। ਲੋਕਲ ਵਰਤੋਂ ਸਦਾ ਲਈ ਮੁਫ਼ਤ। ਕਸਟਮ ਦਾ ਕੋਟੇਸ਼ਨ ਮਿਲਦਾ ਹੈ (Steady ਤੋਂ ਘੱਟ ਜਾਂ Priority ਤੋਂ ਵੱਧ ਹੋ ਸਕਦਾ ਹੈ)।
+shop_cloud_plans	ਕਲਾਊਡ ਪਲਾਨ
+acct_federated	ਫ਼ੈਡਰੇਟਿਡ ਸਾਈਨ-ਇਨ
+acct_err_invalid_email	ਸਹੀ ਈਮੇਲ ਪਤਾ ਪਾਓ।
+acct_err_weak_password	ਘੱਟੋ-ਘੱਟ 6 ਅੱਖਰਾਂ ਵਾਲਾ ਪਾਸਵਰਡ ਵਰਤੋ।
+acct_err_wrong_password	ਪਾਸਵਰਡ ਗਲਤ ਹੈ।
+acct_err_invalid_credential	ਈਮੇਲ ਜਾਂ ਪਾਸਵਰਡ ਗਲਤ ਹੈ।
+acct_err_popup_closed	ਸਾਈਨ-ਇਨ ਵਿੰਡੋ ਬੰਦ ਹੋ ਗਈ।
+acct_err_popup_cancelled	ਸਾਈਨ-ਇਨ ਰੱਦ ਹੋ ਗਿਆ।
+acct_err_unauthorized_domain	ਇਹ ਡੋਮੇਨ Firebase Auth ਲਈ ਅਧਿਕਾਰਤ ਨਹੀਂ ਹੈ।
+acct_err_method_disabled	ਸਾਈਨ-ਇਨ ਦਾ ਇਹ ਤਰੀਕਾ ਅਜੇ ਚਾਲੂ ਨਹੀਂ।
+acct_err_too_many	ਬਹੁਤ ਜ਼ਿਆਦਾ ਕੋਸ਼ਿਸ਼ਾਂ। ਬਾਅਦ ਵਿੱਚ ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।
+acct_err_phone_format	ਦੇਸ਼ ਕੋਡ ਸਮੇਤ ਪੂਰਾ ਫ਼ੋਨ ਨੰਬਰ ਪਾਓ (ਜਿਵੇਂ +91…)।
+acct_err_sms_code	ਇਹ SMS ਕੋਡ ਗਲਤ ਹੈ ਜਾਂ ਮਿਆਦ ਪੁੱਗ ਗਈ ਹੈ।
+acct_err_no_account	ਇਸ ਈਮੇਲ ਦਾ ਕੋਈ ਖਾਤਾ ਨਹੀਂ। ਨਵਾਂ ਬਣਾਉਣ ਲਈ ਅੱਗੇ ਵਧੋ, ਜਾਂ ਕੋਈ ਹੋਰ ਤਰੀਕਾ ਵਰਤੋ।
+acct_err_recent_login	ਸੁਰੱਖਿਆ ਲਈ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਇਹ ਤਬਦੀਲੀ ਦੁਬਾਰਾ ਕਰੋ।
+acct_err_credential_in_use	ਸਾਈਨ-ਇਨ ਦਾ ਇਹ ਤਰੀਕਾ ਪਹਿਲਾਂ ਹੀ ਕਿਸੇ ਹੋਰ ਖਾਤੇ ਵਿੱਚ ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ।
+acct_err_email_in_use	ਇਹ ਈਮੇਲ ਪਹਿਲਾਂ ਹੀ ਕਿਸੇ ਹੋਰ ਖਾਤੇ ਵਿੱਚ ਵਰਤੀ ਜਾ ਰਹੀ ਹੈ।
+acct_err_already_linked	ਇਹ ਤਰੀਕਾ ਪਹਿਲਾਂ ਹੀ ਇਸ ਖਾਤੇ ਨਾਲ ਜੁੜਿਆ ਹੈ।
+acct_err_exists_other_method	ਇਸ ਈਮੇਲ ਨਾਲ ਕਿਸੇ ਹੋਰ ਸਾਈਨ-ਇਨ ਤਰੀਕੇ ਵਾਲਾ ਖਾਤਾ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ। ਪਹਿਲਾਂ ਉਸੇ ਤਰੀਕੇ ਨਾਲ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਆਪਣੇ ਖਾਤੇ ਦੇ ਪੰਨੇ ਤੋਂ ਇਹ ਤਰੀਕਾ ਜੋੜੋ।
+acct_err_generic	ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ।
+acct_method_password	ਈਮੇਲ ਅਤੇ ਪਾਸਵਰਡ
+acct_pw_hint_change	ਆਪਣਾ ਪਾਸਵਰਡ ਬਦਲੋ। ਪੁਸ਼ਟੀ ਮੌਜੂਦਾ ਪਾਸਵਰਡ ਨਾਲ ਹੋਵੇਗੀ।
+acct_pw_hint_add	ਪਾਸਵਰਡ ਜੋੜੋ ਤਾਂ ਜੋ ਤੁਸੀਂ ਈਮੇਲ ਨਾਲ ਵੀ ਸਾਈਨ ਇਨ ਕਰ ਸਕੋ (ਜਦੋਂ ਕੋਈ ਪ੍ਰਦਾਤਾ ਉਪਲਬਧ ਨਾ ਹੋਵੇ ਤਾਂ ਕੰਮ ਆਉਂਦਾ ਹੈ)।
+acct_pw_change	ਪਾਸਵਰਡ ਬਦਲੋ
+acct_pw_add	ਪਾਸਵਰਡ ਜੋੜੋ
+acct_billing_off	ਕਲਾਊਡ API ਉੱਤੇ ਬਿਲਿੰਗ ਅਜੇ ਚਾਲੂ ਨਹੀਂ।
+price_quote	ਕੋਟੇਸ਼ਨ
+price_per_year	₹{amount}/ਸਾਲ, ਟੈਕਸ ਤੋਂ ਬਿਨਾਂ
+acct_pay_received	ਭੁਗਤਾਨ ਮਿਲ ਗਿਆ — ਤੁਹਾਡਾ ਪਲਾਨ ਤਾਜ਼ਾ ਹੋ ਰਿਹਾ ਹੈ…
+acct_pay_declined	ਭੁਗਤਾਨ ਨਾਮਨਜ਼ੂਰ ਹੋਇਆ ਜਾਂ ਅਸਫਲ ਰਿਹਾ
+acct_pay_failed_detail	{detail}। ਤੁਹਾਡਾ ਪਲਾਨ ਨਹੀਂ ਬਦਲਿਆ।
+acct_checkout_closed	ਚੈੱਕਆਊਟ ਬੰਦ ਹੋਇਆ — ਕੋਈ ਭੁਗਤਾਨ ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ। ਤੁਹਾਡਾ ਪਲਾਨ ਉਹੀ ਹੈ।
+acct_checkout_failed	ਚੈੱਕਆਊਟ ਅਸਫਲ
+acct_pay_with	{provider} ਨਾਲ ਭੁਗਤਾਨ ਕਰੋ
+acct_plan_until	{plan} · {date} ਤੱਕ
+acct_unavailable	ਉਪਲਬਧ ਨਹੀਂ
+acct_continue_hint	ਈਮੇਲ, ਕਿਸੇ ਪ੍ਰਦਾਤਾ ਜਾਂ ਫ਼ੋਨ ਨਾਲ ਅੱਗੇ ਵਧੋ।
+acct_signed_in_fallback	(ਸਾਈਨ ਇਨ ਹੈ)
+acct_email_verified	ਈਮੇਲ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ਗਈ
+acct_email_unverified	ਈਮੇਲ ਦੀ ਪੁਸ਼ਟੀ ਅਜੇ ਨਹੀਂ ਹੋਈ — ਆਪਣਾ ਇਨਬੌਕਸ ਵੇਖੋ
+acct_signed_in_phone	ਫ਼ੋਨ ਨਾਲ ਸਾਈਨ ਇਨ ਹੈ
+acct_none_listed	ਅਜੇ ਕੋਈ ਨਹੀਂ
+acct_signed_in_status	ਤੁਸੀਂ ਸਾਈਨ ਇਨ ਹੋ।
+acct_created	ਖਾਤਾ ਬਣ ਗਿਆ। ਸਮਾਂ ਮਿਲਣ ਉੱਤੇ ਪੁਸ਼ਟੀ ਲਈ ਆਪਣੀ ਈਮੇਲ ਵੇਖੋ।
+acct_reset_sent	ਜੇ ਇਸ ਈਮੇਲ ਦਾ ਖਾਤਾ ਹੈ, ਤਾਂ ਰੀਸੈੱਟ ਲਿੰਕ ਭੇਜਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਆਪਣਾ ਇਨਬੌਕਸ ਵੇਖੋ।
+acct_another_method	ਕੋਈ ਹੋਰ ਤਰੀਕਾ
+acct_exists_via	{email} ਦਾ ਖਾਤਾ ਪਹਿਲਾਂ ਹੀ {method} ਰਾਹੀਂ ਮੌਜੂਦ ਹੈ। ਪਹਿਲਾਂ ਉਸੇ ਤਰ੍ਹਾਂ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਆਪਣੇ ਖਾਤੇ ਦੇ ਪੰਨੇ ਤੋਂ ਇਹ ਪ੍ਰਦਾਤਾ ਜੋੜੋ।
+acct_enter_current_pw	ਆਪਣਾ ਮੌਜੂਦਾ ਪਾਸਵਰਡ ਪਾਓ।
+acct_relogin_retry	ਸਾਈਨ ਆਊਟ ਕਰਕੇ ਦੁਬਾਰਾ ਸਾਈਨ ਇਨ ਕਰੋ, ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।
+acct_pw_mismatch	ਨਵਾਂ ਪਾਸਵਰਡ ਅਤੇ ਪੁਸ਼ਟੀ ਮੇਲ ਨਹੀਂ ਖਾਂਦੇ।
+acct_pw_updated	ਪਾਸਵਰਡ ਬਦਲ ਗਿਆ।
+acct_enter_email_pw	ਪਾਸਵਰਡ ਸਾਈਨ-ਇਨ ਲਈ ਇੱਕ ਈਮੇਲ ਪਾਓ।
+acct_pw_added	ਪਾਸਵਰਡ ਜੁੜ ਗਿਆ। ਹੁਣ ਤੁਸੀਂ ਈਮੇਲ ਨਾਲ ਵੀ ਸਾਈਨ ਇਨ ਕਰ ਸਕਦੇ ਹੋ।
+acct_method_linked	ਸਾਈਨ-ਇਨ ਤਰੀਕਾ ਜੁੜ ਗਿਆ।
+acct_phone_linked	ਫ਼ੋਨ ਇਸ ਖਾਤੇ ਨਾਲ ਜੁੜ ਗਿਆ।
+acct_verify_sent	ਪੁਸ਼ਟੀ ਈਮੇਲ ਭੇਜ ਦਿੱਤੀ — ਆਪਣਾ ਇਨਬੌਕਸ ਵੇਖੋ।
+shop_pricing_soon	ਕੀਮਤਾਂ ਜਲਦੀ ਆ ਰਹੀਆਂ ਹਨ
+shop_request_quote	ਕੋਟੇਸ਼ਨ ਮੰਗੋ
+shop_add_to_cart	ਕਾਰਟ ਵਿੱਚ ਜੋੜੋ
+shop_notify_later	ਬਾਅਦ ਵਿੱਚ ਦੱਸਣਾ
+shop_included	ਸ਼ਾਮਲ
+shop_in_cart	{plan} ਤੁਹਾਡੇ ਕਾਰਟ ਵਿੱਚ ਹੈ।
+shop_remove	ਹਟਾਓ
+shop_cart_is_empty	ਕਾਰਟ ਖਾਲੀ ਹੈ।
+shop_prices_unpublished	ਇਸ ਉਤਪਾਦ ਦੀਆਂ ਸੈਲਫ਼-ਸਰਵ ਕੀਮਤਾਂ ਅਜੇ ਪ੍ਰਕਾਸ਼ਿਤ ਨਹੀਂ ਹੋਈਆਂ। ਕਸਟਮ ਕੋਟੇਸ਼ਨ ਮੰਗੋ ਜਾਂ ਬਾਅਦ ਵਿੱਚ ਵੇਖੋ।
+shop_cart_cleared	ਕਾਰਟ ਸਾਫ਼ ਹੋ ਗਿਆ।
+plan_free_title	ਸਦਾ ਲਈ ਮੁਫ਼ਤ
+plan_free_blurb	ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ ਉੱਤੇ ਪੂਰਾ ਲੋਕਲ ਉਤਪਾਦ। ਕਲਾਊਡ ਦੀ ਕੋਈ ਫ਼ੀਸ ਨਹੀਂ।
+plan_steady_blurb	ਲਾਈਵ ਕਲਾਊਡ · 10 GB · ਘੱਟ ਬੈਂਡਵਿਡਥ
+plan_swift_blurb	ਲਾਈਵ ਕਲਾਊਡ · 25 GB · ਦਰਮਿਆਨੀ ਬੈਂਡਵਿਡਥ
+plan_priority_blurb	ਲਾਈਵ ਕਲਾਊਡ · 50 GB · ਸਭ ਤੋਂ ਉੱਚੀ ਮਿਆਰੀ ਬੈਂਡਵਿਡਥ
+plan_custom_title	ਕਸਟਮ
+plan_custom_blurb	ਤੈਅ ਕੋਟਾ ਅਤੇ ਬੈਂਡਵਿਡਥ। ਕੋਟੇਸ਼ਨ Steady ਤੋਂ ਘੱਟ ਜਾਂ Priority ਤੋਂ ਵੱਧ ਹੋ ਸਕਦਾ ਹੈ।
+boot_aria	Moklanjo ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ
+boot_line_desk	ਬੁੱਕ ਕਰੋ। ਲੇਬਲ ਲਾਓ। ਸੌਂਪੋ। ਟਰੈਕ ਕਰੋ। ਹਿਸਾਬ ਨਿਬੇੜੋ।
+boot_line_offline	ਇੱਕ ਕੋਰੀਅਰ ਡੈਸਕ, ਇੰਟਰਨੈੱਟ ਹੋਵੇ ਜਾਂ ਨਾ ਹੋਵੇ
+boot_line_books	ਪਾਰਟੀਆਂ, ਵਹੀ-ਖਾਤੇ, COD, ਲੇਬਲ ਅਤੇ ਟਰੈਕਿੰਗ
+boot_loading	ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…
+boot_loading_percent	ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ {percent}%
+boot_starting	ਸ਼ੁਰੂ ਹੋ ਰਿਹਾ ਹੈ…
+boot_slow	ਹੌਲੀ ਕਨੈਕਸ਼ਨ ਉੱਤੇ ਥੋੜ੍ਹਾ ਵੱਧ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ।
+boot_failed_network	ਇਹ ਪੰਨਾ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਆਪਣਾ ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ।
+boot_failed_status	ਇਹ ਪੰਨਾ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ ({status})।
+boot_failed_start	ਇਹ ਪੰਨਾ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਿਆ।
+boot_no_webgl	ਇਸ ਪੰਨੇ ਨੂੰ WebGL ਦੀ ਲੋੜ ਹੈ, ਪਰ ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਇਹ ਬੰਦ ਹੈ।
+boot_reload	ਮੁੜ-ਲੋਡ ਕਰੋ
+lang_search_placeholder	{n} ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਖੋਜੋ…
+lang_search_label	ਭਾਸ਼ਾਵਾਂ ਖੋਜੋ
+lang_no_match	ਕੁਝ ਨਹੀਂ ਮਿਲਿਆ

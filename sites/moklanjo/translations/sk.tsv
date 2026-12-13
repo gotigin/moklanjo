@@ -1,0 +1,271 @@
+# Slovak — Slovenčina (sk). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Príklad
+length	Dĺžka
+download_free	Stiahnuť zadarmo
+whatsapp_for_a_demo	Demo cez WhatsApp
+free_on_android_windows_and	Zadarmo pre Android, Windows a Linux.
+courier_operating_system	operačný systém pre kuriérov
+parcel_journey	CESTA ZÁSIELKY
+walk_in	Zákazník pri pulte
+weigh	Váženie
+price	Cena
+label	Štítok
+hand_over	Odovzdanie
+track	Sledovanie
+offline	Bez internetu
+start	Začiatok
+moklanjo_courier_operating_system	MOKLANJO · OPERAČNÝ SYSTÉM PRE KURIÉROV
+book_move_and_settle_every	Prijímajte, posielajte a vyúčtujte každú zásielku — jeden kuriérsky systém na vašich vlastných zariadeniach.
+parties_books_cod_labels_awb	Strany, knihy, dobierka, štítky, rady čísel AWB, sledovanie, kuriéri a účtovanie — celý cyklus od pultu po vyúčtovanie, s internetom aj bez. Zadarmo na vašich zariadeniach.
+the_walk_in_loop	CYKLUS PRI PULTE
+actual_and_volumetric_side_by	Skutočná a objemová hmotnosť vedľa seba.
+charge	Poplatok
+your_rate_card_cash_or	Váš cenník, v hotovosti alebo na účet.
+next_booking	Ďalšie podanie
+one_tap_clears_the_counter	Jedno ťuknutie uvoľní pult pre ďalšieho zákazníka.
+scroll_the_parcel_journey_rail	Posúvajte — lišta cesty zásielky hore ukazuje, kde v príbehu ste.
+n_2_weigh_it_right	2 · ODVÁŽTE SPRÁVNE
+actual_or_volumetric_whichever_is	Skutočná alebo objemová — tá vyššia, zaokrúhlená po vašom.
+try_a_box	Vyskúšajte škatuľu
+domestic	Vnútroštátne
+international	Medzinárodné
+breadth	Šírka
+height	Výška
+weight_on_the_scale	Hmotnosť na váhe
+chargeable_weight	ÚČTOVANÁ HMOTNOSŤ
+the_box_s_size_sets	Veľkosť škatule určuje poplatok.
+higher_of_the_two_rounded	Vyššia z oboch, zaokrúhlená nahor na ďalších 0,5 kg.
+in_the_app_the_divisor	V aplikácii si deliteľ, krok zaokrúhlenia a jednotky (cm alebo palce, kg alebo libry) nastavuje prevádzka. Tlačidlo Medzinárodné prepne ÷6000 pre jedno podanie bez zásahu do Nastavení.
+n_3_price_it	3 · OCEŇTE
+your_rate_cards_your_party	Vaše cenníky, ceny pre vaše strany — a vaša marža na každom prepravnom liste.
+rate_card	Cenník
+zone_service	Zóna · služba
+first_0_5_kg	Prvých 0,5 kg
+each_0_5_kg	Každých 0,5 kg
+local_surface	Miestne · Pozemne
+within_state_express	V rámci štátu · Expres
+metro_air	Metropola · Letecky
+zone_service_weight_slab	Zóna × služba × hmotnostné pásmo
+first_slab_and_each_extra	Prvé pásmo a každé ďalšie, podľa zóny a služby.
+a_consignor_s_own_card	Vlastný cenník odosielateľa
+regular_senders_get_their_rates	Stáli odosielatelia majú svoje ceny; predvolený cenník platí pre všetkých ostatných.
+margin_at_the_desk	Marža pri pulte
+your_sell_price_against_the	Vaša predajná cena oproti cene prepravcu, na každom prepravnom liste.
+n_4_label_it	4 · OŠTÍTKUJTE
+awb_from_your_own_number	AWB z vašich vlastných číselných radov. Štítok, sken, vyhľadanie.
+number_pools_per_carrier	Číselné rady pre každého prepravcu
+enter_each_carrier_s_start	Zadajte raz rad od–do pre každého prepravcu; každé podanie vezme ďalšie číslo.
+code_128_labels	Štítky Code 128
+the_awb_goes_on_the	AWB ide na škatuľu ako čiarový kód aj čitateľnými číslicami.
+scan_to_find	Naskenujte a nájdite
+scan_a_label_to_open	Naskenujte štítok, otvorte jeho prepravný list a konajte.
+n_5_hand_over	5 · ODOVZDAJTE
+hand_it_to_a_carrier	Odovzdajte prepravcovi alebo pošlite vlastného kuriéra. Rovnaký systém.
+into_a_carrier_bag	Do vreca prepravcu
+the_manifest_holds_exactly_the	Manifest obsahuje presne tie zásielky, ktoré ste vybrali — všetky, alebo žiadnu. Zásielka podaná u iného prepravcu sa do tohto vreca nedostane.
+onto_your_own_rider_s	Na trasu vlastného kuriéra
+pick_the_parcels_print_the	Vyberte zásielky, vytlačte rozpis trasy a kuriér pracuje v rovnakej aplikácii v režime kuriéra — vrátane dokladu o doručení.
+n_6_track_and_prove	6 · SLEDUJTE A DOLOŽTE
+every_move_recorded_and_only	Každý pohyb zaznamenaný — a len tie, ktoré dávajú zmysel.
+booked	Podané
+with_carrier	U prepravcu
+out_for_delivery	Na ceste k doručeniu
+delivered	Doručené
+booked_with_carrier_out_for	Podané → U prepravcu → Na ceste k doručeniu → Doručené
+failed	Nedoručené
+reason_out_again_or_return	→ dôvod → znova na cestu, alebo vrátenie odosielateľovi.
+impossible_moves_refused	Nemožné pohyby odmietnuté
+delivered_returned_and_cancelled	Doručené, vrátené a zrušené sú konečné stavy.
+proof_of_delivery	Doklad o doručení
+a_photo_and_the_receiver	Fotka a podpis príjemcu na prepravnom liste.
+failed_deliveries	Neúspešné doručenia
+reasons_attempts_out_again_or	Dôvody, pokusy, znova na cestu alebo späť k odosielateľovi.
+n_7_money_comes_home	7 · PENIAZE SA VRACAJÚ DOMOV
+cod_you_can_see_expected	Dobierky na očiach: očakávané, odovzdané, dlžné každému odosielateľovi.
+rider_cash_end_of_run	Hotovosť kuriéra, koniec trasy
+rider	Kuriér
+expected	Očakávané
+handed_in	Odovzdané
+a_14_drops	A · 14 doručení
+b_9_drops	B · 9 doručení
+short_200_on_rider_b	Manko ₹ 200 u kuriéra B — menovite, nie stratené v súčte.
+cod_register	Evidencia dobierok
+collected_against_paid_out_per	Vybrané oproti vyplatenému, podľa odosielateľa, s dávkami prevodov.
+rider_settlement	Vyúčtovanie kuriérov
+expected_against_handed_in_and	Očakávané oproti odovzdanému a doklad o provízii.
+books_that_close	Knihy, ktoré sedia
+day_book_month_bill_per	Denná kniha, mesačná faktúra pre každý účet a súhrn GST v CSV pre vášho účtovníka.
+n_8_internet_down	8 · VYPADOL INTERNET?
+keep_booking	Prijímajte ďalej.
+booking_labels_scanning_cod_and	Podanie, štítky, skenovanie, dobierky aj knihy bežia na vašich zariadeniach. Keď internet vypadne, nič pri pulte naň nečaká.
+office_router_no_internet	Router v kancelárii: bez internetu
+desk_still_booking	Pult: stále prijíma
+second_counter_and_rider_phone	Druhý pult a telefón kuriéra: pripojené cez kancelársku Wi-Fi
+free_forever_on_your_devices	Navždy zadarmo na vašich zariadeniach
+nothing_per_rider_user_or	Nič za kuriéra, používateľa ani zásielku. Voliteľný Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/rok bez dane — /shop.
+n_9_start	9 · ZAČNITE
+one_courier_os_your_parcels	Jeden kuriérsky systém. Vaše zásielky. Vaše knihy.
+moklanjo_is_a_complete_courier	Moklanjo je kompletný operačný systém pre kuriérov od Kumkaj — Android, Windows a Linux. Kuriéri používajú rovnakú aplikáciu v režime kuriéra.
+trademark	OCHRANNÁ ZNÁMKA
+memon_for_find_it_pronounced	V jazyku memon „nájdi to“ · vyslovuje sa go-tee-geen
+company	SPOLOČNOSŤ
+brand	ZNAČKA
+concrete_business_operating_system	Konkrétne aplikácie — operačné systémy pre firmy
+product	PRODUKT
+courier_operating_system_under	Operačný systém pre kuriérov od Kumkaj
+privacy	Súkromie
+terms	Podmienky
+cancellation	Zrušenie
+cloud_shop	Cloudový obchod
+account	Môj účet
+weigh_it_right	Odvážte správne
+price_it	Oceňte
+label_it	Oštítkujte
+track_and_prove	Sledujte a doložte
+money_comes_home	Peniaze sa vracajú domov
+internet_down	Bez internetu
+bead_hand	Odovzdanie
+bead_offline_short	Bez siete
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Na váhe: {kg} kg
+weight_scale_wins	Hmotnosť na váhe určuje poplatok.
+cta_installers_note	Inštalačné balíky sem pridáme, keď každý prejde inštaláciou na čistom počítači. Dovtedy si vypýtajte demo na WhatsAppe.
+cta_whatsapp_soon	Linka pre demo na WhatsAppe sa čoskoro otvorí. Vaša správa bude znieť: „{message}“.
+acct_page_title	Účet — Moklanjo
+acct_lede	Jeden účet pre web aj aplikácie — rovnaký formulár pre nových aj vracajúcich sa.
+acct_email	E-mail
+acct_name_optional	Meno (nepovinné)
+acct_password	Heslo
+acct_continue	Pokračovať
+acct_forgot	Zabudli ste heslo?
+acct_reset_hint	Pošleme vám e-mailom odkaz na obnovenie. Použite rovnakú adresu, s ktorou ste sa registrovali.
+acct_send_reset	Poslať odkaz na obnovenie
+acct_cancel	Zrušiť
+acct_or_continue	alebo pokračovať cez
+acct_phone	Telefón
+acct_mobile	Číslo mobilu
+acct_send_sms	Poslať kód SMS
+acct_sms_code	Kód z SMS
+acct_sms_expired	Relácia SMS vypršala — vyžiadajte si nový kód.
+acct_auth_timeout	Nepodarilo sa spojiť so službami prihlásenia. Skontrolujte pripojenie a obnovte stránku.
+acct_confirm_code	Potvrdiť kód
+acct_signed_in	Prihlásené
+acct_signed_in_as	Prihlásený účet
+acct_status	Stav
+acct_sign_in_methods	Spôsoby prihlásenia
+acct_cloud_username	Používateľské meno v cloude
+acct_plan	Tarifa
+acct_resend_verify	Znova poslať overovací e-mail
+acct_sign_out	Odhlásiť sa
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Súčasné heslo
+acct_email_for_password	E-mail na prihlásenie heslom
+acct_new_password	Nové heslo
+acct_confirm_new_password	Potvrďte nové heslo
+acct_add_way	Pridať ďalší spôsob prihlásenia
+acct_link_hint	Prepojte spôsoby s rovnakým účtom, aby ste mohli obnoviť prístup, keď jeden zlyhá.
+acct_link_google	Prepojiť Google
+acct_link_microsoft	Prepojiť Microsoft
+acct_link_github	Prepojiť GitHub
+acct_link_phone	Prepojiť telefón
+acct_send_sms_link	Poslať SMS na prepojenie
+acct_confirm_link_phone	Potvrdiť a prepojiť telefón
+shop_page_title	Obchod — Moklanjo
+shop_lede	Ročné cloudové tarify — daň sa pripočíta pri platbe. Plná aplikácia Moklanjo na vašich vlastných zariadeniach zostáva navždy zadarmo a bez reklám.
+shop_cart	Košík
+shop_cart_empty_hint	Košík je prázdny. Pridajte Steady, Swift alebo Priority.
+shop_checkout	K pokladni
+shop_clear	Vyprázdniť
+shop_checkout_hint	Pokladňa vás najprv prihlási do účtu a potom spustí platbu.
+acct_billing_hint	Ročné tarify — daň pripočíta platobná brána pri platbe. Miestne používanie zostáva navždy zadarmo. Na mieru je ponuka (môže byť pod Steady aj nad Priority).
+shop_cloud_plans	Cloudové tarify
+acct_federated	Federované prihlásenie
+acct_err_invalid_email	Zadajte platnú e-mailovú adresu.
+acct_err_weak_password	Použite heslo s aspoň 6 znakmi.
+acct_err_wrong_password	Nesprávne heslo.
+acct_err_invalid_credential	Nesprávny e-mail alebo heslo.
+acct_err_popup_closed	Okno prihlásenia bolo zatvorené.
+acct_err_popup_cancelled	Prihlásenie bolo zrušené.
+acct_err_unauthorized_domain	Táto doména nie je pre Firebase Auth autorizovaná.
+acct_err_method_disabled	Tento spôsob prihlásenia zatiaľ nie je zapnutý.
+acct_err_too_many	Príliš veľa pokusov. Skúste to neskôr.
+acct_err_phone_format	Použite celé telefónne číslo s predvoľbou krajiny (napr. +91…).
+acct_err_sms_code	Tento kód z SMS je nesprávny alebo vypršal.
+acct_err_no_account	S týmto e-mailom neexistuje žiadny účet. Pokračujte a vytvorte ho, alebo použite iný spôsob.
+acct_err_recent_login	Z bezpečnostných dôvodov sa znova prihláste a potom zmenu zopakujte.
+acct_err_credential_in_use	Tento spôsob prihlásenia už používa iný účet.
+acct_err_email_in_use	Tento e-mail už používa iný účet.
+acct_err_already_linked	Tento spôsob je už prepojený s týmto účtom.
+acct_err_exists_other_method	S týmto e-mailom už existuje účet s iným spôsobom prihlásenia. Najprv sa prihláste týmto spôsobom, potom tento prepojte na stránke účtu.
+acct_err_generic	Niečo sa pokazilo.
+acct_method_password	E-mail a heslo
+acct_pw_hint_change	Zmeňte heslo. Potvrdíte ho tým súčasným.
+acct_pw_hint_add	Pridajte heslo, aby ste sa mohli prihlasovať aj e-mailom (hodí sa, keď poskytovateľ nie je dostupný).
+acct_pw_change	Zmeniť heslo
+acct_pw_add	Pridať heslo
+acct_billing_off	Účtovanie v cloudovom API zatiaľ nie je zapnuté.
+price_quote	Ponuka
+price_per_year	₹{amount}/rok bez dane
+acct_pay_received	Platba prijatá — obnovujeme vašu tarifu…
+acct_pay_declined	Platba bola zamietnutá alebo zlyhala
+acct_pay_failed_detail	{detail}. Vaša tarifa sa nezmenila.
+acct_checkout_closed	Pokladňa zatvorená — žiadna platba nebola dokončená. Tarifa bez zmeny.
+acct_checkout_failed	Platba zlyhala
+acct_pay_with	Zaplatiť cez {provider}
+acct_plan_until	{plan} · do {date}
+acct_unavailable	Nedostupné
+acct_continue_hint	Pokračujte e-mailom, cez poskytovateľa alebo telefónom.
+acct_signed_in_fallback	(prihlásené)
+acct_email_verified	E-mail overený
+acct_email_unverified	E-mail zatiaľ nie je overený — skontrolujte doručenú poštu
+acct_signed_in_phone	Prihlásené telefónom
+acct_none_listed	Zatiaľ nič
+acct_signed_in_status	Ste prihlásení.
+acct_created	Účet vytvorený. Keď budete môcť, overte ho v e-maile.
+acct_reset_sent	Ak pre tento e-mail účet existuje, odkaz na obnovenie je na ceste. Skontrolujte doručenú poštu.
+acct_another_method	iný spôsob
+acct_exists_via	Účet pre {email} už existuje cez {method}. Najprv sa prihláste týmto spôsobom, potom tohto poskytovateľa prepojte na stránke účtu.
+acct_enter_current_pw	Zadajte súčasné heslo.
+acct_relogin_retry	Odhláste sa a znova prihláste, potom to skúste znova.
+acct_pw_mismatch	Nové heslo a potvrdenie sa nezhodujú.
+acct_pw_updated	Heslo aktualizované.
+acct_enter_email_pw	Zadajte e-mail na prihlasovanie heslom.
+acct_pw_added	Heslo pridané. Teraz sa môžete prihlásiť aj e-mailom.
+acct_method_linked	Spôsob prihlásenia prepojený.
+acct_phone_linked	Telefón prepojený s týmto účtom.
+acct_verify_sent	Overovací e-mail odoslaný — skontrolujte doručenú poštu.
+shop_pricing_soon	Ceny čoskoro
+shop_request_quote	Vyžiadať ponuku
+shop_add_to_cart	Pridať do košíka
+shop_notify_later	Upozorniť neskôr
+shop_included	V cene
+shop_in_cart	{plan} je v košíku.
+shop_remove	Odobrať
+shop_cart_is_empty	Košík je prázdny.
+shop_prices_unpublished	Samoobslužné ceny tohto produktu zatiaľ nie sú zverejnené. Vyžiadajte si ponuku na mieru alebo sa vráťte neskôr.
+shop_cart_cleared	Košík vyprázdnený.
+plan_free_title	Navždy zadarmo
+plan_free_blurb	Plný lokálny produkt na vašich zariadeniach. Žiadny poplatok za cloud.
+plan_steady_blurb	Živý cloud · 10 GB · nižšia priepustnosť
+plan_swift_blurb	Živý cloud · 25 GB · stredná priepustnosť
+plan_priority_blurb	Živý cloud · 50 GB · najvyššia štandardná priepustnosť
+plan_custom_title	Na mieru
+plan_custom_blurb	Dohodnutá kvóta a priepustnosť. Ponuka môže byť pod Steady aj nad Priority.
+boot_aria	Načítava sa Moklanjo
+boot_line_desk	Prijmite. Oštítkujte. Odovzdajte. Sledujte. Vyúčtujte.
+boot_line_offline	Jeden kuriérsky pult, s internetom aj bez
+boot_line_books	Strany, knihy, dobierka, štítky a sledovanie
+boot_loading	Načítava sa…
+boot_loading_percent	Načítava sa {percent} %
+boot_starting	Spúšťa sa…
+boot_slow	Pri pomalom pripojení môže načítanie trvať o niečo dlhšie.
+boot_failed_network	Stránku sa nepodarilo načítať. Skontrolujte pripojenie.
+boot_failed_status	Stránku sa nepodarilo načítať ({status}).
+boot_failed_start	Stránku sa nepodarilo spustiť.
+boot_no_webgl	Táto stránka potrebuje WebGL, ktorý je v tomto prehliadači vypnutý.
+boot_reload	Znova načítať
+lang_search_placeholder	Hľadajte medzi {n} jazykmi…
+lang_search_label	Hľadanie jazykov
+lang_no_match	Nezodpovedá žiadny jazyk

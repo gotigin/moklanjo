@@ -1,0 +1,271 @@
+# Kyrgyz — Кыргызча (ky). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Мисал
+length	Узундугу
+download_free	Акысыз жүктөп алуу
+whatsapp_for_a_demo	Демо үчүн WhatsApp'ка жазыңыз
+free_on_android_windows_and	Android, Windows жана Linux'та акысыз.
+courier_operating_system	курьердик операциялык система
+parcel_journey	ПОСЫЛКАНЫН ЖОЛУ
+walk_in	Келген кардар
+weigh	Таразалоо
+price	Баалоо
+label	Энбелги
+hand_over	Тапшыруу
+track	Көзөмөлдөө
+offline	Офлайн
+start	Баштоо
+moklanjo_courier_operating_system	MOKLANJO · КУРЬЕРДИК ОПЕРАЦИЯЛЫК СИСТЕМА
+book_move_and_settle_every	Ар бир посылканы кабыл алып, жеткирип, эсептешиңиз — өз түзмөктөрүңүздө бир курьердик система.
+parties_books_cod_labels_awb	Тараптар, китептер, накталай төлөм, энбелгилер, AWB номер топтомдору, көзөмөл, курьерлер жана эсеп — кассадан эсептешүүгө чейинки толук цикл, интернет менен да, интернетсиз да. Түзмөктөрүңүздө акысыз.
+the_walk_in_loop	КЕЛГЕН КАРДАР ЦИКЛИ
+actual_and_volumetric_side_by	Чыныгы жана көлөмдүк салмак, катар.
+charge	Акы
+your_rate_card_cash_or	Тариф картаңыз, накталай же эсепке.
+next_booking	Кийинки жөнөтүү
+one_tap_clears_the_counter	Бир басуу кассаны кийинки кардар үчүн бошотот.
+scroll_the_parcel_journey_rail	Сыдырыңыз — жогорудагы посылка жолу тилкеси окуянын кайсы жеринде экениңизди көрсөтөт.
+n_2_weigh_it_right	2 · ТУУРА ТАРАЗАЛАҢЫЗ
+actual_or_volumetric_whichever_is	Чыныгы же көлөмдүк — кайсынысы көп болсо, сиздин ыкмаңыз менен тегеректелет.
+try_a_box	Кутуну сынап көрүңүз
+domestic	Өлкө ичинде
+international	Эл аралык
+breadth	Туурасы
+height	Бийиктиги
+weight_on_the_scale	Таразадагы салмак
+chargeable_weight	АКЫ ЭСЕПТЕЛҮҮЧҮ САЛМАК
+the_box_s_size_sets	Кутунун өлчөмү акыны аныктайт.
+higher_of_the_two_rounded	Экөөнүн чоңу, кийинки 0,5 kg чейин өйдө тегеректелет.
+in_the_app_the_divisor	Тиркемеде бөлгүчтү, тегеректөө кадамын жана бирдиктериңизди (cm же дюйм, kg же фунт) дүкөн өзү белгилейт. Эл аралык баскычы Орнотууларга тийбестен бир жөнөтүү үчүн ÷6000 которот.
+n_3_price_it	3 · БААЛАҢЫЗ
+your_rate_cards_your_party	Тариф карталарыңыз, тараптардын баалары — жана ар бир жүк кагазындагы үстөк пайдаңыз.
+rate_card	Тариф картасы
+zone_service	Аймак · кызмат
+first_0_5_kg	Биринчи 0,5 kg
+each_0_5_kg	Ар бир 0,5 kg
+local_surface	Жергиликтүү · Кургактык
+within_state_express	Облус ичинде · Тездетилген
+metro_air	Мегаполис · Аба
+zone_service_weight_slab	Аймак × кызмат × салмак тепкичи
+first_slab_and_each_extra	Аймак жана кызмат боюнча биринчи тепкич жана ар бир кошумча тепкич.
+a_consignor_s_own_card	Жөнөтүүчүнүн өз картасы
+regular_senders_get_their_rates	Туруктуу жөнөтүүчүлөр өз бааларын алышат; демейки карта калгандардын баарын камтыйт.
+margin_at_the_desk	Кассадагы үстөк
+your_sell_price_against_the	Ар бир жүк кагазында сатуу баасы ташуучунун баасы менен салыштырылат.
+n_4_label_it	4 · ЭНБЕЛГИ ЧАПТАҢЫЗ
+awb_from_your_own_number	Өз номер топтомдоруңуздан AWB. Энбелги, скандоо, табуу.
+number_pools_per_carrier	Ар бир ташуучуга номер топтому
+enter_each_carrier_s_start	Ар бир ташуучунун башталыш–аяк сериясын бир жолу киргизиңиз; ар бир жөнөтүү кийинки номерди алат.
+code_128_labels	Code 128 энбелгилери
+the_awb_goes_on_the	AWB кутуга штрих-код жана жөнөкөй сандар менен басылат.
+scan_to_find	Табуу үчүн скандоо
+scan_a_label_to_open	Энбелгини скандап, анын жүк кагазын ачыңыз жана аракет кылыңыз.
+n_5_hand_over	5 · ТАПШЫРЫҢЫЗ
+hand_it_to_a_carrier	Ташуучуга тапшырыңыз же өз курьериңизди жөнөтүңүз. Ошол эле система.
+into_a_carrier_bag	Ташуучунун капчыгына
+the_manifest_holds_exactly_the	Манифестте так сиз тандаган посылкалар болот — же баары, же бири да жок. Башка ташуучуда кабыл алынган посылка бул капчыкка түшө албайт.
+onto_your_own_rider_s	Өз курьериңиздин маршрутуна
+pick_the_parcels_print_the	Посылкаларды тандап, маршрут баракчасын басып чыгарыңыз; курьер ошол эле тиркемеде курьер режиминде иштейт — жеткирүү далили менен.
+n_6_track_and_prove	6 · КӨЗӨМӨЛДӨҢҮЗ ЖАНА ДАЛИЛДЕҢИЗ
+every_move_recorded_and_only	Ар бир кыймыл жазылат — маанилүү кыймылдар гана.
+booked	Кабыл алынды
+with_carrier	Ташуучуда
+out_for_delivery	Жеткирүү үчүн чыкты
+delivered	Жеткирилди
+booked_with_carrier_out_for	Кабыл алынды → Ташуучуда → Жеткирүү үчүн чыкты → Жеткирилди
+failed	Ийгиликсиз
+reason_out_again_or_return	→ себеп → кайра чыгуу же жөнөтүүчүгө кайтаруу.
+impossible_moves_refused	Мүмкүн эмес кыймылдар четке кагылат
+delivered_returned_and_cancelled	Жеткирилди, кайтарылды жана жокко чыгарылды — акыркы абалдар.
+proof_of_delivery	Жеткирүү далили
+a_photo_and_the_receiver	Жүк кагазында сүрөт жана алуучунун колу.
+failed_deliveries	Ийгиликсиз жеткирүүлөр
+reasons_attempts_out_again_or	Себептер, аракеттер, кайра чыгуу же жөнөтүүчүгө кайтаруу.
+n_7_money_comes_home	7 · АКЧА ҮЙГӨ КАЙТАТ
+cod_you_can_see_expected	Көзгө көрүнгөн накталай төлөм: күтүлгөн, тапшырылган, ар бир жөнөтүүчүгө карыз.
+rider_cash_end_of_run	Курьердин накталайы, маршрут аягы
+rider	Курьер
+expected	Күтүлгөн
+handed_in	Тапшырылган
+a_14_drops	A · 14 жеткирүү
+b_9_drops	B · 9 жеткирүү
+short_200_on_rider_b	B курьеринде ₹ 200 кем — аты менен, жалпы суммада жоголбойт.
+cod_register	Накталай төлөм реестри
+collected_against_paid_out_per	Жөнөтүүчү боюнча чогултулган жана төлөнгөн, которуу топтомдору менен.
+rider_settlement	Курьер менен эсептешүү
+expected_against_handed_in_and	Күтүлгөн менен тапшырылганды салыштыруу жана комиссия чеги.
+books_that_close	Жабыла турган китептер
+day_book_month_bill_per	Күн китеби, ар бир эсеп боюнча айлык эсеп-фактура жана бухгалтериңиз үчүн GST жыйынтыгы CSV.
+n_8_internet_down	8 · ИНТЕРНЕТ ӨЧТҮБҮ?
+keep_booking	Кабыл алууну улантыңыз.
+booking_labels_scanning_cod_and	Кабыл алуу, энбелгилер, скандоо, накталай төлөм жана китептер — баары түзмөктөрүңүздө иштейт. Интернет үзүлгөндө кассада эч нерсе аны күтпөйт.
+office_router_no_internet	Кеңсе роутери: интернет жок
+desk_still_booking	Касса: кабыл алууну улантууда
+second_counter_and_rider_phone	Экинчи касса жана курьердин телефону: кеңсенин Wi-Fi'ы аркылуу туташкан
+free_forever_on_your_devices	Түзмөктөрүңүздө түбөлүк акысыз
+nothing_per_rider_user_or	Курьер, колдонуучу же посылка үчүн эч нерсе жок. Милдеттүү эмес Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/жыл, салыксыз — /shop.
+n_9_start	9 · БАШТАҢЫЗ
+one_courier_os_your_parcels	Бир курьердик система. Сиздин посылкалар. Сиздин китептер.
+moklanjo_is_a_complete_courier	Moklanjo — Kumkaj алдындагы толук курьердик операциялык система — Android, Windows жана Linux. Курьерлер ошол эле тиркемени курьер режиминде колдонушат.
+trademark	СООДА БЕЛГИСИ
+memon_for_find_it_pronounced	Memon тилинде «тап аны» · айтылышы go-tee-geen
+company	КОМПАНИЯ
+brand	БРЕНД
+concrete_business_operating_system	Конкреттүү бизнес операциялык система тиркемелери
+product	ПРОДУКТ
+courier_operating_system_under	Kumkaj алдындагы курьердик операциялык система
+privacy	Купуялык
+terms	Шарттар
+cancellation	Жокко чыгаруу
+cloud_shop	Булут дүкөнү
+account	Аккаунт
+weigh_it_right	Туура таразалаңыз
+price_it	Баалаңыз
+label_it	Энбелги чаптаңыз
+track_and_prove	Көзөмөлдөңүз жана далилдеңиз
+money_comes_home	Акча үйгө кайтат
+internet_down	Интернет жок
+bead_hand	Тапшыруу
+bead_offline_short	Офлайн
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Таразада: {kg} kg
+weight_scale_wins	Таразадагы салмак акыны аныктайт.
+cta_installers_note	Орноткучтар ар бири таза компьютерде орнотуу текшерүүсүнөн өткөндө ушул жерге жайгаштырылат. Ага чейин WhatsApp'та демо сураңыз.
+cta_whatsapp_soon	WhatsApp демо линиясы жакында ачылат. Билдирүүңүз мындай болот: «{message}».
+acct_page_title	Аккаунт — Moklanjo
+acct_lede	Сайт жана тиркемелер үчүн бир аккаунт — жаңы болсоңуз да, кайра келсеңиз да бирдей форма.
+acct_email	Электрондук почта
+acct_name_optional	Аты (милдеттүү эмес)
+acct_password	Сырсөз
+acct_continue	Улантуу
+acct_forgot	Сырсөздү унуттуңузбу?
+acct_reset_hint	Калыбына келтирүү шилтемесин электрондук почтага жөнөтөбүз. Катталган дарегиңизди колдонуңуз.
+acct_send_reset	Калыбына келтирүү шилтемесин жөнөтүү
+acct_cancel	Жокко чыгаруу
+acct_or_continue	же муну менен улантыңыз
+acct_phone	Телефон
+acct_mobile	Мобилдик номер
+acct_send_sms	SMS кодун жөнөтүү
+acct_sms_code	SMS коду
+acct_sms_expired	SMS сеансынын мөөнөтү бүттү — жаңы код сураңыз.
+acct_auth_timeout	Кирүү кызматтарына туташуу мүмкүн болбоду. Интернет байланышын текшерип, баракты жаңылаңыз.
+acct_confirm_code	Кодду ырастоо
+acct_signed_in	Кирди
+acct_signed_in_as	Кирген аккаунт
+acct_status	Абалы
+acct_sign_in_methods	Кирүү ыкмалары
+acct_cloud_username	Булуттагы колдонуучу аты
+acct_plan	Тариф
+acct_resend_verify	Ырастоо катын кайра жөнөтүү
+acct_sign_out	Чыгуу
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Учурдагы сырсөз
+acct_email_for_password	Сырсөз менен кирүү үчүн почта
+acct_new_password	Жаңы сырсөз
+acct_confirm_new_password	Жаңы сырсөздү ырастаңыз
+acct_add_way	Кирүүнүн башка ыкмасын кошуу
+acct_link_hint	Бирөө иштебей калса, кирүүнү калыбына келтирүү үчүн ыкмаларды бир аккаунтка байланыштырыңыз.
+acct_link_google	Google байланыштыруу
+acct_link_microsoft	Microsoft байланыштыруу
+acct_link_github	GitHub байланыштыруу
+acct_link_phone	Телефонду байланыштыруу
+acct_send_sms_link	Байланыштыруу үчүн SMS жөнөтүү
+acct_confirm_link_phone	Ырастап, телефонду байланыштыруу
+shop_page_title	Дүкөн — Moklanjo
+shop_lede	Жылдык булут тарифтери — салык төлөөдө кошулат. Өз түзмөктөрүңүздөгү толук Moklanjo тиркемеси түбөлүк акысыз жана жарнамасыз.
+shop_cart	Себет
+shop_cart_empty_hint	Себетиңиз бош. Steady, Swift же Priority кошуңуз.
+shop_checkout	Төлөө
+shop_clear	Тазалоо
+shop_checkout_hint	Төлөө адегенде сизди Аккаунтка киргизет, андан кийин төлөмдү баштайт.
+acct_billing_hint	Жылдык тарифтер — салыкты төлөөдө төлөм шлюзу кошот. Жергиликтүү колдонуу түбөлүк акысыз. Жеке тариф — баа сунушу (Steady'ден төмөн же Priority'ден жогору болушу мүмкүн).
+shop_cloud_plans	Булут тарифтери
+acct_federated	Бириккен кирүү
+acct_err_invalid_email	Туура электрондук почта дарегин киргизиңиз.
+acct_err_weak_password	Кеминде 6 белгиден турган сырсөз колдонуңуз.
+acct_err_wrong_password	Сырсөз туура эмес.
+acct_err_invalid_credential	Электрондук почта же сырсөз туура эмес.
+acct_err_popup_closed	Кирүү терезеси жабылды.
+acct_err_popup_cancelled	Кирүү жокко чыгарылды.
+acct_err_unauthorized_domain	Бул доменге Firebase Auth уруксат берген эмес.
+acct_err_method_disabled	Бул кирүү ыкмасы азырынча күйгүзүлгөн эмес.
+acct_err_too_many	Аракеттер өтө көп. Кийинчерээк кайталаңыз.
+acct_err_phone_format	Өлкө коду менен толук телефон номерин колдонуңуз (мис. +91…).
+acct_err_sms_code	Бул SMS коду туура эмес же мөөнөтү өткөн.
+acct_err_no_account	Бул почта менен аккаунт жок. Түзүү үчүн улантыңыз же башка ыкманы колдонуңуз.
+acct_err_recent_login	Коопсуздук үчүн кайра кирип, бул өзгөртүүнү кайталаңыз.
+acct_err_credential_in_use	Бул кирүү ыкмасын башка аккаунт колдонуп жатат.
+acct_err_email_in_use	Бул электрондук почтаны башка аккаунт колдонуп жатат.
+acct_err_already_linked	Бул ыкма бул аккаунтка мурунтан эле байланган.
+acct_err_exists_other_method	Бул почта менен башка кирүү ыкмасын колдонгон аккаунт бар. Адегенде ошол ыкма менен кирип, андан кийин муну аккаунт барагыңыздан байланыштырыңыз.
+acct_err_generic	Бир нерсе туура эмес болду.
+acct_method_password	Электрондук почта жана сырсөз
+acct_pw_hint_change	Сырсөзүңүздү өзгөртүңүз. Учурдагы сырсөз менен ырастайсыз.
+acct_pw_hint_add	Электрондук почта менен да кире алыш үчүн сырсөз кошуңуз (провайдер жеткиликсиз болгондо пайдалуу).
+acct_pw_change	Сырсөздү өзгөртүү
+acct_pw_add	Сырсөз кошуу
+acct_billing_off	Булут API'синде төлөм системасы азырынча күйгүзүлгөн эмес.
+price_quote	Баа сунушу
+price_per_year	₹{amount}/жыл, салыксыз
+acct_pay_received	Төлөм алынды — тарифиңиз жаңыланууда…
+acct_pay_declined	Төлөм четке кагылды же ишке ашкан жок
+acct_pay_failed_detail	{detail}. Тарифиңиз өзгөргөн жок.
+acct_checkout_closed	Төлөө терезеси жабылды — төлөм аякталган жок. Тарифиңиз өзгөрүүсүз.
+acct_checkout_failed	Төлөө ишке ашкан жок
+acct_pay_with	{provider} аркылуу төлөө
+acct_plan_until	{plan} · {date} чейин
+acct_unavailable	Жеткиликсиз
+acct_continue_hint	Электрондук почта, провайдер же телефон менен улантыңыз.
+acct_signed_in_fallback	(кирди)
+acct_email_verified	Почта ырасталды
+acct_email_unverified	Почта азырынча ырасталган эмес — кирүүчү кутуну текшериңиз
+acct_signed_in_phone	Телефон менен кирди
+acct_none_listed	Азырынча эч нерсе жок
+acct_signed_in_status	Сиз кирдиңиз.
+acct_created	Аккаунт түзүлдү. Мүмкүнчүлүгүңүз болгондо ырастоо үчүн почтаңызды текшериңиз.
+acct_reset_sent	Бул почтага аккаунт болсо, калыбына келтирүү шилтемеси жолдо. Кирүүчү кутуну текшериңиз.
+acct_another_method	башка ыкма
+acct_exists_via	{email} үчүн аккаунт {method} аркылуу мурунтан бар. Адегенде ошол жол менен кирип, андан кийин бул провайдерди аккаунт барагыңыздан байланыштырыңыз.
+acct_enter_current_pw	Учурдагы сырсөздү киргизиңиз.
+acct_relogin_retry	Чыгып, кайра кириңиз, андан кийин кайталаңыз.
+acct_pw_mismatch	Жаңы сырсөз менен ырастоо дал келбейт.
+acct_pw_updated	Сырсөз жаңыртылды.
+acct_enter_email_pw	Сырсөз менен кирүүдө колдонула турган почтаны киргизиңиз.
+acct_pw_added	Сырсөз кошулду. Эми почта менен да кире аласыз.
+acct_method_linked	Кирүү ыкмасы байланыштырылды.
+acct_phone_linked	Телефон бул аккаунтка байланыштырылды.
+acct_verify_sent	Ырастоо каты жөнөтүлдү — кирүүчү кутуну текшериңиз.
+shop_pricing_soon	Баалар жакында
+shop_request_quote	Баа сунушун суроо
+shop_add_to_cart	Себетке кошуу
+shop_notify_later	Кийинчерээк кабарлаңыз
+shop_included	Кирет
+shop_in_cart	{plan} себетиңизде.
+shop_remove	Өчүрүү
+shop_cart_is_empty	Себет бош.
+shop_prices_unpublished	Бул продукт үчүн өз алдынча сатып алуу баалары азырынча жарыяланган эмес. Жеке баа сунушун сураңыз же кийинчерээк кайра караңыз.
+shop_cart_cleared	Себет тазаланды.
+plan_free_title	Түбөлүк акысыз
+plan_free_blurb	Түзмөктөрүңүздөгү толук жергиликтүү продукт. Булут акысы жок.
+plan_steady_blurb	Түз булут · 10 GB · төмөн өткөрүү жөндөмү
+plan_swift_blurb	Түз булут · 25 GB · орточо өткөрүү жөндөмү
+plan_priority_blurb	Түз булут · 50 GB · эң жогорку стандарттык өткөрүү жөндөмү
+plan_custom_title	Жеке
+plan_custom_blurb	Макулдашылган квота жана өткөрүү жөндөмү. Сунуш Steady'ден төмөн же Priority'ден жогору болушу мүмкүн.
+boot_aria	Moklanjo жүктөлүүдө
+boot_line_desk	Кабыл алыңыз. Энбелги басыңыз. Тапшырыңыз. Көзөмөлдөңүз. Эсептешиңиз.
+boot_line_offline	Бир курьер кассасы, интернет менен да, интернетсиз да
+boot_line_books	Тараптар, китептер, накталай төлөм, энбелгилер жана көзөмөл
+boot_loading	Жүктөлүүдө…
+boot_loading_percent	Жүктөлүүдө {percent}%
+boot_starting	Ишке киргизилүүдө…
+boot_slow	Байланыш жай болсо, бир аз көбүрөөк убакыт кетиши мүмкүн.
+boot_failed_network	Бул баракты жүктөө мүмкүн болбоду. Байланышты текшериңиз.
+boot_failed_status	Бул баракты жүктөө мүмкүн болбоду ({status}).
+boot_failed_start	Бул баракты ишке киргизүү мүмкүн болбоду.
+boot_no_webgl	Бул баракка WebGL керек, бирок ал бул браузерде өчүрүлгөн.
+boot_reload	Кайра жүктөө
+lang_search_placeholder	{n} тилден издөө…
+lang_search_label	Тилдерди издөө
+lang_no_match	Туура келген натыйжа жок

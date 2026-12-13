@@ -1,0 +1,271 @@
+# Welsh — Cymraeg (cy). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Enghraifft
+length	Hyd
+download_free	Lawrlwytho am ddim
+whatsapp_for_a_demo	Demo ar WhatsApp
+free_on_android_windows_and	Am ddim ar Android, Windows a Linux.
+courier_operating_system	system weithredu ar gyfer negeswyr
+parcel_journey	TAITH Y PARSEL
+walk_in	Cwsmer wrth y cownter
+weigh	Pwyso
+price	Pris
+label	Labelu
+hand_over	Trosglwyddo
+track	Olrhain
+offline	All-lein
+start	Dechrau
+moklanjo_courier_operating_system	MOKLANJO · SYSTEM WEITHREDU AR GYFER NEGESWYR
+book_move_and_settle_every	Archebwch, symudwch a setlwch bob parsel — un system negeswyr ar eich dyfeisiau eich hun.
+parties_books_cod_labels_awb	Partïon, llyfrau, talu wrth ddanfon, labeli, cyfresi AWB, olrhain, negeswyr a bilio — y cylch llawn o’r cownter i’r setlo, gyda’r rhyngrwyd neu hebddo. Am ddim ar eich dyfeisiau.
+the_walk_in_loop	CYLCH Y CWSMER WRTH Y COWNTER
+actual_and_volumetric_side_by	Pwysau gwirioneddol a chyfeintiol, ochr yn ochr.
+charge	Tâl
+your_rate_card_cash_or	Eich cerdyn prisiau, arian parod neu ar gyfrif.
+next_booking	Yr archeb nesaf
+one_tap_clears_the_counter	Mae un tap yn clirio’r cownter ar gyfer y cwsmer nesaf.
+scroll_the_parcel_journey_rail	Sgroliwch — mae bar taith y parsel uchod yn dangos ble rydych chi yn y stori.
+n_2_weigh_it_right	2 · PWYSWCH YN GYWIR
+actual_or_volumetric_whichever_is	Gwirioneddol neu gyfeintiol — p’un bynnag sydd uchaf, wedi’i dalgrynnu yn eich ffordd chi.
+try_a_box	Rhowch gynnig ar flwch
+domestic	Domestig
+international	Rhyngwladol
+breadth	Lled
+height	Uchder
+weight_on_the_scale	Pwysau ar y glorian
+chargeable_weight	PWYSAU TALADWY
+the_box_s_size_sets	Maint y blwch sy’n pennu’r tâl.
+higher_of_the_two_rounded	Yr uchaf o’r ddau, wedi’i dalgrynnu i fyny i’r 0.5 kg nesaf.
+in_the_app_the_divisor	Yn yr ap, y siop sy’n gosod y rhannydd, y cam talgrynnu a’ch unedau (cm neu fodfeddi, kg neu lb). Mae’r botwm Rhyngwladol yn newid ÷6000 ar gyfer un archeb heb gyffwrdd â’r Gosodiadau.
+n_3_price_it	3 · PRISIWCH E
+your_rate_cards_your_party	Eich cardiau prisiau, eich prisiau partïon — a’ch elw ar bob nodyn cludo.
+rate_card	Cerdyn prisiau
+zone_service	Parth · gwasanaeth
+first_0_5_kg	Y 0.5 kg cyntaf
+each_0_5_kg	Pob 0.5 kg
+local_surface	Lleol · Tir
+within_state_express	O fewn y dalaith · Cyflym
+metro_air	Metro · Awyr
+zone_service_weight_slab	Parth × gwasanaeth × band pwysau
+first_slab_and_each_extra	Y band cyntaf a phob band ychwanegol, fesul parth a gwasanaeth.
+a_consignor_s_own_card	Cerdyn anfonwr ei hun
+regular_senders_get_their_rates	Mae anfonwyr rheolaidd yn cael eu prisiau; mae’r cerdyn diofyn yn cwmpasu pawb arall.
+margin_at_the_desk	Elw wrth y ddesg
+your_sell_price_against_the	Eich pris gwerthu yn erbyn pris y cludwr, ar bob nodyn cludo.
+n_4_label_it	4 · LABELWCH E
+awb_from_your_own_number	AWB o’ch cyfresi rhifau eich hun. Labelu, sganio, dod o hyd.
+number_pools_per_carrier	Cyfresi rhifau fesul cludwr
+enter_each_carrier_s_start	Rhowch gyfres dechrau–diwedd pob cludwr unwaith; mae pob archeb yn cymryd y rhif nesaf.
+code_128_labels	Labeli Code 128
+the_awb_goes_on_the	Mae’r AWB yn mynd ar y blwch fel cod bar ac mewn digidau plaen.
+scan_to_find	Sganio i ddod o hyd
+scan_a_label_to_open	Sganiwch label i agor ei nodyn cludo a gweithredu arno.
+n_5_hand_over	5 · TROSGLWYDDWCH
+hand_it_to_a_carrier	Rhowch ef i gludwr, neu anfonwch eich negesydd eich hun. Yr un system.
+into_a_carrier_bag	I mewn i fag cludwr
+the_manifest_holds_exactly_the	Mae’r maniffest yn dal yn union y parseli a ddewisoch — pob un neu ddim un. Ni all parsel a archebwyd gyda chludwr arall lithro i’r bag hwn.
+onto_your_own_rider_s	Ar daith eich negesydd eich hun
+pick_the_parcels_print_the	Dewiswch y parseli, argraffwch y daflen daith, ac mae’r negesydd yn gweithio o’r un ap yn y modd negesydd — gyda phrawf danfon wedi’i gynnwys.
+n_6_track_and_prove	6 · OLRHAIN A PHROFI
+every_move_recorded_and_only	Pob symudiad wedi’i gofnodi — a dim ond symudiadau sy’n gwneud synnwyr.
+booked	Wedi’i gofrestru
+with_carrier	Gyda’r cludwr
+out_for_delivery	Allan i’w ddanfon
+delivered	Wedi’i ddanfon
+booked_with_carrier_out_for	Wedi’i gofrestru → Gyda’r cludwr → Allan i’w ddanfon → Wedi’i ddanfon
+failed	Methwyd
+reason_out_again_or_return	→ rheswm → allan eto, neu’n ôl at yr anfonwr.
+impossible_moves_refused	Gwrthodir symudiadau amhosibl
+delivered_returned_and_cancelled	Mae danfonwyd, dychwelwyd a chanslwyd yn derfynol.
+proof_of_delivery	Prawf danfon
+a_photo_and_the_receiver	Llun a llofnod y derbynnydd ar y nodyn cludo.
+failed_deliveries	Danfoniadau a fethodd
+reasons_attempts_out_again_or	Rhesymau, ymdrechion, allan eto, neu’n ôl at yr anfonwr.
+n_7_money_comes_home	7 · MAE’R ARIAN YN DOD ADREF
+cod_you_can_see_expected	Talu wrth ddanfon y gallwch ei weld: disgwyliedig, wedi’i drosglwyddo, yn ddyledus i bob anfonwr.
+rider_cash_end_of_run	Arian parod y negesydd, diwedd y daith
+rider	Negesydd
+expected	Disgwyliedig
+handed_in	Wedi’i drosglwyddo
+a_14_drops	A · 14 danfoniad
+b_9_drops	B · 9 danfoniad
+short_200_on_rider_b	₹ 200 yn brin gan negesydd B — wedi’i enwi, nid wedi’i golli mewn cyfanswm.
+cod_register	Cofrestr talu wrth ddanfon
+collected_against_paid_out_per	A gasglwyd yn erbyn a dalwyd allan, fesul anfonwr, gyda sypiau taliadau.
+rider_settlement	Setlo negeswyr
+expected_against_handed_in_and	Disgwyliedig yn erbyn a drosglwyddwyd, a’r slip comisiwn.
+books_that_close	Llyfrau sy’n cau’n gywir
+day_book_month_bill_per	Llyfr y dydd, bil misol fesul cyfrif, a chrynodeb GST mewn CSV i’ch cyfrifydd.
+n_8_internet_down	8 · Y RHYNGRWYD I LAWR?
+keep_booking	Daliwch ati i archebu.
+booking_labels_scanning_cod_and	Mae archebu, labeli, sganio, talu wrth ddanfon a’r llyfrau i gyd yn rhedeg ar eich dyfeisiau. Pan fydd y rhyngrwyd yn mynd, does dim byd wrth y cownter yn aros amdano.
+office_router_no_internet	Llwybrydd y swyddfa: dim rhyngrwyd
+desk_still_booking	Desg: yn dal i archebu
+second_counter_and_rider_phone	Ail gownter a ffôn y negesydd: wedi’u cysylltu dros Wi-Fi y swyddfa
+free_forever_on_your_devices	Am ddim am byth ar eich dyfeisiau
+nothing_per_rider_user_or	Dim byd fesul negesydd, defnyddiwr na pharsel. Kumkaj Cloud dewisol: Steady ₹6k · Swift ₹14k · Priority ₹28k/blwyddyn heb dreth — /shop.
+n_9_start	9 · DECHRAU
+one_courier_os_your_parcels	Un system negeswyr. Eich parseli. Eich llyfrau.
+moklanjo_is_a_complete_courier	Mae Moklanjo yn system weithredu gyflawn ar gyfer negeswyr o dan Kumkaj — Android, Windows a Linux. Mae negeswyr yn defnyddio’r un ap yn y modd negesydd.
+trademark	NOD MASNACH
+memon_for_find_it_pronounced	Memon am “dewch o hyd iddo” · ynganiad go-tee-geen
+company	CWMNI
+brand	ENW MASNACH
+concrete_business_operating_system	Apiau system weithredu busnes pendant
+product	CYNNYRCH
+courier_operating_system_under	System weithredu ar gyfer negeswyr o dan Kumkaj
+privacy	Preifatrwydd
+terms	Telerau
+cancellation	Canslo
+cloud_shop	Siop y cwmwl
+account	Cyfrif
+weigh_it_right	Pwyswch yn gywir
+price_it	Prisiwch e
+label_it	Labelwch e
+track_and_prove	Olrhain a phrofi
+money_comes_home	Mae’r arian yn dod adref
+internet_down	Y rhyngrwyd i lawr
+bead_hand	Trosglwyddo
+bead_offline_short	All-lein
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Ar y glorian: {kg} kg
+weight_scale_wins	Y pwysau ar y glorian sy’n pennu’r tâl.
+cta_installers_note	Bydd y gosodwyr yn ymddangos yma unwaith y bydd pob un yn pasio gosodiad ar beiriant glân. Tan hynny, gofynnwch am ddemo ar WhatsApp.
+cta_whatsapp_soon	Bydd llinell demo WhatsApp yn agor cyn bo hir. Bydd eich neges yn dweud: “{message}”.
+acct_page_title	Cyfrif — Moklanjo
+acct_lede	Un cyfrif ar gyfer y wefan a’r apiau — yr un ffurflen p’un a ydych yn newydd neu’n dychwelyd.
+acct_email	E-bost
+acct_name_optional	Enw (dewisol)
+acct_password	Cyfrinair
+acct_continue	Parhau
+acct_forgot	Wedi anghofio’r cyfrinair?
+acct_reset_hint	Byddwn yn e-bostio dolen ailosod. Defnyddiwch yr un cyfeiriad ag y gwnaethoch gofrestru ag ef.
+acct_send_reset	Anfon dolen ailosod
+acct_cancel	Canslo
+acct_or_continue	neu parhewch gyda
+acct_phone	Ffôn
+acct_mobile	Rhif ffôn symudol
+acct_send_sms	Anfon cod SMS
+acct_sms_code	Cod SMS
+acct_sms_expired	Mae sesiwn SMS wedi dod i ben — gofynnwch am god newydd.
+acct_auth_timeout	Methu cysylltu â’r gwasanaethau mewngofnodi. Gwiriwch eich cysylltiad rhyngrwyd ac adnewyddwch y dudalen.
+acct_confirm_code	Cadarnhau’r cod
+acct_signed_in	Wedi mewngofnodi
+acct_signed_in_as	Wedi mewngofnodi fel
+acct_status	Statws
+acct_sign_in_methods	Dulliau mewngofnodi
+acct_cloud_username	Enw defnyddiwr y cwmwl
+acct_plan	Cynllun
+acct_resend_verify	Ailanfon e-bost dilysu
+acct_sign_out	Allgofnodi
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Cyfrinair presennol
+acct_email_for_password	E-bost ar gyfer mewngofnodi â chyfrinair
+acct_new_password	Cyfrinair newydd
+acct_confirm_new_password	Cadarnhewch y cyfrinair newydd
+acct_add_way	Ychwanegu ffordd arall o fewngofnodi
+acct_link_hint	Cysylltwch ddulliau â’r un cyfrif fel y gallwch adfer mynediad os bydd un yn methu.
+acct_link_google	Cysylltu Google
+acct_link_microsoft	Cysylltu Microsoft
+acct_link_github	Cysylltu GitHub
+acct_link_phone	Cysylltu ffôn
+acct_send_sms_link	Anfon SMS i gysylltu
+acct_confirm_link_phone	Cadarnhau a chysylltu ffôn
+shop_page_title	Siop — Moklanjo
+shop_lede	Cynlluniau cwmwl blynyddol — ychwanegir treth wrth dalu. Mae’r ap Moklanjo llawn ar eich dyfeisiau eich hun yn aros am ddim am byth, heb hysbysebion.
+shop_cart	Basged
+shop_cart_empty_hint	Mae eich basged yn wag. Ychwanegwch Steady, Swift neu Priority.
+shop_checkout	Talu
+shop_clear	Clirio
+shop_checkout_hint	Mae talu’n eich mewngofnodi ar dudalen eich cyfrif yn gyntaf, yna’n dechrau’r taliad.
+acct_billing_hint	Cynlluniau blynyddol — y porth talu sy’n ychwanegu treth wrth dalu. Mae defnydd lleol yn aros am ddim am byth. Dyfynbris yw’r cynllun pwrpasol (gall fod yn is na Steady neu’n uwch na Priority).
+shop_cloud_plans	Cynlluniau cwmwl
+acct_federated	Mewngofnodi ffederal
+acct_err_invalid_email	Rhowch gyfeiriad e-bost dilys.
+acct_err_weak_password	Defnyddiwch gyfrinair gydag o leiaf 6 nod.
+acct_err_wrong_password	Cyfrinair anghywir.
+acct_err_invalid_credential	Mae’r e-bost neu’r cyfrinair yn anghywir.
+acct_err_popup_closed	Caewyd y ffenestr mewngofnodi.
+acct_err_popup_cancelled	Canslwyd y mewngofnodi.
+acct_err_unauthorized_domain	Nid yw’r parth hwn wedi’i awdurdodi ar gyfer Firebase Auth.
+acct_err_method_disabled	Nid yw’r dull mewngofnodi hwnnw wedi’i alluogi eto.
+acct_err_too_many	Gormod o ymdrechion. Rhowch gynnig arall arni nes ymlaen.
+acct_err_phone_format	Defnyddiwch rif ffôn llawn gyda chod gwlad (e.e. +91…).
+acct_err_sms_code	Mae’r cod SMS hwnnw’n anghywir neu wedi dod i ben.
+acct_err_no_account	Does dim cyfrif gyda’r e-bost hwnnw. Parhewch i greu un, neu defnyddiwch ddull arall.
+acct_err_recent_login	Er diogelwch, mewngofnodwch eto, yna rhowch gynnig ar y newid hwn eto.
+acct_err_credential_in_use	Mae cyfrif arall eisoes yn defnyddio’r dull mewngofnodi hwnnw.
+acct_err_email_in_use	Mae cyfrif arall eisoes yn defnyddio’r e-bost hwnnw.
+acct_err_already_linked	Mae’r dull hwnnw eisoes wedi’i gysylltu â’r cyfrif hwn.
+acct_err_exists_other_method	Mae cyfrif eisoes yn bodoli gyda’r e-bost hwn ond â dull mewngofnodi gwahanol. Mewngofnodwch â’r dull hwnnw yn gyntaf, yna cysylltwch hwn o dudalen eich cyfrif.
+acct_err_generic	Aeth rhywbeth o’i le.
+acct_method_password	E-bost a chyfrinair
+acct_pw_hint_change	Newidiwch eich cyfrinair. Byddwch yn cadarnhau â’r un presennol.
+acct_pw_hint_add	Ychwanegwch gyfrinair er mwyn gallu mewngofnodi ag e-bost hefyd (defnyddiol os nad yw darparwr ar gael).
+acct_pw_change	Newid cyfrinair
+acct_pw_add	Ychwanegu cyfrinair
+acct_billing_off	Nid yw bilio wedi’i alluogi ar API y cwmwl eto.
+price_quote	Dyfynbris
+price_per_year	₹{amount}/blwyddyn heb dreth
+acct_pay_received	Taliad wedi’i dderbyn — yn adnewyddu eich cynllun…
+acct_pay_declined	Gwrthodwyd y taliad neu fe fethodd
+acct_pay_failed_detail	{detail}. Ni newidiwyd eich cynllun.
+acct_checkout_closed	Caewyd y talu — ni chwblhawyd unrhyw daliad. Mae eich cynllun heb newid.
+acct_checkout_failed	Methodd y talu
+acct_pay_with	Talu gyda {provider}
+acct_plan_until	{plan} · tan {date}
+acct_unavailable	Ddim ar gael
+acct_continue_hint	Parhewch ag e-bost, darparwr neu ffôn.
+acct_signed_in_fallback	(wedi mewngofnodi)
+acct_email_verified	E-bost wedi’i ddilysu
+acct_email_unverified	E-bost heb ei ddilysu eto — gwiriwch eich mewnflwch
+acct_signed_in_phone	Wedi mewngofnodi â ffôn
+acct_none_listed	Dim wedi’i restru eto
+acct_signed_in_status	Rydych wedi mewngofnodi.
+acct_created	Cyfrif wedi’i greu. Gwiriwch eich e-bost i’w ddilysu pan allwch chi.
+acct_reset_sent	Os oes cyfrif ar gyfer yr e-bost hwnnw, mae dolen ailosod ar ei ffordd. Gwiriwch eich mewnflwch.
+acct_another_method	dull arall
+acct_exists_via	Mae cyfrif ar gyfer {email} eisoes yn bodoli drwy {method}. Mewngofnodwch y ffordd honno yn gyntaf, yna cysylltwch y darparwr hwn o dudalen eich cyfrif.
+acct_enter_current_pw	Rhowch eich cyfrinair presennol.
+acct_relogin_retry	Allgofnodwch a mewngofnodwch eto, yna rhowch gynnig arall arni.
+acct_pw_mismatch	Nid yw’r cyfrinair newydd a’r cadarnhad yn cyfateb.
+acct_pw_updated	Cyfrinair wedi’i ddiweddaru.
+acct_enter_email_pw	Rhowch e-bost i’w ddefnyddio ar gyfer mewngofnodi â chyfrinair.
+acct_pw_added	Cyfrinair wedi’i ychwanegu. Gallwch fewngofnodi ag e-bost nawr hefyd.
+acct_method_linked	Dull mewngofnodi wedi’i gysylltu.
+acct_phone_linked	Ffôn wedi’i gysylltu â’r cyfrif hwn.
+acct_verify_sent	E-bost dilysu wedi’i anfon — gwiriwch eich mewnflwch.
+shop_pricing_soon	Prisiau’n dod yn fuan
+shop_request_quote	Gofyn am ddyfynbris
+shop_add_to_cart	Ychwanegu at y fasged
+shop_notify_later	Rhowch wybod i mi’n nes ymlaen
+shop_included	Wedi’i gynnwys
+shop_in_cart	Mae {plan} yn eich basged.
+shop_remove	Tynnu
+shop_cart_is_empty	Mae’r fasged yn wag.
+shop_prices_unpublished	Nid yw prisiau hunanwasanaeth wedi’u cyhoeddi ar gyfer y cynnyrch hwn eto. Gofynnwch am ddyfynbris pwrpasol neu dewch yn ôl yn nes ymlaen.
+shop_cart_cleared	Basged wedi’i chlirio.
+plan_free_title	Am ddim am byth
+plan_free_blurb	Y cynnyrch lleol llawn ar eich dyfeisiau. Dim ffi cwmwl.
+plan_steady_blurb	Cwmwl byw · 10 GB · lled band is
+plan_swift_blurb	Cwmwl byw · 25 GB · lled band canolig
+plan_priority_blurb	Cwmwl byw · 50 GB · y lled band safonol uchaf
+plan_custom_title	Pwrpasol
+plan_custom_blurb	Cwota a lled band wedi’u cytuno. Gall y dyfynbris fod yn is na Steady neu’n uwch na Priority.
+boot_aria	Wrthi’n llwytho Moklanjo
+boot_line_desk	Archebwch. Labelwch. Trosglwyddwch. Olrheiniwch. Setlwch.
+boot_line_offline	Un ddesg negeswyr, gyda’r rhyngrwyd neu hebddo
+boot_line_books	Partïon, llyfrau, talu wrth ddanfon, labeli ac olrhain
+boot_loading	Wrthi’n llwytho…
+boot_loading_percent	Wrthi’n llwytho {percent}%
+boot_starting	Wrthi’n cychwyn…
+boot_slow	Gall cysylltiad araf gymryd ychydig yn hirach.
+boot_failed_network	Methu llwytho’r dudalen hon. Gwiriwch y cysylltiad.
+boot_failed_status	Methu llwytho’r dudalen hon ({status}).
+boot_failed_start	Methu cychwyn y dudalen hon.
+boot_no_webgl	Mae angen WebGL ar y dudalen hon, ond mae wedi’i ddiffodd yn y porwr hwn.
+boot_reload	Ail-lwytho
+lang_search_placeholder	Chwilio drwy {n} o ieithoedd…
+lang_search_label	Chwilio ieithoedd
+lang_no_match	Dim yn cyfateb

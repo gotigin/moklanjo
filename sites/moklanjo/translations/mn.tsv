@@ -1,0 +1,271 @@
+# Mongolian — Монгол (mn). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Жишээ
+length	Урт
+download_free	Үнэгүй татах
+whatsapp_for_a_demo	Үзүүлэн авах бол WhatsApp-аар бичээрэй
+free_on_android_windows_and	Android, Windows болон Linux дээр үнэгүй.
+courier_operating_system	курьерын үйлдлийн систем
+parcel_journey	ИЛГЭЭМЖИЙН ЗАМ
+walk_in	Ирсэн үйлчлүүлэгч
+weigh	Жинлэх
+price	Үнэ
+label	Шошго
+hand_over	Хүлээлгэн өгөх
+track	Мөшгөх
+offline	Офлайн
+start	Эхлэх
+moklanjo_courier_operating_system	MOKLANJO · КУРЬЕРЫН ҮЙЛДЛИЙН СИСТЕМ
+book_move_and_settle_every	Илгээмж бүрийг хүлээн авч, хүргэж, тооцоог нь хаа — өөрийн төхөөрөмж дээр нэг курьерын систем.
+parties_books_cod_labels_awb	Харилцагчид, дэвтэр, хүргэлтээр төлөх төлбөр, шошго, AWB дугаарын сан, мөшгилт, курьерууд, тооцоо — кассаас тооцоо хаах хүртэлх бүрэн цикл, интернэттэй ч, интернэтгүй ч. Таны төхөөрөмж дээр үнэгүй.
+the_walk_in_loop	ИРСЭН ҮЙЛЧЛҮҮЛЭГЧИЙН ЦИКЛ
+actual_and_volumetric_side_by	Бодит ба эзлэхүүний жин, зэрэгцүүлэн.
+charge	Төлбөр
+your_rate_card_cash_or	Таны үнийн хүснэгт, бэлэн эсвэл дансаар.
+next_booking	Дараагийн хүлээн авалт
+one_tap_clears_the_counter	Нэг товшилт кассыг дараагийн үйлчлүүлэгчид чөлөөлнө.
+scroll_the_parcel_journey_rail	Гүйлгээрэй — дээрх илгээмжийн замын зурвас таныг түүхийн хаана байгааг заана.
+n_2_weigh_it_right	2 · ЗӨВ ЖИНЛЭ
+actual_or_volumetric_whichever_is	Бодит эсвэл эзлэхүүний — аль нь их байна, түүнийг таны аргаар бүхэлтгэнэ.
+try_a_box	Хайрцаг туршиж үзэх
+domestic	Дотоод
+international	Олон улсын
+breadth	Өргөн
+height	Өндөр
+weight_on_the_scale	Жинлүүр дээрх жин
+chargeable_weight	ТӨЛБӨРТ ТООЦОХ ЖИН
+the_box_s_size_sets	Хайрцагны хэмжээ төлбөрийг тогтооно.
+higher_of_the_two_rounded	Хоёрын ихийг нь дараагийн 0,5 kg хүртэл дээш бүхэлтгэнэ.
+in_the_app_the_divisor	Апп дотор хуваагч, бүхэлтгэх алхам, нэгжүүдийг (cm эсвэл инч, kg эсвэл фунт) дэлгүүр өөрөө тогтооно. Олон улсын товч нь Тохиргоонд хүрэлгүйгээр нэг хүлээн авалтад ÷6000-г сэлгэнэ.
+n_3_price_it	3 · ҮНЭ ТОГТОО
+your_rate_cards_your_party	Таны үнийн хүснэгтүүд, харилцагчдын үнэ — мөн баримт бүр дээрх таны ашиг.
+rate_card	Үнийн хүснэгт
+zone_service	Бүс · үйлчилгээ
+first_0_5_kg	Эхний 0,5 kg
+each_0_5_kg	0,5 kg тутам
+local_surface	Орон нутгийн · Газраар
+within_state_express	Аймаг дотор · Түргэн
+metro_air	Том хот · Агаараар
+zone_service_weight_slab	Бүс × үйлчилгээ × жингийн шат
+first_slab_and_each_extra	Бүс ба үйлчилгээ тус бүрээр эхний шат ба нэмэлт шат бүр.
+a_consignor_s_own_card	Илгээгчийн өөрийн хүснэгт
+regular_senders_get_their_rates	Байнгын илгээгчид өөрсдийн үнээ авна; үндсэн хүснэгт бусад бүгдийг хамарна.
+margin_at_the_desk	Касс дээрх ашиг
+your_sell_price_against_the	Баримт бүр дээр таны зарах үнийг тээвэрлэгчийн үнэтэй харьцуулна.
+n_4_label_it	4 · ШОШГОЛ
+awb_from_your_own_number	Өөрийн дугаарын сангаас AWB. Шошголох, скан хийх, олох.
+number_pools_per_carrier	Тээвэрлэгч бүрийн дугаарын сан
+enter_each_carrier_s_start	Тээвэрлэгч бүрийн эхлэл–төгсгөлийн цувааг нэг удаа оруулна; хүлээн авалт бүр дараагийн дугаарыг авна.
+code_128_labels	Code 128 шошго
+the_awb_goes_on_the	AWB хайрцаг дээр зураасан код болон энгийн цифрээр хэвлэгдэнэ.
+scan_to_find	Олохын тулд скан хий
+scan_a_label_to_open	Шошгыг скан хийж баримтыг нь нээгээд үйлдэл хийнэ.
+n_5_hand_over	5 · ХҮЛЭЭЛГЭН ӨГ
+hand_it_to_a_carrier	Тээвэрлэгчид хүлээлгэн өгөх эсвэл өөрийн курьерыг явуулна. Нэг систем.
+into_a_carrier_bag	Тээвэрлэгчийн уут руу
+the_manifest_holds_exactly_the	Манифестэд яг таны сонгосон илгээмжүүд орно — бүгд эсвэл аль нь ч биш. Өөр тээвэрлэгчээр бүртгэсэн илгээмж энэ уут руу орж чадахгүй.
+onto_your_own_rider_s	Өөрийн курьерын маршрут руу
+pick_the_parcels_print_the	Илгээмжүүдийг сонгож, маршрутын хуудсыг хэвлэхэд курьер нэг аппад курьерын горимоор ажиллана — хүргэлтийн нотолгоотой.
+n_6_track_and_prove	6 · МӨШГӨЖ, НОТОЛ
+every_move_recorded_and_only	Хөдөлгөөн бүрийг бүртгэнэ — зөвхөн утга учиртайг нь.
+booked	Хүлээн авсан
+with_carrier	Тээвэрлэгчид
+out_for_delivery	Хүргэлтэд гарсан
+delivered	Хүргэсэн
+booked_with_carrier_out_for	Хүлээн авсан → Тээвэрлэгчид → Хүргэлтэд гарсан → Хүргэсэн
+failed	Амжилтгүй
+reason_out_again_or_return	→ шалтгаан → дахин гаргах эсвэл илгээгч рүү буцаах.
+impossible_moves_refused	Боломжгүй шилжилтийг татгалзана
+delivered_returned_and_cancelled	Хүргэсэн, буцаасан, цуцалсан нь эцсийн төлөв.
+proof_of_delivery	Хүргэлтийн нотолгоо
+a_photo_and_the_receiver	Баримт дээр зураг ба хүлээн авагчийн гарын үсэг.
+failed_deliveries	Амжилтгүй хүргэлтүүд
+reasons_attempts_out_again_or	Шалтгаан, оролдлого, дахин гаргах эсвэл илгээгч рүү буцаах.
+n_7_money_comes_home	7 · МӨНГӨ ГЭРТЭЭ ИРНЭ
+cod_you_can_see_expected	Харагдах хүргэлтийн төлбөр: хүлээгдэж буй, тушаасан, илгээгч бүрт төлөх өр.
+rider_cash_end_of_run	Курьерын бэлэн мөнгө, маршрутын төгсгөл
+rider	Курьер
+expected	Хүлээгдэж буй
+handed_in	Тушаасан
+a_14_drops	A · 14 хүргэлт
+b_9_drops	B · 9 хүргэлт
+short_200_on_rider_b	B курьер дээр ₹ 200 дутуу — нэрээр нь, нийт дүнд алга болохгүй.
+cod_register	Хүргэлтийн төлбөрийн бүртгэл
+collected_against_paid_out_per	Илгээгч тус бүрээр цуглуулсан ба төлсөн, шилжүүлгийн багцтай.
+rider_settlement	Курьертэй тооцоо хаах
+expected_against_handed_in_and	Хүлээгдэж буйг тушаасантай харьцуулах, шимтгэлийн баримт.
+books_that_close	Хаагддаг дэвтэр
+day_book_month_bill_per	Өдрийн дэвтэр, данс бүрийн сарын нэхэмжлэх, нягтлан бодогчид тань зориулсан GST хураангуй CSV.
+n_8_internet_down	8 · ИНТЕРНЭТ ТАСАРСАН УУ?
+keep_booking	Хүлээн авалтаа үргэлжлүүл.
+booking_labels_scanning_cod_and	Хүлээн авалт, шошго, скан, хүргэлтийн төлбөр, дэвтэр — бүгд таны төхөөрөмж дээр ажиллана. Интернэт тасрахад касс дээр юу ч түүнийг хүлээхгүй.
+office_router_no_internet	Оффисын роутер: интернэт алга
+desk_still_booking	Касс: хүлээн авсаар байна
+second_counter_and_rider_phone	Хоёр дахь касс ба курьерын утас: оффисын Wi-Fi-аар холбогдсон
+free_forever_on_your_devices	Таны төхөөрөмж дээр үүрд үнэгүй
+nothing_per_rider_user_or	Курьер, хэрэглэгч, илгээмж тус бүрийн төлбөргүй. Сонголтот Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/жил, татваргүй — /shop.
+n_9_start	9 · ЭХЛЭХ
+one_courier_os_your_parcels	Нэг курьерын систем. Таны илгээмж. Таны дэвтэр.
+moklanjo_is_a_complete_courier	Moklanjo бол Kumkaj-ийн доорх курьерын бүрэн үйлдлийн систем — Android, Windows, Linux. Курьерууд нэг аппыг курьерын горимоор ашиглана.
+trademark	БАРААНЫ ТЭМДЭГ
+memon_for_find_it_pronounced	Memon хэлээр «үүнийг ол» · дуудлага go-tee-geen
+company	КОМПАНИ
+brand	БРЭНД
+concrete_business_operating_system	Бизнесийн тодорхой үйлдлийн системийн аппууд
+product	БҮТЭЭГДЭХҮҮН
+courier_operating_system_under	Kumkaj-ийн доорх курьерын үйлдлийн систем
+privacy	Нууцлал
+terms	Нөхцөл
+cancellation	Цуцлалт
+cloud_shop	Үүлэн дэлгүүр
+account	Бүртгэл
+weigh_it_right	Зөв жинлэ
+price_it	Үнэ тогтоо
+label_it	Шошгол
+track_and_prove	Мөшгөж, нотол
+money_comes_home	Мөнгө гэртээ ирнэ
+internet_down	Интернэт тасарсан
+bead_hand	Хүлээлгэх
+bead_offline_short	Офлайн
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Жинлүүр дээр: {kg} kg
+weight_scale_wins	Жинлүүр дээрх жин төлбөрийг тогтооно.
+cta_installers_note	Суулгагч бүр цэвэр компьютер дээр суулгах шалгалтыг давсны дараа энд байршина. Тэр хүртэл WhatsApp-аар үзүүлэн хүсээрэй.
+cta_whatsapp_soon	WhatsApp үзүүлэнгийн шугам удахгүй нээгдэнэ. Таны мессеж: «{message}».
+acct_page_title	Бүртгэл — Moklanjo
+acct_lede	Сайт болон аппуудад нэг бүртгэл — шинэ ч, буцаж ирсэн ч ижил маягт.
+acct_email	И-мэйл
+acct_name_optional	Нэр (заавал биш)
+acct_password	Нууц үг
+acct_continue	Үргэлжлүүлэх
+acct_forgot	Нууц үгээ мартсан уу?
+acct_reset_hint	Сэргээх холбоосыг и-мэйлээр илгээнэ. Бүртгүүлсэн хаягаа ашиглаарай.
+acct_send_reset	Сэргээх холбоос илгээх
+acct_cancel	Цуцлах
+acct_or_continue	эсвэл үүгээр үргэлжлүүлэх
+acct_phone	Утас
+acct_mobile	Гар утасны дугаар
+acct_send_sms	SMS код илгээх
+acct_sms_code	SMS код
+acct_sms_expired	SMS сешн дууссан — шинэ код хүснэ үү.
+acct_auth_timeout	Нэвтрэх үйлчилгээнд холбогдож чадсангүй. Интернэт холболтоо шалгаад хуудсаа дахин ачаална уу.
+acct_confirm_code	Код баталгаажуулах
+acct_signed_in	Нэвтэрсэн
+acct_signed_in_as	Нэвтэрсэн бүртгэл
+acct_status	Төлөв
+acct_sign_in_methods	Нэвтрэх аргууд
+acct_cloud_username	Үүлэн дэх хэрэглэгчийн нэр
+acct_plan	Багц
+acct_resend_verify	Баталгаажуулах и-мэйлийг дахин илгээх
+acct_sign_out	Гарах
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Одоогийн нууц үг
+acct_email_for_password	Нууц үгээр нэвтрэх и-мэйл
+acct_new_password	Шинэ нууц үг
+acct_confirm_new_password	Шинэ нууц үгээ баталгаажуулах
+acct_add_way	Нэвтрэх өөр арга нэмэх
+acct_link_hint	Нэг нь ажиллахгүй бол хандалтаа сэргээх боломжтой байхын тулд аргуудыг нэг бүртгэлд холбоорой.
+acct_link_google	Google холбох
+acct_link_microsoft	Microsoft холбох
+acct_link_github	GitHub холбох
+acct_link_phone	Утас холбох
+acct_send_sms_link	Холбохын тулд SMS илгээх
+acct_confirm_link_phone	Баталгаажуулж утас холбох
+shop_page_title	Дэлгүүр — Moklanjo
+shop_lede	Жилийн үүлэн багцууд — татварыг төлбөр төлөхөд нэмнэ. Таны өөрийн төхөөрөмж дээрх бүрэн Moklanjo апп үүрд үнэгүй, зар сурталчилгаагүй хэвээр.
+shop_cart	Сагс
+shop_cart_empty_hint	Таны сагс хоосон байна. Steady, Swift эсвэл Priority нэмээрэй.
+shop_checkout	Төлбөр төлөх
+shop_clear	Цэвэрлэх
+shop_checkout_hint	Төлбөр төлөх нь эхлээд таныг Бүртгэлд нэвтрүүлж, дараа нь төлбөрийг эхлүүлнэ.
+acct_billing_hint	Жилийн багцууд — татварыг төлбөрийн шлюз төлбөр төлөхөд нэмнэ. Дотоод хэрэглээ үүрд үнэгүй хэвээр. Тусгай багц бол үнийн санал (Steady-ээс доогуур эсвэл Priority-оос дээгүүр байж болно).
+shop_cloud_plans	Үүлэн багцууд
+acct_federated	Нэгдсэн нэвтрэлт
+acct_err_invalid_email	Зөв и-мэйл хаяг оруулна уу.
+acct_err_weak_password	Хамгийн багадаа 6 тэмдэгттэй нууц үг ашиглана уу.
+acct_err_wrong_password	Нууц үг буруу.
+acct_err_invalid_credential	И-мэйл эсвэл нууц үг буруу.
+acct_err_popup_closed	Нэвтрэх цонх хаагдсан.
+acct_err_popup_cancelled	Нэвтрэлт цуцлагдсан.
+acct_err_unauthorized_domain	Энэ домэйнд Firebase Auth зөвшөөрөл олгоогүй.
+acct_err_method_disabled	Энэ нэвтрэх арга одоогоор идэвхжээгүй.
+acct_err_too_many	Хэт олон оролдлого. Дараа дахин оролдоно уу.
+acct_err_phone_format	Улсын кодтой бүтэн утасны дугаар ашиглана уу (ж.нь +91…).
+acct_err_sms_code	Энэ SMS код буруу эсвэл хугацаа нь дууссан.
+acct_err_no_account	Энэ и-мэйлтэй бүртгэл алга. Үүсгэхийн тулд үргэлжлүүлэх эсвэл өөр арга ашиглана уу.
+acct_err_recent_login	Аюулгүй байдлын үүднээс дахин нэвтэрч, энэ өөрчлөлтийг дахин оролдоно уу.
+acct_err_credential_in_use	Энэ нэвтрэх аргыг өөр бүртгэл ашиглаж байна.
+acct_err_email_in_use	Энэ и-мэйлийг өөр бүртгэл ашиглаж байна.
+acct_err_already_linked	Энэ арга энэ бүртгэлд аль хэдийн холбогдсон.
+acct_err_exists_other_method	Энэ и-мэйлээр өөр нэвтрэх арга ашигласан бүртгэл аль хэдийн байна. Эхлээд тэр аргаар нэвтэрч, дараа нь үүнийг бүртгэлийн хуудаснаасаа холбоорой.
+acct_err_generic	Ямар нэг алдаа гарлаа.
+acct_method_password	И-мэйл ба нууц үг
+acct_pw_hint_change	Нууц үгээ солино уу. Одоогийн нууц үгээрээ баталгаажуулна.
+acct_pw_hint_add	И-мэйлээр бас нэвтрэх боломжтой болохын тулд нууц үг нэмээрэй (үйлчилгээ үзүүлэгч ажиллахгүй үед хэрэгтэй).
+acct_pw_change	Нууц үг солих
+acct_pw_add	Нууц үг нэмэх
+acct_billing_off	Үүлэн API дээр төлбөрийн систем одоогоор идэвхжээгүй.
+price_quote	Үнийн санал
+price_per_year	₹{amount}/жил, татваргүй
+acct_pay_received	Төлбөр хүлээн авлаа — таны багцыг шинэчилж байна…
+acct_pay_declined	Төлбөр татгалзагдсан эсвэл амжилтгүй
+acct_pay_failed_detail	{detail}. Таны багц өөрчлөгдөөгүй.
+acct_checkout_closed	Төлбөрийн цонх хаагдсан — төлбөр дуусаагүй. Таны багц өөрчлөгдөөгүй.
+acct_checkout_failed	Төлбөр амжилтгүй
+acct_pay_with	{provider} ашиглан төлөх
+acct_plan_until	{plan} · {date} хүртэл
+acct_unavailable	Боломжгүй
+acct_continue_hint	И-мэйл, үйлчилгээ үзүүлэгч эсвэл утсаар үргэлжлүүлнэ үү.
+acct_signed_in_fallback	(нэвтэрсэн)
+acct_email_verified	И-мэйл баталгаажсан
+acct_email_unverified	И-мэйл хараахан баталгаажаагүй — ирсэн шуудангаа шалгаарай
+acct_signed_in_phone	Утсаар нэвтэрсэн
+acct_none_listed	Одоогоор алга
+acct_signed_in_status	Та нэвтэрлээ.
+acct_created	Бүртгэл үүслээ. Боломжтой үедээ баталгаажуулахын тулд и-мэйлээ шалгаарай.
+acct_reset_sent	Энэ и-мэйлд бүртгэл байгаа бол сэргээх холбоос замдаа явж байна. Ирсэн шуудангаа шалгаарай.
+acct_another_method	өөр арга
+acct_exists_via	{email} хаягийн бүртгэл {method} аргаар аль хэдийн байна. Эхлээд тэр замаар нэвтэрч, дараа нь энэ үйлчилгээ үзүүлэгчийг бүртгэлийн хуудаснаасаа холбоорой.
+acct_enter_current_pw	Одоогийн нууц үгээ оруулна уу.
+acct_relogin_retry	Гараад дахин нэвтэрч, дараа нь дахин оролдоно уу.
+acct_pw_mismatch	Шинэ нууц үг ба баталгаажуулалт таарахгүй байна.
+acct_pw_updated	Нууц үг шинэчлэгдлээ.
+acct_enter_email_pw	Нууц үгээр нэвтрэхэд ашиглах и-мэйлээ оруулна уу.
+acct_pw_added	Нууц үг нэмэгдлээ. Одоо и-мэйлээр бас нэвтэрч болно.
+acct_method_linked	Нэвтрэх арга холбогдлоо.
+acct_phone_linked	Утас энэ бүртгэлд холбогдлоо.
+acct_verify_sent	Баталгаажуулах и-мэйл илгээлээ — ирсэн шуудангаа шалгаарай.
+shop_pricing_soon	Үнэ удахгүй
+shop_request_quote	Үнийн санал хүсэх
+shop_add_to_cart	Сагсанд нэмэх
+shop_notify_later	Дараа мэдэгдэх
+shop_included	Багтсан
+shop_in_cart	{plan} таны сагсанд байна.
+shop_remove	Хасах
+shop_cart_is_empty	Сагс хоосон.
+shop_prices_unpublished	Энэ бүтээгдэхүүний өөрөө худалдан авах үнэ одоогоор нийтлэгдээгүй. Тусгай үнийн санал хүсэх эсвэл дараа дахин шалгаарай.
+shop_cart_cleared	Сагс цэвэрлэгдлээ.
+plan_free_title	Үүрд үнэгүй
+plan_free_blurb	Таны төхөөрөмж дээрх бүрэн дотоод бүтээгдэхүүн. Үүлний төлбөргүй.
+plan_steady_blurb	Шууд үүл · 10 GB · бага зурвасын өргөн
+plan_swift_blurb	Шууд үүл · 25 GB · дунд зурвасын өргөн
+plan_priority_blurb	Шууд үүл · 50 GB · стандартын хамгийн өндөр зурвасын өргөн
+plan_custom_title	Тусгай
+plan_custom_blurb	Тохиролцсон квот ба зурвасын өргөн. Санал Steady-ээс доогуур эсвэл Priority-оос дээгүүр байж болно.
+boot_aria	Moklanjo-г ачаалж байна
+boot_line_desk	Хүлээн ав. Шошгол. Хүлээлгэн өг. Мөшгө. Тооцоо хаа.
+boot_line_offline	Интернэттэй ч, интернэтгүй ч нэг курьерын касс
+boot_line_books	Харилцагчид, дэвтэр, хүргэлтийн төлбөр, шошго болон мөшгилт
+boot_loading	Ачаалж байна…
+boot_loading_percent	Ачаалж байна {percent}%
+boot_starting	Эхэлж байна…
+boot_slow	Холболт удаан бол арай удаж магадгүй.
+boot_failed_network	Энэ хуудсыг ачаалж чадсангүй. Холболтоо шалгана уу.
+boot_failed_status	Энэ хуудсыг ачаалж чадсангүй ({status}).
+boot_failed_start	Энэ хуудсыг эхлүүлж чадсангүй.
+boot_no_webgl	Энэ хуудсанд WebGL хэрэгтэй боловч энэ хөтөч дээр унтраалттай байна.
+boot_reload	Дахин ачаалах
+lang_search_placeholder	{n} хэлнээс хайх…
+lang_search_label	Хэл хайх
+lang_no_match	Тохирох зүйл алга

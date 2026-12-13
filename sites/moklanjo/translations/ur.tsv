@@ -1,0 +1,271 @@
+# Urdu — اردو (ur). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	مثال
+length	لمبائی
+download_free	مفت ڈاؤن لوڈ کریں
+whatsapp_for_a_demo	ڈیمو کے لیے WhatsApp کریں
+free_on_android_windows_and	Android، Windows اور Linux پر مفت۔
+courier_operating_system	کوریئر آپریٹنگ سسٹم
+parcel_journey	پارسل کا سفر
+walk_in	کاؤنٹر پر
+weigh	وزن
+price	نرخ
+label	لیبل
+hand_over	حوالگی
+track	ٹریک
+offline	آف لائن
+start	شروع کریں
+moklanjo_courier_operating_system	MOKLANJO · کوریئر آپریٹنگ سسٹم
+book_move_and_settle_every	ہر پارسل بک کریں، روانہ کریں اور حساب مکمل کریں — آپ کے اپنے آلات پر ایک کوریئر OS۔
+parties_books_cod_labels_awb	پارٹیاں، کھاتے، COD، لیبل، AWB پول، ٹریکنگ، رائیڈرز اور بلنگ — کاؤنٹر سے حساب مکمل ہونے تک پورا چکر، انٹرنیٹ ہو یا نہ ہو۔ آپ کے آلات پر مفت۔
+the_walk_in_loop	کاؤنٹر کا چکر
+actual_and_volumetric_side_by	اصل اور حجمی وزن، ساتھ ساتھ۔
+charge	فیس
+your_rate_card_cash_or	آپ کا ریٹ کارڈ، نقد یا اکاؤنٹ۔
+next_booking	اگلی بکنگ
+one_tap_clears_the_counter	ایک ٹیپ سے کاؤنٹر اگلے گاہک کے لیے خالی۔
+scroll_the_parcel_journey_rail	اسکرول کریں — اوپر پارسل کے سفر کی پٹی دکھاتی ہے کہ آپ کہانی میں کہاں ہیں۔
+n_2_weigh_it_right	2 · درست وزن
+actual_or_volumetric_whichever_is	اصل یا حجمی — جو زیادہ ہو، آپ کے طریقے سے راؤنڈ کیا ہوا۔
+try_a_box	ایک ڈبہ آزمائیں
+domestic	ملکی
+international	بین الاقوامی
+breadth	چوڑائی
+height	اونچائی
+weight_on_the_scale	ترازو پر وزن
+chargeable_weight	قابلِ فیس وزن
+the_box_s_size_sets	ڈبے کا سائز فیس طے کرتا ہے۔
+higher_of_the_two_rounded	دونوں میں سے زیادہ، اگلے 0.5 kg تک اوپر راؤنڈ کیا ہوا۔
+in_the_app_the_divisor	ایپ میں تقسیم کنندہ، راؤنڈنگ کا قدم اور آپ کی اکائیاں (cm یا انچ، kg یا lb) دکان خود طے کرتی ہے۔ “بین الاقوامی” چِپ سیٹنگز چھوئے بغیر ایک بکنگ کے لیے ÷6000 کر دیتی ہے۔
+n_3_price_it	3 · نرخ طے کریں
+your_rate_cards_your_party	آپ کے ریٹ کارڈ، آپ کی پارٹی کے نرخ — اور ہر ڈاکٹ پر آپ کا مارجن۔
+rate_card	ریٹ کارڈ
+zone_service	زون · سروس
+first_0_5_kg	پہلے 0.5 kg
+each_0_5_kg	ہر 0.5 kg
+local_surface	لوکل · زمینی
+within_state_express	ریاست کے اندر · ایکسپریس
+metro_air	میٹرو · ہوائی
+zone_service_weight_slab	زون × سروس × وزن سلیب
+first_slab_and_each_extra	پہلا سلیب اور ہر اضافی سلیب، ہر زون اور سروس کے لحاظ سے۔
+a_consignor_s_own_card	بھیجنے والے کا اپنا کارڈ
+regular_senders_get_their_rates	باقاعدہ بھیجنے والوں کو ان کے نرخ ملتے ہیں؛ باقی سب کے لیے ڈیفالٹ کارڈ۔
+margin_at_the_desk	ڈیسک پر ہی مارجن
+your_sell_price_against_the	ہر ڈاکٹ پر آپ کا فروخت نرخ بمقابلہ کیریئر کا نرخ۔
+n_4_label_it	4 · لیبل لگائیں
+awb_from_your_own_number	آپ کے اپنے نمبر پولز سے AWB۔ لیبل کریں، اسکین کریں، ڈھونڈیں۔
+number_pools_per_carrier	ہر کیریئر کے نمبر پول
+enter_each_carrier_s_start	ہر کیریئر کی شروع–آخر سیریز ایک بار درج کریں؛ ہر بکنگ اگلا نمبر لیتی ہے۔
+code_128_labels	Code 128 لیبل
+the_awb_goes_on_the	AWB ڈبے پر بارکوڈ اور سادہ ہندسوں میں لگتا ہے۔
+scan_to_find	اسکین کر کے ڈھونڈیں
+scan_a_label_to_open	لیبل اسکین کریں تو اس کا ڈاکٹ کھلتا ہے، وہیں سے کارروائی کریں۔
+n_5_hand_over	5 · حوالگی
+hand_it_to_a_carrier	کیریئر کے حوالے کریں، یا اپنا رائیڈر بھیجیں۔ ایک ہی سسٹم۔
+into_a_carrier_bag	کیریئر بیگ میں
+the_manifest_holds_exactly_the	مینی فیسٹ میں ٹھیک وہی پارسل ہوتے ہیں جو آپ نے چنے — سب یا کوئی نہیں۔ کسی دوسرے کیریئر سے بک ہوا پارسل اس بیگ میں نہیں جا سکتا۔
+onto_your_own_rider_s	اپنے رائیڈر کے راؤنڈ پر
+pick_the_parcels_print_the	پارسل چنیں، رن شیٹ چھاپیں، اور رائیڈر اسی ایپ میں رائیڈر موڈ میں کام کرتا ہے — ڈیلیوری کے ثبوت سمیت۔
+n_6_track_and_prove	6 · ٹریک کریں اور ثابت کریں
+every_move_recorded_and_only	ہر قدم درج — اور صرف وہی قدم جو معنی رکھتے ہیں۔
+booked	بک ہوا
+with_carrier	کیریئر کے پاس
+out_for_delivery	ڈیلیوری کے لیے باہر
+delivered	پہنچا دیا
+booked_with_carrier_out_for	بک ہوا ← کیریئر کے پاس ← ڈیلیوری کے لیے باہر ← پہنچا دیا
+failed	ناکام
+reason_out_again_or_return	← وجہ ← دوبارہ باہر، یا بھیجنے والے کو واپس۔
+impossible_moves_refused	ناممکن قدم مسترد
+delivered_returned_and_cancelled	پہنچا دیا، واپس ہوا اور منسوخ — یہ حتمی ہیں۔
+proof_of_delivery	ڈیلیوری کا ثبوت
+a_photo_and_the_receiver	ڈاکٹ پر ایک تصویر اور وصول کنندہ کے دستخط۔
+failed_deliveries	ناکام ڈیلیوریاں
+reasons_attempts_out_again_or	وجوہات، کوششیں، دوبارہ باہر، یا بھیجنے والے کو واپس۔
+n_7_money_comes_home	7 · پیسہ گھر آتا ہے
+cod_you_can_see_expected	دکھائی دینے والا COD: متوقع، جمع شدہ، ہر بھیجنے والے کا واجب۔
+rider_cash_end_of_run	راؤنڈ کے آخر میں رائیڈر کی نقدی
+rider	رائیڈر
+expected	متوقع
+handed_in	جمع کیا
+a_14_drops	A · 14 ڈیلیوریاں
+b_9_drops	B · 9 ڈیلیوریاں
+short_200_on_rider_b	رائیڈر B پر ₹ 200 کم — نام سے درج، کسی کل میں گم نہیں۔
+cod_register	COD رجسٹر
+collected_against_paid_out_per	وصولی بمقابلہ ادائیگی، ہر بھیجنے والے کے لحاظ سے، ترسیلِ زر کے بیچ کے ساتھ۔
+rider_settlement	رائیڈر کا حساب
+expected_against_handed_in_and	متوقع بمقابلہ جمع، اور کمیشن کی پرچی۔
+books_that_close	کھاتے جو پورے ملتے ہیں
+day_book_month_bill_per	روز بک، ہر اکاؤنٹ کا ماہانہ بل، اور آپ کے اکاؤنٹنٹ کے لیے GST خلاصہ CSV۔
+n_8_internet_down	8 · انٹرنیٹ بند؟
+keep_booking	بکنگ جاری رکھیں۔
+booking_labels_scanning_cod_and	بکنگ، لیبل، اسکیننگ، COD اور کھاتے سب آپ کے آلات پر چلتے ہیں۔ انٹرنیٹ چلا جائے تو کاؤنٹر پر کچھ بھی اس کا انتظار نہیں کرتا۔
+office_router_no_internet	دفتر کا راؤٹر: انٹرنیٹ نہیں
+desk_still_booking	ڈیسک: بکنگ جاری
+second_counter_and_rider_phone	دوسرا کاؤنٹر اور رائیڈر کا فون: دفتر کے Wi-Fi سے جڑے
+free_forever_on_your_devices	آپ کے آلات پر ہمیشہ مفت
+nothing_per_rider_user_or	رائیڈر، صارف یا پارسل پر کچھ نہیں۔ اختیاری Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/سال، ٹیکس کے بغیر — /shop۔
+n_9_start	9 · شروع کریں
+one_courier_os_your_parcels	ایک کوریئر OS۔ آپ کے پارسل۔ آپ کے کھاتے۔
+moklanjo_is_a_complete_courier	Moklanjo، Kumkaj کے تحت ایک مکمل کوریئر آپریٹنگ سسٹم ہے — Android، Windows اور Linux پر۔ رائیڈرز وہی ایپ رائیڈر موڈ میں استعمال کرتے ہیں۔
+trademark	ٹریڈ مارک
+memon_for_find_it_pronounced	میمن زبان میں “اسے ڈھونڈو” · تلفظ گو-ٹی-گین
+company	کمپنی
+brand	برانڈ
+concrete_business_operating_system	ٹھوس بزنس آپریٹنگ سسٹم ایپس
+product	پروڈکٹ
+courier_operating_system_under	Kumkaj کے تحت کوریئر آپریٹنگ سسٹم
+privacy	رازداری
+terms	شرائط
+cancellation	منسوخی کی پالیسی
+cloud_shop	کلاؤڈ شاپ
+account	اکاؤنٹ
+weigh_it_right	درست وزن
+price_it	نرخ طے کریں
+label_it	لیبل لگائیں
+track_and_prove	ٹریک کریں اور ثابت کریں
+money_comes_home	پیسہ گھر آتا ہے
+internet_down	انٹرنیٹ بند
+bead_hand	حوالگی
+bead_offline_short	آف لائن
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	ترازو پر: {kg} kg
+weight_scale_wins	ترازو کا وزن فیس طے کرتا ہے۔
+cta_installers_note	ہر انسٹالر صاف مشین پر انسٹال کی جانچ میں کامیاب ہوتے ہی یہاں آئے گا۔ تب تک WhatsApp پر ڈیمو مانگیں۔
+cta_whatsapp_soon	WhatsApp ڈیمو لائن جلد کھلے گی۔ آپ کا پیغام یوں ہوگا: “{message}”۔
+acct_page_title	اکاؤنٹ — Moklanjo
+acct_lede	سائٹ اور ایپس کے لیے ایک ہی اکاؤنٹ — نئے ہوں یا واپس آنے والے، فارم وہی۔
+acct_email	ای میل
+acct_name_optional	نام (اختیاری)
+acct_password	پاس ورڈ
+acct_continue	جاری رکھیں
+acct_forgot	پاس ورڈ بھول گئے؟
+acct_reset_hint	ہم ری سیٹ لنک ای میل کریں گے۔ وہی پتہ استعمال کریں جس سے آپ نے سائن اپ کیا تھا۔
+acct_send_reset	ری سیٹ لنک بھیجیں
+acct_cancel	منسوخ
+acct_or_continue	یا اس سے جاری رکھیں
+acct_phone	فون
+acct_mobile	موبائل نمبر
+acct_send_sms	SMS کوڈ بھیجیں
+acct_sms_code	SMS کوڈ
+acct_sms_expired	ایس ایم ایس سیشن کی میعاد ختم ہو گئی — نیا کوڈ طلب کریں۔
+acct_auth_timeout	سائن ان کی خدمات سے رابطہ نہیں ہو سکا۔ اپنا انٹرنیٹ جانچیں اور صفحہ تازہ کریں۔
+acct_confirm_code	کوڈ کی تصدیق کریں
+acct_signed_in	سائن ان ہیں
+acct_signed_in_as	سائن ان اکاؤنٹ
+acct_status	حالت
+acct_sign_in_methods	سائن ان کے طریقے
+acct_cloud_username	کلاؤڈ یوزر نیم
+acct_plan	پلان
+acct_resend_verify	تصدیقی ای میل دوبارہ بھیجیں
+acct_sign_out	سائن آؤٹ
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	موجودہ پاس ورڈ
+acct_email_for_password	پاس ورڈ سائن ان کے لیے ای میل
+acct_new_password	نیا پاس ورڈ
+acct_confirm_new_password	نئے پاس ورڈ کی تصدیق کریں
+acct_add_way	سائن ان کا ایک اور طریقہ شامل کریں
+acct_link_hint	طریقوں کو ایک ہی اکاؤنٹ سے جوڑیں تاکہ ایک ناکام ہو تو بھی رسائی واپس مل سکے۔
+acct_link_google	Google جوڑیں
+acct_link_microsoft	Microsoft جوڑیں
+acct_link_github	GitHub جوڑیں
+acct_link_phone	فون جوڑیں
+acct_send_sms_link	جوڑنے کے لیے SMS بھیجیں
+acct_confirm_link_phone	تصدیق کر کے فون جوڑیں
+shop_page_title	شاپ — Moklanjo
+shop_lede	سالانہ کلاؤڈ پلان — ٹیکس چیک آؤٹ پر جڑتا ہے۔ آپ کے اپنے آلات پر پوری Moklanjo ایپ ہمیشہ مفت، بغیر اشتہارات۔
+shop_cart	کارٹ
+shop_cart_empty_hint	آپ کا کارٹ خالی ہے۔ Steady، Swift یا Priority شامل کریں۔
+shop_checkout	چیک آؤٹ
+shop_clear	صاف کریں
+shop_checkout_hint	چیک آؤٹ آپ کو اکاؤنٹ پر سائن ان کراتا ہے، پھر ادائیگی شروع کرتا ہے۔
+acct_billing_hint	سالانہ پلان — چیک آؤٹ پر گیٹ وے ٹیکس جوڑتا ہے۔ لوکل استعمال ہمیشہ مفت رہتا ہے۔ کسٹم کا کوٹیشن ملتا ہے (Steady سے کم یا Priority سے زیادہ ہو سکتا ہے)۔
+shop_cloud_plans	کلاؤڈ پلان
+acct_federated	فیڈریٹڈ سائن ان
+acct_err_invalid_email	درست ای میل پتہ درج کریں۔
+acct_err_weak_password	کم از کم 6 حروف کا پاس ورڈ استعمال کریں۔
+acct_err_wrong_password	غلط پاس ورڈ۔
+acct_err_invalid_credential	ای میل یا پاس ورڈ غلط ہے۔
+acct_err_popup_closed	سائن ان کی ونڈو بند ہو گئی۔
+acct_err_popup_cancelled	سائن ان منسوخ ہو گیا۔
+acct_err_unauthorized_domain	یہ ڈومین Firebase Auth کے لیے مجاز نہیں۔
+acct_err_method_disabled	سائن ان کا یہ طریقہ ابھی فعال نہیں۔
+acct_err_too_many	بہت زیادہ کوششیں۔ بعد میں دوبارہ کوشش کریں۔
+acct_err_phone_format	ملک کے کوڈ کے ساتھ پورا فون نمبر درج کریں (مثلاً +91…)۔
+acct_err_sms_code	وہ SMS کوڈ غلط ہے یا اس کی میعاد ختم ہو گئی۔
+acct_err_no_account	اس ای میل کا کوئی اکاؤنٹ نہیں۔ نیا بنانے کے لیے جاری رکھیں، یا کوئی اور طریقہ استعمال کریں۔
+acct_err_recent_login	حفاظت کے لیے دوبارہ سائن ان کریں، پھر یہ تبدیلی دوبارہ کریں۔
+acct_err_credential_in_use	سائن ان کا یہ طریقہ پہلے ہی کسی دوسرے اکاؤنٹ میں استعمال ہو رہا ہے۔
+acct_err_email_in_use	یہ ای میل پہلے ہی کسی دوسرے اکاؤنٹ میں استعمال ہو رہا ہے۔
+acct_err_already_linked	یہ طریقہ پہلے ہی اس اکاؤنٹ سے جڑا ہے۔
+acct_err_exists_other_method	اس ای میل سے کسی دوسرے سائن ان طریقے والا اکاؤنٹ پہلے سے موجود ہے۔ پہلے اسی طریقے سے سائن ان کریں، پھر اپنے اکاؤنٹ صفحے سے یہ طریقہ جوڑیں۔
+acct_err_generic	کچھ غلط ہو گیا۔
+acct_method_password	ای میل اور پاس ورڈ
+acct_pw_hint_change	اپنا پاس ورڈ بدلیں۔ تصدیق موجودہ پاس ورڈ سے ہوگی۔
+acct_pw_hint_add	پاس ورڈ شامل کریں تاکہ آپ ای میل سے بھی سائن ان کر سکیں (جب کوئی فراہم کنندہ دستیاب نہ ہو تو کام آتا ہے)۔
+acct_pw_change	پاس ورڈ بدلیں
+acct_pw_add	پاس ورڈ شامل کریں
+acct_billing_off	کلاؤڈ API پر بلنگ ابھی فعال نہیں۔
+price_quote	کوٹیشن
+price_per_year	₹{amount}/سال، ٹیکس کے بغیر
+acct_pay_received	ادائیگی موصول — آپ کا پلان تازہ ہو رہا ہے…
+acct_pay_declined	ادائیگی مسترد یا ناکام ہو گئی
+acct_pay_failed_detail	{detail}۔ آپ کا پلان نہیں بدلا۔
+acct_checkout_closed	چیک آؤٹ بند ہو گیا — کوئی ادائیگی مکمل نہیں ہوئی۔ آپ کا پلان وہی ہے۔
+acct_checkout_failed	چیک آؤٹ ناکام
+acct_pay_with	{provider} سے ادائیگی کریں
+acct_plan_until	{plan} · {date} تک
+acct_unavailable	دستیاب نہیں
+acct_continue_hint	ای میل، کسی فراہم کنندہ یا فون سے جاری رکھیں۔
+acct_signed_in_fallback	(سائن ان ہیں)
+acct_email_verified	ای میل کی تصدیق ہو گئی
+acct_email_unverified	ای میل کی تصدیق ابھی نہیں ہوئی — اپنا ان باکس دیکھیں
+acct_signed_in_phone	فون سے سائن ان ہیں
+acct_none_listed	ابھی کوئی نہیں
+acct_signed_in_status	آپ سائن ان ہیں۔
+acct_created	اکاؤنٹ بن گیا۔ وقت ملے تو تصدیق کے لیے اپنا ای میل دیکھیں۔
+acct_reset_sent	اگر اس ای میل کا اکاؤنٹ ہے تو ری سیٹ لنک بھیجا جا رہا ہے۔ اپنا ان باکس دیکھیں۔
+acct_another_method	کوئی اور طریقہ
+acct_exists_via	{email} کا اکاؤنٹ پہلے سے {method} کے ذریعے موجود ہے۔ پہلے اسی طرح سائن ان کریں، پھر اپنے اکاؤنٹ صفحے سے یہ فراہم کنندہ جوڑیں۔
+acct_enter_current_pw	اپنا موجودہ پاس ورڈ درج کریں۔
+acct_relogin_retry	سائن آؤٹ کر کے دوبارہ سائن ان کریں، پھر دوبارہ کوشش کریں۔
+acct_pw_mismatch	نیا پاس ورڈ اور تصدیق آپس میں نہیں ملتے۔
+acct_pw_updated	پاس ورڈ بدل گیا۔
+acct_enter_email_pw	پاس ورڈ سائن ان کے لیے ایک ای میل درج کریں۔
+acct_pw_added	پاس ورڈ شامل ہو گیا۔ اب آپ ای میل سے بھی سائن ان کر سکتے ہیں۔
+acct_method_linked	سائن ان کا طریقہ جڑ گیا۔
+acct_phone_linked	فون اس اکاؤنٹ سے جڑ گیا۔
+acct_verify_sent	تصدیقی ای میل بھیج دیا گیا — اپنا ان باکس دیکھیں۔
+shop_pricing_soon	قیمتیں جلد آ رہی ہیں
+shop_request_quote	کوٹیشن مانگیں
+shop_add_to_cart	کارٹ میں شامل کریں
+shop_notify_later	بعد میں اطلاع دیں
+shop_included	شامل
+shop_in_cart	{plan} آپ کے کارٹ میں ہے۔
+shop_remove	ہٹائیں
+shop_cart_is_empty	کارٹ خالی ہے۔
+shop_prices_unpublished	اس پروڈکٹ کی سیلف سروس قیمتیں ابھی شائع نہیں ہوئیں۔ کسٹم کوٹیشن مانگیں یا بعد میں دیکھیں۔
+shop_cart_cleared	کارٹ صاف ہو گیا۔
+plan_free_title	ہمیشہ مفت
+plan_free_blurb	آپ کے آلات پر پورا لوکل پروڈکٹ۔ کلاؤڈ کی کوئی فیس نہیں۔
+plan_steady_blurb	لائیو کلاؤڈ · 10 GB · کم بینڈوڈتھ
+plan_swift_blurb	لائیو کلاؤڈ · 25 GB · درمیانی بینڈوڈتھ
+plan_priority_blurb	لائیو کلاؤڈ · 50 GB · سب سے زیادہ معیاری بینڈوڈتھ
+plan_custom_title	کسٹم
+plan_custom_blurb	طے شدہ کوٹا اور بینڈوڈتھ۔ کوٹیشن Steady سے کم یا Priority سے زیادہ ہو سکتا ہے۔
+boot_aria	Moklanjo لوڈ ہو رہا ہے
+boot_line_desk	بک کریں۔ لیبل لگائیں۔ حوالے کریں۔ ٹریک کریں۔ حساب مکمل کریں۔
+boot_line_offline	ایک کوریئر ڈیسک، انٹرنیٹ ہو یا نہ ہو
+boot_line_books	پارٹیاں، کھاتے، COD، لیبل اور ٹریکنگ
+boot_loading	لوڈ ہو رہا ہے…
+boot_loading_percent	لوڈ ہو رہا ہے {percent}%
+boot_starting	شروع ہو رہا ہے…
+boot_slow	سست کنکشن پر تھوڑا زیادہ وقت لگ سکتا ہے۔
+boot_failed_network	یہ صفحہ لوڈ نہیں ہو سکا۔ اپنا انٹرنیٹ کنکشن چیک کریں۔
+boot_failed_status	یہ صفحہ لوڈ نہیں ہو سکا ({status})۔
+boot_failed_start	یہ صفحہ شروع نہیں ہو سکا۔
+boot_no_webgl	اس صفحے کو WebGL درکار ہے، جو اس براؤزر میں بند ہے۔
+boot_reload	دوبارہ لوڈ کریں
+lang_search_placeholder	{n} زبانوں میں تلاش کریں…
+lang_search_label	زبانیں تلاش کریں
+lang_no_match	کوئی زبان نہیں ملی

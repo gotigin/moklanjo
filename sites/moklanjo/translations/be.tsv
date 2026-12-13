@@ -1,0 +1,271 @@
+# Belarusian — Беларуская (be). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Прыклад
+length	Даўжыня
+download_free	Спампаваць бясплатна
+whatsapp_for_a_demo	Дэма ў WhatsApp
+free_on_android_windows_and	Бясплатна для Android, Windows і Linux.
+courier_operating_system	аперацыйная сістэма для кур’ерскай службы
+parcel_journey	ШЛЯХ ПАСЫЛКІ
+walk_in	Наведвальнік
+weigh	Узважванне
+price	Цана
+label	Этыкетка
+hand_over	Перадача
+track	Адсочванне
+offline	Афлайн
+start	Пачатак
+moklanjo_courier_operating_system	MOKLANJO · АПЕРАЦЫЙНАЯ СІСТЭМА ДЛЯ КУР’ЕРСКАЙ СЛУЖБЫ
+book_move_and_settle_every	Прымайце, перамяшчайце і разлічвайце кожную пасылку — адна кур’ерская сістэма на вашых уласных прыладах.
+parties_books_cod_labels_awb	Бакі, кнігі, накладзены плацёж, этыкеткі, пулы нумароў AWB, адсочванне, кур’еры і рахункі — увесь цыкл ад стойкі да разліку, з інтэрнэтам ці без. Бясплатна на вашых прыладах.
+the_walk_in_loop	ЦЫКЛ ЛЯ СТОЙКІ
+actual_and_volumetric_side_by	Фактычная і аб’ёмная вага побач.
+charge	Плата
+your_rate_card_cash_or	Ваш прэйскурант — наяўнымі або на рахунак.
+next_booking	Наступны прыём
+one_tap_clears_the_counter	Адзін дотык вызваляе стойку для наступнага наведвальніка.
+scroll_the_parcel_journey_rail	Пракручвайце — паласа «Шлях пасылкі» ўверсе паказвае, дзе вы ў гэтай гісторыі.
+n_2_weigh_it_right	2 · ЗВАЖЦЕ ДАКЛАДНА
+actual_or_volumetric_whichever_is	Фактычная або аб’ёмная — бярэцца большая, з акругленнем па-вашаму.
+try_a_box	Паспрабуйце скрынку
+domestic	Унутраная
+international	Міжнародная
+breadth	Шырыня
+height	Вышыня
+weight_on_the_scale	Вага на шалях
+chargeable_weight	РАЗЛІКОВАЯ ВАГА
+the_box_s_size_sets	Памер скрынкі вызначае плату.
+higher_of_the_two_rounded	Большая з дзвюх, акругленая ўверх да наступных 0,5 kg.
+in_the_app_the_divisor	У праграме дзельнік, крок акруглення і адзінкі (cm або цалі, kg або lb) задаеце вы самі. Кнопка «Міжнародная» пераключае ÷6000 для аднаго прыёму, не закранаючы Налад.
+n_3_price_it	3 · ВЫЗНАЧЦЕ ЦАНУ
+your_rate_cards_your_party	Вашы прэйскуранты, вашы цэны для бакоў — і ваша маржа на кожнай накладной.
+rate_card	Прэйскурант
+zone_service	Зона · паслуга
+first_0_5_kg	Першыя 0,5 kg
+each_0_5_kg	Кожныя 0,5 kg
+local_surface	Мясцовая · Наземная
+within_state_express	У межах штата · Экспрэс
+metro_air	Мегаполіс · Авіа
+zone_service_weight_slab	Зона × паслуга × вагавы дыяпазон
+first_slab_and_each_extra	Першы дыяпазон і кожны дадатковы — для кожнай зоны і паслугі.
+a_consignor_s_own_card	Уласны прэйскурант адпраўніка
+regular_senders_get_their_rates	Пастаянныя адпраўнікі атрымліваюць свае цэны; асноўны прэйскурант ахоплівае ўсіх астатніх.
+margin_at_the_desk	Маржа ля стойкі
+your_sell_price_against_the	Ваша цана продажу ў параўнанні з цаной перавозчыка — на кожнай накладной.
+n_4_label_it	4 · ПАЗНАЧЦЕ
+awb_from_your_own_number	AWB з вашых уласных пулаў нумароў. Этыкетка, сканіраванне, пошук.
+number_pools_per_carrier	Пулы нумароў для кожнага перавозчыка
+enter_each_carrier_s_start	Увядзіце адзін раз серыю «ад–да» для кожнага перавозчыка; кожны прыём бярэ наступны нумар.
+code_128_labels	Этыкеткі Code 128
+the_awb_goes_on_the	AWB трапляе на скрынку як штрых-код і звычайнымі лічбамі.
+scan_to_find	Сканіруйце, каб знайсці
+scan_a_label_to_open	Сканіруйце этыкетку, каб адкрыць яе накладную і працаваць з ёй.
+n_5_hand_over	5 · ПЕРАДАЙЦЕ
+hand_it_to_a_carrier	Перадайце перавозчыку або адпраўце свайго кур’ера. Тая ж сістэма.
+into_a_carrier_bag	У мяшок перавозчыка
+the_manifest_holds_exactly_the	Маніфест утрымлівае менавіта тыя пасылкі, што вы выбралі, — усе або ніводнай. Пасылка, прынятая для іншага перавозчыка, не трапіць у гэты мяшок.
+onto_your_own_rider_s	На маршрут вашага кур’ера
+pick_the_parcels_print_the	Выберыце пасылкі, надрукуйце маршрутны ліст — і кур’ер працуе ў той жа праграме ў рэжыме кур’ера, з пацвярджэннем дастаўкі.
+n_6_track_and_prove	6 · АДСОЧВАЙЦЕ І ДАКАЗВАЙЦЕ
+every_move_recorded_and_only	Кожны крок запісаны — і толькі тыя крокі, што маюць сэнс.
+booked	Прынята
+with_carrier	У перавозчыка
+out_for_delivery	На дастаўцы
+delivered	Дастаўлена
+booked_with_carrier_out_for	Прынята → У перавозчыка → На дастаўцы → Дастаўлена
+failed	Няўдала
+reason_out_again_or_return	→ прычына → зноў на дастаўку або вяртанне адпраўніку.
+impossible_moves_refused	Немагчымыя крокі адхіляюцца
+delivered_returned_and_cancelled	«Дастаўлена», «Вернута» і «Скасавана» — канчатковыя станы.
+proof_of_delivery	Пацвярджэнне дастаўкі
+a_photo_and_the_receiver	Фота і подпіс атрымальніка на накладной.
+failed_deliveries	Няўдалыя дастаўкі
+reasons_attempts_out_again_or	Прычыны, спробы, зноў на дастаўку або назад адпраўніку.
+n_7_money_comes_home	7 · ГРОШЫ ВЯРТАЮЦЦА ДАДОМУ
+cod_you_can_see_expected	Накладзены плацёж навідавоку: колькі чакаецца, колькі здадзена, колькі вінны кожнаму адпраўніку.
+rider_cash_end_of_run	Наяўныя кур’ера, канец маршруту
+rider	Кур’ер
+expected	Чакаецца
+handed_in	Здадзена
+a_14_drops	A · 14 дастаўак
+b_9_drops	B · 9 дастаўак
+short_200_on_rider_b	Недахоп ₹ 200 у кур’ера B — названы, а не згублены ў агульнай суме.
+cod_register	Рэестр накладзеных плацяжоў
+collected_against_paid_out_per	Сабрана і выплачана — па кожным адпраўніку, з партыямі пералічэнняў.
+rider_settlement	Разлік з кур’ерамі
+expected_against_handed_in_and	Чаканае ў параўнанні са здадзеным, і квітанцыя камісіі.
+books_that_close	Кнігі, якія сыходзяцца
+day_book_month_bill_per	Дзённая кніга, месячны рахунак па кожным кліенце і зводка GST у CSV для вашага бухгалтара.
+n_8_internet_down	8 · ІНТЭРНЭТ ЗНІК?
+keep_booking	Працягвайце прыём.
+booking_labels_scanning_cod_and	Прыём, этыкеткі, сканіраванне, накладзены плацёж і кнігі — усё працуе на вашых прыладах. Калі інтэрнэт знікае, нішто ля стойкі яго не чакае.
+office_router_no_internet	Роўтар у офісе: няма інтэрнэту
+desk_still_booking	Стойка: прыём працягваецца
+second_counter_and_rider_phone	Другая стойка і тэлефон кур’ера: падключаны праз офісны Wi-Fi
+free_forever_on_your_devices	Бясплатна назаўсёды на вашых прыладах
+nothing_per_rider_user_or	Ніякай платы за кур’ера, карыстальніка ці пасылку. Kumkaj Cloud па жаданні: Steady ₹6k · Swift ₹14k · Priority ₹28k/год без падаткаў — /shop.
+n_9_start	9 · ПАЧНІЦЕ
+one_courier_os_your_parcels	Адна кур’ерская сістэма. Вашы пасылкі. Вашы кнігі.
+moklanjo_is_a_complete_courier	Moklanjo — поўная аперацыйная сістэма для кур’ерскай службы пад брэндам Kumkaj — Android, Windows і Linux. Кур’еры карыстаюцца той жа праграмай у рэжыме кур’ера.
+trademark	ГАНДЛЁВАЯ МАРКА
+memon_for_find_it_pronounced	Па-мемонску «знайдзі» · вымаўляецца go-tee-geen
+company	КАМПАНІЯ
+brand	БРЭНД
+concrete_business_operating_system	Канкрэтныя праграмы — аперацыйныя сістэмы для бізнесу
+product	ПРАДУКТ
+courier_operating_system_under	Аперацыйная сістэма для кур’ерскай службы пад брэндам Kumkaj
+privacy	Канфідэнцыйнасць
+terms	Умовы
+cancellation	Скасаванне
+cloud_shop	Воблачная крама
+account	Уліковы запіс
+weigh_it_right	Зважце дакладна
+price_it	Вызначце цану
+label_it	Пазначце
+track_and_prove	Адсочвайце і даказвайце
+money_comes_home	Грошы вяртаюцца дадому
+internet_down	Няма інтэрнэту
+bead_hand	Перадача
+bead_offline_short	Афлайн
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	На шалях: {kg} kg
+weight_scale_wins	Плату вызначае вага на шалях.
+cta_installers_note	Усталёўшчыкі з’явяцца тут, як толькі кожны пройдзе праверку ўсталёўкі на чыстай машыне. А пакуль папрасіце дэма ў WhatsApp.
+cta_whatsapp_soon	Лінія дэма ў WhatsApp хутка адкрыецца. Ваша паведамленне будзе такім: «{message}».
+acct_page_title	Уліковы запіс — Moklanjo
+acct_lede	Адзін уліковы запіс для сайта і праграм — тая ж форма для новых і тых, хто вярнуўся.
+acct_email	Электронная пошта
+acct_name_optional	Імя (неабавязкова)
+acct_password	Пароль
+acct_continue	Працягнуць
+acct_forgot	Забылі пароль?
+acct_reset_hint	Мы адправім спасылку для скіду на пошту. Пазначце адрас, з якім вы рэгістраваліся.
+acct_send_reset	Адправіць спасылку для скіду
+acct_cancel	Адмяніць
+acct_or_continue	або працягнуць праз
+acct_phone	Тэлефон
+acct_mobile	Нумар мабільнага
+acct_send_sms	Адправіць SMS-код
+acct_sms_code	SMS-код
+acct_sms_expired	Сеанс SMS скончыўся — запытайце новы код.
+acct_auth_timeout	Не ўдалося звязацца са службамі ўваходу. Праверце злучэнне і абнавіце старонку.
+acct_confirm_code	Пацвердзіць код
+acct_signed_in	Уваход выкананы
+acct_signed_in_as	Вы ўвайшлі як
+acct_status	Статус
+acct_sign_in_methods	Спосабы ўваходу
+acct_cloud_username	Імя карыстальніка ў воблаку
+acct_plan	Тарыф
+acct_resend_verify	Адправіць ліст пацвярджэння яшчэ раз
+acct_sign_out	Выйсці
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Бягучы пароль
+acct_email_for_password	Пошта для ўваходу па паролі
+acct_new_password	Новы пароль
+acct_confirm_new_password	Пацвердзіце новы пароль
+acct_add_way	Дадаць іншы спосаб уваходу
+acct_link_hint	Прывяжыце некалькі спосабаў да аднаго ўліковага запісу, каб аднавіць доступ, калі адзін з іх адмовіць.
+acct_link_google	Прывязаць Google
+acct_link_microsoft	Прывязаць Microsoft
+acct_link_github	Прывязаць GitHub
+acct_link_phone	Прывязаць тэлефон
+acct_send_sms_link	Адправіць SMS для прывязкі
+acct_confirm_link_phone	Пацвердзіць і прывязаць тэлефон
+shop_page_title	Крама — Moklanjo
+shop_lede	Гадавыя воблачныя тарыфы — падатак дадаецца пры афармленні. Поўная праграма Moklanjo на вашых уласных прыладах застаецца бясплатнай назаўсёды і без рэкламы.
+shop_cart	Кошык
+shop_cart_empty_hint	Кошык пусты. Дадайце Steady, Swift або Priority.
+shop_checkout	Аформіць
+shop_clear	Ачысціць
+shop_checkout_hint	Афармленне спачатку выконвае ўваход ва ўліковы запіс, потым запускае аплату.
+acct_billing_hint	Гадавыя тарыфы — падатак дадае плацежны шлюз пры аплаце. Лакальнае выкарыстанне застаецца бясплатным назаўсёды. Індывідуальны тарыф — па запыце (можа быць ніжэй за Steady або вышэй за Priority).
+shop_cloud_plans	Воблачныя тарыфы
+acct_federated	Федэратыўны ўваход
+acct_err_invalid_email	Увядзіце правільны адрас электроннай пошты.
+acct_err_weak_password	Выкарыстоўвайце пароль не карацейшы за 6 сімвалаў.
+acct_err_wrong_password	Няправільны пароль.
+acct_err_invalid_credential	Няправільная пошта або пароль.
+acct_err_popup_closed	Акно ўваходу было зачынена.
+acct_err_popup_cancelled	Уваход адменены.
+acct_err_unauthorized_domain	Гэты дамен не аўтарызаваны для Firebase Auth.
+acct_err_method_disabled	Гэты спосаб уваходу пакуль не ўключаны.
+acct_err_too_many	Занадта шмат спроб. Паўтарыце пазней.
+acct_err_phone_format	Пазначце поўны нумар тэлефона з кодам краіны (напрыклад, +91…).
+acct_err_sms_code	Гэты SMS-код няправільны або тэрмін яго дзеяння скончыўся.
+acct_err_no_account	Уліковага запісу з гэтай поштай няма. Працягніце, каб стварыць яго, або выкарыстайце іншы спосаб.
+acct_err_recent_login	Дзеля бяспекі ўвайдзіце зноў, потым паўтарыце гэтую змену.
+acct_err_credential_in_use	Гэты спосаб уваходу ўжо выкарыстоўваецца іншым уліковым запісам.
+acct_err_email_in_use	Гэтая пошта ўжо выкарыстоўваецца іншым уліковым запісам.
+acct_err_already_linked	Гэты спосаб ужо прывязаны да гэтага ўліковага запісу.
+acct_err_exists_other_method	Уліковы запіс з гэтай поштай ужо існуе, але з іншым спосабам уваходу. Спачатку ўвайдзіце тым спосабам, потым прывяжыце гэты на старонцы ўліковага запісу.
+acct_err_generic	Нешта пайшло не так.
+acct_method_password	Пошта і пароль
+acct_pw_hint_change	Змяніце пароль. Змену вы пацвердзіце бягучым паролем.
+acct_pw_hint_add	Дадайце пароль, каб уваходзіць і праз пошту (карысна, калі правайдар недаступны).
+acct_pw_change	Змяніць пароль
+acct_pw_add	Дадаць пароль
+acct_billing_off	Аплата ў воблачным API пакуль не ўключана.
+price_quote	Прапанова
+price_per_year	₹{amount}/год без падаткаў
+acct_pay_received	Аплата атрымана — абнаўляем ваш тарыф…
+acct_pay_declined	Аплата адхілена або не прайшла
+acct_pay_failed_detail	{detail}. Ваш тарыф не зменены.
+acct_checkout_closed	Афармленне зачынена — аплата не завершана. Ваш тарыф не змяніўся.
+acct_checkout_failed	Не ўдалося аформіць
+acct_pay_with	Аплаціць праз {provider}
+acct_plan_until	{plan} · да {date}
+acct_unavailable	Недаступна
+acct_continue_hint	Працягніце з поштай, праз правайдара або па тэлефоне.
+acct_signed_in_fallback	(уваход выкананы)
+acct_email_verified	Пошта пацверджана
+acct_email_unverified	Пошта яшчэ не пацверджана — праверце ўваходныя
+acct_signed_in_phone	Уваход па тэлефоне
+acct_none_listed	Пакуль нічога няма
+acct_signed_in_status	Вы ўвайшлі.
+acct_created	Уліковы запіс створаны. Калі зможаце, праверце пошту, каб пацвердзіць яго.
+acct_reset_sent	Калі для гэтай пошты ёсць уліковы запіс, спасылка для скіду ўжо ў дарозе. Праверце ўваходныя.
+acct_another_method	іншы спосаб
+acct_exists_via	Уліковы запіс для {email} ужо існуе праз {method}. Спачатку ўвайдзіце гэтым спосабам, потым прывяжыце гэтага правайдара на старонцы ўліковага запісу.
+acct_enter_current_pw	Увядзіце бягучы пароль.
+acct_relogin_retry	Выйдзіце і ўвайдзіце зноў, потым паўтарыце.
+acct_pw_mismatch	Новы пароль і пацвярджэнне не супадаюць.
+acct_pw_updated	Пароль абноўлены.
+acct_enter_email_pw	Увядзіце пошту для ўваходу па паролі.
+acct_pw_added	Пароль дададзены. Цяпер можна ўваходзіць і праз пошту.
+acct_method_linked	Спосаб уваходу прывязаны.
+acct_phone_linked	Тэлефон прывязаны да гэтага ўліковага запісу.
+acct_verify_sent	Ліст для пацвярджэння адпраўлены — праверце ўваходныя.
+shop_pricing_soon	Цэны хутка
+shop_request_quote	Запытаць прапанову
+shop_add_to_cart	Дадаць у кошык
+shop_notify_later	Паведаміць мне пазней
+shop_included	Уключана
+shop_in_cart	{plan} ужо ў вашым кошыку.
+shop_remove	Выдаліць
+shop_cart_is_empty	Кошык пусты.
+shop_prices_unpublished	Цэны для самастойнай пакупкі гэтага прадукту яшчэ не апублікаваны. Запытайце індывідуальную прапанову або зазірніце пазней.
+shop_cart_cleared	Кошык ачышчаны.
+plan_free_title	Бясплатна назаўсёды
+plan_free_blurb	Поўны лакальны прадукт на вашых прыладах. Без платы за воблака.
+plan_steady_blurb	Жывое воблака · 10 ГБ · ніжэйшая прапускная здольнасць
+plan_swift_blurb	Жывое воблака · 25 ГБ · сярэдняя прапускная здольнасць
+plan_priority_blurb	Жывое воблака · 50 ГБ · найвышэйшая стандартная прапускная здольнасць
+plan_custom_title	Індывідуальны
+plan_custom_blurb	Узгоднены аб’ём і прапускная здольнасць. Прапанова можа быць ніжэй за Steady або вышэй за Priority.
+boot_aria	Загрузка Moklanjo
+boot_line_desk	Прыміце. Пазначце. Перадайце. Адсачыце. Разлічыцеся.
+boot_line_offline	Адна кур’ерская стойка — з інтэрнэтам ці без
+boot_line_books	Бакі, кнігі, накладзены плацёж, этыкеткі і адсочванне
+boot_loading	Загрузка…
+boot_loading_percent	Загрузка {percent} %
+boot_starting	Запуск…
+boot_slow	Пры павольным злучэнні загрузка можа заняць крыху больш часу.
+boot_failed_network	Не ўдалося загрузіць старонку. Праверце злучэнне.
+boot_failed_status	Не ўдалося загрузіць старонку ({status}).
+boot_failed_start	Не ўдалося запусціць старонку.
+boot_no_webgl	Гэтай старонцы патрэбны WebGL, але ў гэтым браўзеры ён адключаны.
+boot_reload	Перазагрузіць
+lang_search_placeholder	Пошук сярод {n} моў…
+lang_search_label	Пошук мовы
+lang_no_match	Няма супадзенняў

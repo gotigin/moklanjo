@@ -1,0 +1,271 @@
+# Finnish — Suomi (fi). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Esimerkki
+length	Pituus
+download_free	Lataa ilmaiseksi
+whatsapp_for_a_demo	Esittely WhatsAppissa
+free_on_android_windows_and	Ilmainen Androidille, Windowsille ja Linuxille.
+courier_operating_system	kuriiripalvelun käyttöjärjestelmä
+parcel_journey	PAKETIN MATKA
+walk_in	Asiakas tiskillä
+weigh	Punnitus
+price	Hinta
+label	Osoitelappu
+hand_over	Luovutus
+track	Seuranta
+offline	Ilman verkkoa
+start	Aloitus
+moklanjo_courier_operating_system	MOKLANJO · KURIIRIPALVELUN KÄYTTÖJÄRJESTELMÄ
+book_move_and_settle_every	Kirjaa, siirrä ja tilitä jokainen paketti — yksi kuriirijärjestelmä omilla laitteillasi.
+parties_books_cod_labels_awb	Osapuolet, kirjanpito, jälkivaatimukset, osoitelaput, AWB-numerosarjat, seuranta, lähetit ja laskutus — koko kierros tiskiltä tilitykseen, netin kanssa tai ilman. Ilmainen omilla laitteillasi.
+the_walk_in_loop	TISKIN KIERROS
+actual_and_volumetric_side_by	Todellinen ja tilavuuspaino rinnakkain.
+charge	Maksu
+your_rate_card_cash_or	Oma hinnastosi, käteisellä tai tilille.
+next_booking	Seuraava kirjaus
+one_tap_clears_the_counter	Yksi napautus vapauttaa tiskin seuraavalle asiakkaalle.
+scroll_the_parcel_journey_rail	Vieritä — yläreunan ”Paketin matka” -palkki näyttää, missä kohtaa tarinaa olet.
+n_2_weigh_it_right	2 · PUNNITSE OIKEIN
+actual_or_volumetric_whichever_is	Todellinen tai tilavuuspaino — kumpi on suurempi, pyöristettynä omalla tavallasi.
+try_a_box	Kokeile laatikkoa
+domestic	Kotimaa
+international	Kansainvälinen
+breadth	Leveys
+height	Korkeus
+weight_on_the_scale	Paino vaa’alla
+chargeable_weight	LASKUTETTAVA PAINO
+the_box_s_size_sets	Laatikon koko määrää maksun.
+higher_of_the_two_rounded	Suurempi kahdesta, pyöristettynä ylöspäin seuraavaan 0,5 kg:aan.
+in_the_app_the_divisor	Sovelluksessa jakajan, pyöristysaskeleen ja yksiköt (cm tai tuumat, kg tai lb) asettaa liike itse. Kansainvälinen-painike ottaa jakajan ÷6000 käyttöön yhdelle kirjaukselle koskematta Asetuksiin.
+n_3_price_it	3 · HINNOITTELE
+your_rate_cards_your_party	Omat hinnastosi, osapuolikohtaiset hintasi — ja katteesi jokaisessa rahtikirjassa.
+rate_card	Hinnasto
+zone_service	Vyöhyke · palvelu
+first_0_5_kg	Ensimmäinen 0,5 kg
+each_0_5_kg	Jokainen 0,5 kg
+local_surface	Paikallinen · Maakuljetus
+within_state_express	Osavaltion sisällä · Pikakuljetus
+metro_air	Suurkaupunki · Lento
+zone_service_weight_slab	Vyöhyke × palvelu × painoluokka
+first_slab_and_each_extra	Ensimmäinen painoluokka ja jokainen lisäluokka, vyöhykkeittäin ja palveluittain.
+a_consignor_s_own_card	Lähettäjän oma hinnasto
+regular_senders_get_their_rates	Vakituiset lähettäjät saavat omat hintansa; oletushinnasto kattaa kaikki muut.
+margin_at_the_desk	Kate tiskillä
+your_sell_price_against_the	Myyntihintasi verrattuna kuljetusyhtiön hintaan, jokaisessa rahtikirjassa.
+n_4_label_it	4 · MERKITSE
+awb_from_your_own_number	AWB omista numerosarjoistasi. Merkitse, skannaa, löydä.
+number_pools_per_carrier	Numerosarjat kuljetusyhtiöittäin
+enter_each_carrier_s_start	Syötä jokaisen kuljetusyhtiön alku–loppu-sarja kerran; jokainen kirjaus ottaa seuraavan numeron.
+code_128_labels	Code 128 -osoitelaput
+the_awb_goes_on_the	AWB tulee laatikkoon viivakoodina ja tavallisina numeroina.
+scan_to_find	Skannaa ja löydä
+scan_a_label_to_open	Skannaa osoitelappu avataksesi sen rahtikirjan ja toimiaksesi.
+n_5_hand_over	5 · LUOVUTA
+hand_it_to_a_carrier	Luovuta kuljetusyhtiölle tai lähetä oma lähettisi. Sama järjestelmä.
+into_a_carrier_bag	Kuljetusyhtiön säkkiin
+the_manifest_holds_exactly_the	Luettelossa ovat täsmälleen valitsemasi paketit — kaikki tai ei yhtään. Toiselle kuljetusyhtiölle kirjattu paketti ei voi päätyä tähän säkkiin.
+onto_your_own_rider_s	Oman lähetin reitille
+pick_the_parcels_print_the	Valitse paketit, tulosta reittilista, ja lähetti työskentelee samassa sovelluksessa lähettitilassa — toimitusvahvistus mukana.
+n_6_track_and_prove	6 · SEURAA JA TODISTA
+every_move_recorded_and_only	Jokainen siirto kirjataan — ja vain järkevät siirrot.
+booked	Kirjattu
+with_carrier	Kuljetusyhtiöllä
+out_for_delivery	Jakelussa
+delivered	Toimitettu
+booked_with_carrier_out_for	Kirjattu → Kuljetusyhtiöllä → Jakelussa → Toimitettu
+failed	Epäonnistunut
+reason_out_again_or_return	→ syy → uudelleen jakeluun tai palautus lähettäjälle.
+impossible_moves_refused	Mahdottomat siirrot estetään
+delivered_returned_and_cancelled	Toimitettu, palautettu ja peruttu ovat lopullisia.
+proof_of_delivery	Toimitusvahvistus
+a_photo_and_the_receiver	Valokuva ja vastaanottajan allekirjoitus rahtikirjassa.
+failed_deliveries	Epäonnistuneet toimitukset
+reasons_attempts_out_again_or	Syyt, yritykset, uudelleen jakeluun tai takaisin lähettäjälle.
+n_7_money_comes_home	7 · RAHAT TULEVAT KOTIIN
+cod_you_can_see_expected	Jälkivaatimukset näkyvissä: odotettu, tilitetty ja kullekin lähettäjälle velkaa.
+rider_cash_end_of_run	Lähetin käteinen reitin lopussa
+rider	Lähetti
+expected	Odotettu
+handed_in	Tilitetty
+a_14_drops	A · 14 toimitusta
+b_9_drops	B · 9 toimitusta
+short_200_on_rider_b	Vaje ₹ 200 lähetillä B — nimettynä, ei hukattuna loppusummaan.
+cod_register	Jälkivaatimusrekisteri
+collected_against_paid_out_per	Kerätty verrattuna maksettuun, lähettäjittäin, tilityserineen.
+rider_settlement	Lähettien tilitys
+expected_against_handed_in_and	Odotettu verrattuna tilitettyyn, ja palkkiotosite.
+books_that_close	Kirjanpito, joka täsmää
+day_book_month_bill_per	Päiväkirja, kuukausilasku asiakkaittain ja GST-yhteenveto CSV-muodossa kirjanpitäjällesi.
+n_8_internet_down	8 · NETTI POIKKI?
+keep_booking	Jatka kirjaamista.
+booking_labels_scanning_cod_and	Kirjaus, osoitelaput, skannaus, jälkivaatimukset ja kirjanpito toimivat kaikki omilla laitteillasi. Kun netti katkeaa, mikään tiskillä ei jää odottamaan sitä.
+office_router_no_internet	Toimiston reititin: ei nettiä
+desk_still_booking	Tiski: kirjaa edelleen
+second_counter_and_rider_phone	Toinen tiski ja lähetin puhelin: yhdistetty toimiston Wi-Fi-verkon kautta
+free_forever_on_your_devices	Ilmainen ikuisesti omilla laitteillasi
+nothing_per_rider_user_or	Ei mitään lähetin, käyttäjän tai paketin mukaan. Valinnainen Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/vuosi ilman veroja — /shop.
+n_9_start	9 · ALOITA
+one_courier_os_your_parcels	Yksi kuriirijärjestelmä. Sinun pakettisi. Sinun kirjanpitosi.
+moklanjo_is_a_complete_courier	Moklanjo on täydellinen kuriiripalvelun käyttöjärjestelmä Kumkaj-brändin alla — Android, Windows ja Linux. Lähetit käyttävät samaa sovellusta lähettitilassa.
+trademark	TAVARAMERKKI
+memon_for_find_it_pronounced	Memonin kielellä ”löydä se” · lausutaan go-tee-geen
+company	YRITYS
+brand	BRÄNDI
+concrete_business_operating_system	Konkreettiset liiketoiminnan käyttöjärjestelmäsovellukset
+product	TUOTE
+courier_operating_system_under	Kuriiripalvelun käyttöjärjestelmä Kumkaj-brändin alla
+privacy	Tietosuoja
+terms	Ehdot
+cancellation	Peruutus
+cloud_shop	Pilvikauppa
+account	Tili
+weigh_it_right	Punnitse oikein
+price_it	Hinnoittele
+label_it	Merkitse
+track_and_prove	Seuraa ja todista
+money_comes_home	Rahat tulevat kotiin
+internet_down	Netti poikki
+bead_hand	Luovutus
+bead_offline_short	Ei verkkoa
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Vaa’alla: {kg} kg
+weight_scale_wins	Vaa’an paino määrää maksun.
+cta_installers_note	Asennusohjelmat tulevat tähän, kun kukin on läpäissyt asennustestin puhtaalla koneella. Siihen asti pyydä esittely WhatsAppissa.
+cta_whatsapp_soon	WhatsApp-esittelylinja avautuu pian. Viestisi kuuluu: ”{message}”.
+acct_page_title	Tili — Moklanjo
+acct_lede	Yksi tili sivustolle ja sovelluksille — sama lomake, olitpa uusi tai palaava.
+acct_email	Sähköposti
+acct_name_optional	Nimi (valinnainen)
+acct_password	Salasana
+acct_continue	Jatka
+acct_forgot	Unohtuiko salasana?
+acct_reset_hint	Lähetämme palautuslinkin sähköpostiin. Käytä samaa osoitetta, jolla rekisteröidyit.
+acct_send_reset	Lähetä palautuslinkki
+acct_cancel	Peru
+acct_or_continue	tai jatka käyttäen
+acct_phone	Puhelin
+acct_mobile	Matkapuhelinnumero
+acct_send_sms	Lähetä tekstiviestikoodi
+acct_sms_code	Tekstiviestikoodi
+acct_sms_expired	Tekstiviestiistunto on vanhentunut — pyydä uusi koodi.
+acct_auth_timeout	Kirjautumispalveluihin ei saatu yhteyttä. Tarkista nettiyhteys ja päivitä sivu.
+acct_confirm_code	Vahvista koodi
+acct_signed_in	Kirjautunut
+acct_signed_in_as	Kirjautuneena
+acct_status	Tila
+acct_sign_in_methods	Kirjautumistavat
+acct_cloud_username	Pilvikäyttäjätunnus
+acct_plan	Palvelupaketti
+acct_resend_verify	Lähetä vahvistusviesti uudelleen
+acct_sign_out	Kirjaudu ulos
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Nykyinen salasana
+acct_email_for_password	Sähköposti salasanakirjautumista varten
+acct_new_password	Uusi salasana
+acct_confirm_new_password	Vahvista uusi salasana
+acct_add_way	Lisää toinen kirjautumistapa
+acct_link_hint	Liitä useita tapoja samaan tiliin, jotta voit palauttaa pääsyn, jos yksi lakkaa toimimasta.
+acct_link_google	Liitä Google
+acct_link_microsoft	Liitä Microsoft
+acct_link_github	Liitä GitHub
+acct_link_phone	Liitä puhelin
+acct_send_sms_link	Lähetä tekstiviesti liittämistä varten
+acct_confirm_link_phone	Vahvista ja liitä puhelin
+shop_page_title	Kauppa — Moklanjo
+shop_lede	Vuosittaiset pilvipaketit — verot lisätään maksun yhteydessä. Koko Moklanjo-sovellus omilla laitteillasi pysyy ilmaisena ikuisesti, ilman mainoksia.
+shop_cart	Ostoskori
+shop_cart_empty_hint	Ostoskorisi on tyhjä. Lisää Steady, Swift tai Priority.
+shop_checkout	Kassalle
+shop_clear	Tyhjennä
+shop_checkout_hint	Kassalla sinut kirjataan ensin sisään Tili-sivulla, minkä jälkeen maksu alkaa.
+acct_billing_hint	Vuosipaketit — maksunvälittäjä lisää verot maksun yhteydessä. Paikallinen käyttö pysyy ilmaisena ikuisesti. Räätälöity paketti tarjouksen mukaan (voi olla alle Steadyn tai yli Priorityn).
+shop_cloud_plans	Pilvipaketit
+acct_federated	Federoitu kirjautuminen
+acct_err_invalid_email	Anna kelvollinen sähköpostiosoite.
+acct_err_weak_password	Käytä vähintään 6 merkin salasanaa.
+acct_err_wrong_password	Väärä salasana.
+acct_err_invalid_credential	Sähköposti tai salasana on väärin.
+acct_err_popup_closed	Kirjautumisikkuna suljettiin.
+acct_err_popup_cancelled	Kirjautuminen peruttiin.
+acct_err_unauthorized_domain	Tätä verkkotunnusta ei ole valtuutettu Firebase Authille.
+acct_err_method_disabled	Tätä kirjautumistapaa ei ole vielä otettu käyttöön.
+acct_err_too_many	Liian monta yritystä. Yritä myöhemmin uudelleen.
+acct_err_phone_format	Käytä koko puhelinnumeroa maatunnuksen kanssa (esim. +91…).
+acct_err_sms_code	Tekstiviestikoodi on väärä tai vanhentunut.
+acct_err_no_account	Tällä sähköpostilla ei ole tiliä. Jatka luodaksesi tilin tai käytä toista tapaa.
+acct_err_recent_login	Kirjaudu turvallisuussyistä uudelleen ja yritä sitten tätä muutosta uudelleen.
+acct_err_credential_in_use	Tämä kirjautumistapa on jo toisen tilin käytössä.
+acct_err_email_in_use	Tämä sähköposti on jo toisen tilin käytössä.
+acct_err_already_linked	Tämä tapa on jo liitetty tähän tiliin.
+acct_err_exists_other_method	Tällä sähköpostilla on jo tili, jossa käytetään eri kirjautumistapaa. Kirjaudu ensin sillä tavalla ja liitä sitten tämä tilisivultasi.
+acct_err_generic	Jokin meni pieleen.
+acct_method_password	Sähköposti ja salasana
+acct_pw_hint_change	Vaihda salasanasi. Vahvistat muutoksen nykyisellä salasanalla.
+acct_pw_hint_add	Lisää salasana, niin voit kirjautua myös sähköpostilla (hyödyllistä, jos palveluntarjoaja ei ole käytettävissä).
+acct_pw_change	Vaihda salasana
+acct_pw_add	Lisää salasana
+acct_billing_off	Laskutusta ei ole vielä otettu käyttöön pilvirajapinnassa.
+price_quote	Tarjous
+price_per_year	₹{amount}/vuosi ilman veroja
+acct_pay_received	Maksu vastaanotettu — päivitetään pakettiasi…
+acct_pay_declined	Maksu hylättiin tai epäonnistui
+acct_pay_failed_detail	{detail}. Pakettiasi ei muutettu.
+acct_checkout_closed	Kassa suljettiin — maksua ei tehty. Pakettisi on ennallaan.
+acct_checkout_failed	Maksaminen epäonnistui
+acct_pay_with	Maksa palvelulla {provider}
+acct_plan_until	{plan} · {date} asti
+acct_unavailable	Ei saatavilla
+acct_continue_hint	Jatka sähköpostilla, palveluntarjoajalla tai puhelimella.
+acct_signed_in_fallback	(kirjautunut)
+acct_email_verified	Sähköposti vahvistettu
+acct_email_unverified	Sähköpostia ei ole vielä vahvistettu — tarkista saapuneet viestit
+acct_signed_in_phone	Kirjautunut puhelimella
+acct_none_listed	Ei vielä yhtään
+acct_signed_in_status	Olet kirjautunut sisään.
+acct_created	Tili luotu. Tarkista sähköpostisi ja vahvista tili, kun ehdit.
+acct_reset_sent	Jos sähköpostille on tili, palautuslinkki on matkalla. Tarkista saapuneet viestit.
+acct_another_method	toinen tapa
+acct_exists_via	Osoitteelle {email} on jo tili tavalla {method}. Kirjaudu ensin sillä tavalla ja liitä sitten tämä palveluntarjoaja tilisivultasi.
+acct_enter_current_pw	Anna nykyinen salasanasi.
+acct_relogin_retry	Kirjaudu ulos ja uudelleen sisään, ja yritä sitten uudelleen.
+acct_pw_mismatch	Uusi salasana ja vahvistus eivät täsmää.
+acct_pw_updated	Salasana päivitetty.
+acct_enter_email_pw	Anna sähköposti salasanakirjautumista varten.
+acct_pw_added	Salasana lisätty. Voit nyt kirjautua myös sähköpostilla.
+acct_method_linked	Kirjautumistapa liitetty.
+acct_phone_linked	Puhelin liitetty tähän tiliin.
+acct_verify_sent	Vahvistusviesti lähetetty — tarkista saapuneet viestit.
+shop_pricing_soon	Hinnat tulossa pian
+shop_request_quote	Pyydä tarjous
+shop_add_to_cart	Lisää ostoskoriin
+shop_notify_later	Ilmoita myöhemmin
+shop_included	Sisältyy
+shop_in_cart	{plan} on ostoskorissasi.
+shop_remove	Poista
+shop_cart_is_empty	Ostoskori on tyhjä.
+shop_prices_unpublished	Tämän tuotteen itsepalveluhintoja ei ole vielä julkaistu. Pyydä räätälöity tarjous tai palaa myöhemmin.
+shop_cart_cleared	Ostoskori tyhjennetty.
+plan_free_title	Ilmainen ikuisesti
+plan_free_blurb	Koko paikallinen tuote omilla laitteillasi. Ei pilvimaksua.
+plan_steady_blurb	Aktiivinen pilvi · 10 Gt · pienempi kaistanleveys
+plan_swift_blurb	Aktiivinen pilvi · 25 Gt · keskitason kaistanleveys
+plan_priority_blurb	Aktiivinen pilvi · 50 Gt · suurin vakiokaistanleveys
+plan_custom_title	Räätälöity
+plan_custom_blurb	Sovittu kiintiö ja kaistanleveys. Tarjous voi olla alle Steadyn tai yli Priorityn.
+boot_aria	Moklanjo latautuu
+boot_line_desk	Kirjaa. Merkitse. Luovuta. Seuraa. Tilitä.
+boot_line_offline	Yksi kuriiritiski, netin kanssa tai ilman
+boot_line_books	Osapuolet, kirjanpito, jälkivaatimukset, osoitelaput ja seuranta
+boot_loading	Ladataan…
+boot_loading_percent	Ladataan {percent} %
+boot_starting	Käynnistetään…
+boot_slow	Hitaalla yhteydellä tämä voi kestää hieman kauemmin.
+boot_failed_network	Tätä sivua ei voitu ladata. Tarkista yhteys.
+boot_failed_status	Tätä sivua ei voitu ladata ({status}).
+boot_failed_start	Tätä sivua ei voitu käynnistää.
+boot_no_webgl	Tämä sivu tarvitsee WebGL:n, joka on poistettu käytöstä tässä selaimessa.
+boot_reload	Lataa uudelleen
+lang_search_placeholder	Hae {n} kielestä…
+lang_search_label	Kielihaku
+lang_no_match	Mikään kieli ei vastaa hakua

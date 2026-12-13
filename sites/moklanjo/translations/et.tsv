@@ -1,0 +1,271 @@
+# Estonian — Eesti (et). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Näide
+length	Pikkus
+download_free	Laadi tasuta alla
+whatsapp_for_a_demo	Demo WhatsAppis
+free_on_android_windows_and	Tasuta Androidile, Windowsile ja Linuxile.
+courier_operating_system	kullerteenuse operatsioonisüsteem
+parcel_journey	PAKI TEEKOND
+walk_in	Klient leti juures
+weigh	Kaalumine
+price	Hind
+label	Silt
+hand_over	Üleandmine
+track	Jälgimine
+offline	Võrguta
+start	Algus
+moklanjo_courier_operating_system	MOKLANJO · KULLERTEENUSE OPERATSIOONISÜSTEEM
+book_move_and_settle_every	Võta vastu, liiguta ja arvelda iga pakki — üks kullersüsteem sinu enda seadmetes.
+parties_books_cod_labels_awb	Osapooled, raamatupidamine, lunamaksud, sildid, AWB-numbrivahemikud, jälgimine, kullerid ja arveldus — kogu ring letist arvelduseni, internetiga või ilma. Tasuta sinu seadmetes.
+the_walk_in_loop	LETI RING
+actual_and_volumetric_side_by	Tegelik ja mahukaal kõrvuti.
+charge	Tasu
+your_rate_card_cash_or	Sinu hinnakiri, sularahas või arvele.
+next_booking	Järgmine vastuvõtt
+one_tap_clears_the_counter	Üks puudutus vabastab leti järgmisele kliendile.
+scroll_the_parcel_journey_rail	Keri — ülal olev riba „Paki teekond“ näitab, kus sa loos oled.
+n_2_weigh_it_right	2 · KAALU ÕIGESTI
+actual_or_volumetric_whichever_is	Tegelik või mahukaal — kumb on suurem, ümardatuna sinu viisil.
+try_a_box	Proovi kasti
+domestic	Siseriiklik
+international	Rahvusvaheline
+breadth	Laius
+height	Kõrgus
+weight_on_the_scale	Kaalunäit
+chargeable_weight	ARVESTUSLIK KAAL
+the_box_s_size_sets	Kasti suurus määrab tasu.
+higher_of_the_two_rounded	Suurem kahest, ümardatuna üles järgmise 0,5 kg-ni.
+in_the_app_the_divisor	Rakenduses määrab jagaja, ümardussammu ja ühikud (cm või tollid, kg või lb) ettevõte ise. Nupp „Rahvusvaheline“ lülitab ühe vastuvõtu jaoks sisse jagaja ÷6000, ilma seadeid puutumata.
+n_3_price_it	3 · MÄÄRA HIND
+your_rate_cards_your_party	Sinu hinnakirjad, sinu osapoolte hinnad — ja sinu marginaal igal saatelehel.
+rate_card	Hinnakiri
+zone_service	Tsoon · teenus
+first_0_5_kg	Esimesed 0,5 kg
+each_0_5_kg	Iga 0,5 kg
+local_surface	Kohalik · Maismaa
+within_state_express	Osariigi sees · Kiirveos
+metro_air	Suurlinn · Lennuvedu
+zone_service_weight_slab	Tsoon × teenus × kaaluvahemik
+first_slab_and_each_extra	Esimene vahemik ja iga lisavahemik, tsooni ja teenuse kaupa.
+a_consignor_s_own_card	Kaubasaatja oma hinnakiri
+regular_senders_get_their_rates	Püsisaatjad saavad oma hinnad; vaikehinnakiri katab kõik teised.
+margin_at_the_desk	Marginaal leti juures
+your_sell_price_against_the	Sinu müügihind võrrelduna vedaja hinnaga, igal saatelehel.
+n_4_label_it	4 · MÄRGISTA
+awb_from_your_own_number	AWB sinu enda numbrivahemikest. Silt, skannimine, leidmine.
+number_pools_per_carrier	Numbrivahemikud vedaja kaupa
+enter_each_carrier_s_start	Sisesta iga vedaja algus–lõpp-seeria üks kord; iga vastuvõtt võtab järgmise numbri.
+code_128_labels	Code 128 sildid
+the_awb_goes_on_the	AWB läheb kastile vöötkoodina ja tavaliste numbritena.
+scan_to_find	Skanni ja leia
+scan_a_label_to_open	Skanni silt, et avada selle saateleht ja tegutseda.
+n_5_hand_over	5 · ANNA ÜLE
+hand_it_to_a_carrier	Anna see vedajale või saada oma kuller. Sama süsteem.
+into_a_carrier_bag	Vedaja kotti
+the_manifest_holds_exactly_the	Manifest sisaldab täpselt neid pakke, mille valisid — kõiki või mitte ühtegi. Teise vedaja jaoks vastu võetud pakk ei saa sellesse kotti sattuda.
+onto_your_own_rider_s	Oma kulleri ringile
+pick_the_parcels_print_the	Vali pakid, prindi marsruudileht ja kuller töötab samas rakenduses kullerirežiimis — kättetoimetamise tõend kaasas.
+n_6_track_and_prove	6 · JÄLGI JA TÕESTA
+every_move_recorded_and_only	Iga liikumine salvestatud — ja ainult mõistlikud liikumised.
+booked	Vastu võetud
+with_carrier	Vedaja juures
+out_for_delivery	Kättetoimetamisel
+delivered	Tarnitud
+booked_with_carrier_out_for	Vastu võetud → Vedaja juures → Kättetoimetamisel → Tarnitud
+failed	Ebaõnnestunud
+reason_out_again_or_return	→ põhjus → uuesti teele või tagasi saatjale.
+impossible_moves_refused	Võimatud liikumised keelatakse
+delivered_returned_and_cancelled	Tarnitud, tagastatud ja tühistatud on lõplikud.
+proof_of_delivery	Kättetoimetamise tõend
+a_photo_and_the_receiver	Foto ja saaja allkiri saatelehel.
+failed_deliveries	Ebaõnnestunud kättetoimetamised
+reasons_attempts_out_again_or	Põhjused, katsed, uuesti teele või tagasi saatjale.
+n_7_money_comes_home	7 · RAHA JÕUAB KOJU
+cod_you_can_see_expected	Lunamaksud nähtaval: oodatud, üle antud ja igale kaubasaatjale võlgnetav.
+rider_cash_end_of_run	Kulleri sularaha ringi lõpus
+rider	Kuller
+expected	Oodatud
+handed_in	Üle antud
+a_14_drops	A · 14 kättetoimetamist
+b_9_drops	B · 9 kättetoimetamist
+short_200_on_rider_b	Puudu ₹ 200 kulleril B — nimeliselt, mitte kogusummas kadunud.
+cod_register	Lunamaksude register
+collected_against_paid_out_per	Kogutud võrrelduna välja makstuga, kaubasaatja kaupa, koos ülekandepartiidega.
+rider_settlement	Kullerite arveldus
+expected_against_handed_in_and	Oodatud võrrelduna üle antuga ja vahendustasu kviitung.
+books_that_close	Raamatupidamine, mis klapib
+day_book_month_bill_per	Päevaraamat, kuuarve kliendi kaupa ja GST kokkuvõte CSV-na sinu raamatupidajale.
+n_8_internet_down	8 · INTERNET MAAS?
+keep_booking	Võta pakke edasi vastu.
+booking_labels_scanning_cod_and	Vastuvõtt, sildid, skannimine, lunamaksud ja raamatupidamine töötavad kõik sinu seadmetes. Kui internet kaob, ei jää leti juures miski seda ootama.
+office_router_no_internet	Kontori ruuter: internetti pole
+desk_still_booking	Lett: võtab endiselt vastu
+second_counter_and_rider_phone	Teine lett ja kulleri telefon: ühendatud kontori Wi-Fi kaudu
+free_forever_on_your_devices	Igavesti tasuta sinu seadmetes
+nothing_per_rider_user_or	Tasu pole kulleri, kasutaja ega paki kohta. Valikuline Kumkaj Cloud: Steady ₹6k · Swift ₹14k · Priority ₹28k/aastas maksudeta — /shop.
+n_9_start	9 · ALUSTA
+one_courier_os_your_parcels	Üks kullersüsteem. Sinu pakid. Sinu raamatupidamine.
+moklanjo_is_a_complete_courier	Moklanjo on täielik kullerteenuse operatsioonisüsteem Kumkaji kaubamärgi all — Android, Windows ja Linux. Kullerid kasutavad sama rakendust kullerirežiimis.
+trademark	KAUBAMÄRK
+memon_for_find_it_pronounced	Memoni keeles „leia see“ · hääldus go-tee-geen
+company	ETTEVÕTE
+brand	BRÄND
+concrete_business_operating_system	Konkreetsed rakendused — operatsioonisüsteemid ettevõtetele
+product	TOODE
+courier_operating_system_under	Kullerteenuse operatsioonisüsteem Kumkaji kaubamärgi all
+privacy	Privaatsus
+terms	Tingimused
+cancellation	Tühistamine
+cloud_shop	Pilvepood
+account	Konto
+weigh_it_right	Kaalu õigesti
+price_it	Määra hind
+label_it	Märgista
+track_and_prove	Jälgi ja tõesta
+money_comes_home	Raha jõuab koju
+internet_down	Internet maas
+bead_hand	Üleandmine
+bead_offline_short	Võrguta
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Kaalul: {kg} kg
+weight_scale_wins	Kaalunäit määrab tasu.
+cta_installers_note	Paigaldajad ilmuvad siia, kui igaüks on läbinud puhtas masinas paigaldamise testi. Seni küsi demo WhatsAppis.
+cta_whatsapp_soon	WhatsAppi demoliin avaneb peagi. Sinu sõnum on: „{message}“.
+acct_page_title	Konto — Moklanjo
+acct_lede	Üks konto saidi ja rakenduste jaoks — sama vorm, olgu sa uus või naasev kasutaja.
+acct_email	E-post
+acct_name_optional	Nimi (valikuline)
+acct_password	Parool
+acct_continue	Jätka
+acct_forgot	Unustasid parooli?
+acct_reset_hint	Saadame lähtestuslingi e-postiga. Kasuta sama aadressi, millega registreerusid.
+acct_send_reset	Saada lähtestuslink
+acct_cancel	Tühista
+acct_or_continue	või jätka teenusega
+acct_phone	Telefon
+acct_mobile	Mobiilinumber
+acct_send_sms	Saada SMS-kood
+acct_sms_code	SMS-kood
+acct_sms_expired	SMS-seanss aegus — taotle uus kood.
+acct_auth_timeout	Sisselogimisteenustega ei õnnestunud ühendust saada. Kontrolli internetiühendust ja värskenda lehte.
+acct_confirm_code	Kinnita kood
+acct_signed_in	Sisse logitud
+acct_signed_in_as	Sisse logitud kui
+acct_status	Olek
+acct_sign_in_methods	Sisselogimisviisid
+acct_cloud_username	Pilve kasutajanimi
+acct_plan	Pakett
+acct_resend_verify	Saada kinnitusmeil uuesti
+acct_sign_out	Logi välja
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Praegune parool
+acct_email_for_password	E-post parooliga sisselogimiseks
+acct_new_password	Uus parool
+acct_confirm_new_password	Kinnita uus parool
+acct_add_way	Lisa veel üks sisselogimisviis
+acct_link_hint	Seo mitu viisi sama kontoga, et saaksid ligipääsu taastada, kui üks ei tööta.
+acct_link_google	Seo Google
+acct_link_microsoft	Seo Microsoft
+acct_link_github	Seo GitHub
+acct_link_phone	Seo telefon
+acct_send_sms_link	Saada sidumiseks SMS
+acct_confirm_link_phone	Kinnita ja seo telefon
+shop_page_title	Pood — Moklanjo
+shop_lede	Aastased pilvepaketid — maks lisandub maksmisel. Terve Moklanjo rakendus sinu enda seadmetes jääb igavesti tasuta ja reklaamideta.
+shop_cart	Ostukorv
+shop_cart_empty_hint	Sinu ostukorv on tühi. Lisa Steady, Swift või Priority.
+shop_checkout	Vormista ost
+shop_clear	Tühjenda
+shop_checkout_hint	Ostu vormistamisel logid esmalt lehel Konto sisse, seejärel algab makse.
+acct_billing_hint	Aastased paketid — maksu lisab makseteenus maksmisel. Kohalik kasutus jääb igavesti tasuta. Kohandatud pakett on pakkumise põhjal (võib olla alla Steady või üle Priority).
+shop_cloud_plans	Pilvepaketid
+acct_federated	Föderatiivne sisselogimine
+acct_err_invalid_email	Sisesta kehtiv e-posti aadress.
+acct_err_weak_password	Kasuta vähemalt 6 märgiga parooli.
+acct_err_wrong_password	Vale parool.
+acct_err_invalid_credential	E-post või parool on vale.
+acct_err_popup_closed	Sisselogimisaken suleti.
+acct_err_popup_cancelled	Sisselogimine tühistati.
+acct_err_unauthorized_domain	See domeen pole Firebase Authi jaoks volitatud.
+acct_err_method_disabled	See sisselogimisviis pole veel lubatud.
+acct_err_too_many	Liiga palju katseid. Proovi hiljem uuesti.
+acct_err_phone_format	Kasuta täielikku telefoninumbrit koos riigikoodiga (nt +91…).
+acct_err_sms_code	See SMS-kood on vale või aegunud.
+acct_err_no_account	Selle e-postiga kontot pole. Jätka, et see luua, või kasuta muud viisi.
+acct_err_recent_login	Turvalisuse huvides logi uuesti sisse ja proovi siis seda muudatust uuesti.
+acct_err_credential_in_use	Seda sisselogimisviisi kasutab juba teine konto.
+acct_err_email_in_use	Seda e-posti kasutab juba teine konto.
+acct_err_already_linked	See viis on selle kontoga juba seotud.
+acct_err_exists_other_method	Selle e-postiga konto on juba olemas, kuid teise sisselogimisviisiga. Logi esmalt sisse selle viisiga ja seo siis see konto lehel.
+acct_err_generic	Midagi läks valesti.
+acct_method_password	E-post ja parool
+acct_pw_hint_change	Muuda oma parooli. Kinnitad muudatuse praeguse parooliga.
+acct_pw_hint_add	Lisa parool, et saaksid sisse logida ka e-postiga (kasulik, kui mõni teenusepakkuja pole saadaval).
+acct_pw_change	Muuda parooli
+acct_pw_add	Lisa parool
+acct_billing_off	Arveldus pole pilve API-s veel lubatud.
+price_quote	Hinnapakkumine
+price_per_year	₹{amount}/aastas maksudeta
+acct_pay_received	Makse laekus — värskendame sinu paketti…
+acct_pay_declined	Makse lükati tagasi või see ebaõnnestus
+acct_pay_failed_detail	{detail}. Sinu paketti ei muudetud.
+acct_checkout_closed	Ostu vormistamine suleti — makset ei tehtud. Sinu pakett on muutmata.
+acct_checkout_failed	Ostu vormistamine ebaõnnestus
+acct_pay_with	Maksa teenusega {provider}
+acct_plan_until	{plan} · kuni {date}
+acct_unavailable	Pole saadaval
+acct_continue_hint	Jätka e-posti, teenusepakkuja või telefoniga.
+acct_signed_in_fallback	(sisse logitud)
+acct_email_verified	E-post kinnitatud
+acct_email_unverified	E-post pole veel kinnitatud — vaata postkasti
+acct_signed_in_phone	Sisse logitud telefoniga
+acct_none_listed	Veel pole ühtegi
+acct_signed_in_status	Oled sisse logitud.
+acct_created	Konto loodud. Kontrolli e-posti ja kinnita konto, kui saad.
+acct_reset_sent	Kui selle e-postiga on konto olemas, on lähtestuslink teel. Vaata postkasti.
+acct_another_method	muu viis
+acct_exists_via	Aadressi {email} jaoks on konto juba olemas viisiga {method}. Logi esmalt sisse sel viisil ja seo siis see teenusepakkuja konto lehel.
+acct_enter_current_pw	Sisesta praegune parool.
+acct_relogin_retry	Logi välja ja uuesti sisse, seejärel proovi uuesti.
+acct_pw_mismatch	Uus parool ja kinnitus ei ühti.
+acct_pw_updated	Parool uuendatud.
+acct_enter_email_pw	Sisesta e-post parooliga sisselogimiseks.
+acct_pw_added	Parool lisatud. Nüüd saad sisse logida ka e-postiga.
+acct_method_linked	Sisselogimisviis seotud.
+acct_phone_linked	Telefon on selle kontoga seotud.
+acct_verify_sent	Kinnitusmeil saadetud — vaata postkasti.
+shop_pricing_soon	Hinnad peagi
+shop_request_quote	Küsi hinnapakkumist
+shop_add_to_cart	Lisa ostukorvi
+shop_notify_later	Teavita mind hiljem
+shop_included	Sisaldub
+shop_in_cart	{plan} on sinu ostukorvis.
+shop_remove	Eemalda
+shop_cart_is_empty	Ostukorv on tühi.
+shop_prices_unpublished	Selle toote iseteenindushindu pole veel avaldatud. Küsi kohandatud hinnapakkumist või vaata hiljem uuesti.
+shop_cart_cleared	Ostukorv tühjendatud.
+plan_free_title	Igavesti tasuta
+plan_free_blurb	Kogu kohalik toode sinu seadmetes. Pilvetasu pole.
+plan_steady_blurb	Aktiivne pilv · 10 GB · väiksem ribalaius
+plan_swift_blurb	Aktiivne pilv · 25 GB · keskmine ribalaius
+plan_priority_blurb	Aktiivne pilv · 50 GB · suurim standardne ribalaius
+plan_custom_title	Kohandatud
+plan_custom_blurb	Kokkulepitud kvoot ja ribalaius. Pakkumine võib olla alla Steady või üle Priority.
+boot_aria	Moklanjo laadimine
+boot_line_desk	Võta vastu. Märgista. Anna üle. Jälgi. Arvelda.
+boot_line_offline	Üks kullerlett, internetiga või ilma
+boot_line_books	Osapooled, raamatupidamine, lunamaksud, sildid ja jälgimine
+boot_loading	Laadimine…
+boot_loading_percent	Laadimine {percent}%
+boot_starting	Käivitamine…
+boot_slow	Aeglase ühenduse korral võib see veidi kauem aega võtta.
+boot_failed_network	Seda lehte ei õnnestunud laadida. Kontrolli ühendust.
+boot_failed_status	Seda lehte ei õnnestunud laadida ({status}).
+boot_failed_start	Seda lehte ei õnnestunud käivitada.
+boot_no_webgl	See leht vajab WebGL-i, mis on selles brauseris välja lülitatud.
+boot_reload	Laadi uuesti
+lang_search_placeholder	Otsi {n} keele seast…
+lang_search_label	Keelte otsing
+lang_no_match	Ükski keel ei vasta

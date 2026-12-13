@@ -1,0 +1,271 @@
+# Maltese — Malti (mt). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Eżempju
+length	Tul
+download_free	Niżżel b’xejn
+whatsapp_for_a_demo	Dimostrazzjoni fuq WhatsApp
+free_on_android_windows_and	B’xejn fuq Android, Windows u Linux.
+courier_operating_system	sistema operattiva għas-servizzi tal-kurjer
+parcel_journey	IL-VJAĠĠ TAL-PAKKETT
+walk_in	Klijent fil-kawnter
+weigh	Użin
+price	Prezz
+label	Tikketta
+hand_over	Konsenja
+track	Traċċar
+offline	Mhux konness
+start	Bidu
+moklanjo_courier_operating_system	MOKLANJO · SISTEMA OPERATTIVA GĦAS-SERVIZZI TAL-KURJER
+book_move_and_settle_every	Irreġistra, ċaqlaq u saldja kull pakkett — sistema waħda tal-kurjer fuq l-apparat tiegħek stess.
+parties_books_cod_labels_awb	Partijiet, kotba, ħlas mal-kunsinna, tikketti, sensiliet tal-AWB, traċċar, kurjeri u kontijiet — iċ-ċiklu kollu mill-kawnter sas-saldu, bl-internet jew mingħajru. B’xejn fuq l-apparat tiegħek.
+the_walk_in_loop	IĊ-ĊIKLU TAL-KAWNTER
+actual_and_volumetric_side_by	Piż reali u piż volumetriku, wieħed ħdejn l-ieħor.
+charge	Ħlas
+your_rate_card_cash_or	Ir-rati tiegħek, kontanti jew fuq kont.
+next_booking	Ir-reġistrazzjoni li jmiss
+one_tap_clears_the_counter	Daqqa waħda tħelli l-kawnter għall-klijent li jmiss.
+scroll_the_parcel_journey_rail	Skrollja — il-linja “Il-vjaġġ tal-pakkett” hawn fuq turi fejn int fl-istorja.
+n_2_weigh_it_right	2 · IWIŻNU SEW
+actual_or_volumetric_whichever_is	Reali jew volumetriku — l-ogħla wieħed, imqarreb kif tridu int.
+try_a_box	Ipprova kaxxa
+domestic	Lokali
+international	Internazzjonali
+breadth	Wisa’
+height	Għoli
+weight_on_the_scale	Piż fuq il-miżien
+chargeable_weight	PIŻ LI JITĦALLAS
+the_box_s_size_sets	Id-daqs tal-kaxxa jiddetermina l-ħlas.
+higher_of_the_two_rounded	L-ogħla minn tnejn, imqarreb ’il fuq għall-0.5 kg li jmiss.
+in_the_app_the_divisor	Fl-app, id-diviżur, il-pass tal-arrotondament u l-unitajiet (cm jew pulzieri, kg jew lb) jissettjahom il-ħanut. Il-buttuna “Internazzjonali” taqleb għal ÷6000 għal reġistrazzjoni waħda mingħajr ma tmiss l-Għażliet.
+n_3_price_it	3 · IPPREZZAH
+your_rate_cards_your_party	Ir-rati tiegħek, ir-rati għall-partijiet tiegħek — u l-marġni tiegħek fuq kull nota tal-kunsinna.
+rate_card	Lista tar-rati
+zone_service	Żona · servizz
+first_0_5_kg	L-ewwel 0.5 kg
+each_0_5_kg	Kull 0.5 kg
+local_surface	Lokali · Bl-art
+within_state_express	Fl-istat · Espress
+metro_air	Belt kbira · Bl-ajru
+zone_service_weight_slab	Żona × servizz × medda tal-piż
+first_slab_and_each_extra	L-ewwel medda u kull medda żejda, skont iż-żona u s-servizz.
+a_consignor_s_own_card	Lista tar-rati proprja ta’ mittent
+regular_senders_get_their_rates	Il-mittenti regolari jieħdu r-rati tagħhom; il-lista standard tkopri lil kulħadd.
+margin_at_the_desk	Marġni fil-kawnter
+your_sell_price_against_the	Il-prezz tal-bejgħ tiegħek kontra l-prezz tat-trasportatur, fuq kull nota tal-kunsinna.
+n_4_label_it	4 · IMMARKAH
+awb_from_your_own_number	AWB mis-sensiliet tan-numri tiegħek. Tikketta, skennja, sib.
+number_pools_per_carrier	Sensiliet tan-numri għal kull trasportatur
+enter_each_carrier_s_start	Daħħal darba s-sensiela bidu–tmiem ta’ kull trasportatur; kull reġistrazzjoni tieħu n-numru li jmiss.
+code_128_labels	Tikketti Code 128
+the_awb_goes_on_the	L-AWB jmur fuq il-kaxxa bħala kodiċi tal-virgi u b’ċifri sempliċi.
+scan_to_find	Skennja biex issib
+scan_a_label_to_open	Skennja tikketta biex tiftaħ in-nota tal-kunsinna tagħha u taġixxi.
+n_5_hand_over	5 · IKKONSENJAH
+hand_it_to_a_carrier	Agħtih lil trasportatur, jew ibgħat il-kurjer tiegħek. L-istess sistema.
+into_a_carrier_bag	Fil-borża tat-trasportatur
+the_manifest_holds_exactly_the	Il-manifest fih eżattament il-pakketti li għażilt — kollha jew xejn. Pakkett irreġistrat ma’ trasportatur ieħor ma jistax jidħol f’din il-borża.
+onto_your_own_rider_s	Fuq ir-rotta tal-kurjer tiegħek
+pick_the_parcels_print_the	Agħżel il-pakketti, ipprintja l-folja tar-rotta, u l-kurjer jaħdem mill-istess app fil-modalità tal-kurjer — bi prova tal-kunsinna inkluża.
+n_6_track_and_prove	6 · ITRAĊĊA U IPPRUVA
+every_move_recorded_and_only	Kull moviment irreġistrat — u biss movimenti li jagħmlu sens.
+booked	Irreġistrat
+with_carrier	Għand it-trasportatur
+out_for_delivery	Qed jitwassal
+delivered	Ikkunsinnat
+booked_with_carrier_out_for	Irreġistrat → Għand it-trasportatur → Qed jitwassal → Ikkunsinnat
+failed	Falla
+reason_out_again_or_return	→ raġuni → jerġa’ joħroġ jew jirritorna lill-mittent.
+impossible_moves_refused	Movimenti impossibbli miċħuda
+delivered_returned_and_cancelled	Ikkunsinnat, irritornat u kkanċellat huma finali.
+proof_of_delivery	Prova tal-kunsinna
+a_photo_and_the_receiver	Ritratt u l-firma tad-destinatarju fuq in-nota tal-kunsinna.
+failed_deliveries	Kunsinni li fallew
+reasons_attempts_out_again_or	Raġunijiet, tentattivi, jerġa’ joħroġ, jew lura lill-mittent.
+n_7_money_comes_home	7 · IL-FLUS JIRRITORNAW ID-DAR
+cod_you_can_see_expected	Ħlas mal-kunsinna li tista’ tara: mistenni, mogħti, dovut lil kull mittent.
+rider_cash_end_of_run	Kontanti tal-kurjer, tmiem ir-rotta
+rider	Kurjer
+expected	Mistenni
+handed_in	Mogħti
+a_14_drops	A · 14-il kunsinna
+b_9_drops	B · 9 kunsinni
+short_200_on_rider_b	Nuqqas ta’ ₹ 200 għand il-kurjer B — imsemmi, mhux mitluf f’total.
+cod_register	Reġistru tal-ħlas mal-kunsinna
+collected_against_paid_out_per	Miġbur kontra mħallas, għal kull mittent, b’lottijiet ta’ trasferimenti.
+rider_settlement	Saldu tal-kurjeri
+expected_against_handed_in_and	Mistenni kontra mogħti, u l-irċevuta tal-kummissjoni.
+books_that_close	Kotba li jagħlqu
+day_book_month_bill_per	Ktieb tal-ġurnata, kont tax-xahar għal kull klijent, u sommarju tal-GST f’CSV għall-kontabilista tiegħek.
+n_8_internet_down	8 · L-INTERNET WAQA’?
+keep_booking	Kompli rreġistra.
+booking_labels_scanning_cod_and	Ir-reġistrazzjoni, it-tikketti, l-iskennjar, il-ħlas mal-kunsinna u l-kotba jaħdmu kollha fuq l-apparat tiegħek. Meta l-internet jaqa’, xejn fil-kawnter ma jistennieh.
+office_router_no_internet	Router tal-uffiċċju: l-ebda internet
+desk_still_booking	Kawnter: għadu jirreġistra
+second_counter_and_rider_phone	It-tieni kawnter u t-telefon tal-kurjer: magħquda fuq il-Wi-Fi tal-uffiċċju
+free_forever_on_your_devices	B’xejn għal dejjem fuq l-apparat tiegħek
+nothing_per_rider_user_or	Xejn għal kull kurjer, utent jew pakkett. Kumkaj Cloud mhux obbligatorju: Steady ₹6k · Swift ₹14k · Priority ₹28k/sena mingħajr taxxa — /shop.
+n_9_start	9 · IBDA
+one_courier_os_your_parcels	Sistema waħda tal-kurjer. Il-pakketti tiegħek. Il-kotba tiegħek.
+moklanjo_is_a_complete_courier	Moklanjo hija sistema operattiva sħiħa għas-servizzi tal-kurjer taħt Kumkaj — Android, Windows u Linux. Il-kurjeri jużaw l-istess app fil-modalità tal-kurjer.
+trademark	MARKA REĠISTRATA
+memon_for_find_it_pronounced	Bil-Memon tfisser “sibha” · tinqara go-tee-geen
+company	KUMPANIJA
+brand	MARKA
+concrete_business_operating_system	Apps konkreti ta’ sistemi operattivi għan-negozju
+product	PRODOTT
+courier_operating_system_under	Sistema operattiva għas-servizzi tal-kurjer taħt Kumkaj
+privacy	Privatezza
+terms	Termini
+cancellation	Kanċellazzjoni
+cloud_shop	Ħanut tal-cloud
+account	Kont
+weigh_it_right	Iwiżnu sew
+price_it	Ipprezzah
+label_it	Immarkah
+track_and_prove	Itraċċa u ippruva
+money_comes_home	Il-flus jirritornaw id-dar
+internet_down	L-internet waqa’
+bead_hand	Konsenja
+bead_offline_short	Mhux konness
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Fuq il-miżien: {kg} kg
+weight_scale_wins	Il-piż fuq il-miżien jiddetermina l-ħlas.
+cta_installers_note	L-installaturi jitpoġġew hawn hekk kif kull wieħed jgħaddi minn installazzjoni fuq magna nadifa. Sa dakinhar, itlob dimostrazzjoni fuq WhatsApp.
+cta_whatsapp_soon	Il-linja tad-dimostrazzjoni fuq WhatsApp tiftaħ dalwaqt. Il-messaġġ tiegħek se jgħid: “{message}”.
+acct_page_title	Kont — Moklanjo
+acct_lede	Kont wieħed għas-sit u l-apps — l-istess formola kemm jekk int ġdid kif ukoll jekk qed terġa’ lura.
+acct_email	Imejl
+acct_name_optional	Isem (mhux obbligatorju)
+acct_password	Kelma tal-passaġġ
+acct_continue	Kompli
+acct_forgot	Insejt il-kelma tal-passaġġ?
+acct_reset_hint	Nibagħtulek link għar-reset bl-imejl. Uża l-istess indirizz li rreġistrajt bih.
+acct_send_reset	Ibgħat link għar-reset
+acct_cancel	Ikkanċella
+acct_or_continue	jew kompli permezz ta’
+acct_phone	Telefon
+acct_mobile	Numru tal-mowbajl
+acct_send_sms	Ibgħat kodiċi SMS
+acct_sms_code	Kodiċi SMS
+acct_sms_expired	Is-sessjoni tal-SMS skadiet — itlob kodiċi ġdid.
+acct_auth_timeout	Ma setgħux jintlaħqu s-servizzi tad-dħul. Iċċekkja l-konnessjoni tal-internet tiegħek u aġġorna l-paġna.
+acct_confirm_code	Ikkonferma l-kodiċi
+acct_signed_in	Dħalt
+acct_signed_in_as	Dħalt bħala
+acct_status	Stat
+acct_sign_in_methods	Metodi ta’ dħul
+acct_cloud_username	Isem tal-utent fil-cloud
+acct_plan	Pjan
+acct_resend_verify	Erġa’ ibgħat l-imejl tal-verifika
+acct_sign_out	Oħroġ
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Kelma tal-passaġġ attwali
+acct_email_for_password	Imejl għad-dħul bil-kelma tal-passaġġ
+acct_new_password	Kelma tal-passaġġ ġdida
+acct_confirm_new_password	Ikkonferma l-kelma tal-passaġġ il-ġdida
+acct_add_way	Żid mod ieħor biex tidħol
+acct_link_hint	Orbot diversi metodi mal-istess kont biex tkun tista’ terġa’ tidħol jekk wieħed ifalli.
+acct_link_google	Orbot Google
+acct_link_microsoft	Orbot Microsoft
+acct_link_github	Orbot GitHub
+acct_link_phone	Orbot it-telefon
+acct_send_sms_link	Ibgħat SMS biex torbot
+acct_confirm_link_phone	Ikkonferma u orbot it-telefon
+shop_page_title	Ħanut — Moklanjo
+shop_lede	Pjanijiet annwali tal-cloud — it-taxxa tiżdied mal-ħlas. L-app sħiħa ta’ Moklanjo fuq l-apparat tiegħek tibqa’ b’xejn għal dejjem, mingħajr reklami.
+shop_cart	Karrettun
+shop_cart_empty_hint	Il-karrettun tiegħek huwa vojt. Żid Steady, Swift jew Priority.
+shop_checkout	Ħallas
+shop_clear	Battal
+shop_checkout_hint	Il-ħlas l-ewwel jdaħħlek fil-Kont, imbagħad jibda l-pagament.
+acct_billing_hint	Pjanijiet annwali — it-taxxa jżidha l-gateway mal-ħlas. L-użu lokali jibqa’ b’xejn għal dejjem. Il-pjan personalizzat huwa b’kwotazzjoni (jista’ jkun inqas minn Steady jew aktar minn Priority).
+shop_cloud_plans	Pjanijiet tal-cloud
+acct_federated	Dħul federat
+acct_err_invalid_email	Daħħal indirizz tal-imejl validu.
+acct_err_weak_password	Uża kelma tal-passaġġ ta’ mill-inqas 6 karattri.
+acct_err_wrong_password	Kelma tal-passaġġ ħażina.
+acct_err_invalid_credential	L-imejl jew il-kelma tal-passaġġ huma ħżiena.
+acct_err_popup_closed	It-tieqa tad-dħul ingħalqet.
+acct_err_popup_cancelled	Id-dħul ġie kkanċellat.
+acct_err_unauthorized_domain	Dan id-dominju mhuwiex awtorizzat għal Firebase Auth.
+acct_err_method_disabled	Dak il-metodu ta’ dħul għadu mhux attivat.
+acct_err_too_many	Wisq tentattivi. Erġa’ pprova aktar tard.
+acct_err_phone_format	Uża n-numru tat-telefon sħiħ bil-kodiċi tal-pajjiż (eż. +91…).
+acct_err_sms_code	Dak il-kodiċi SMS huwa ħażin jew skada.
+acct_err_no_account	M’hemm l-ebda kont b’dak l-imejl. Kompli biex toħloq wieħed, jew uża metodu ieħor.
+acct_err_recent_login	Għal raġunijiet ta’ sigurtà, erġa’ idħol, imbagħad erġa’ pprova din il-bidla.
+acct_err_credential_in_use	Dak il-metodu ta’ dħul diġà qed jintuża minn kont ieħor.
+acct_err_email_in_use	Dak l-imejl diġà qed jintuża minn kont ieħor.
+acct_err_already_linked	Dak il-metodu diġà marbut ma’ dan il-kont.
+acct_err_exists_other_method	Diġà jeżisti kont b’dan l-imejl b’metodu ta’ dħul differenti. L-ewwel idħol b’dak il-metodu, imbagħad orbot dan mill-paġna tal-kont tiegħek.
+acct_err_generic	Xi ħaġa marret ħażin.
+acct_method_password	Imejl u kelma tal-passaġġ
+acct_pw_hint_change	Biddel il-kelma tal-passaġġ tiegħek. Se tikkonferma bil-kelma attwali.
+acct_pw_hint_add	Żid kelma tal-passaġġ biex tkun tista’ tidħol ukoll bl-imejl (utli jekk fornitur ma jkunx disponibbli).
+acct_pw_change	Biddel il-kelma tal-passaġġ
+acct_pw_add	Żid kelma tal-passaġġ
+acct_billing_off	Il-ħlas għadu mhux attivat fuq l-API tal-cloud.
+price_quote	Kwotazzjoni
+price_per_year	₹{amount}/sena mingħajr taxxa
+acct_pay_received	Il-ħlas wasal — qed naġġornaw il-pjan tiegħek…
+acct_pay_declined	Il-ħlas ġie miċħud jew falla
+acct_pay_failed_detail	{detail}. Il-pjan tiegħek ma nbidilx.
+acct_checkout_closed	Il-ħlas ingħalaq — l-ebda pagament ma tlesta. Il-pjan tiegħek baqa’ l-istess.
+acct_checkout_failed	Il-ħlas falla
+acct_pay_with	Ħallas permezz ta’ {provider}
+acct_plan_until	{plan} · sa {date}
+acct_unavailable	Mhux disponibbli
+acct_continue_hint	Kompli bl-imejl, b’fornitur jew bit-telefon.
+acct_signed_in_fallback	(dħalt)
+acct_email_verified	Imejl ivverifikat
+acct_email_unverified	L-imejl għadu mhux ivverifikat — iċċekkja l-kaxxa tal-posta
+acct_signed_in_phone	Dħalt bit-telefon
+acct_none_listed	Għad m’hemm xejn
+acct_signed_in_status	Dħalt.
+acct_created	Il-kont inħoloq. Iċċekkja l-imejl biex tivverifikah meta tista’.
+acct_reset_sent	Jekk hemm kont għal dak l-imejl, link għar-reset qiegħed fi triqtu. Iċċekkja l-kaxxa tal-posta.
+acct_another_method	metodu ieħor
+acct_exists_via	Kont għal {email} diġà jeżisti permezz ta’ {method}. L-ewwel idħol b’dak il-mod, imbagħad orbot dan il-fornitur mill-paġna tal-kont tiegħek.
+acct_enter_current_pw	Daħħal il-kelma tal-passaġġ attwali.
+acct_relogin_retry	Oħroġ u erġa’ idħol, imbagħad erġa’ pprova.
+acct_pw_mismatch	Il-kelma tal-passaġġ il-ġdida u l-konferma ma jaqblux.
+acct_pw_updated	Il-kelma tal-passaġġ ġiet aġġornata.
+acct_enter_email_pw	Daħħal imejl biex tużah għad-dħul bil-kelma tal-passaġġ.
+acct_pw_added	Il-kelma tal-passaġġ ġiet miżjuda. Issa tista’ tidħol ukoll bl-imejl.
+acct_method_linked	Il-metodu ta’ dħul ġie marbut.
+acct_phone_linked	It-telefon ġie marbut ma’ dan il-kont.
+acct_verify_sent	L-imejl tal-verifika ntbagħat — iċċekkja l-kaxxa tal-posta.
+shop_pricing_soon	Il-prezzijiet dalwaqt
+shop_request_quote	Itlob kwotazzjoni
+shop_add_to_cart	Żid mal-karrettun
+shop_notify_later	Avżani aktar tard
+shop_included	Inkluż
+shop_in_cart	{plan} jinsab fil-karrettun tiegħek.
+shop_remove	Neħħi
+shop_cart_is_empty	Il-karrettun huwa vojt.
+shop_prices_unpublished	Il-prezzijiet għax-xiri dirett għal dan il-prodott għadhom mhux ippubblikati. Itlob kwotazzjoni personalizzata jew erġa’ ara aktar tard.
+shop_cart_cleared	Il-karrettun ġie żvojtat.
+plan_free_title	B’xejn għal dejjem
+plan_free_blurb	Il-prodott lokali sħiħ fuq l-apparat tiegħek. L-ebda tariffa tal-cloud.
+plan_steady_blurb	Cloud attiv · 10 GB · wisa’ tal-banda iżgħar
+plan_swift_blurb	Cloud attiv · 25 GB · wisa’ tal-banda medju
+plan_priority_blurb	Cloud attiv · 50 GB · l-ogħla wisa’ tal-banda standard
+plan_custom_title	Personalizzat
+plan_custom_blurb	Kwota u wisa’ tal-banda miftiehma. Il-kwotazzjoni tista’ tkun inqas minn Steady jew aktar minn Priority.
+boot_aria	Qed jitgħabba Moklanjo
+boot_line_desk	Irreġistra. Immarka. Ikkonsenja. Itraċċa. Saldja.
+boot_line_offline	Kawnter wieħed tal-kurjer, bl-internet jew mingħajru
+boot_line_books	Partijiet, kotba, ħlas mal-kunsinna, tikketti u traċċar
+boot_loading	Qed jitgħabba…
+boot_loading_percent	Qed jitgħabba {percent}%
+boot_starting	Qed jibda…
+boot_slow	B’konnessjoni bil-mod, it-tagħbija tista’ ddum ftit aktar.
+boot_failed_network	Din il-paġna ma setgħetx titgħabba. Iċċekkja l-konnessjoni.
+boot_failed_status	Din il-paġna ma setgħetx titgħabba ({status}).
+boot_failed_start	Din il-paġna ma setgħetx tibda.
+boot_no_webgl	Din il-paġna teħtieġ WebGL, li huwa mitfi f’dan il-browser.
+boot_reload	Erġa’ għabbi
+lang_search_placeholder	Fittex fost {n}-il lingwa…
+lang_search_label	Fittex il-lingwi
+lang_no_match	Xejn ma jaqbel

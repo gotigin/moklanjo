@@ -1,0 +1,271 @@
+# Yoruba — Yorùbá (yo). key<TAB>text in locale.rs EN order; keep {placeholders}; \n = line break.
+example	Àpẹẹrẹ
+length	Gígùn
+download_free	Gbà á sílẹ̀ lọ́fẹ̀ẹ́
+whatsapp_for_a_demo	Àfihàn lórí WhatsApp
+free_on_android_windows_and	Ọ̀fẹ́ lórí Android, Windows àti Linux.
+courier_operating_system	ètò ìṣàkóso iṣẹ́ ìfiránṣẹ́ ẹrù
+parcel_journey	ÌRÌN-ÀJÒ ẸRÙ
+walk_in	Ìbẹ̀wò
+weigh	Ìwọ̀n
+price	Iye owó
+label	Àmì
+hand_over	Ìfilélọ́wọ́
+track	Ìtọpinpin
+offline	Láìsí íntánẹ́ẹ̀tì
+start	Bẹ̀rẹ̀
+moklanjo_courier_operating_system	MOKLANJO · ÈTÒ ÌṢÀKÓSO IṢẸ́ ÌFIRÁNṢẸ́ ẸRÙ
+book_move_and_settle_every	Ẹ forúkọ ẹrù kọ̀ọ̀kan sílẹ̀, ẹ gbé e lọ, kí ẹ sì parí ìṣirò rẹ̀ — ètò ìfiránṣẹ́ ẹrù kan lórí ẹ̀rọ yín.
+parties_books_cod_labels_awb	Àwọn alájọṣòwò, ìwé ìṣirò, COD, àmì, àkójọ nọ́ńbà AWB, ìtọpinpin, àwọn olùfijíṣẹ́ àti ìwé-owó — gbogbo ìyípo láti kántà títí dé ìparí ìṣirò, pẹ̀lú íntánẹ́ẹ̀tì tàbí láìsí. Ọ̀fẹ́ lórí ẹ̀rọ yín.
+the_walk_in_loop	ÌYÍPO OLÙBẸ̀WÒ
+actual_and_volumetric_side_by	Ìwúwo gidi àti ìwúwo ìtóbi, lẹ́gbẹ̀ẹ́ ara wọn.
+charge	Gba owó
+your_rate_card_cash_or	Káàdì iye owó yín, owó ọwọ́ tàbí àkáǹtì.
+next_booking	Ìforúkọsílẹ̀ tó kàn
+one_tap_clears_the_counter	Ìtẹ̀ kan ń pa kántà mọ́ fún olùbẹ̀wò tó kàn.
+scroll_the_parcel_journey_rail	Ẹ yí i lọ sísàlẹ̀ — ọ̀pá ìrìn-àjò ẹrù lókè ń fi ibi tí ẹ dé nínú ìtàn hàn.
+n_2_weigh_it_right	2 · Ẹ WỌN Ọ́N DÁADÁA
+actual_or_volumetric_whichever_is	Ìwúwo gidi tàbí ìwúwo ìtóbi — èyí tí ó bá pọ̀ jù, tí a yí sókè bí ẹ ṣe fẹ́.
+try_a_box	Gbìyànjú àpótí kan
+domestic	Nínú orílẹ̀-èdè
+international	Ilẹ̀ òkèèrè
+breadth	Fífẹ̀
+height	Gíga
+weight_on_the_scale	Ìwúwo lórí òṣùwọ̀n
+chargeable_weight	ÌWÚWO TÍ A Ó GBA OWÓ LÉ
+the_box_s_size_sets	Ìtóbi àpótí ló ń pinnu owó.
+higher_of_the_two_rounded	Èyí tí ó pọ̀ jù nínú méjèèjì, tí a yí sókè sí 0.5 kg tó kàn.
+in_the_app_the_divisor	Nínú áàpù, ṣọ́ọ̀bù ló ń ṣètò olùpín, ìgbésẹ̀ ìyísókè àti àwọn ìwọ̀n yín (cm tàbí ínṣì, kg tàbí lb). Bọ́tìnnì Ilẹ̀ òkèèrè ń lo ÷6000 fún ìforúkọsílẹ̀ kan láìfọwọ́kan Ètò.
+n_3_price_it	3 · Ẹ FI IYE OWÓ SÍ I
+your_rate_cards_your_party	Káàdì iye owó yín, iye owó àwọn alájọṣòwò yín — àti èrè yín lórí ìwé ẹrù kọ̀ọ̀kan.
+rate_card	Káàdì iye owó
+zone_service	Agbègbè · iṣẹ́
+first_0_5_kg	0.5 kg àkọ́kọ́
+each_0_5_kg	0.5 kg kọ̀ọ̀kan
+local_surface	Àdúgbò · Ojú ọ̀nà
+within_state_express	Nínú ìpínlẹ̀ · Kíákíá
+metro_air	Ìlú ńlá · Ojú òfuurufú
+zone_service_weight_slab	Agbègbè × iṣẹ́ × ìpele ìwúwo
+first_slab_and_each_extra	Ìpele àkọ́kọ́ àti ìpele àfikún kọ̀ọ̀kan, fún agbègbè àti iṣẹ́ kọ̀ọ̀kan.
+a_consignor_s_own_card	Káàdì olùfiránṣẹ́ fúnra rẹ̀
+regular_senders_get_their_rates	Àwọn olùfiránṣẹ́ déédéé ń rí iye owó tiwọn; káàdì àtilẹ̀wá ń bo gbogbo àwọn yòókù.
+margin_at_the_desk	Èrè ní kántà
+your_sell_price_against_the	Iye owó tí ẹ ń tà ní ìfiwéra pẹ̀lú iye owó akẹ́rù, lórí ìwé ẹrù kọ̀ọ̀kan.
+n_4_label_it	4 · Ẹ FI ÀMÌ SÍ I
+awb_from_your_own_number	AWB láti inú àkójọ nọ́ńbà yín. Fi àmì sí i, ka á, wá a rí.
+number_pools_per_carrier	Àkójọ nọ́ńbà fún akẹ́rù kọ̀ọ̀kan
+enter_each_carrier_s_start	Tẹ ìtẹ̀léra ìbẹ̀rẹ̀–òpin akẹ́rù kọ̀ọ̀kan lẹ́ẹ̀kan; ìforúkọsílẹ̀ kọ̀ọ̀kan ń mú nọ́ńbà tó kàn.
+code_128_labels	Àmì Code 128
+the_awb_goes_on_the	AWB ń lọ sórí àpótí gẹ́gẹ́ bí bákóòdù àti ní nọ́ńbà lásán.
+scan_to_find	Ka á láti wá a
+scan_a_label_to_open	Ka àmì kan láti ṣí ìwé ẹrù rẹ̀ kí ẹ sì ṣe ohun tí ó yẹ.
+n_5_hand_over	5 · ÌFILÉLỌ́WỌ́
+hand_it_to_a_carrier	Ẹ fi lé akẹ́rù lọ́wọ́, tàbí kí ẹ rán olùfijíṣẹ́ yín. Ètò kan náà.
+into_a_carrier_bag	Sínú àpò akẹ́rù
+the_manifest_holds_exactly_the	Àkọsílẹ̀ ẹrù ní àwọn ẹrù tí ẹ yàn gan-an nínú — gbogbo wọn tàbí kò sí ọ̀kan. Ẹrù tí a forúkọ rẹ̀ sílẹ̀ pẹ̀lú akẹ́rù mìíràn kò lè wọ inú àpò yìí.
+onto_your_own_rider_s	Sínú ìrìn olùfijíṣẹ́ yín
+pick_the_parcels_print_the	Ẹ yan àwọn ẹrù, ẹ tẹ ìwé ìrìn jáde, olùfijíṣẹ́ yóò sì ṣiṣẹ́ láti inú áàpù kan náà ní ipò olùfijíṣẹ́ — pẹ̀lú ẹ̀rí ìfijíṣẹ́.
+n_6_track_and_prove	6 · ÌTỌPINPIN ÀTI Ẹ̀RÍ
+every_move_recorded_and_only	A ń kọ gbogbo ìgbésẹ̀ sílẹ̀ — àti àwọn ìgbésẹ̀ tí ó bọ́gbọ́n mu nìkan.
+booked	A ti forúkọ sílẹ̀
+with_carrier	Lọ́wọ́ akẹ́rù
+out_for_delivery	Ó wà lọ́nà ìfijíṣẹ́
+delivered	A ti fi jíṣẹ́
+booked_with_carrier_out_for	A ti forúkọ sílẹ̀ → Lọ́wọ́ akẹ́rù → Ó wà lọ́nà ìfijíṣẹ́ → A ti fi jíṣẹ́
+failed	Ó kùnà
+reason_out_again_or_return	→ ìdí → ó tún jáde, tàbí ó padà sọ́dọ̀ olùfiránṣẹ́.
+impossible_moves_refused	A kọ àwọn ìgbésẹ̀ tí kò ṣeé ṣe
+delivered_returned_and_cancelled	“A ti fi jíṣẹ́”, “A ti dá a padà” àti “A ti fagilé” ni àwọn ipò ìkẹyìn.
+proof_of_delivery	Ẹ̀rí ìfijíṣẹ́
+a_photo_and_the_receiver	Àwòrán àti ìbuwọ́lù olùgbà lórí ìwé ẹrù.
+failed_deliveries	Ìfijíṣẹ́ tí ó kùnà
+reasons_attempts_out_again_or	Àwọn ìdí, ìgbìyànjú, ó tún jáde, tàbí ó padà sọ́dọ̀ olùfiránṣẹ́.
+n_7_money_comes_home	7 · OWÓ Ń BỌ̀ WÁLÉ
+cod_you_can_see_expected	COD tí ẹ lè rí: èyí tí a retí, èyí tí a ti kó wá, èyí tí a jẹ olùfiránṣẹ́ kọ̀ọ̀kan.
+rider_cash_end_of_run	Owó ọwọ́ olùfijíṣẹ́, òpin ìrìn
+rider	Olùfijíṣẹ́
+expected	Èyí tí a retí
+handed_in	A ti kó o wá
+a_14_drops	A · ìfijíṣẹ́ 14
+b_9_drops	B · ìfijíṣẹ́ 9
+short_200_on_rider_b	Àìtó ₹ 200 lọ́dọ̀ Olùfijíṣẹ́ B — a dárúkọ rẹ̀, kò sọnù sínú àpapọ̀.
+cod_register	Ìwé àkọsílẹ̀ COD
+collected_against_paid_out_per	Èyí tí a gbà ní ìfiwéra pẹ̀lú èyí tí a san, fún olùfiránṣẹ́ kọ̀ọ̀kan, pẹ̀lú ìdìpọ̀ owó tí a fi ránṣẹ́.
+rider_settlement	Ìṣirò olùfijíṣẹ́
+expected_against_handed_in_and	Èyí tí a retí ní ìfiwéra pẹ̀lú èyí tí a kó wá, àti ìwé kọ́míṣọ̀n.
+books_that_close	Ìwé ìṣirò tí ó ń parí
+day_book_month_bill_per	Ìwé àkọọ́lẹ̀ ọjọ́, ìwé-owó oṣù fún àkáǹtì kọ̀ọ̀kan, àti àkópọ̀ GST ní CSV fún oníṣirò owó yín.
+n_8_internet_down	8 · ÍNTÁNẸ́Ẹ̀TÌ LỌ?
+keep_booking	Ẹ máa forúkọ sílẹ̀ lọ.
+booking_labels_scanning_cod_and	Ìforúkọsílẹ̀, àmì, kíka bákóòdù, COD àti ìwé ìṣirò ń ṣiṣẹ́ lórí ẹ̀rọ yín. Nígbà tí íntánẹ́ẹ̀tì bá lọ, kò sí ohun tí ó ń dúró dè é ní kántà.
+office_router_no_internet	Rọ́útà ọ́fíìsì: kò sí íntánẹ́ẹ̀tì
+desk_still_booking	Tábìlì iṣẹ́: ó ń forúkọ sílẹ̀ síbẹ̀
+second_counter_and_rider_phone	Kántà kejì àti fóònù olùfijíṣẹ́: wọ́n so pọ̀ lórí Wi-Fi ọ́fíìsì
+free_forever_on_your_devices	Ọ̀fẹ́ títí láé lórí ẹ̀rọ yín
+nothing_per_rider_user_or	Kò sí owó fún olùfijíṣẹ́, olùmúlò tàbí ẹrù kọ̀ọ̀kan. Kumkaj Cloud àṣàyàn: Steady ₹6k · Swift ₹14k · Priority ₹28k/ọdún láìsí owó orí — /shop.
+n_9_start	9 · BẸ̀RẸ̀
+one_courier_os_your_parcels	Ètò ìfiránṣẹ́ ẹrù kan. Ẹrù yín. Ìwé ìṣirò yín.
+moklanjo_is_a_complete_courier	Moklanjo jẹ́ ètò ìṣàkóso iṣẹ́ ìfiránṣẹ́ ẹrù pípé lábẹ́ Kumkaj — Android, Windows àti Linux. Àwọn olùfijíṣẹ́ ń lo áàpù kan náà ní ipò olùfijíṣẹ́.
+trademark	ÀMÌ-ÌDÁNIMỌ̀ ÒWÒ
+memon_for_find_it_pronounced	Ọ̀rọ̀ Memon fún “wá a rí” · a ń pè é ní go-tee-geen
+company	ILÉ-IṢẸ́
+brand	ORÚKỌ ỌJÀ
+concrete_business_operating_system	Àwọn áàpù ètò ìṣàkóso òwò gidi
+product	ỌJÀ
+courier_operating_system_under	Ètò ìṣàkóso iṣẹ́ ìfiránṣẹ́ ẹrù lábẹ́ Kumkaj
+privacy	Àṣírí
+terms	Àwọn òfin
+cancellation	Ìfagilé
+cloud_shop	Ṣọ́ọ̀bù ìkùukùu
+account	Àkáǹtì
+weigh_it_right	Ẹ wọn ọ́n dáadáa
+price_it	Ẹ fi iye owó sí i
+label_it	Ẹ fi àmì sí i
+track_and_prove	Ìtọpinpin àti ẹ̀rí
+money_comes_home	Owó ń bọ̀ wálé
+internet_down	Íntánẹ́ẹ̀tì lọ
+bead_hand	Ìfilé
+bead_offline_short	Kò sí net
+weight_cm	{n} cm
+weight_kg	{kg} kg
+weight_working	{l} × {b} × {h} ÷ {d} = {kg} kg
+weight_on_scale	Lórí òṣùwọ̀n: {kg} kg
+weight_scale_wins	Ìwúwo lórí òṣùwọ̀n ló ń pinnu owó.
+cta_installers_note	A ó gbé àwọn fáìlì ìfisílẹ̀ sí ibí ní kété tí ọ̀kọ̀ọ̀kan bá yege ìfisílẹ̀ lórí ẹ̀rọ tuntun. Títí di ìgbà náà, béèrè àfihàn lórí WhatsApp.
+cta_whatsapp_soon	Nọ́ńbà WhatsApp fún àfihàn yóò bẹ̀rẹ̀ iṣẹ́ láìpẹ́. Ọ̀rọ̀ yín yóò jẹ́: “{message}”.
+acct_page_title	Àkáǹtì — Moklanjo
+acct_lede	Àkáǹtì kan fún ojú òpó àti àwọn áàpù — fọ́ọ̀mù kan náà bóyá ẹ jẹ́ tuntun tàbí ẹ ń padà bọ̀.
+acct_email	Ímeèlì
+acct_name_optional	Orúkọ (àṣàyàn)
+acct_password	Ọ̀rọ̀ ìgbaniwọlé
+acct_continue	Tẹ̀síwájú
+acct_forgot	Ẹ gbàgbé ọ̀rọ̀ ìgbaniwọlé?
+acct_reset_hint	A ó fi ìjápọ̀ àtúntò ránṣẹ́ sí ímeèlì yín. Lo àdírẹ́sì kan náà tí ẹ fi forúkọsílẹ̀.
+acct_send_reset	Fi ìjápọ̀ àtúntò ránṣẹ́
+acct_cancel	Fagilé
+acct_or_continue	tàbí tẹ̀síwájú pẹ̀lú
+acct_phone	Fóònù
+acct_mobile	Nọ́ńbà fóònù
+acct_send_sms	Fi kóòdù SMS ránṣẹ́
+acct_sms_code	Kóòdù SMS
+acct_sms_expired	Àkókò SMS ti parí — béèrè fún kódù tuntun.
+acct_auth_timeout	A kò lè kàn sí àwọn iṣẹ́ ìwọlé. Ẹ ṣàyẹ̀wò ìsopọ̀ íntánẹ́ẹ̀tì yín, kí ẹ sì sọ ojú-ìwé yìí dọ̀tun.
+acct_confirm_code	Jẹ́rìí kóòdù
+acct_signed_in	Ẹ ti wọlé
+acct_signed_in_as	Ẹ wọlé gẹ́gẹ́ bí
+acct_status	Ipò
+acct_sign_in_methods	Àwọn ọ̀nà ìwọlé
+acct_cloud_username	Orúkọ olùmúlò ìkùukùu
+acct_plan	Ètò
+acct_resend_verify	Tún fi ímeèlì ìjẹ́rìísí ránṣẹ́
+acct_sign_out	Jáde
+acct_kumkaj_cloud	Kumkaj Cloud
+acct_current_password	Ọ̀rọ̀ ìgbaniwọlé lọ́wọ́lọ́wọ́
+acct_email_for_password	Ímeèlì fún ìwọlé pẹ̀lú ọ̀rọ̀ ìgbaniwọlé
+acct_new_password	Ọ̀rọ̀ ìgbaniwọlé tuntun
+acct_confirm_new_password	Jẹ́rìí ọ̀rọ̀ ìgbaniwọlé tuntun
+acct_add_way	Fi ọ̀nà ìwọlé mìíràn kún un
+acct_link_hint	So àwọn ọ̀nà pọ̀ mọ́ àkáǹtì kan náà kí ẹ lè rí ìwọlé gbà padà bí ọ̀kan bá kùnà.
+acct_link_google	So Google pọ̀
+acct_link_microsoft	So Microsoft pọ̀
+acct_link_github	So GitHub pọ̀
+acct_link_phone	So fóònù pọ̀
+acct_send_sms_link	Fi SMS ránṣẹ́ láti so pọ̀
+acct_confirm_link_phone	Jẹ́rìí kí ẹ sì so fóònù pọ̀
+shop_page_title	Ṣọ́ọ̀bù — Moklanjo
+shop_lede	Àwọn ètò ìkùukùu ọdọọdún — a ń fi owó orí kún un nígbà ìsanwó. Áàpù Moklanjo pípé lórí ẹ̀rọ yín wà ní ọ̀fẹ́ títí láé, láìsí ìpolówó.
+shop_cart	Agbọ̀n
+shop_cart_empty_hint	Agbọ̀n yín ṣófo. Fi Steady, Swift tàbí Priority kún un.
+shop_checkout	Sanwó
+shop_clear	Pa rẹ́
+shop_checkout_hint	Ìsanwó ń mú yín wọlé ní Àkáǹtì, lẹ́yìn náà ó bẹ̀rẹ̀ ìsanwó.
+acct_billing_hint	Àwọn ètò ọdọọdún — ẹnu-ọ̀nà ìsanwó ń fi owó orí kún un nígbà ìsanwó. Lílò lórí ẹ̀rọ yín wà ní ọ̀fẹ́ títí láé. Àdáni jẹ́ ìdíyelé (ó lè kéré sí Steady tàbí ju Priority lọ).
+shop_cloud_plans	Àwọn ètò ìkùukùu
+acct_federated	Ìwọlé pẹ̀lú àkáǹtì mìíràn
+acct_err_invalid_email	Tẹ àdírẹ́sì ímeèlì tí ó tọ́.
+acct_err_weak_password	Lo ọ̀rọ̀ ìgbaniwọlé tí ó ní ó kéré tán lẹ́tà 6.
+acct_err_wrong_password	Ọ̀rọ̀ ìgbaniwọlé kò tọ́.
+acct_err_invalid_credential	Ímeèlì tàbí ọ̀rọ̀ ìgbaniwọlé kò tọ́.
+acct_err_popup_closed	A ti pa fèrèsé ìwọlé.
+acct_err_popup_cancelled	A ti fagilé ìwọlé.
+acct_err_unauthorized_domain	Orúkọ ààyè yìí kò ní àṣẹ fún Firebase Auth.
+acct_err_method_disabled	A kò tí ì mú ọ̀nà ìwọlé yẹn ṣiṣẹ́.
+acct_err_too_many	Ìgbìyànjú ti pọ̀ jù. Gbìyànjú lẹ́ẹ̀kan sí i nígbà mìíràn.
+acct_err_phone_format	Lo nọ́ńbà fóònù kíkún pẹ̀lú kóòdù orílẹ̀-èdè (fún àpẹẹrẹ +91…).
+acct_err_sms_code	Kóòdù SMS yẹn kò tọ́ tàbí ó ti parí.
+acct_err_no_account	Kò sí àkáǹtì pẹ̀lú ímeèlì yẹn. Tẹ̀síwájú láti ṣẹ̀dá ọ̀kan, tàbí lo ọ̀nà mìíràn.
+acct_err_recent_login	Fún ààbò, wọlé lẹ́ẹ̀kan sí i, lẹ́yìn náà gbìyànjú àyípadà yìí lẹ́ẹ̀kan sí i.
+acct_err_credential_in_use	Àkáǹtì mìíràn ti ń lo ọ̀nà ìwọlé yẹn.
+acct_err_email_in_use	Àkáǹtì mìíràn ti ń lo ímeèlì yẹn.
+acct_err_already_linked	A ti so ọ̀nà yẹn pọ̀ mọ́ àkáǹtì yìí tẹ́lẹ̀.
+acct_err_exists_other_method	Àkáǹtì kan ti wà pẹ̀lú ímeèlì yìí tí ó ń lo ọ̀nà ìwọlé mìíràn. Ẹ wọlé pẹ̀lú ọ̀nà yẹn ná, lẹ́yìn náà ẹ so èyí pọ̀ láti ojú-ìwé àkáǹtì yín.
+acct_err_generic	Nǹkan kan ṣàṣìṣe.
+acct_method_password	Ímeèlì àti ọ̀rọ̀ ìgbaniwọlé
+acct_pw_hint_change	Ẹ yí ọ̀rọ̀ ìgbaniwọlé yín padà. Ẹ ó fi èyí tí ẹ ń lò báyìí jẹ́rìí sí i.
+acct_pw_hint_add	Ẹ fi ọ̀rọ̀ ìgbaniwọlé kún un kí ẹ lè wọlé pẹ̀lú ímeèlì pẹ̀lú (ó wúlò bí olùpèsè ìwọlé kan kò bá sí).
+acct_pw_change	Yí ọ̀rọ̀ ìgbaniwọlé padà
+acct_pw_add	Fi ọ̀rọ̀ ìgbaniwọlé kún un
+acct_billing_off	A kò tí ì mú ìsanwó ṣiṣẹ́ lórí API ìkùukùu.
+price_quote	Ìdíyelé
+price_per_year	₹{amount}/ọdún láìsí owó orí
+acct_pay_received	A ti gba owó — à ń ṣe àtúnṣe ètò yín…
+acct_pay_declined	A kọ ìsanwó náà tàbí ó kùnà
+acct_pay_failed_detail	{detail}. A kò yí ètò yín padà.
+acct_checkout_closed	A ti pa ìsanwó — kò sí ìsanwó tí ó parí. Ètò yín kò yí padà.
+acct_checkout_failed	Ìsanwó kùnà
+acct_pay_with	San pẹ̀lú {provider}
+acct_plan_until	{plan} · títí di {date}
+acct_unavailable	Kò sí
+acct_continue_hint	Ẹ tẹ̀síwájú pẹ̀lú ímeèlì, olùpèsè ìwọlé, tàbí fóònù.
+acct_signed_in_fallback	(ẹ ti wọlé)
+acct_email_verified	A ti jẹ́rìí ímeèlì
+acct_email_unverified	A kò tí ì jẹ́rìí ímeèlì — ẹ wo àpótí ímeèlì yín
+acct_signed_in_phone	Ẹ wọlé pẹ̀lú fóònù
+acct_none_listed	Kò sí èyí tí a kọ sílẹ̀ síbẹ̀
+acct_signed_in_status	Ẹ ti wọlé.
+acct_created	A ti ṣẹ̀dá àkáǹtì. Ẹ wo ímeèlì yín láti jẹ́rìí sí i nígbà tí ẹ bá ráyè.
+acct_reset_sent	Bí àkáǹtì kan bá wà fún ímeèlì yẹn, ìjápọ̀ àtúntò ti ń bọ̀. Ẹ wo àpótí ímeèlì yín.
+acct_another_method	ọ̀nà mìíràn
+acct_exists_via	Àkáǹtì fún {email} ti wà nípasẹ̀ {method}. Ẹ wọlé ní ọ̀nà yẹn ná, lẹ́yìn náà ẹ so olùpèsè yìí pọ̀ láti ojú-ìwé àkáǹtì yín.
+acct_enter_current_pw	Tẹ ọ̀rọ̀ ìgbaniwọlé yín lọ́wọ́lọ́wọ́.
+acct_relogin_retry	Ẹ jáde kí ẹ sì wọlé lẹ́ẹ̀kan sí i, lẹ́yìn náà ẹ gbìyànjú lẹ́ẹ̀kan sí i.
+acct_pw_mismatch	Ọ̀rọ̀ ìgbaniwọlé tuntun àti ìjẹ́rìísí kò bá ara wọn mu.
+acct_pw_updated	A ti ṣe àtúnṣe ọ̀rọ̀ ìgbaniwọlé.
+acct_enter_email_pw	Tẹ ímeèlì tí ẹ ó lò fún ìwọlé pẹ̀lú ọ̀rọ̀ ìgbaniwọlé.
+acct_pw_added	A ti fi ọ̀rọ̀ ìgbaniwọlé kún un. Ẹ lè wọlé pẹ̀lú ímeèlì báyìí pẹ̀lú.
+acct_method_linked	A ti so ọ̀nà ìwọlé pọ̀.
+acct_phone_linked	A ti so fóònù pọ̀ mọ́ àkáǹtì yìí.
+acct_verify_sent	A ti fi ímeèlì ìjẹ́rìísí ránṣẹ́ — ẹ wo àpótí ímeèlì yín.
+shop_pricing_soon	Iye owó ń bọ̀ láìpẹ́
+shop_request_quote	Béèrè ìdíyelé
+shop_add_to_cart	Fi sínú agbọ̀n
+shop_notify_later	Sọ fún mi nígbà mìíràn
+shop_included	Ó wà nínú rẹ̀
+shop_in_cart	{plan} wà nínú agbọ̀n yín.
+shop_remove	Yọ kúrò
+shop_cart_is_empty	Agbọ̀n ṣófo.
+shop_prices_unpublished	A kò tí ì gbé iye owó tí ẹ lè fi rà á fúnra yín jáde fún ọjà yìí. Ẹ béèrè ìdíyelé àdáni tàbí kí ẹ padà wá nígbà mìíràn.
+shop_cart_cleared	A ti pa agbọ̀n rẹ́.
+plan_free_title	Ọ̀fẹ́ títí láé
+plan_free_blurb	Ọjà pípé lórí ẹ̀rọ yín. Kò sí owó ìkùukùu.
+plan_steady_blurb	Ìkùukùu alààyè · 10 GB · ìyára gbígbé dátà tí ó kéré
+plan_swift_blurb	Ìkùukùu alààyè · 25 GB · ìyára gbígbé dátà àárín
+plan_priority_blurb	Ìkùukùu alààyè · 50 GB · ìyára gbígbé dátà tí ó ga jùlọ
+plan_custom_title	Àdáni
+plan_custom_blurb	Ìpín àti ìyára gbígbé dátà tí a jọ fohùn ṣọ̀kan lé. Ìdíyelé lè kéré sí Steady tàbí ju Priority lọ.
+boot_aria	À ń gbé Moklanjo wọlé
+boot_line_desk	Forúkọ sílẹ̀. Fi àmì sí i. Fi lé lọ́wọ́. Tọpinpin. Parí ìṣirò.
+boot_line_offline	Tábìlì ìfiránṣẹ́ ẹrù kan, pẹ̀lú íntánẹ́ẹ̀tì tàbí láìsí
+boot_line_books	Àwọn alájọṣòwò, ìwé ìṣirò, COD, àmì àti ìtọpinpin
+boot_loading	À ń gbé e wọlé…
+boot_loading_percent	À ń gbé e wọlé {percent}%
+boot_starting	Ó ń bẹ̀rẹ̀…
+boot_slow	Ìsopọ̀ tí ó lọ́ra lè gba àkókò díẹ̀ sí i.
+boot_failed_network	A kò lè gbé ojú-ìwé yìí wọlé. Ẹ ṣàyẹ̀wò ìsopọ̀ íntánẹ́ẹ̀tì yín.
+boot_failed_status	A kò lè gbé ojú-ìwé yìí wọlé ({status}).
+boot_failed_start	Ojú-ìwé yìí kò lè bẹ̀rẹ̀.
+boot_no_webgl	Ojú-ìwé yìí nílò WebGL, èyí tí a ti pa nínú aṣàwákiri yìí.
+boot_reload	Sọ dọ̀tun
+lang_search_placeholder	Ṣàwárí èdè {n}…
+lang_search_label	Ṣàwárí èdè
+lang_no_match	Kò sí èyí tó bá a mu

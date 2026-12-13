@@ -1,0 +1,957 @@
+# Portuguese — Português (pt). One key<TAB>text per line, in en() order; keep {placeholders}.
+app_tagline	Livros de entregas + balcão de envios. Grátis offline.
+unlock	Desbloquear
+pin_hint	O PIN do dono começa em 0000
+sell	Envio
+nav_board	Quadro
+board	Quadro
+park_draft	Pôr em espera
+board_help	Rascunhos abertos (ficam até você tocar em «Descartar» ou «Receber pagamento») e as vendas registradas hoje. Em «Envio», toque em «Pôr em espera» no meio do trabalho (fica salvo aqui, não nos livros); toque em um rascunho para retomá-lo.
+board_empty	Nenhum cartão ainda.
+board_park_nothing	Nada para pôr em espera: adicione encargos ou dados do envio
+board_parked	Em espera no «Quadro»: o balcão está livre
+board_draft	Rascunho
+board_booked	Registrado
+board_filter_all	Todos
+board_filter_draft	Rascunho
+board_filter_booked	Registrado
+board_cols_fmt	{n} col.
+board_summary_fmt	{total} cartões · {drafts} rascunhos · {booked} registrados
+board_card_no_charges	Nenhum encargo ainda
+board_card_charges	encargos
+board_card_booked	Envio
+board_draft_gone	Esse rascunho não está mais no «Quadro»
+board_draft_closed	Esse rascunho já foi concluído ou descartado
+board_discard	Descartar
+board_discarded	Rascunho descartado
+buy	Pagamentos
+books	Livro do dia
+books_help	Situação de hoje. Envio = encomendas que entram. Pagamentos = faturas de transportadoras e despesas. Partes = remetentes e transportadoras.
+buy_help	Vales de despesa e faturas de transportadoras (dinheiro que sai). Lançamentos a prazo ficam no livro da parte.
+sell_money_in	Registrar uma encomenda
+buy_money_out	Despesa / fatura transportadora
+record_purchase	Registrar compra
+add_expense	Vale de despesa
+bank_book	Livro bancário
+credit_help	O id da parte é único (nomes podem repetir). Funções: remetente (AR), transportadora (AP), ou ambos nesse id. Os livros ficam separados; os relatórios mostram o líquido.
+party_kind_ph	Papéis (Cliente, Fornecedor…)
+parties_list_heading	Partes salvas
+reports_help	Livro do dia, devedores e credores, livro bancário, vales de despesa, lucros e perdas.
+reports_today	Livro do dia (hoje)
+reports_month	Lucros e perdas (mês)
+reports_aging	Pendente / Dr-Cr
+reports_balance_sheet	Balanço
+reports	Livro de banco e P&L
+refresh	Atualizar
+undo	Desfazer
+start_tracking	Começar contagem
+stock_minus	− Estoque
+stock_plus	+ Estoque
+settle_cash	Receber em dinheiro
+settle_card	Receber no cartão
+items	Tarifas e serviços
+nav_items	Tarifas
+more	Mais
+your_items	Suas tarifas
+items_help	Cada linha é uma tarifa (ex. Surface Zone A). A unidade costuma ser kg. Toque para editar.
+add_item	Adicionar tarifa
+new_item	Nova tarifa
+adding_item	Adicionando nova tarifa
+editing_item	Editando
+save	Salvar
+remove	Remover
+empty_catalog	Nenhuma tarifa ainda.
+counter_sale	Envio no balcão
+total	Total
+cash	Dinheiro
+upi	UPI
+card	Cartão
+credit	Partes
+clear	Limpar
+ready_to_sell	Pronto para enviar
+today_prefix	Hoje
+today_mid	hoje
+owed	em aberto
+round_word	arredondamento
+back	Voltar
+sold_out	Indisponível
+restock	Marcar disponível
+not_tracked	Sem contagem
+in_stock	em estoque
+marked_sold_out	Marcado indisponível
+add_upper	Adicionar
+na	N/D
+qty	Qtd
+unit_at	Preço
+actual	Real
+applied	Aplicado
+note_ph	Observação (opcional)
+rounded	Arredondado
+split	Dividir
+counter	Balcão
+parcel	Encomenda
+order	Pedido
+sales	Envios
+sales_refunds	Envios e reembolsos
+day_close	Fechamento do dia
+reports_expenses	Livro bancário e DRE
+nav_reports	Relatórios
+nav_settings	Configurações
+nav_lock	Bloquear
+sidebar_settings	Configurações da barra lateral
+sidebar_settings_help	Os mesmos ícones da barra lateral. Use ↑ ↓ para reordenar. Ligue ou desligue a chave para mostrar ou ocultar. Configurações e Bloquear ficam sempre na barra.
+sidebar_always_on_short	Sempre ativo
+sidebar_back_settings	Voltar
+sidebar_shown	Exibido
+sidebar_hidden	Oculto
+sidebar_always_on	Sempre na barra
+sidebar_shown_hint	Exibido na barra lateral / abas inferiores
+sidebar_hidden_hint	Oculto da barra
+sidebar_menu_items	Tarifas
+sidebar_enable_all	Ativar todos
+sidebar_disable_all	Desativar todos
+sidebar_order_saved	Ordem da barra lateral salva
+sidebar_visibility_saved	Visibilidade da barra lateral salva
+amounts_hide	Ocultar
+amounts_show	Mostrar
+no_sale_yet	Nenhuma venda ainda
+favorites	Favoritos
+favorites_help	Itens que você vende com frequência, salvos para seu login. Adicione um à conta ou monte sua lista com todos os itens abaixo.
+your_favorites	Seus favoritos
+all_items	Todos os itens
+no_favorites	Nenhum favorito ainda — adicione itens da lista abaixo.
+add_to_bill	Adicionar à conta
+added	Adicionado
+owes_word	deve
+selected_word	Selecionado
+chip_clear_credit	zerado — dar crédito ou receber adiantamento
+chip_missing_customer	Cliente escolhido não encontrado — escolha de novo
+chip_no_customer	Nenhum cliente ainda — digite um nome e toque em Crédito
+credit_summary_fmt	{} clientes · crédito aberto {} · adiantamentos {}
+recent_label	Recente:
+inventory	Estoque
+inventory_stock	Estoque e contagem
+branches	Filiais
+branches_org	Filiais e organização
+credit_customers	Partes (devedores e credores)
+customer_name_ph	Nome do contato
+new_customer_ph	Nome do novo contato
+item_name_ph	Nome da tarifa (ex. Surface Zone A)
+item_price_ph	Por kg / primeira faixa
+start_template	Produto
+next_booking	Próximo envio
+destination_ph	Cidade / zona de destino
+consignee_ph	Destinatário
+consignee_phone_ph	Telefone do destinatário
+consignee_address_ph	Endereço de entrega
+origin_name_ph	Nome do remetente
+origin_phone_ph	Telefone do remetente
+origin_address_ph	Endereço de retirada/origem
+booking_consignor_heading	Remetente (cliente)
+booking_consignee_heading	Destinatário (recebedor)
+booking_consignor_hint	Escolha uma parte para preencher, ou deixe vazio para cliente avulso. Necessário para coleta em casa e RTO.
+booking_consignee_hint	Quem recebe o volume. Deixe vazio para entregas diretas no balcão.
+weight_kg_ph	Kg real
+length_cm_ph	Comprimento cm
+breadth_cm_ph	Largura cm
+height_cm_ph	Altura cm
+chargeable_kg	Kg cobrável
+awb_label	AWB
+booking_help	Remetente + destinatário (em branco OK) → destino → pesar → escolher tarifa → Conta/Dinheiro → pagar. No meio do trabalho: «Pôr em espera» (salva no Quadro, não nos livros) e atenda o próximo cliente; toque no rascunho no Quadro para continuar. O AWB sai impresso no recibo. O botão Próximo envio limpa o balcão.
+cart_empty_hint	Balcão vazio — remetente/destinatário opcionais; defina destino e peso, toque em Adicionar na tarifa escolhida e pague.
+team	Equipe
+team_pins	Equipe e PINs
+my_pin_settings	Meu PIN
+settings_hub_help_my_pin	Altere o PIN de desbloqueio de quem está conectado neste dispositivo.
+team_self_help	Somente você pode alterar seu PIN de desbloqueio (e senha de login opcional). Pergunte ao proprietário se você precisa de telas ou direitos diferentes.
+backup_settings	Backup e configurações
+lock_app	Bloquear
+pick	Escolher
+select	Selecionar
+advance	Adiantamento
+owner	Dono
+staff	Equipe
+photo	Foto
+auto	Auto
+prev	Anterior
+next	Próximo
+ok	OK
+this_shop	Modo servidor
+extra_till	Modo cliente
+off	Não
+server	Servidor
+client	Cliente
+language_currency	Idioma e moeda
+language	Idioma
+choose_language	Escolha seu idioma
+language_setup_hint	Siga o idioma deste dispositivo ou escolha um você mesmo.
+lang_follow_platform	Usar o idioma do dispositivo
+lang_pick_user	Usar o idioma escolhido
+lang_platform_now	Idioma atual do dispositivo
+selected_language	Selecionado
+continue	Continuar
+this_device	ESTE DISPOSITIVO
+device_use_q	Como este dispositivo será usado?
+choose_server	Escolher um servidor
+choose_server_hint	Abra um servidor existente ou crie um para outro negócio.
+create_new_server	Criar novo servidor
+open_server	Abrir
+new_server_name_ph	Nome do novo servidor (opcional)
+server_remove_pin_ph	PIN do dono para remover
+only_owner_remove_server	Só o dono pode remover um servidor
+owner_pin_remove_server	PIN do dono necessário para remover este servidor
+device_setup_help	O servidor mantém os livros aqui. O cliente se emparelha com um servidor. Sem servidor ainda, «Restaurar cópia» abre os livros a partir de um arquivo que você escolher (as mesmas verificações de Restaurar em Configurações).
+currency	Moeda
+backup	Cópia de segurança
+settings_sec_diag	Diagnóstico
+settings_sec_privacy	Privacidade
+privacy_policy_help	O mesmo PRIVACY.md de https://moklanjo.com/privacy — não é outra cópia.
+dont_use	Não usar
+receipt_printers_dd	Impressoras neste dispositivo · Recibo
+receipt_printers_dd_n	{n} impressora(s) para recibo · toque para alterar
+label_printers_dd	Impressoras neste dispositivo · Etiqueta AWB
+label_printers_dd_n	{n} impressora(s) para etiqueta AWB · toque para alterar
+settings_hub_help	Abra uma área de cada vez — menos rolagem, escolhas mais claras.
+settings_sec_devices	Outros dispositivos
+settings_sec_alerts	Avisos
+alerts_help	Quanto tempo as mensagens de status ficam na tela para você (este login).
+snack_secs_ph	Segundos (3–60, padrão 10)
+snack_secs_save	Salvar tempo dos avisos
+snack_secs_saved	Tempo dos avisos salvo — {n} segundos
+snack_secs_bad	Digite os segundos como número (3–60)
+cancelled	Cancelado
+cancelling	Cancelando…
+cancel	Cancelar
+press_back_again_exit	Pressione Voltar novamente para sair
+opening_client	Abrindo cliente…
+preparing_desk	Preparando o balcão…
+opening_server	Abrindo servidor…
+creating_server	Criando servidor…
+setup_restoring	Restaurando a cópia de segurança…
+setup_restored	Restaurada — desbloqueie com o PIN de proprietário dessa cópia.
+diag_privacy_help	Os logs permanecem neste dispositivo. Segredos (PIN, senhas) nunca são armazenados. O compartilhamento de um pacote fora do dispositivo requer sua aprovação explícita a cada vez — nunca é vendido nem entregue a terceiros.
+diag_level	Nível de detalhe
+diag_level_error	Erros
+diag_level_warn	Avisos
+diag_level_info	Informações
+diag_level_debug	Depuração
+diag_support_start	Iniciar sessão de suporte de 30 minutos
+diag_support_stop	Encerrar sessão de suporte
+diag_support_started	Sessão de suporte ativa — Detalhes de depuração por 30 minutos
+diag_support_ended	Sessão de suporte encerrada
+diag_export_local	Exportar cópia local
+diag_export_local_done	Diagnósticos locais prontos em {path} — escolha onde salvar uma cópia
+diag_approve_send	Aprovar compartilhamento fora deste dispositivo
+diag_send_heading	Compartilhar fora deste dispositivo
+diag_send_help	A aprovação é para um pacote, depois expira. Temporária — usada apenas para corrigir ou melhorar o produto. Não compartilhada com terceiros. Funciona no Linux, Windows, macOS e Android.
+optional_login_heading	Login opcional
+rights_heading	Permissões
+booking_scope_heading	Nacional / Internacional
+diag_send_approved	Compartilhamento aprovado para um pacote (expira em breve)
+diag_export_send	Criar pacote de compartilhamento (precisa de aprovação)
+diag_export_send_done	Pacote de compartilhamento pronto em {path} — escolha onde salvar e envie apenas ao suporte do Kumkaj
+diag_save_bundle	Salvar cópia de diagnóstico
+diag_bundle_saved	Cópia de diagnóstico salva em {path}
+diag_bundle_failed	Não foi possível salvar a cópia de diagnóstico — tente novamente
+diag_clear	Limpar logs de diagnóstico
+diag_cleared	Logs de diagnóstico limpos
+use	Usar
+add_branch	Adicionar filial
+add_conversion	Adicionar conversão
+add_item_plain	Adicionar item
+add_note	Adicionar nota
+add_opening_balance	Adicionar saldo inicial
+add_rider	Adicionar entregador
+add_staff	Adicionar funcionário
+add_unit	Adicionar unidade
+add_use_name	Adicionar / usar este nome
+allow_extra_tills	Permitir caixas extras
+amend	Alterar
+apply_country_pack	Aplicar pacote do país
+datetime_appearance	Aparência da data e hora
+datetime_appearance_help	Internamente, os livros guardam as datas em RFC3339 (ano primeiro). Estas opções só mudam a aparência das datas e horas nos recibos, etiquetas, relatórios e na tela.
+datetime_example	Exemplo agora: {ex}
+date_order	Ordem da data
+date_order_dmy	D/M/Y
+date_order_mdy	M/D/Y
+date_order_ymd	Y-M-D
+time_format	Relógio
+time_format_24h	24 horas
+time_format_12h	12 horas
+attach_bill_photo	Anexar foto da fatura
+attach_pdf	Anexar PDF
+attach_photo	Anexar foto
+bank	Banco
+bank_in	Depósito no banco
+bank_out	Saque do banco
+bank_to_till	Banco → caixa
+till_to_bank	Caixa → banco
+mark_cleared	Marcar compensado
+unmark	Desmarcar
+role_both	Ambos
+role_carrier	Transportadora
+role_cashier	Caixa
+role_consignor	Remetente
+role_manager	Gerente
+role_supplier	Fornecedor
+branch_name_sell_ph	Nome da filial de onde vender
+bring_my_book	Trazer meu livro
+business_tax_id_ph	Id fiscal da empresa
+card_amount_ph	Valor no cartão
+cash_amount_ph	Valor em dinheiro
+upi_amount_ph	Valor UPI
+carrier_cost_ph	Custo da transportadora
+carrier_party_ph	Parte transportadora
+choose_icon	Escolher ícone
+choose_logo	Escolher logotipo
+choose_receipt_stamp	Escolher carimbo do recibo
+choose_payment_qr	Escolher QR de pagamento
+clear_icon	Remover ícone
+clear_logo	Remover logotipo
+clear_photo	Limpar foto
+clear_stamp	Limpar carimbo
+clear_payment_qr	Limpar QR de pagamento
+print_faces	Aparência da impressão (recibo / fatura do período)
+print_faces_help	Carimbo e QR de pagamento opcionais ao lado do seu logo nos recibos e faturas do período.
+awb_pools_heading	Faixas de números AWB da transportadora
+add_awb_pool	Adicionar intervalo AWB
+awb_pool_carrier_ph	Nome da transportadora
+awb_pool_start_ph	Nº inicial
+awb_pool_end_ph	Nº final
+awb_pool_prefix_ph	Prefixo (opcional)
+awb_pool_label_ph	Rótulo (opcional)
+pieces_ph	Volumes (vazio = 1) — expanda para carga / vários volumes
+bulk_awbs_ph	AWBs em lote: cole vários (nova linha ou vírgula) para avançar o status de uma vez
+tds_cut_ph	Retenção TDS (opcional)
+discount_ph	Desconto (opcional)
+cheque_no_ph	Número do cheque (opcional)
+bill_reminder_chase	Lista de lembrete de faturas
+month_mix_report	Relatório mix do mês
+copy_month_gst_csv	Copiar CSV de GST do mês
+domestic	Nacional
+international	Internacional
+pick_logo	Escolher logotipo
+booking_scope_hint_domestic	Volumétrico ÷5000 (nacional) — toque em Internacional para ÷6000 aéreo
+booking_scope_hint_intl	Volumétrico ÷6000 (internacional aéreo) — toque em Nacional para ÷5000
+cod_register	Registro de COD
+collect_cod	Cobrar COD (AWB)
+consignments_dispatch	Remessas e expedição
+consignor_party_ph	Remetente / nome da parte
+copy_day_book_csv	Copiar CSV do livro do dia
+copy_day_close	Copiar fechamento do dia
+copy_items_csv	Copiar CSV de itens
+copy_outstanding_csv	Copiar CSV de pendentes
+copy_parties_csv	Copiar CSV de partes
+copy_party_ledger_csv	Copiar CSV do livro da parte
+copy_receipt	Copiar recibo
+copy_report	Copiar relatório
+counted_cash_ph	Dinheiro contado na gaveta
+close_shift_print	Fechar turno e imprimir
+shift_handover	Troca de turno
+shift_counted_ph	Dinheiro contado na troca
+shift_since	Turno desde
+expected_in_drawer	Esperado no caixa
+lock_books_through_month	Bloquear livros até o mês
+books_lock_month_ph	YYYY-MM
+lock_books_month_btn	Bloquear até este mês
+books_locked_none	Nenhum mês bloqueado ainda
+books_locked_through	Bloqueado até
+counter_agency_ph	Nome do balcão / agência (opcional)
+create_backup	Criar cópia de segurança
+day_close_summary	Resumo do fechamento do dia
+delete_party	Excluir parte selecionada
+dispatch_to_rider	Despachar registrados → entregador
+docket_charge_ph	Taxa de guia
+declared_value_ph	Valor declarado
+contents_ph	Conteúdo
+eway_ph	Nº do e-way bill
+insurance_label	Seguro (sim/não)
+yes_label	Sim
+no_label	Não
+print_route_label	Rota de impressão
+new_party_kind_label	Tipo de nova parte
+done_open_books	Pronto — abrir livros
+export_day	Exportar o dia
+extra_note_expense_ph	Nota extra na última despesa
+extra_note_awb_ph	Nota extra neste AWB / venda
+failed_delivery	Falha na entrega
+find_scan_awb	Buscar / escanear AWB
+forget_shop	Esquecer esta loja
+fuel_ph	Combustível
+handover_carrier	Entregar registrados → transportadora
+import_day	Importar o dia
+import_items_csv	Importar CSV de itens / tarifas…
+import_parties_csv	Importar CSV de partes…
+import_pincodes_csv	Importar CSV de códigos postais…
+import_carrier_bill_csv	Importar CSV fatura transportadora…
+copy_carrier_bill_report	Copiar último relatório de fatura
+use_carrier_cost	Usar custo da transportadora
+rate_carrier_ph	Transportadora (vazio = nossa tarifa de venda)
+rate_party_ph	Parte (vazio = todos os clientes)
+carrier_pick_ph	Transportadora para o custo (da comparação)
+item_name	Nome do item
+load_bulk_row	Carregar linha em massa → balcão
+login_id_ph	Nome de usuário
+mark_delivered	Marcar entregue
+manifest_cod_total	Total COD
+manifest_received_by	Recebido por
+manifest_sign	Assinatura
+ndr_address_wrong	Endereço errado
+ndr_customer_unavailable	Cliente indisponível
+ndr_door_locked	Porta trancada
+ndr_other	Outro
+ndr_refused	Recusado
+out_for_delivery	Saiu para entrega
+print_drs	Imprimir DRS
+print_run_sheet	Imprimir folha de rota
+reattempt	Nova tentativa
+rider_cod_handed_ph	COD entregue pelo entregador
+settle_rider_cod	Liquidar COD do entregador
+mode_desk	Balcão
+mode_rider	Entregador
+waiting_office	aguardando chegada ao escritório
+capture_signature	Capturar assinatura
+incoming_manifest	Manifesto de entrada
+pickup_request	Pedido de coleta
+pickup_run	Rota de coleta
+auto_assign_area	Atribuir área automaticamente
+reorder_stops	Reordenar paradas
+settle_rider_pay	Liquidar pagamento do entregador
+vehicle_inspect	Inspeção do veículo
+print_docket	Imprimir guia
+franchise_statement	Extrato de franquia
+tally_export	Exportar vales Tally
+open_whatsapp	Abrir WhatsApp
+copy_sms	Copiar texto SMS
+pick_barcode_image	Escolher imagem para escanear
+share_receipt_whatsapp	Compartilhar recibo no WhatsApp
+delivery_feedback	Avaliação da entrega
+lan_self_book	Autoatendimento de envio na LAN
+new_party_clear	Nova parte (limpar formulário)
+new_party_kind_ph	Tipo da nova parte (fornecedor / transportadora)
+next_country	Próximo país
+prev_country	País anterior
+note_gstin_ph	Nota / GSTIN / lembrete
+note_pod_ph	Nota / POD (opcional)
+on_account_ap	Em conta (AP)
+org_optional_ph	Organização (opcional)
+paid_now	Pago agora
+pairing_code_ph	Código de emparelhamento
+pair_now	Emparelhar agora
+party_name_selected_ph	Nome da parte (ou use a selecionada)
+password_ph	Senha
+pay_ap_card	Pagar AP no cartão
+pay_ap_cash	Pagar AP em dinheiro
+pay_ap_upi	Pagar AP por UPI
+period_bill	Fatura do período
+period_bill_party	Fatura do período (parte)
+period_bill_generate	Gerar fatura
+period_bill_generate_print	Gerar e imprimir
+booking_bulk_preview	{ok} prontos · {bad} com erros
+pick_pod_photo	Escolher foto POD
+print_awb_label	Imprimir etiqueta AWB
+print_open	Imprimir / abrir
+reason_amend_ph	Motivo de alteração / anulação / reembolso
+reason_note_ph	Motivo / nota (perda, contagem, …)
+record_day_close	Registrar fechamento do dia
+refresh_from_shop	Atualizar da loja
+refund	Reembolso
+remit_cod	Repassar COD (parte)
+remove_selected	Remover selecionado
+restore_backup	Restaurar cópia
+rider_name_ph	Nome do entregador
+rider_phone_ph	Telefone do entregador
+riders	Entregadores
+riders_own_fleet	Entregadores (frota própria)
+rollup	Consolidado
+save_booking_measures	Salvar medidas do envio
+save_brand	Salvar marca
+save_business_id	Salvar id fiscal e % de serviço
+save_business_name	Salvar nome da empresa
+save_features	Salvar configuração do trabalho
+save_names	Salvar nomes
+server_ip_ph	IP do servidor (ex. 192.168.1.10)
+set_credit_limit	Definir limite de crédito
+set_login_selected	Definir acesso do selecionado
+set_login_named	Aplicar acesso a {name}
+shop	Loja
+start_fresh	Começar do zero
+stop_extra_tills	Parar caixas extras
+backup_auto	Cópia automática todos os dias · última {when} · os últimos 14 dias ficam em {dir}.
+backup_auto_none	Cópia automática todos os dias — a primeira será feita em instantes.
+backup_copy_to	As cópias também vão para {dir}.
+backup_copy_btn	Copiar também as cópias para uma pasta…
+autostart_off	Iniciar com este computador
+autostart_on	Inicia com este computador ✓ — toque para parar
+autostart_done_on	Agora o app abre quando este computador é ligado — o servidor da loja volta depois de uma queda de energia.
+autostart_done_off	Este computador não abre mais o app ao ser ligado.
+right_allowed	Permitido
+right_with_approval	Com aprovação
+right_denied	Não permitido
+editing_staff	Direitos para
+team_pick_ph	Funcionário para editar (nome ou usuário)
+select_staff	Escolher este funcionário
+rights_help	Direitos — toque para alterar: Permitido → Com aprovação (o PIN do gerente naquele momento) → Não permitido.
+right_void_refund	Anular ou reembolsar um envio
+right_amend_sale	Alterar um envio registrado
+find_server	Encontrar o servidor da loja
+finding_server	Procurando o servidor da loja neste Wi‑Fi…
+no_server_found	Nenhum servidor encontrado. Verifique se o aparelho da loja está no mesmo Wi‑Fi com caixas extras permitidas, ou digite o IP.
+servers_found_pick	Toque na loja à qual deseja se conectar.
+server_host_selected	Usando {host} — digite o código de pareamento e toque em Parear agora.
+device_forgotten	A loja esqueceu este dispositivo — emparelhe-o de novo com o código atual. Os pedidos em espera ficam guardados.
+forget_device	Esquecer
+last_seen	visto
+new_pair_code	Novo código de emparelhamento
+lan_offline	Offline
+lan_offline_waiting	Offline · {n} em espera
+lan_connecting	Conectando à loja…
+pair_finishing	Finalizando o emparelhamento… aplicando os livros do escritório
+pair_opening	Abrindo o escritório…
+lan_live	Ao vivo
+lan_sending	{n} enviando
+lan_sign_in_to_send	Faça login de novo para enviar {n}
+lan_pair_again	Emparelhe este dispositivo de novo
+lan_update_app	Atualize o app — este aparelho e o servidor do escritório têm versões diferentes
+allow_firewall	Permitir que outros dispositivos se conectem
+firewall_blocked	O firewall deste computador está bloqueando outros dispositivos — toque em “Permitir que outros dispositivos se conectem”.
+firewall_waiting	Aguardando a confirmação do administrador…
+lan_join_help	No outro dispositivo: Modo cliente → Encontrar o servidor da loja (ou digite {addr}) → código de pareamento {code}.
+lan_pair_status	Wi‑Fi {addr}
+lan_join_help_no_addr	Conecte este dispositivo ao Wi‑Fi para obter um endereço.
+lan_no_address	Ainda sem endereço Wi‑Fi — conecte-se ao Wi‑Fi da loja.
+lan_not_listening	Não está aceitando dispositivos (porta {port} ocupada). Reinicie o aplicativo.
+lan_tills_off	As caixas extras estão desativadas. Permita-as para que outro dispositivo possa se conectar.
+paired_with	Pareado · {url}
+not_paired	Não pareado
+choose_device_use	Escolha Servidor ou Cliente.
+paired_note	Pareado. Desbloqueie para vender ou toque em Atualizar para obter os dados mais recentes.
+last_update_at	Última atualização da loja: {time}.
+pair_intro	Encontre o servidor ou digite o endereço e o código de pareamento.
+queue_waiting	Aguardando envio para a loja ({n}):
+queue_tries	{n} tentativas · última resposta: {e}
+save_backup_copy	Salvar uma cópia de segurança…
+backup_copy_saved	Cópia de segurança salva — guarde-a fora deste dispositivo (pen drive ou outro dispositivo)
+backup_copy_overdue	Nenhuma cópia de segurança saiu deste dispositivo nos últimos {n} dias — Configurações → Cópia de segurança
+backup_copy_failed	Não foi possível salvar a cópia nesse local — escolha outro lugar
+clock_off	O relógio deste dispositivo tem {min} min de diferença em relação ao servidor da loja — acerte a hora neste dispositivo
+printers_heading	Impressoras neste dispositivo
+printers_help	Encontre impressoras reais e escolha Recibo ou Etiqueta AWB. Cada função tem sua própria largura, retrato ou paisagem, e a forma de envio dos bytes. A etiqueta imprime o código de barras. Local vazio = não imprimir.
+job_width	Largura do conteúdo (mm)
+job_width_ph	Ou digite uma largura, 40–210 mm
+job_layout	Layout
+job_delivery	Como o trabalho é enviado
+job_size	Tamanho da fonte
+job_size_ph	ex. 18, 20, 26…
+test_receipt_format	Recibo de teste
+test_label_format	Etiqueta de teste
+paper_heading	Papel virtual
+paper_size	{w} × {h} mm
+paper_roll	rolo de {w} mm
+paper_not_set	papel ainda desconhecido
+virtual_width_mm	Largura virtual (mm)
+virtual_length_mm	Comprimento virtual (mm)
+reported_width_mm	Largura informada (mm)
+reported_length_mm	Comprimento informado (mm)
+reported_paper	Informado: {paper}
+virtual_paper	Virtual: {paper}
+printer_paper_help	Informado é o papel para o qual o driver desta impressora está configurado; o aplicativo apenas o lê, e N/D significa que não há driver para consultar. Virtual é o papel que você diz estar realmente na impressora, em mm; um comprimento vazio é um rolo. A impressora imprime no próprio papel; o papel virtual diz ao aplicativo quanto dele é papel real, para a visualização, o comprimento da página e a posição do recibo. Procurar impressoras preenche um papel virtual vazio e nunca altera um que você definiu.
+preview_help	Este recibo como será impresso na impressora escolhida abaixo, em tamanho real no papel virtual dela. Branco é onde ela imprime, o papel cinza fica fora do alcance da impressora e a tinta esmaecida é cortada. Os nove quadrados são o papel: toque onde o recibo deve ficar. Um recibo longo continua em mais páginas. Escolher uma impressora só altera a visualização.
+slip_col_width	Largura (mm)
+no_printer_assigned	Sem impressora
+printer_target_default	impressora padrão deste computador (endereço em branco)
+job_preview	Pré-visualização
+test_receipt_sent	Recibo de exemplo enviado
+test_label_sent	Etiqueta de amostra enviada
+test_print_no_printer	Nenhuma impressora para esse trabalho – adicione uma neste local
+printers_host_only	As impressoras são definidas no dispositivo da loja (Server). Esta caixa envia para lá os trabalhos — Procurar / adicionar / atribuir ficam no Server. A página de teste vai para o Server.
+printers_pool_heading	Impressoras
+printers_routes_heading	Onde imprimir
+printer_label_ph	Nome (por exemplo, Balcão)
+printer_target_ph	host:9100 · bt:MAC · usb:VID:PID · nome do sistema
+printer_mode_heading	Formato da rota escolhida
+printer_mode_standard	Padrão retrato
+printer_mode_landscape	Padrão paisagem
+printer_mode_thermal	Térmica
+printer_mode_standard_short	Retrato
+printer_mode_landscape_short	Paisagem
+printer_mode_thermal_short	Térmica
+printer_format_custom	Novo formato personalizado
+printer_format_custom_label	Personalizado
+printer_format_custom_added	Formato personalizado adicionado para este local
+add_printer	Adicionar impressora
+remove_printer	Remover a última
+route_pick_ph	recibo ou etiqueta
+route_add_printer_ph	Adicionar impressora a esta rota
+route_receipt	Recibo
+route_label	Etiqueta AWB
+route_dont_print	Nenhuma impressora atribuída
+route_add	Adicionar à rota
+route_up	Para cima
+route_down	Para baixo
+route_remove	Remover a última
+route_clear	Limpar impressoras para este lugar
+save_printers	Salvar impressoras
+print_test_page	Imprimir página de teste
+printers_saved	Impressoras salvas para este dispositivo
+test_page_sent	Página de teste enviada — veja a impressora
+printers_found	Encontrado neste dispositivo: {list}
+find_printers	Procurar impressoras
+printers_looking	Procurando impressoras neste dispositivo e Wi‑Fi…
+printers_tap_find	Toque em Encontrar impressoras para filas que aceitam trabalhos e impressoras de recibos de rede neste Wi-Fi (não removidas ou off-line).
+printers_none_found	Nenhuma impressora encontrada — digite um nome de impressora do sistema ou um endereço de rede (por exemplo, 192.168.1.50).
+receipt_printer_ph	Impressora de recibos
+queue_refused	Não aceitos pela loja ({n}) — verifique cada um no balcão:
+clear_not_accepted	Verificado — limpar esta lista
+device_name_ph	Nome deste dispositivo
+lan_last_update	última atualização {time}
+lan_not_accepted	{n} não aceitos
+connected_now	conectado agora
+backup_failed	A última cópia de segurança automática falhou: {e}
+backup_overdue	Sem cópia de segurança há {n} dias — mantenha o aplicativo aberto neste dispositivo para que ele possa fazê-la.
+disk_low	Só {mb} MB livres neste dispositivo — as cópias de segurança vão falhar em breve. Libere espaço.
+last_seen_devices	Última vez visto: {time}
+sync_interval	Sincronizar a cada {secs}s
+connection_to_shop	Conexão com a loja
+supplier_name_ph	Nome do fornecedor (ou parte)
+supplier_ph	Fornecedor
+switch_device	Trocar este dispositivo
+take_payment	Receber pagamento
+tax_added_till	{tax} não incluso
+tax_inside_price	{tax} incluso
+today_books	Livros de hoje
+unlock_after_pairing	Digitar PIN
+unlock_with_login	Desbloquear com login
+update_my_password	Alterar minha senha
+update_my_pin	Atualizar meu PIN
+duress_heading	PIN de desbloqueio de emergência (só dono)
+duress_help	Apenas Server/Client offline em LAN — não é função na nuvem. Desativado por padrão: o proprietário o ativa uma vez ao salvar este PIN (Equipe, inclusive em uma caixa Cliente). Se este PIN for digitado no desbloqueio em vez de um PIN real de funcionário, os lançamentos dos livros são apagados no Servidor e o balcão abre como Proprietário com aparência normal — tarifas, partes, zonas, funcionários e configurações continuam. O esquema e a configuração não são apagados. Nunca igual ao PIN de ninguém. Desative com o botão de limpar.
+duress_pin_ph	PIN de emergência (4–12 dígitos)
+duress_confirm_ph	Digite de novo para confirmar
+save_duress_pin	Salvar PIN de emergência
+clear_duress_pin	Desligar PIN de emergência
+duress_on	PIN de emergência ligado
+duress_off	PIN de emergência desligado
+duress_saved	PIN de emergência salvo
+duress_cleared	PIN de emergência desligado
+vehicle_ph	Veículo
+void	Anular
+write_off_ap	Dar baixa em AP
+write_off_nil	Dar baixa / saldo zero
+zone_ph	Zona (nome das Tarifas)
+caption_today	HOJE
+caption_bookings	ENVIOS
+caption_payments_today	PAGAMENTOS DE HOJE
+caption_outstanding	PENDENTE
+caption_bank	BANCO
+paid_by	Pago por
+second_way	Segunda forma
+weight_in	Peso em
+size_in	Tamanho em
+goods_received	Mercadoria recebida
+expense_heading	Despesa
+notes_attach_sale	Notas e anexos (venda selecionada)
+notes_attach_party	Notas e anexos (parte selecionada)
+attachments_last_expense	Anexos (última despesa)
+credit_limit_heading	Limite de crédito (parte selecionada / nomeada)
+pay_selected_heading	Pagar selecionado (quitar dívida / adiantamento)
+write_off_heading	Dar baixa (quitar sem pagamento)
+adjustment_notes_heading	Notas de ajuste
+adj_note_amount_ph	Valor
+adj_note_reason_ph	Motivo (obrigatório)
+adj_note_awb_ph	AWB relacionado (opcional)
+credit_note_btn	Nota de crédito
+debit_note_btn	Nota de débito
+bill_later_heading	Faturar depois (encargo extra após o envio)
+bill_later_amount_ph	Valor extra
+bill_later_party_ph	Parte (só se o envio não tiver)
+bill_later_btn	Faturar depois
+bill_later_extra_oda	ODA
+bill_later_extra_packing	Embalagem
+bill_later_extra_other	Outro
+pay_ap_heading	Pagar o que devemos a eles (AP)
+country_tax	País e impostos
+extra_tills_heading	Caixas extras
+other_devices_help_heading	Configurar outros dispositivos
+other_devices_help	Neste dispositivo (servidor): Outros dispositivos → Permitir caixas extras. Anote o código de emparelhamento e o endereço Wi-Fi. Toque em Permitir que outros dispositivos se conectem, se aparecer. Em um computador, toque em Iniciar com este computador. Em cada outro dispositivo: instale o aplicativo, escolha Modo Cliente, Encontre o servidor da loja (ou digite o endereço), insira o código de emparelhamento, Emparelhe agora. Os pedidos aguardam no dispositivo se o Wi-Fi cair e são enviados quando o servidor responder novamente.
+your_brand	Sua marca (no aplicativo)
+units_heading	Unidades
+booking_measures	Medidas do envio
+drawer_count	Contagem da gaveta (opcional)
+spreadsheet_csv	Planilha (CSV)
+bank_reconciliation	Conciliação bancária
+book_add_product	Registrar — adicionar produto / tarifa
+book_opening_credit	Registrar — crédito inicial
+account_kind	Tipo de conta (toque em um)
+active_ledger	Livro ativo
+actual_total_cap	TOTAL REAL
+amend_help	Selecione uma venda para corrigir, anular ou reembolsar. As correções mantêm o histórico completo. Total arredondado começa igual a Aplicado — edite só para arredondar. Anular e reembolsar podem exigir o PIN de proprietário ou gerente (digitado acima; fica registrado com o seu nome).
+applied_total_cap	TOTAL APLICADO
+bank_balance	Saldo bancário
+bank_net_today	Líquido bancário de hoje
+branch_export_help	Exportar grava um instantâneo do dia na pasta de backups e o copia para a área de transferência. Para importar o dia de outro outlet, salve seu arquivo como import_branch_snapshot.json nessa pasta e toque em Importar.
+brand_shown_help	Mostrado nas telas dentro do aplicativo. O nome e o ícone do aplicativo instalado neste dispositivo permanecem como na loja de aplicativos.
+app_icon	Ícone do aplicativo
+logo_help	Marca da loja opcional nas telas do aplicativo.
+onboard_layout	O que você recebe
+item_photo_help	Opcional. Sem foto, mostramos as iniciais do nome do item.
+cash_in_hand	Dinheiro em mãos (caixa)
+change_my_pin_heading	Alterar meu PIN (somente o seu)
+connect_to_server	Conectar ao servidor
+counter_locked	Balcão 01 · Bloqueado
+country_pack_help	Um pacote de país define o nome e o cálculo do imposto, o meio de pagamento instantâneo e o ID da empresa impresso nas contas. A Kumkaj não declara impostos nem emite notas fiscais eletrônicas do governo em nenhum lugar.
+currency_use_help	Role e toque em Usar para qualquer moeda suportada.
+day_close_help	Registrar um fechamento do dia salva este resumo (e a diferença da gaveta, se contada) no registro de auditoria. Não interrompe as vendas.
+expenses_word	Despesas
+feature_access_help	Acesso a recursos para funcionários selecionados (toque após adicionar)
+footer_local	SQLite local · Grátis para sempre · Sem nuvem
+fresh_book_moklanjo	Começar do zero = catálogo vazio (adicione itens depois). Livro = digite abaixo o estoque inicial e quem deve a você.
+fresh_selected	Opção Começar do zero escolhida — o catálogo fica vazio. Toque em Concluído quando estiver pronto.
+gross_word	Bruto
+how_start	Como você quer começar?
+later_country_pack	Depois: Configurações → aplique o pacote do país para os nomes de imposto e de pagamento.
+local_badge	LOCAL
+measures_help_moklanjo	Como os envios são medidos no balcão. Digite dimensões e peso nas unidades que você usa — padrão (cm, m, in, ft · kg, g, lb, oz) ou sua própria unidade ligada a cm / kg acima (diretamente ou por meio de outras unidades). Os livros sempre registram kg. Deixe um campo vazio para mantê-lo.
+mix_type_hint_moklanjo	Digite quanto em cada (dinheiro / UPI / cartão / crédito). A soma deve fechar com o valor da conta. O crédito precisa de um cliente acima.
+money_in_sales	Entradas (vendas)
+more_help_moklanjo	Catálogo, vendas, crédito, equipe, backup — e também estoque e caixas extras quando precisar.
+net_word	Líquido
+offline_badge	OFFLINE
+optional_login_help	Login opcional (usuário + senha). O dono define uma vez; depois só o usuário pode alterar a senha.
+or_unlock_login	Ou desbloquear com login e senha
+or_unlock_shop_login	Ou desbloquear com login da loja
+shop_login_help	Opcional: desbloqueie com o usuário e a senha de um funcionário desta loja em vez do PIN (funciona offline).
+cloud_account_title	Conta Moklanjo
+cloud_account_help	Registre-se ou faça login com a mesma conta de moklanjo.com/account. Isso cria seu ID na nuvem e o plano gratuito.
+cloud_name_ph	Nome (opcional)
+cloud_email_ph	E-mail
+cloud_password_ph	Senha
+cloud_continue	Continuar
+cloud_forgot	Esqueceu a senha?
+cloud_web_methods	Google e outros métodos no site
+cloud_signing_in	Entrando…
+cloud_sending_reset	Enviando link de redefinição…
+cloud_forgot_sent	Se esse e-mail tiver uma conta, um link de redefinição está a caminho.
+cloud_welcome	Conectado como {user} · {plan}
+cloud_created	Conta criada. Verifique o e-mail para confirmar quando puder.
+cloud_cancel	Cancelar
+permission_preset	Cargo
+preset_help_moklanjo	Caixa: vender. Gerente: vender + itens + anular/alterar.
+product_locked_moklanjo	Moklanjo
+product_only_moklanjo	Este app é só Moklanjo: livros e balcão de envios. Outros ramos terão produtos próprios depois.
+purchases_cogs	Compras (COGS)
+qty_cap	QTD
+restore_help	Restaurar: escolha um backup. Os livros abrem como estavam naquele momento; os atuais são salvos antes, então é possível desfazer.
+wipe_data_heading	Excluir dados locais
+wipe_data_help	Somente o dono — mesmas opções da desinstalação no Windows. Registros comerciais apaga o histórico de movimento, mas mantém tarifas e configuração (como o PIN de desbloqueio de emergência). Configuração da loja remove o banco de dados dos livros. Preferências de tela limpa janela/idioma. Confirme com o PIN do dono. O PIN de desbloqueio de emergência em Equipe é separado (apagamento discreto no desbloqueio).
+wipe_trading	Registros comerciais
+wipe_schema	Configuração da loja
+wipe_ui	Preferências de tela
+wipe_owner_pin_ph	PIN do dono para excluir
+wipe_delete_selected	Excluir selecionados
+wipe_owner_only	Só o dono pode excluir dados locais.
+restore_owner_only	Só o dono pode restaurar um backup.
+wipe_owner_pin_needed	Digite o PIN do dono para excluir dados locais.
+wipe_nothing_selected	Escolha o que excluir primeiro.
+wipe_done	Dados locais selecionados excluídos.
+wipe_schema_done	Configuração da loja apagada — escolha Server ou Client para continuar.
+rounded_total	Total arredondado
+setup_app_moklanjo	Configurar Moklanjo
+shop_logo_optional	Logotipo da loja (opcional)
+stock_type_help	Digite o nome do item (parte dele basta), uma quantidade e depois ajuste. Itens ainda não contados precisam de Começar contagem uma vez.
+team_owner_help	Contratar: escolha um cargo (Caixa / Gerente), nome + PIN inicial e depois Adicionar. Somente se esta pessoa for diferente: abra as telas e direitos abaixo e salve a configuração do trabalho. Todos alteram seu próprio PIN na parte inferior. O proprietário não pode alterar o de mais ninguém.
+they_owe_us	Eles nos devem
+unit_at_cap	Preço unit.
+units_help	Códigos para etiquetas de itens (kg, piece, bag). Cada unidade deve estar vinculada — diretamente ou por meio de outras unidades — a um padrão (kg · cm · ml · pc), ex.: 1 crate = 2 box e 1 box = 20 cm. Conversões: 1 from = factor to. Moedas nunca são unidades.
+we_owe_them	Devemos a eles
+who_unlocking	Quem está desbloqueando?
+locked_word	Bloqueado
+show_pin	Mostrar PIN
+hide_pin	Ocultar PIN
+set_owner_pin	DEFINIR PIN DO DONO
+enter_owner_passcode	DIGITAR PIN DO DONO
+enter_staff_passcode	DIGITAR PIN DO FUNCIONÁRIO
+pin_count_zero	0 / 12 dígitos · pelo menos 4, depois OK
+pin_count_need	{} / 12 dígitos · faltam {}
+pin_count_full	12 / 12 dígitos · toque em OK
+pin_count_ready	{} / 12 dígitos · toque em OK quando estiver pronto
+pin_hint_choose	Escolha 4–12 dígitos · Enter ou Desbloquear para salvar
+pin_hint_new	Novo PIN do dono de 4–12 dígitos · Enter ou Desbloquear
+pin_hint_shop_code	Dispositivo da loja · código de pareamento {}
+pin_hint_books	Este dispositivo guarda os livros
+pin_hint_paired	Caixa extra pareado — desbloqueie para vender
+pin_hint_pair_first	Caixa extra — pareie primeiro com o dispositivo da loja
+unlock_to_continue	Desbloquear para continuar
+no_staff_yet	Ainda sem funcionários — desbloqueie como Dono, depois Equipe
+icon_new_selected	Ícone: novo arquivo selecionado — toque em Salvar marca
+icon_custom	Ícone: marca própria da loja
+icon_default	Ícone: marca Kumkaj (padrão) — escolha a sua
+logo_yours	Logotipo: o da sua loja — exibido nas telas e recibos
+logo_default	Logotipo: marca Kumkaj (padrão) — escolha o seu se tiver um
+tmpl_current	Atual: {} — {}
+tmpl_selected	Selecionado: {} — {}
+setup_complete	Configuração concluída
+onboard_fresh_tmpl	Novo · {} — o catálogo começa vazio; adicione itens em Itens e depois toque em Concluir.
+onboard_book_tmpl	Livro · {} — adicione itens e crédito inicial, depois toque em Concluir.
+onboard_template_tmpl	Dê um nome ao lugar se quiser e escolha como começar.
+tmpl_blurb	Livros e balcão de courier: remetentes, transportadoras, diário, AWB.
+tmpl_how	Registre envios no balcão; diário para hoje; abas para tarifas, partes e relatórios.
+app_template_heading	Modelos de loja
+app_template_blurb	Escolha um posto inicial. «Ignorar por enquanto» deixa a lista de partes vazia.
+app_template_skip	Pular por enquanto
+app_template_status	Servidor pronto — importe um modelo ou pule
+app_template_importing	Aplicando {title}…
+app_template_public_hdr	Modelos
+app_template_import_selected	Importar selecionado
+app_template_wipe_warn	Isso apaga os dados de movimento dos livros (envios, contas correntes) e aplica as configurações de loja do modelo. Continuar?
+app_template_wipe_continue	Continuar
+app_template_wipe_cancel	Cancelar
+public_tmpl_help	Pacotes de agência incluídos para esta loja. Não é preciso baixar nada.
+business_day	Quando «Hoje» recomeça?
+business_day_help	Com «Até o fechamento do dia», o «Livro do dia» continua depois da meia-noite até você registrar o fechamento do dia. Com «Meia-noite do calendário», o dia é cortado às 00:00, hora local.
+biz_day_until_close	Até o fechamento do dia
+biz_day_midnight	Meia-noite do calendário
+business_day_saved	Dia de trabalho salvo
+report_day_lens	Ver «Hoje» por
+report_day_lens_help	Só muda a visualização: não altera quando o «Fechamento do dia» reinicia «Hoje». «Por fechamento do dia» segue o último fechamento do dia; «Por meia-noite» corta às 00:00, hora local.
+report_lens_day_close	Por fechamento do dia
+report_lens_midnight	Por meia-noite
+trk_booked	Registrado
+trk_picked_up	Coletado
+trk_in_transit	Em trânsito
+trk_delivered	Entregue
+trk_rto	Voltando ao remetente
+lane_to_dispatch	A despachar
+lane_with_carrier	Com a transportadora
+lane_failed	Com falha
+lane_done_today	Concluídos hoje
+ops_board_help	Os envios conforme a etapa em que estão no trabalho de hoje. Toque nos envios (ou escaneie-os) para escolhê-los e aja sobre todos os escolhidos de uma vez — cada etapa oferece só as ações que cabem a ela.
+lane_empty	Nada aqui por enquanto.
+picked_fmt	{n} escolhidos
+pick_all	Escolher todos
+bag_for_carrier	Entregar à transportadora
+send_with_rider	Enviar com entregador
+out_again	Sair de novo
+return_to_sender	Devolver ao remetente
+runs_bags_heading	Rotas e malotes recentes
+print_word	Imprimir
+bag_word	Malote da transportadora
+run_word	Rota do entregador
+parcels_fmt	{n} envios
+parcel_history	Histórico
+attempt_fmt	Tentativa {n}
+pieces_short_fmt	{n} volumes
+note_reason_ph	Nota ou motivo
+ops_pick_first	Escolha os envios primeiro: toque neles ou escaneie-os
+cod_to_collect	Entregues — COD a cobrar
+cod_on_road	COD ainda a caminho
+cod_owed_consignors	Cobrado — a pagar aos remetentes
+cod_rto_fees	Taxas de RTO a serem cobradas
+cod_to_hand_in	COD a entregar
+parcel_one_fmt	{n} envio
+facet_bank_title	Relatórios
+facet_bank_help	Livros diários, aging de clientes/fornecedores, lançamentos bancários e DRE do período.
+facet_ops_title	Envios e despacho
+facet_ops_help	Escaneie ou digite o AWB → Buscar, depois avançar / imprimir etiqueta / COD. Despache para o entregador ou transportadora.
+facet_cod_title	Registro COD
+facet_cod_help	Receba na entrega e depois repasse ao remetente.
+facet_riders_title	Entregadores (frota própria)
+facet_riders_help	Adicione entregadores e depois despache os AWBs registrados em Ops.
+against_bill_ph	Referente à fatura nº (opcional)
+aliases_ph	Apelidos — outros nomes, separados por vírgula
+amount_blank_full_ph	Valor (vazio = saldo total)
+amount_owed_ph	Valor devido
+amount_ph	Valor
+amount_received_ph	Valor recebido
+amount_we_pay_ph	Valor que pagamos
+awb_scan_ph	AWB / escanear código
+bulk_csv_ph	CSV em massa — destination,consignee,kg,cod_paise,note
+business_name_ph	Nome da empresa
+category_new_ph	Categoria (opcional, criada se nova)
+cod_amount_ph	Valor COD
+code_bag_ph	Código (saco)
+conv_factor_ph	Fator (25 = 1 bag → 25 kg)
+country_code_ph	Código do país ex. IN, GB, US, AE, BR
+credit_khata_amount_ph	Valor a crédito / conta
+credit_limit_ph	Limite de crédito (0 = nenhum)
+dim_unit_code_ph	Código de unidade de dimensão (cm)
+divisor_ph	Divisor volumétrico (5000)
+extra_per_kg_ph	Adicional / kg
+first_amount_ph	Primeiro valor
+first_kg_ph	Primeiro kg (faixa)
+from_code_ph	Código de origem (saco)
+item_name_lang_ph	Nome do item — digite no seu idioma
+login_id_opt_ph	Usuário (obrigatório, único)
+manager_pin_ph	PIN do gerente (se exigido)
+new_branch_name_ph	Nome da nova filial
+new_password_ph	Nova senha (opcional)
+new_pin_ph	Novo PIN (4–12 dígitos)
+note_bank_ph	Nota (depósito, saque, …)
+note_buy_expense_ph	Nota (combustível, aluguel, …)
+note_expense_ph	Nota (combustível, escritório, …)
+notify_phone_ph	Telefone de aviso (hook WhatsApp/SMS)
+options_moklanjo_ph	Opções (opcional) — Large=20, Gift wrap=10
+part_second_way_ph	Segunda forma de pagamento (opcional)
+phone_ph	Telefone
+address_ph	Endereço
+party_custom_fields_heading	Campos personalizados (parte escolhida)
+party_custom_help	Adicione qualquer etiqueta e valor nesta parte — WhatsApp, GSTIN, código de rota, …
+party_custom_key_ph	Nome do campo (ex. WhatsApp)
+party_custom_value_ph	Valor
+party_custom_add	Adicionar / atualizar campo
+party_custom_remove	Remover campo
+party_custom_empty	Nenhum campo personalizado ainda
+party_custom_pick_first	Escolha uma parte para campos personalizados
+place_name_ph	Nome deste local
+price_ph	Preço
+qty_example_ph	Quantidade (ex. 1,5 para kg)
+quantity_ph	Quantidade
+reason_required_ph	Motivo (obrigatório)
+role_title_ph	Cargo (ex. Barista)
+service_pct_ph	Serviço % opcional 0/10/12
+short_code_ph	Código curto (MG02)
+slab_kg_ph	Faixa cobrável em kg (0,5)
+staff_name_ph	Nome/ID do funcionário
+starting_password_ph	Senha inicial (opcional)
+starting_pin_ph	PIN inicial (4–12 dígitos)
+tax_rate_ph	Taxa ou % (ex.: 5, 18)
+to_code_ph	Código para (kg)
+uncleared_no_ph	Nº não compensado acima
+unit_cost_ph	Custo unitário
+unit_kg_blank_ph	Unidade (kg ou vazio)
+unit_name_bag_ph	Nome (saco)
+weight_unit_code_ph	Código de unidade de peso (kg)
+zone_name_ph	Nome da zona
+pay_credit	Crédito
+book_kind_today	Livro de hoje
+book_kind_month	Livro deste mês
+book_kind_aging	Pendente / débito-crédito
+book_kind_balance	Balanço patrimonial
+ops_desk_help	Escaneie o AWB com um leitor USB (ou digite) → Buscar. Depois avance, imprima a etiqueta ou receba o COD. As etiquetas imprimem em Code 128.
+role_help_consignor	Papel: Remetente — AR (eles nos devem). A mesma empresa também pode ser transportadora.
+role_help_carrier	Papel: Transportadora — AP (devemos a eles). A mesma empresa também pode ser remetente.
+role_help_both	Papéis: Remetente + Transportadora — uma parte, livros contábeis AR e AP, saldo líquido em Relatórios.
+role_help_supplier	Papel: Fornecedor — AP para compras.
+lane_declared_label	Envio em conta
+lane_owner_label	Envio à vista
+money_lane_bill	Conta: {lane}
+sel_copy	Copiar
+sel_select_all	Selecionar tudo
+sel_copied	Copiado
+nav_loading	Carregando…
+print_head_dots	Largura da cabeça de impressão (pontos)
+print_head_dots_help	Pontos ao longo da cabeça térmica: 384 na maioria das impressoras de 58 mm, 576 na maioria das de 80 mm, 832 em algumas de 104 mm (consulte o manual). Apenas para ESC/POS. Um recibo mais largo é cortado na borda da cabeça em vez de passar para a linha seguinte. Vazio: enviado como desenhado.
+settings_sec_sms	SMS da loja
+sms_local_help	No telemóvel: abra o SMS Gateway, permita uma app nova e escreva o código de 6 dígitos. O mesmo Wi-Fi. Sem telemóvel, o SMS fica na fila e o balcão continua.
+sms_local_code_ph	Código de permissão de 6 dígitos
+sms_local_pair	Emparelhar telemóvel
+sms_local_forget	Esquecer telemóvel
+sms_local_unpaired	Nenhum telemóvel emparelhado — o SMS fica na fila
+sms_local_paired	Emparelhado: {url}
+sms_local_server_only	Emparelhe o telemóvel SMS no aparelho da loja
+sms_local_pairing	A procurar o telemóvel no Wi-Fi...
+sms_local_paired_ok	Telemóvel emparelhado. O SMS na fila será enviado.
+sms_local_forgotten	Telemóvel SMS esquecido. As mensagens ficam na fila.
+sms_local_bad_code	Escreva o código de 6 dígitos do SMS Gateway
+sms_local_busy	O telemóvel já está a ser procurado
+sms_local_not_allowed	Não pode alterar o emparelhamento SMS
