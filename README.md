@@ -12,9 +12,13 @@ Makepad 2 is vendored via `./scripts/setup-makepad.sh` (not committed).
 ## Quick start
 
 ```bash
-./scripts/setup-makepad.sh    # Makepad 2 at the pinned commit + patches/makepad → vendor/makepad
-cargo moklanjo-dev            # desktop app, live-dev
+./scripts/setup-makepad.sh                    # Makepad 2 at the pinned commit + patches/makepad → vendor/makepad
+./scripts/fetch-ui-fonts.sh apps/moklanjo     # the large CJK + emoji fonts (not committed) from vendor/makepad
+cargo moklanjo-dev                            # desktop app, live-dev
 ```
+
+Without the second step two `locale` tests fail with "No such file or directory":
+the app's font list names `LXGWWenKaiRegular.ttf` and `NotoColorEmoji.ttf`.
 
 Website: `./sites/moklanjo/scripts/preview-web.sh` (the site with its local stack)
 or `./sites/moklanjo/scripts/run-web.sh` (the site alone).
