@@ -1553,7 +1553,35 @@ script_mod! {
                                     to_terms := FootLink{text: "Terms"}
                                     to_cancellation := FootLink{text: "Cancellation"}
                                     to_shop := FootLink{text: "Cloud shop"}
-                                    to_account := FootLink{text: "Account"}
+                                    // One control, one face (main.rs `paint_account_face`,
+                                    // src/auth_face.rs): the link — "Account", or the
+                                    // signed-in visitor's initials — or, in its stead, their
+                                    // profile photo. One of the two is always hidden; the
+                                    // photo is never laid over the link. A plain Image: the
+                                    // round shape is in the PNG auth-nav.js prepares.
+                                    // `fit_footer` measures this slot, whichever face it shows.
+                                    to_account_slot := View{
+                                        width: Fit height: Fit
+                                        flow: Right
+                                        to_account := FootLink{text: "Account"}
+                                        to_account_face := View{
+                                            visible: false
+                                            width: 44 height: 35
+                                            flow: Overlay
+                                            align: Align{x: 0.5 y: 0.5}
+                                            View{
+                                                width: Fill height: Fill
+                                                flow: Down
+                                                align: Align{x: 0.5 y: 0.5}
+                                                to_account_photo := Image{
+                                                    visible: false
+                                                    width: 28 height: 28
+                                                    fit: ImageFit.Stretch
+                                                }
+                                            }
+                                            open_account_face := HitBtn{}
+                                        }
+                                    }
                                     to_kumkaj := FootLink{text: "kumkaj.com"}
                                 }
                                 // Hidden font prototypes for translated copy (never drawn; see Ui* families).
